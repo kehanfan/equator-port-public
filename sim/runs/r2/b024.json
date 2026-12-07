@@ -1,0 +1,3783 @@
+{
+ "id": "b024",
+ "tag": "r2",
+ "project_id": "pj_qy7ykfor",
+ "token": "HOwxqvGK1ZQ5AhwQg_WbjPpaa1QfpjZv",
+ "buyer": {
+  "name": "Ha Jun-hyuk",
+  "type": "Just an idea",
+  "role": "Hardware inventor / side-project engineer",
+  "country": "South Korea",
+  "lang": "ko",
+  "form": "hardware",
+  "stage": "Idea",
+  "category": "3c_accessory"
+ },
+ "secs": 1506,
+ "first_reply_secs": 494,
+ "owner_turns": 0,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [],
+ "timeline": [
+  {
+   "t": 0,
+   "type": "start",
+   "text": "Ha Jun-hyuk (only idea · hardware inventor / side engineer · South Korea) project pj_qy7ykfor, with 4 materials"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "ref_brand_detail_01-06.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "ref_magsafe_apple_and_3rdparty_pack.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "proto_breadboard_v0_20251214.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "moodlab_spec_memo_v3.txt"
+  },
+  {
+   "t": 1,
+   "type": "owner",
+   "text": "Hello... I have a question. I'd like to make a MagSafe-style stand power bank. Is an initial run of about 1000 units possible? I really want to keep the thickness under 12mm. I'll send you a reference image. But how long does KC certification take for this... and is it okay to write MagSafe on the packaging? Everyone else uses it, but I'm a bit worried. Oh, and I'm still deciding whether to go with 3 colors or 2."
+  },
+  {
+   "t": 165,
+   "type": "thread",
+   "text": "Start negotiation: Shiguang Zaowu (Shenzhen Longhua)"
+  },
+  {
+   "t": 201,
+   "type": "thread",
+   "text": "Start negotiation: Hengzhun Electronics (Shenzhen Bao'an)"
+  },
+  {
+   "t": 201,
+   "type": "thread",
+   "text": "Start negotiation: Qiyan Intelligent (Shenzhen)"
+  },
+  {
+   "t": 201,
+   "type": "thread",
+   "text": "Start negotiation: Hengyan Precision (Zhongshan)"
+  },
+  {
+   "t": 216,
+   "type": "system",
+   "text": "We've been disconnected for a moment. We've saved everything you sent and will automatically resume in 1 minute. You don't need to resend anything."
+  },
+  {
+   "t": 292,
+   "type": "thread",
+   "text": "Start negotiation: Lianjian Testing ()"
+  },
+  {
+   "t": 292,
+   "type": "thread",
+   "text": "Start negotiation: Liheng Engineering ()"
+  },
+  {
+   "t": 292,
+   "type": "thread",
+   "text": "Start negotiation: Lanqi Digital (Dongguan)"
+  },
+  {
+   "t": 353,
+   "type": "thread",
+   "text": "Start negotiation: Sunhang Supply Chain ()"
+  },
+  {
+   "t": 483,
+   "type": "thread",
+   "text": "Start negotiation: Kuayangda Freight Forwarding ()"
+  },
+  {
+   "t": 495,
+   "type": "agent",
+   "text": "After sorting it out, 3 factories said the 12mm + built-in stand is difficult, and the remaining one is also expensive. KC may require a separate Korean registration entity, and I've followed up with a battery carrier to Korea and an independent DFM firm. Please select the 3 questions on the right first."
+  },
+  {
+   "t": 556,
+   "type": "thread",
+   "text": "Start negotiation: Xunju Compliance ()"
+  },
+  {
+   "t": 632,
+   "type": "agent",
+   "text": "I've continued organizing. The 12mm + integrated stand is effectively not feasible, so I've re-asked two factories about a low-cost alternative: an 11mm-class body with a detachable stand, and I've also sent a separate quote request to a Korean KC registration specialist. Once I get replies, I'll immediately organize them into a comparison table and recommendation."
+  },
+  {
+   "t": 727,
+   "type": "system",
+   "text": "We've been disconnected for a moment. We've saved everything you sent and will automatically resume in 1 minute. You don't need to resend anything."
+  },
+  {
+   "t": 750,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 774,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 808,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 833,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 870,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 894,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 919,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 946,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 988,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1013,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1037,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1062,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1086,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1111,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1135,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1160,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1184,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1208,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1233,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1257,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1281,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1306,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1330,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1355,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1379,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1404,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1428,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1453,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1477,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1502,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_qy7ykfor",
+   "user_id": "u_vvv02s1c",
+   "title": "Moodlab MagStand 5K Magnetic Mount Power Bank",
+   "category": "electronics",
+   "mode": "make",
+   "summary": "A 5000mAh magnetic wireless power bank targeted for launch on Korea's Wadiz. Initial order 1,000 pcs, with thickness under 12mm as an absolute requirement. After reviewing 4 factories, an integrated rotating stand + 12mm is effectively not feasible. The most realistic low-cost option right now is an 11.2mm stand-free body + detachable stand accessory. Quotes for Korean KC registration consulting have been secured, and we're waiting on Korean DG shipping and additional factory responses.",
+   "fields": {
+    "product": {
+     "key": "product",
+     "label": "Product",
+     "group": "item",
+     "value": "5000mAh MagSafe-compatible wireless power bank with magnetic ring and built-in kickstand",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "capacity": {
+     "key": "capacity",
+     "label": "Battery capacity",
+     "group": "item",
+     "value": "5000mAh pouch-type lithium polymer cell",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "thickness": {
+     "key": "thickness",
+     "label": "Thickness",
+     "group": "item",
+     "value": "Must be under 12mm. The current DIY prototype is 15.8mm and the reference product is 19.6mm, so structural/cell thickness verification is needed",
+     "state": "known",
+     "src": "file",
+     "item": "it_d9w3oq1t",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "weight": {
+     "key": "weight",
+     "label": "Weight",
+     "group": "item",
+     "value": "Under 130g",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "magnet": {
+     "key": "magnet",
+     "label": "Magnet",
+     "group": "item",
+     "value": "N52 ring magnet, holding force 1.2kgf or more",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "wireless": {
+     "key": "wireless",
+     "label": "Wireless output",
+     "group": "item",
+     "value": "Specified as 15W, but may be limited to 7.5W on iPhone",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "wired": {
+     "key": "wired",
+     "label": "Wired input/output",
+     "group": "item",
+     "value": "USB-C PD 20W in/out",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "stand": {
+     "key": "stand",
+     "label": "Kickstand",
+     "group": "item",
+     "value": "Built-in, must support landscape/portrait rotation. Hinge structure and reference angles need factory engineering confirmation",
+     "state": "known",
+     "src": "file",
+     "item": "it_wvh7k0o",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "appearance": {
+     "key": "appearance",
+     "label": "Appearance",
+     "group": "item",
+     "value": "Replicate the reference product's engraving position, chamfer angle, C-angle approx. 0.4, and magnetic ring position",
+     "state": "known",
+     "src": "file",
+     "item": "it_wvh7k0o",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "surface": {
+     "key": "surface",
+     "label": "Surface finish",
+     "group": "item",
+     "value": "Wants a feel like an Apple genuine case; undecided between silicone and hard coating",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "color": {
+     "key": "color",
+     "label": "Color",
+     "group": "item",
+     "value": "Sand beige / deep green / lilac 3 colors, or undecided between 2 colors excluding lilac",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Initial quantity",
+     "group": "qty",
+     "value": "1,000 pcs. If Wadiz succeeds, an additional 3,000 pcs is possible",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "target_price": {
+     "key": "target_price",
+     "label": "Target unit price",
+     "group": "qty",
+     "value": "Wants $9.5 per unit FOB, can consider up to about $11",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": true,
+     "at": 1796062256824
+    },
+    "budget": {
+     "key": "budget",
+     "label": "Total budget",
+     "group": "qty",
+     "value": "Approx. ₩18,000,000 (approx. $13,000), wants to include development/certification costs",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment terms",
+     "group": "qty",
+     "value": "Wants 30% deposit / 70% balance before shipment",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "market": {
+     "key": "market",
+     "label": "Sales market",
+     "group": "use",
+     "value": "Korea domestic market, online sales after Wadiz crowdfunding",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certification",
+     "group": "comply",
+     "value": "Korean KC required: cell KC 62133, body EMC self-registration, UN38.3/MSDS for air transport. Exact timeline and cost need certification service/factory confirmation",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "ip": {
+     "key": "ip",
+     "label": "Trademark/IP",
+     "group": "comply",
+     "value": "Wants MagSafe marking on packaging. MagSafe is an Apple trademark, so unauthorized use is risky; need to confirm official compatibility wording/licensing",
+     "state": "known",
+     "src": "file",
+     "item": "it_jttedmx",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Packaging",
+     "group": "pack",
+     "value": "White paper box, gray ring graphic, KC mark, compatible device and 15W marking concept. Trademark wording needs to be confirmed.",
+     "state": "known",
+     "src": "file",
+     "item": "it_jttedmx",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Launch schedule",
+     "group": "time",
+     "value": "Receive samples in early February, launch on Wadiz on March 18, target delivery by end of May",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Delivery address",
+     "group": "deliver",
+     "value": "Door-to-door delivery to the 3PL warehouse in Daegot-myeon, Gimpo-si, Gyeonggi-do is desired",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "DDP door-to-door delivery including customs duties, VAT and shipping fees is desired, but final terms need to be negotiated",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "firmware": {
+     "key": "firmware",
+     "label": "Firmware",
+     "group": "item",
+     "value": "The CEO has an engineering background and may be able to make modifications directly, but this is his first wireless charging project, so technical support from the factory is required",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "drawings": {
+     "key": "drawings",
+     "label": "Drawings",
+     "group": "item",
+     "value": "No drawings available at present. Factory design review based on reference images and prototypes is needed before finalization",
+     "state": "known",
+     "src": "file",
+     "item": "it_dfndp5j",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection",
+     "group": "quality",
+     "value": "Third-party inspection is recommended before mass shipment. Check thickness, weight, magnetic force, wireless/wired charging, stand durability, and battery labels",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "Thickness of 12mm, wireless charging performance, and stand structure must be verified first at the engineering sample stage",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "Target factories",
+     "group": "who",
+     "value": "Manufacturers with experience in developing wireless power banks/magnetic chargers, KC certification support, capability to design thin pouch cell structures, and experience exporting to Korea",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256824
+    },
+    "engineering_feedback": {
+     "key": "engineering_feedback",
+     "label": "Initial engineering feedback from factories",
+     "group": "item",
+     "value": "Of the 4 factories contacted, 3 responded that it is difficult to implement a 5000mAh, 15W wireless coil, N52 magnet, PD20W, and built-in rotating stand within 12mm. The typical minimum thickness is 13.5–14.5mm, and existing platforms around 11.2mm do not have a stand. One factory also could not guarantee 12mm before paid verification.",
+     "state": "known",
+     "src": "file",
+     "item": "th_1yjidw4m",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    },
+    "kc_application": {
+     "key": "kc_application",
+     "label": "KC certification applicant",
+     "group": "comply",
+     "value": "It is difficult for Chinese factories and Chinese testing labs to complete KC registration directly; a Korean testing lab/certification agency or an applicant in Korea will likely be required. The possibility of using existing cell certifications, as well as the period and cost for EMC self-declaration of the main unit, must be confirmed separately.",
+     "state": "known",
+     "src": "file",
+     "item": "th_1yjidw4m",
+     "to": "service",
+     "by": "Before sample shipment",
+     "note": "Timeline and cost vary depending on whether existing cell reports can be used",
+     "private": false,
+     "at": 1796062612482
+    },
+    "magsafe_package": {
+     "key": "magsafe_package",
+     "label": "MagSafe package labeling",
+     "group": "comply",
+     "value": "MagSafe is an Apple trademark. Without official licensing/permission, using it directly on packaging carries trademark and Wadiz review risks. Start with safe wording such as 'Magnetic Wireless Charger for iPhone' for quotes, and confirm legal/licensing requirements before formal use",
+     "state": "known",
+     "src": "file",
+     "item": "it_jttedmx",
+     "to": "person",
+     "by": "Before package design is finalized",
+     "note": "Just because competitors use it does not mean usage rights are guaranteed",
+     "private": false,
+     "at": 1796062434513
+    },
+    "ddp": {
+     "key": "ddp",
+     "label": "DDP delivery to Korea",
+     "group": "deliver",
+     "value": "Some factories do not provide DDP delivery to Korea directly, so shipping costs, customs clearance, and dangerous goods conditions to the Gimpo 3PL warehouse must be confirmed separately through a forwarder with battery transport experience",
+     "state": "known",
+     "src": "file",
+     "item": "th_jynup8wk",
+     "to": "service",
+     "by": "Before placing an order",
+     "note": "Lithium battery air transport documents and MSDS/UN38.3 are required",
+     "private": false,
+     "at": 1796062434513
+    },
+    "thickness_conflict": {
+     "key": "thickness_conflict",
+     "label": "Thickness-structure conflict",
+     "group": "item",
+     "value": "Multiple factories have stated that maintaining a thickness under 12mm conflicts structurally with a built-in horizontal/vertical stand, 5000mAh, 15W wireless, N52 magnet, and PD20W. If 12mm is strictly required, removing the stand, using an external/slide-out stand, or adjusting wireless output, magnet, and PD specifications may be necessary.",
+     "state": "known",
+     "src": "file",
+     "item": "th_1yjidw4m",
+     "to": "person",
+     "by": "Before finalizing the EVT sample direction",
+     "note": "The CEO's notes state that 12mm is non-negotiable",
+     "private": false,
+     "at": 1796062612482
+    },
+    "qiyan_offer": {
+     "key": "qiyan_offer",
+     "label": "Qiyan Intelligent initial quote",
+     "group": "qty",
+     "value": "EXW Dongguan: 1,000 pcs at $18.9/pc, 3,000 pcs at $16.8/pc, 5,000 pcs at $15.9/pc. Engineering fee $800 + samples $50/pc, EVT 10 units $1,200, structural/ID tooling $35,000–70,000, firmware/UI $1,500–4,000, fixtures $500. This is significantly higher than the target unit price and budget, and 12mm is not guaranteed.",
+     "state": "known",
+     "src": "file",
+     "item": "th_t9ogs1y9",
+     "to": "",
+     "by": "",
+     "note": "Mass production 35 days, samples/verification 15–20 days. Additional inquiries have been made regarding low-cost alternatives and minimal tooling options.",
+     "private": false,
+     "at": 1796062612482
+    },
+    "lab_offer": {
+     "key": "lab_offer",
+     "label": "Initial testing lab quote",
+     "group": "comply",
+     "value": "Lian Testing quoted $1,480 for UN38.3 battery pack, $1,680 for IEC62133-2 battery pack, and $850/day for EMC pre-testing. The reference package is approximately $4,090 and 28 days, but they do not directly handle Korean KC registration, MSDS issuance, or Qi2/WPC certification.",
+     "state": "known",
+     "src": "file",
+     "item": "th_a8scxx4s",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    },
+    "freight_feedback": {
+     "key": "freight_feedback",
+     "label": "Korea battery transport confirmation",
+     "group": "deliver",
+     "value": "The airline evaluated it as PI967 with built-in lithium batteries, but replied that it cannot accept the shipment as it is outside its Korea DG air / door-to-door routes. CrossOcean is reconfirming whether PI967/DDP to Korea is available and the official freight rate. UN38.3, MSDS, transport appraisal report, 1.2 m drop test report, and the Korean importer / VAT payment setup may be required.",
+     "state": "known",
+     "src": "file",
+     "item": "th_e5pyhq8u",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    },
+    "detachable_stand_path": {
+     "key": "detachable_stand_path",
+     "label": "Currently recommended low-cost structure",
+     "group": "item",
+     "value": "The most realistic option that stays within the 12mm limit is to use an 11.2mm stand-free body and include a thin detachable ring/protective frame stand as a separate accessory. This avoids changing the body structure and certification stack, reducing built-in hinge development costs and thickness risk.",
+     "state": "known",
+     "src": "file",
+     "item": "th_jynup8wk",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    },
+    "korea_compliance_expert": {
+     "key": "korea_compliance_expert",
+     "label": "Quote from Korean KC specialist",
+     "group": "comply",
+     "value": "Xunju Compliance proposed an English report plus Chinese summary covering the Korea KC pathway, applicant / Korean agent requirements, use of existing KC / IEC62133, Qi2 vs Bluetooth differences, MagSafe alternative wording, and Wadiz risk, at $1,800 over 10 business days. KC registration agency service in Korea is not included; if needed, it can be split into a pathway report at $1,300 and label / trademark wording at $450.",
+     "state": "known",
+     "src": "file",
+     "item": "th_fjajq6y5",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    },
+    "qiyan_lowcost_reply": {
+     "key": "qiyan_lowcost_reply",
+     "label": "Qiyan low-cost review reply",
+     "group": "qty",
+     "value": "Even with a slide-out / external stand, 12.3–13.0 mm is realistic, and NRE starts at about $23,000 minimum. Modifying the no-stand base version is EXW $16.8, FOB $17.4 at 1,000 pcs, samples $50 plus freight, 6 days for samples and 35 days for mass production. Written stacking DFM is $300 and non-refundable, and the minimum modification tooling starts at $20,000.",
+     "state": "known",
+     "src": "file",
+     "item": "th_t9ogs1y9",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    },
+    "engineering_service_status": {
+     "key": "engineering_service_status",
+     "label": "Status of independent DFM firm",
+     "group": "quality",
+     "value": "Liheng Engineering replied that it does not accept paper-only DFM / stacking reviews based only on photos and notes, and requires paid EVT sample fabrication as a precondition. Mechanical structure is not its main focus; hardware circuit / PCB / wireless charging debugging is available.",
+     "state": "known",
+     "src": "file",
+     "item": "th_l9fs6djc",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    },
+    "shiguang_offer": {
+     "key": "shiguang_offer",
+     "label": "Shiguang Zaowu no-stand platform quote",
+     "group": "qty",
+     "value": "Based on the 11.2mm 5000mAh stand-free magnetic platform: 1,000 pcs EXW $13.8/pc, 3,000 pcs $12.8/pc. FOB Shenzhen adds about $0.35/pc. MOQ 500, functional samples $50 per type, 7–10 days, mass production 33 days. Detachable ring stand accessory is $0.35–0.65/set, white box about $0.35/pc, 3-color UV backplate plate-making fee about $150/color.",
+     "state": "known",
+     "src": "file",
+     "item": "th_jynup8wk",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    },
+    "next_decision": {
+     "key": "next_decision",
+     "label": "Next decision",
+     "group": "terms",
+     "value": "To meet the hard 12mm requirement, the lowest-risk approach is to switch the product concept to an 11.2mm body + detachable stand instead of a built-in stand, and first run one functional sample of the low-cost platform plus KC path consulting.",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "person",
+     "by": "Before placing the sample order",
+     "note": "",
+     "private": false,
+     "at": 1796062887780
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "1,000 pcs of 11.2mm stand-free magnetic power bank body",
+     "qty": "1,000",
+     "note": "5000mAh, 15W wireless, USB-C PD20W, N52 magnet, thickness preferably under 12mm; no built-in stand"
+    },
+    {
+     "id": "l2",
+     "title": "Detachable ultra-thin ring/protective frame stand accessory",
+     "qty": "1,000 sets",
+     "note": "Thin stainless steel powder coating or PC + metal patch option, reference $0.35–0.65/set"
+    },
+    {
+     "id": "l3",
+     "title": "Custom color box and KC label",
+     "qty": "1,000",
+     "note": "White paper box about $0.35/pc; use safe compatible wording instead of MagSafe trademark first"
+    },
+    {
+     "id": "l4",
+     "title": "KC/UN38.3/IEC62133 path consulting and testing",
+     "qty": "1 lot",
+     "note": "Test items to be confirmed after identifying the Korean applicant entity"
+    }
+   ],
+   "estimate": {
+    "unit": "The current lowest body quote is EXW $13.8/pc, FOB about $14.15/pc. Including detachable stand and box, EXW is about $14.5–14.8/pc, which is above the $9.5–11 target.",
+    "one_time": "Functional sample about $50 + shipping, color plate-making about $150/color. KC path consulting $1,300–1,800, test package about $4,090 may be separate.",
+    "timeline": "Sample 7–10 days, mass production 33 days. KC and shipping documents must run in parallel to meet the March Wadiz and May delivery schedule.",
+    "basis": "Based on the quoted replies from Shiguang Zaowu, Qiyan Intelligent, Xunju Compliance, and Li'an Testing"
+   },
+   "risks": [
+    "Simultaneously achieving under 12mm and a built-in horizontal/vertical rotating stand has been confirmed as effectively infeasible across multiple factory reviews.",
+    "Even the cheapest 11.2mm stand-free platform, once stand accessory and packaging are added, is likely to exceed the $11 target unit price.",
+    "Switching to a detachable stand changes the one-piece usability of the reference product, so the Wadiz messaging and photo shoot direction need to be adjusted.",
+    "The Korean KC body registration entity and final test items are not yet confirmed, which may add schedule and cost.",
+    "A DG door-to-door shipping provider for lithium batteries to Korea has not yet been secured.",
+    "Using MagSafe wording directly on the package carries Apple trademark and Wadiz review risk, so alternative wording needs to be reviewed."
+   ],
+   "conflicts": [
+    {
+     "what": "The 12mm thickness and the one-piece rotating stand are structurally conflicting.",
+     "options": [
+      "Switch to 11.2mm body + detachable stand",
+      "Concede thickness to 13.5–14.5mm and keep the built-in stand",
+      "Accept high-cost new development but run verification without guaranteeing 12mm"
+     ]
+    },
+    {
+     "what": "Even the most realistic low-cost platform is above the target unit price.",
+     "options": [
+      "Prioritize 12mm and lower development cost even with a detachable stand",
+      "Reflect the unit price increase in the selling price",
+      "Reconsider the built-in stand option and the schedule itself"
+     ]
+    }
+   ],
+   "asks": [
+    {
+     "key": "structure_decision",
+     "q": "Even after incorporating additional factory replies, 12mm + built-in rotating stand is effectively infeasible. Which direction should we explore for samples?",
+     "options": [
+      "11mm body + detachable stand",
+      "13.5–14.5mm + built-in stand",
+      "12mm body without stand",
+      "You decide for me"
+     ]
+    },
+    {
+     "key": "first_spend",
+     "q": "If verifying at minimum cost first, what should we start with?",
+     "options": [
+      "Functional sample + KC report",
+      "Functional sample only first",
+      "KC report first",
+      "You decide for me"
+     ]
+    },
+    {
+     "key": "colors",
+     "q": "How many colors for the initial 1,000 pcs? More colors increase inventory and QC burden.",
+     "options": [
+      "Beige/green, 2 colors",
+      "Beige only, to start",
+      "Keep 3 colors",
+      "You decide for me"
+     ]
+    }
+   ],
+   "plan": [
+    {
+     "text": "Organize requirements and reference images",
+     "status": "done"
+    },
+    {
+     "text": "Send RFQs to 4 consumer electronics factories",
+     "status": "done"
+    },
+    {
+     "text": "Collect replies on feasibility of ≤12mm",
+     "status": "done"
+    },
+    {
+     "text": "Re-quote the low-cost detachable stand option",
+     "status": "done"
+    },
+    {
+     "text": "Incorporate answers from a Korea KC registration expert",
+     "status": "done"
+    },
+    {
+     "text": "Find additional Korea DG battery shipping providers",
+     "status": "doing"
+    },
+    {
+     "text": "Compare quotes and recommend the minimum verification plan",
+     "status": "todo"
+    }
+   ],
+   "status": "active",
+   "busy": "",
+   "version": 231,
+   "runs": 9,
+   "auto_runs": 8,
+   "images_used": 0,
+   "created_at": 1796062178458,
+   "updated_at": 1796063146031,
+   "lang": "ko",
+   "answered": [],
+   "fails": 3,
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 2,
+     "missing": [
+      "function"
+     ]
+    },
+    "rfq": {
+     "total": 10,
+     "done": 5,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "battery",
+      "enclosure"
+     ]
+    },
+    "sample": {
+     "total": 14,
+     "done": 7,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "battery",
+      "enclosure",
+      "dev_stages",
+      "power"
+     ]
+    },
+    "order": {
+     "total": 17,
+     "done": 9,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "battery",
+      "enclosure",
+      "reliability",
+      "tooling",
+      "ownership"
+     ]
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_wvh7k0o",
+    "kind": "image",
+    "author": "owner",
+    "name": "ref_brand_detail_01-06.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a reference product screenshot with handwritten Korean annotations, a product reference image of a magnetic power bank with a stand.\n- Category: 10000mAh magnetic wireless power bank with stand\n- Appearance and structure: rounded rectangular body, with a magnetic ring on the back and a hidden foldable stand; the annotations require keeping the reference angle, the magnetic ring size / position same as the reference, confirming the hinge design, the stand's horizontal support angle same as the reference, and a bottom rounded C-corner of about 0.4\n- Parameters: capacity 10000mAh, wireless output up to 15W, USB-C PD 20W; reference thickness 19.6mm, weight 232g, N52 magnet, and the thickness is required to be 12mm\n- Color: light milky beige\n- Marking: REFERENCE BRAND\n- Pricing: planned selling price KRW 34,900, reference competitor price USD 45.99 (original price USD 59.99)\n- Quantity / model: illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_jttedmx",
+    "kind": "image",
+    "author": "owner",
+    "name": "ref_magsafe_apple_and_3rdparty_pack.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an e-commerce screenshot of the reference product plus packaging, used for making the magnetic power bank and its packaging:\n1. Category: MagSafe magnetic power bank, compatible with iPhone12/13/14/15, 15W\n2. Appearance: white rounded rectangular body, with a Type-C port at the bottom, and the texture should be similar to Apple's original silicone / hard-coated case\n3. Packaging: white paper box, printed with a gray ring logo and KC certification mark\n4. Packaging text: MagSafe Compatible, for iPhone 12/13/14/15, 15W\n5. Requirement: the appearance should benchmark the texture of Apple's original battery pack; consult whether it is feasible to mark MagSafe on the packaging\n6. Dimensions, quantity, model: illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_d9w3oq1t",
+    "kind": "image",
+    "author": "owner",
+    "name": "proto_breadboard_v0_20251214.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a **physical product photo of a DIY wireless power bank prototype (development and sampling site)**, with related information:\n1. Category: homemade wireless power bank prototype\n2. Appearance and structure: a green perfboard integrating an IP5306 power module and a copper wireless charging coil; paired with a split white 3D-printed upper and lower shell, with multiple round magnets used to hold the shell together\n3. Dimension annotation: a sticky note marks the measured overall thickness as 15.8mm\n4. Materials: soft-pack lithium polymer battery, PCB circuit board, copper coil, 3D-printed photosensitive / PLA shell, neodymium iron boron magnet\n5. Markings: the battery is printed with \"5000mAh 3.85V\", the module is printed with \"IP5306\"; handwritten on the sticky note: v0.2 / wireless function not yet implemented / measured thickness 15.8mm\n6. Requirement: iterative version, the wireless charging function issue needs to be resolved",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_dfndp5j",
+    "kind": "doc",
+    "author": "owner",
+    "name": "moodlab_spec_memo_v3.txt",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Moodlab magnetic stand power bank — spec notes v3 (written 12/14, 2 AM)\n※ I put this together late at night, so it's a bit messy... sorry.\n\n1. Product name (working title): Moodlab MagStand 5K\n2. Capacity: 5,000 mAh (pouch cell)\n3. Thickness: 12 mm or less ← this is a hard requirement. If it can't be done, I'd rather not do the product at all.\n4. Weight: 130 g or less\n5. Magnet: N52 ring magnet, holding force 1.2 kgf or more\n6. Wireless output: 15 W (I know iPhones only do 7.5 W)\n7. Wired: USB-C PD 20 W in / out\n8. Kickstand: built-in, rotates for portrait / landscape\n9. Colors: sand beige / deep green / lilac (3 colors)... but would 2 colors be better? Would dropping lilac reduce inventory risk?\n10. Surface: 'that feel of an official Apple case' — silicone or hard coating? Until yesterday I was set on silicone, but today hard coating feels right...\n11. Quantity: initial 1,000 pcs (333 per color), +3,000 if the Wadiz campaign succeeds\n12. Target unit price: $9.5 FOB per unit. Up to $11 max... probably.\n13. Budget: total ₩18,000,000 (about $13,000). I'm assuming this covers development and certification costs.\n14. Timeline: receive samples in early February → Wadiz launch on March 18 (already teased on Instagram) → delivery in late May\n15. Shipping: to a 3PL warehouse in Daegot-myeon, Gimpo-si, Gyeonggi-do. I want 'door-to-door, shipping included'. I'm not sure how Incoterms work.\n16. Payment: I'd like 30/70.\n17. Certification: I know KC is required. Battery cell KC 62133, main unit EMC registration. I also heard UN38.3 + MSDS are needed. I don't know how long this takes.\n18. Packaging: I want to use the word 'MagSafe'. Everyone else uses it, but I'm a bit worried about it.\n19. Appearance: see attached reference images. I'd like to match the engraving position and chamfer angle exactly. Korean consumers already trust that look.\n20. Firmware: I have an engineering background, so I think I can handle it myself. Though this is my first time with wireless charging.\n\n※ Last year when I imported cables via a buying agent, there were some issues... I'll tell you about that later.\n※ I don't have drawings yet. I'll ask a designer, but I feel bad changing things every time, so I want to ask everything up front.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 7,
+    "project_id": "pj_qy7ykfor",
+    "role": "owner",
+    "text": "Hello... I have a question. I'd like to make a MagSafe-style stand power bank. Is an initial run of about 1000 units possible? I really want to keep the thickness under 12mm. I'll send you a reference image. But how long does KC certification take for this... and is it okay to write MagSafe on the packaging? Everyone else uses it, but I'm a bit worried. Oh, and I'm still deciding whether to go with 3 colors or 2.",
+    "meta": {},
+    "created_at": 1796062179115
+   },
+   {
+    "seq": 54,
+    "project_id": "pj_qy7ykfor",
+    "role": "system",
+    "text": "We've been disconnected for a moment. We've saved everything you sent and will automatically resume in 1 minute. You don't need to resend anything.",
+    "meta": {
+     "error": true,
+     "retry": true
+    },
+    "created_at": 1796062394688
+   },
+   {
+    "seq": 115,
+    "project_id": "pj_qy7ykfor",
+    "role": "agent",
+    "text": "After sorting it out, 3 factories said the 12mm + built-in stand is difficult, and the remaining one is also expensive. KC may require a separate Korean registration entity, and I've followed up with a battery carrier to Korea and an independent DFM firm. Please select the 3 questions on the right first.",
+    "meta": {},
+    "created_at": 1796062672963
+   },
+   {
+    "seq": 132,
+    "project_id": "pj_qy7ykfor",
+    "role": "agent",
+    "text": "I've continued organizing. The 12mm + integrated stand is effectively not feasible, so I've re-asked two factories about a low-cost alternative: an 11mm-class body with a detachable stand, and I've also sent a separate quote request to a Korean KC registration specialist. Once I get replies, I'll immediately organize them into a comparison table and recommendation.",
+    "meta": {},
+    "created_at": 1796062810422
+   },
+   {
+    "seq": 154,
+    "project_id": "pj_qy7ykfor",
+    "role": "system",
+    "text": "We've been disconnected for a moment. We've saved everything you sent and will automatically resume in 1 minute. You don't need to resend anything.",
+    "meta": {
+     "error": true,
+     "retry": true
+    },
+    "created_at": 1796062905823
+   }
+  ],
+  "trace": [
+   {
+    "seq": 11,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062190882,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 14,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Specify requirements from organized notes and reference images → confirm feasibility of ≤12mm, 5000mAh, and stand structure → check KC certification timeline and MagSafe labeling risk → find 3–4 suitable consumer electronics factories and send RFQs → compare sample/certification/shipping terms and report",
+    "created_at": 1796062196716,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 39,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K magnetic stand-type power bank\", 27 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796062256824,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 48,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · MagSafe magnetic wireless power bank 5000mAh kickstand KC certification Korea manufacturer",
+    "created_at": 1796062262174,
+    "title": "Search the network"
+   },
+   {
+    "seq": 49,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Seoul · KC 62133 EMC registration wireless power bank Korea UN38.3 MSDS testing certification",
+    "created_at": 1796062262201,
+    "title": "Search the network"
+   },
+   {
+    "seq": 50,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Engineering · Shenzhen · slim 12mm magnetic wireless power bank kickstand DFM battery PCBA engineering",
+    "created_at": 1796062262204,
+    "title": "Search the network"
+   },
+   {
+    "seq": 58,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Seoul · Korea KC certification mobile battery wireless power bank KC 62133 EMC conformity registration",
+    "created_at": 1796062267019,
+    "title": "Search the network"
+   },
+   {
+    "seq": 67,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Specify requirements from organized notes and reference images → confirm feasibility of ≤12mm, 5000mAh, and stand structure → check KC certification timeline and MagSafe labeling risk → find 3–4 suitable consumer electronics factories and send RFQs → compare sample/certification/shipping terms and report",
+    "created_at": 1796062272506,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 78,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "4 suppliers: Hello, we are developing a slim magnetic wireless power bank with a kickstand for a Korean client. We need a quote for custom development and a first order of 1,000 pcs, and confirmation of engineering feasibility. Please quote per the following requirements: 1. Product: 5,000mAh",
+    "created_at": 1796062292585,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 79,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "send_inquiry",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062292586,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 105,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "4 suppliers: Hello, we are developing a slim magnetic wireless power bank with a kickstand for a Korean client. We need a quote for custom development and a first order of 1,000 pcs, and confirmation of engineering feasibility. Please quote per the following requirements: 1. Product: 5,000mAh",
+    "created_at": 1796062304650,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 106,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "send_inquiry",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062304651,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 126,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "4 suppliers: Hello, we are developing a slim magnetic wireless power bank with a kickstand for a Korean client. We need a quote for custom development and a first order of 1,000 pcs, and confirmation of engineering feasibility. Please quote per the following requirements: 1. Product: 5,000mAh",
+    "created_at": 1796062316095,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 127,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "send_inquiry",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062316095,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 134,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "4 suppliers: Hello, we are developing a slim magnetic wireless power bank with a kickstand for a Korean client. We need a quote for custom development and a first order of 1,000 pcs, and confirmation of engineering feasibility. Please quote per the following requirements: 1. Product: 5,000mAh",
+    "created_at": 1796062325498,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 135,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "send_inquiry",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062325498,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 149,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Hello, we are developing a slim magnetic wireless power bank with a kickstand for a Korean client. We need a quote for custom development and a first order of 1,000 pcs, and confirmation of engineering feasibility. Please quote per the following requirements: 1. Product: 5,000mAh",
+    "created_at": 1796062335576,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 150,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "send_inquiry",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062335577,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 161,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: RFQ: A Korean client wants to develop a slim magnetic wireless power bank with a kickstand, first order 1,000 pcs. Please evaluate: 5,000mAh pouch cell; total thickness no more than 12mm, weight no more than 130g; N52 ring magnet, attraction force no less than",
+    "created_at": 1796062343147,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 169,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Shiguang Zaowu",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062349005,
+    "title": "decline"
+   },
+   {
+    "seq": 193,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize requirements and reference images → find factories capable of ≤12mm, 5000mAh, and stand → check KC certification timeline/cost and MagSafe labeling risk → send RFQs to 3–4 consumer electronics factories → finalize color count and basic surface treatment plan → compare sample/certification/shipping terms and report",
+    "created_at": 1796062365954,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 194,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · slim magnetic wireless power bank power bank kickstand 5000mAh KC certification Korea",
+    "created_at": 1796062365954,
+    "title": "Search the network"
+   },
+   {
+    "seq": 195,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Seoul · Korea KC safety confirmation EMC conformity registration power bank lithium battery UN38.3",
+    "created_at": 1796062365978,
+    "title": "Search the network"
+   },
+   {
+    "seq": 196,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Engineering · Shenzhen · magnetic wireless power bank structural design 12mm slim kickstand EVT DVT",
+    "created_at": 1796062365980,
+    "title": "Search the network"
+   },
+   {
+    "seq": 230,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Shenzhen · Korea KC certification power bank lithium battery EMC conformity registration KC 62133",
+    "created_at": 1796062378940,
+    "title": "Search the network"
+   },
+   {
+    "seq": 231,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Qi2 magnetic power bank 5000mAh slim kickstand proprietary mold Korea KC",
+    "created_at": 1796062378944,
+    "title": "Search the network"
+   },
+   {
+    "seq": 232,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "3 suppliers: RFQ: A Korean client wants to develop a slim magnetic wireless power bank with a built-in foldable/rotating kickstand, first order 1,000 pcs, and 3,000 pcs after a successful crowdfunding campaign. Target specs: 5000mAh pouch Li-polymer; total thickness ≤12mm (hard",
+    "created_at": 1796062378975,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 237,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Hengzhun Electronics",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062385328,
+    "title": "decline"
+   },
+   {
+    "seq": 246,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606238705135bcc8cdb529b29ea5f17673d1ce5b025f1bd3\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062394686,
+    "title": "model"
+   },
+   {
+    "seq": 250,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062389048b484278984b49ccab102c53b80c7b9096c219c\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062396625,
+    "title": "party"
+   },
+   {
+    "seq": 251,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Qiyan Intelligent",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062397714,
+    "title": "reply"
+   },
+   {
+    "seq": 294,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K magnetic stand-type power bank\", 5 items, risk",
+    "created_at": 1796062434512,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 298,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize requirements and reference images → send RFQs to 4 consumer electronics factories → collect replies on feasibility of ≤12mm → confirm KC certification agents and Korea shipping providers → if needed, organize thickness/stand alternatives → compare quotes and recommend a factory for samples",
+    "created_at": 1796062442075,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 299,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Seoul · Korea KC certification for wireless power bank lithium battery KC 62133 EMC registration UN38.3 MSDS",
+    "created_at": 1796062442076,
+    "title": "Search the network"
+   },
+   {
+    "seq": 300,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Incheon · lithium battery power bank DDP freight China to Korea Gimpo 3PL UN38.3 MSDS customs",
+    "created_at": 1796062442079,
+    "title": "Search the network"
+   },
+   {
+    "seq": 305,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · ultra thin magnetic wireless power bank 5000mAh kickstand Qi2 KC Korea manufacturer",
+    "created_at": 1796062447476,
+    "title": "Search the network"
+   },
+   {
+    "seq": 306,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Engineering · Shenzhen · magnetic wireless power bank structural engineering 12mm pouch cell kickstand prototype DFM",
+    "created_at": 1796062447510,
+    "title": "Search the network"
+   },
+   {
+    "seq": 307,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Inspection & Certification · Shenzhen · Korea KC certification wireless power bank lithium battery KC 62133 EMC registration",
+    "created_at": 1796062447512,
+    "title": "Search the network"
+   },
+   {
+    "seq": 343,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: RFQ: The client plans to sell a 5000mAh magnetic wireless power bank in South Korea (USB-C PD 20W in/out, 15W wireless, N52 magnetic ring, built-in kickstand), initial order of 1000 pcs, mid-",
+    "created_at": 1796062470105,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 344,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: RFQ: An independent structural/hardware feasibility review is needed for a 5000mAh ultra-thin magnetic wireless power bank. Hard targets: total thickness ≤12mm, weight ≤130g; 5000mAh pouch lithium polymer; N52 ",
+    "created_at": 1796062470106,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 345,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: RFQ: A South Korean client is developing an ultra-thin magnetic wireless power bank with a built-in foldable/rotating kickstand, initial order of 1000 pcs, 3000 pcs after a successful crowdfunding campaign. Target: 5000mAh pouch lithium battery; total thickness ≤12mm (hard",
+    "created_at": 1796062470107,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 359,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Lanqi Digital",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062477886,
+    "title": "decline"
+   },
+   {
+    "seq": 361,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "Currently, two factories say ≤12mm with built-in stand is difficult. Separately from the remaining quotes, if all say it's difficult, which should be prioritized? / How many colors for the initial 1,000 pcs? More colors increase inventory and QC burden. / Which surface feel direction should we sample?",
+    "created_at": 1796062479493,
+    "title": "Ask you"
+   },
+   {
+    "seq": 362,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Lian Testing",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062481220,
+    "title": "reply"
+   },
+   {
+    "seq": 373,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606247957918e7e73d22c1b9286115e6ebc8b528c97ac383\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062487118,
+    "title": "party"
+   },
+   {
+    "seq": 378,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062487516fd2bd636d0b0065d7569a1f9cc0e9b82bbb5be\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062495120,
+    "title": "model"
+   },
+   {
+    "seq": 391,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize requirements and reference images → send RFQs to 4 consumer electronics factories → collect replies on feasibility of ≤12mm → confirm KC certification agents and Korea shipping providers → verify alternatives with independent engineering review → compare quotes and recommend a factory for samples",
+    "created_at": 1796062508159,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 392,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Inspection & Certification · Seoul · Korea KC certification for wireless power bank, KC 62133, EMC conformity registration, local certificate holder support",
+    "created_at": 1796062508160,
+    "title": "Search the network"
+   },
+   {
+    "seq": 393,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Incheon · lithium battery power bank DDP freight China to Korea Gimpo, UN38.3 MSDS dangerous goods customs clearance",
+    "created_at": 1796062508163,
+    "title": "Search the network"
+   },
+   {
+    "seq": 394,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Engineering · Shenzhen · ultra-thin magnetic wireless power bank structural DFM stack-up review 12mm kickstand",
+    "created_at": 1796062508167,
+    "title": "Search the network"
+   },
+   {
+    "seq": 403,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Inspection & Certification · Korea KC certification representative wireless power bank EMC conformity registration lithium battery",
+    "created_at": 1796062513185,
+    "title": "Search the network"
+   },
+   {
+    "seq": 404,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · China to South Korea Incheon Gimpo lithium battery power bank DDP door delivery UN38.3 MSDS",
+    "created_at": 1796062513188,
+    "title": "Search the network"
+   },
+   {
+    "seq": 405,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · ultra thin 5000mAh magnetic wireless power bank built-in kickstand KC Korea Qi2 manufacturer",
+    "created_at": 1796062513191,
+    "title": "Search the network"
+   },
+   {
+    "seq": 431,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: RFQ: Korean customer shipping built-in lithium battery magnetic wireless power banks from Shenzhen/Dongguan, China to a 3PL warehouse in Gimpo, Gyeonggi-do, South Korea. Estimated first order 1000 pcs, approx. 130g each, 180–220g with color box, total weight approx. 20",
+    "created_at": 1796062531733,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 432,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: Please re-evaluate and quote: need an independent structural/hardware feasibility review for a 5000mAh ultra-thin magnetic wireless power bank. Hard targets: whole unit ≤12mm, ≤130g; 5000mAh soft-pack Li-polymer; N52 ring magnetic attraction",
+    "created_at": 1796062531734,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 433,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Thanks for the quote. The current unit price and one-time fees are clearly above the customer's first-order budget, so we will not proceed with paid engineering for now. Please confirm three more points to help us assess whether there is a low-cost validation path: 1) If we insist on ≤12mm, cancel the horizontal/vertical rotation and switch to an ultra-thin slide-out/external kickstand, what is the most realistic thickness and can the NRE",
+    "created_at": 1796062531735,
+    "title": "Tell them"
+   },
+   {
+    "seq": 434,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "message_party",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062531736,
+    "title": "Tell them"
+   },
+   {
+    "seq": 444,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Thanks for the quote. The current unit price and one-time fees are above what we can take on for the first order, so we will not proceed with paid engineering for now. Please confirm three more points to help us assess whether there is a low-cost validation path: 1) If we insist on the whole unit being no more than 12mm, cancel the horizontal/vertical rotation and switch to an ultra-thin slide-out/external kickstand, what is the most realistic thickness and can the NRE",
+    "created_at": 1796062536196,
+    "title": "Tell them"
+   },
+   {
+    "seq": 445,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "message_party",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062536196,
+    "title": "Tell them"
+   },
+   {
+    "seq": 457,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Sunhao Supply Chain",
+    "kind": "tool",
+    "name": "reply",
+    "text": "",
+    "created_at": 1796062546573,
+    "title": "reply"
+   },
+   {
+    "seq": 462,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Thanks for the quote. The current unit price and one-time fees are above what we can take on for the first order, so we will not proceed with paid engineering for now. Please confirm three more points to help us assess whether there is a low-cost validation path: 1) If we insist on the whole unit thickness being no more than 12mm, cancel the horizontal/vertical rotation and switch to an ultra-thin slide-out or external kickstand, what is the most realistic thickness and NR",
+    "created_at": 1796062548141,
+    "title": "Tell them"
+   },
+   {
+    "seq": 463,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062540566fd2bd636d0b0065d7569a1f9cc0e9b82b63e79\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062548167,
+    "title": "party"
+   },
+   {
+    "seq": 479,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606255621318e7e73d22c1b9286115e6ebc8b528c9556827\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062563817,
+    "title": "model"
+   },
+   {
+    "seq": 484,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Qiyan Intelligent",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062568809,
+    "title": "reply"
+   },
+   {
+    "seq": 522,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K magnetic stand-type power bank\", 6 items, risk",
+    "created_at": 1796062612481,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 532,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize requirements and reference images → send RFQs to 4 consumer electronics factories → collect replies on feasibility of ≤12mm → find additional KC certification agents and Korea shipping providers → reconfirm independent engineering DFM reviewers → collect and compare low-cost alternative quotes → recommend a factory for samples/DFM",
+    "created_at": 1796062629121,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 533,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & Certification · Seoul · Korea KC certification for wireless power bank 5000mAh, KC 62133 cell, EMC conformity registration, applicant in Korea",
+    "created_at": 1796062629122,
+    "title": "Search the network"
+   },
+   {
+    "seq": 534,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Seoul · PI967 lithium battery power bank DG air freight or China Korea DDP to Gimpo, UN38.3 MSDS",
+    "created_at": 1796062629128,
+    "title": "Search the network"
+   },
+   {
+    "seq": 535,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Engineering · Shenzhen · ultra thin magnetic wireless power bank DFM stackup review 12mm kickstand 5000mAh",
+    "created_at": 1796062629131,
+    "title": "Search the network"
+   },
+   {
+    "seq": 549,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & Certification · Shenzhen · Korea KC certification wireless charger power bank EMC registration KC 62133 lithium battery",
+    "created_at": 1796062644158,
+    "title": "Search the network"
+   },
+   {
+    "seq": 550,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Shenzhen · Korea Incheon Gimpo lithium battery PI967 DDP air freight China to South Korea",
+    "created_at": 1796062644161,
+    "title": "Search the network"
+   },
+   {
+    "seq": 551,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · ultra thin 5000mAh magnetic wireless power bank built-in kickstand KC Korea 12mm manufacturer",
+    "created_at": 1796062644165,
+    "title": "Search the network"
+   },
+   {
+    "seq": 575,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: RFQ: shipping from Shenzhen/Dongguan, China to a 3PL warehouse in Gimpo-si, Gyeonggi-do, South Korea, for built-in lithium battery magnetic wireless power banks, 5000mAh/19.25Wh, first order 1000 pcs, approx. 130g per unit, approx. 180–220g per unit with color box",
+    "created_at": 1796062660859,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 576,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: Additional RFQ: Your materials mention international express lines to Europe, the US, and Japan. Please confirm whether this line can accept PI967 Section II built-in lithium battery wireless power banks shipped from China to Gimpo, South Korea: 5000mAh/19.25Wh",
+    "created_at": 1796062660861,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 577,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Please quote only for the \"paper DFM / stack-up feasibility review\"; no need to commit to EVT build first. Product: 5000mAh pouch Li-ion, magnetic wireless 15W, USB-C PD20W bidirectional, N52 ring magnet, built-in",
+    "created_at": 1796062660862,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 590,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "3 of 4 factories replied that ≤12mm with built-in rotating stand is difficult. If the remaining verification also finds it difficult, which should be prioritized? / How many colors for the initial 1,000 pcs? More colors increase inventory and QC burden. / Which surface feel direction should we sample?",
+    "created_at": 1796062666153,
+    "title": "Ask you"
+   },
+   {
+    "seq": 591,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Liheng Engineering",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062667673,
+    "title": "decline"
+   },
+   {
+    "seq": 599,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062669640fd2bd636d0b0065d7569a1f9cc0e9b826039eb\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062677278,
+    "title": "party"
+   },
+   {
+    "seq": 600,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062669650d149d438981750241ae32fbb8f619df0bdea82\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062677279,
+    "title": "party"
+   },
+   {
+    "seq": 606,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 0217960626756441b97f780c32a8843034d542c885a441054c0a3\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062683216,
+    "title": "party"
+   },
+   {
+    "seq": 616,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize requirements and reference images → send RFQs to 4 consumer electronics factories → collect replies on feasibility of ≤12mm → find additional KC certification agents and Korea shipping providers → reconfirm independent engineering DFM reviewers → collect and compare low-cost alternative quotes → recommend a factory for samples/DFM",
+    "created_at": 1796062690933,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 617,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Seoul · Korea KC certification registration for wireless power bank, KC 62133, EMC conformity registration, importer/holder support",
+    "created_at": 1796062690933,
+    "title": "Search the network"
+   },
+   {
+    "seq": 618,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Shenzhen · PI967 lithium battery shipping China to Korea Incheon Gimpo DDP DG forwarder",
+    "created_at": 1796062690939,
+    "title": "Search the network"
+   },
+   {
+    "seq": 619,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Engineering · Shenzhen · ultra-thin magnetic wireless power bank mechanical stacking DFM feasibility 12mm kickstand",
+    "created_at": 1796062690942,
+    "title": "Search the network"
+   },
+   {
+    "seq": 623,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Korea · KC certification Korea wireless charger mobile power bank EMC conformity registration KC 62133",
+    "created_at": 1796062697051,
+    "title": "Search the network"
+   },
+   {
+    "seq": 624,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Korea · China to Korea lithium battery PI967 DDP Incheon Gimpo customs clearance forwarder",
+    "created_at": 1796062697056,
+    "title": "Search the network"
+   },
+   {
+    "seq": 625,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · ultra thin 5000mAh magnetic wireless power bank built-in stand 12mm KC Korea",
+    "created_at": 1796062697059,
+    "title": "Search the network"
+   },
+   {
+    "seq": 626,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Engineering · Dongguan · battery pack mechanical DFM stack-up ultra thin power bank kickstand hinge",
+    "created_at": 1796062697096,
+    "title": "Search the network"
+   },
+   {
+    "seq": 633,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freelance help · Seoul · Korea KC certification consultant wireless power bank EMC safety holder registration",
+    "created_at": 1796062707254,
+    "title": "Search the network"
+   },
+   {
+    "seq": 634,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Incheon · Korea import customs clearance lithium battery PI967 DDP from China",
+    "created_at": 1796062707257,
+    "title": "Search the network"
+   },
+   {
+    "seq": 635,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Engineering · Guangzhou · mechanical DFM stackup thin lithium power bank magnetic wireless kickstand",
+    "created_at": 1796062707260,
+    "title": "Search the network"
+   },
+   {
+    "seq": 636,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · Electronics · 5000mAh 11mm ultra thin magnetic wireless power bank no stand custom Korea",
+    "created_at": 1796062707263,
+    "title": "Search the network"
+   },
+   {
+    "seq": 659,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: RFQ (Korea compliance consultation, no Chinese lab testing needed): Client plans to use a 5000mAh/19.25Wh magnetic wireless power bank with USB-C PD20W for Korea Wadiz/online sales, i",
+    "created_at": 1796062733967,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 660,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Follow-up RFQ: Your public materials show the SG-MAG5K-SLIM 5000mAh, 11.2mm, 15W magnetic, USB-C 20W platform. Client's hard target is whole unit ≤12mm, ≤130g, but",
+    "created_at": 1796062733970,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 661,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Please reply to the original RFQ as soon as possible, and add a low-cost path: Client insists the power bank body ≤12mm. Based on your Qi2/magnetic wireless charging stand experience, can you design an 11mm-class stand-free battery body + detachable ultra-thin stand",
+    "created_at": 1796062733971,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 662,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "send_inquiry",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062733971,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 673,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Please reply to the original RFQ as soon as possible, and add a low-cost path: Client insists the power bank body ≤12mm. Based on your Qi2/magnetic wireless charging stand experience, can you design an 11mm-class stand-free battery body + detachable ultra-thin stand",
+    "created_at": 1796062741405,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 674,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "send_inquiry",
+    "text": "Not completed: the message contains the target unit price number 11, which is only stored on the platform and cannot be sent to the other party",
+    "created_at": 1796062741406,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 675,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Xunju Compliance",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062743993,
+    "title": "reply"
+   },
+   {
+    "seq": 679,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Shiguang Zaowu",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062749657,
+    "title": "reply"
+   },
+   {
+    "seq": 686,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Please reply to the original RFQ as soon as possible, and add a low-cost path: Client insists the power bank body thickness does not exceed 12mm. Based on your Qi2/magnetic wireless charging stand experience, can you design an approximately 11mm stand-free battery body plus detachable ultra-thin",
+    "created_at": 1796062753980,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 703,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 0217960627577191e63b2071c3a87178a7caf72832cdc1f228f8a\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062765352,
+    "title": "party"
+   },
+   {
+    "seq": 712,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 0217960627640941e63b2071c3a87178a7caf72832cdc1f469c0f\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062771651,
+    "title": "party"
+   },
+   {
+    "seq": 753,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "4 items, risk",
+    "created_at": 1796062800498,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 757,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize requirements and reference images → send RFQs to 4 consumer electronics factories → collect replies on feasibility of ≤12mm → request re-quotes for the low-cost detachable stand option → await answers from a Korea KC registration expert → find additional Korea DG shipping providers → compare quotes and recommend the minimum verification plan",
+    "created_at": 1796062805704,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 768,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize requirements and reference images → send RFQs to 4 consumer electronics factories → collect replies on feasibility of ≤12mm → collect re-quotes for the low-cost detachable stand option → incorporate answers from a Korea KC registration expert → find additional Korea DG battery shipping providers → compare quotes and recommend the minimum verification plan",
+    "created_at": 1796062820898,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 769,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Seoul · China-Korea PI967 built-in lithium battery wireless power bank DG air/express DDP Gimpo customs clearance",
+    "created_at": 1796062820899,
+    "title": "Search the network"
+   },
+   {
+    "seq": 770,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Shenzhen · Korea-bound lithium battery PI967 DG air express DDP Incheon/Gimpo customs clearance",
+    "created_at": 1796062820904,
+    "title": "Search the network"
+   },
+   {
+    "seq": 771,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Seoul · Korea KC power bank EMC conformity registration, KC62133 application agency",
+    "created_at": 1796062820908,
+    "title": "Search the network"
+   },
+   {
+    "seq": 775,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Korea Incheon/Gimpo lithium battery PI967 DDP customs clearance express, China import",
+    "created_at": 1796062825698,
+    "title": "Search the network"
+   },
+   {
+    "seq": 776,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Personal assistant · Seoul · Korea KC certification mobile battery power bank EMC registration importer representative",
+    "created_at": 1796062825702,
+    "title": "Search the network"
+   },
+   {
+    "seq": 777,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "compare_offers",
+    "text": "",
+    "created_at": 1796062825706,
+    "title": "Compare prices"
+   },
+   {
+    "seq": 778,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "compare_offers",
+    "text": "",
+    "created_at": 1796062825707,
+    "title": "Compare prices"
+   },
+   {
+    "seq": 789,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Please confirm and send a formal quote as soon as possible: 3PL from Shenzhen/Dongguan, China to Gimpo-si, Gyeonggi-do, South Korea; PI967 Section II built-in lithium battery magnetic wireless power bank, 5000mAh/19.25Wh, 1000 pcs, 130g per unit, 180–220g after color box",
+    "created_at": 1796062834749,
+    "title": "Tell them"
+   },
+   {
+    "seq": 790,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Please reply and supplement the RFQ as soon as possible; the customer is leaning toward thickness priority: A) approx. 11mm, no stand, 5000mAh/19.25Wh, wireless 15W, USB-C PD20W, N52 magnetic ring, body ≤12mm, 1000/3000 pcs EXW/FOB; B",
+    "created_at": 1796062834750,
+    "title": "Tell them"
+   },
+   {
+    "seq": 796,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Kuayangda Freight Forwarding",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062842804,
+    "title": "decline"
+   },
+   {
+    "seq": 799,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Hengyan Precision",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062844173,
+    "title": "decline"
+   },
+   {
+    "seq": 844,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K magnetic stand power bank\", 9 items, 4 purchase items, rough estimate, risk",
+    "created_at": 1796062887779,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 865,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "Even after incorporating additional factory replies, ≤12mm with built-in rotating stand is effectively difficult. Which direction should we explore for samples? / If verifying first at minimum cost, what should we start with? / How many colors for the initial 1,000 pcs? More colors increase inventory and QC burden.",
+    "created_at": 1796062902856,
+    "title": "Ask you"
+   },
+   {
+    "seq": 877,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796062905700014068356f17e9165d8c1063ce78244a7309a7\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062905822,
+    "title": "model"
+   },
+   {
+    "seq": 879,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796062907450014068356f17e9165d8c1063ce78244a8f9e3a\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062907535,
+    "title": "model"
+   },
+   {
+    "seq": 911,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 0217960629659444afaa2236f2cb81a3ab05472c14d236a81b689\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062966026,
+    "title": "model"
+   },
+   {
+    "seq": 914,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "note",
+    "name": "pause",
+    "text": "Your agent has already run 8 rounds on its own; stop now and wait for you to come back",
+    "created_at": 1796063027537,
+    "title": "pause"
+   },
+   {
+    "seq": 924,
+    "project_id": "pj_qy7ykfor",
+    "actor": "Platform",
+    "kind": "note",
+    "name": "pause",
+    "text": "Your agent has already run 8 rounds on its own; stop now and wait for you to come back",
+    "created_at": 1796063146031,
+    "title": "pause"
+   }
+  ],
+  "threads": [
+   {
+    "id": "th_jynup8wk",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_s058",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "name": "SG-MAG5K-SLIM 5000mAh ultra-thin magnetic power bank (11.2mm no-stand platform, custom coating/packaging)",
+       "qty": 1000,
+       "unit_price": 13.8,
+       "moq": 500,
+       "lead_days": 33
+      },
+      {
+       "name": "SG-MAG5K-SLIM 5000mAh ultra-thin magnetic power bank (11.2mm no-stand platform, custom coating/packaging)",
+       "qty": 3000,
+       "unit_price": 12.8,
+       "moq": 500,
+       "lead_days": 33
+      }
+     ],
+     "currency": "USD",
+     "sample_fee": 50,
+     "sample_days": 10,
+     "payment": "T/T 50% deposit + 50% before shipment",
+     "incoterm": "EXW Longhua; FOB Shenzhen available, approx. +USD0.35/pc",
+     "valid_days": 15,
+     "notes": "The external detachable ring stand is recommended to be made of thin stainless steel with powder coating or PC with a metal patch. As a separate accessory, it will not affect the 11.2mm stacking of the main unit; the added cost is approx. USD0.35–0.65/set, depending on the structure. Three-color UV backplate plate-making is approx. USD150/color; white box is approx. USD0.35/pc. UN38.3 can reuse the report from the same cell manufacturer; IEC62133/KC requires a Korean applicant and lab confirmation, and our factory does not handle KC applications.",
+     "at": 1796062749657
+    },
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062343148,
+    "updated_at": 1796062765352,
+    "party": {
+     "id": "pt_s058",
+     "kind": "factory",
+     "name": "Shiguang Zaowu",
+     "full_name": "Shenzhen Longhua Shiguang Zaowu Technology Co., Ltd. (simulated)",
+     "city": "Longhua, Shenzhen",
+     "country": "China",
+     "type": "Factory",
+     "business": "Digital accessories (chargers / cables / power banks): 45W cube GaN fast charger (limited transparent shell colorway), 5000mAh ultra-thin magnetic power bank (11mm), 3-in-1 foldable magnetic charging stand (phone + watch + earbuds), magnetic liquid silicone phone case (original texture series)",
+     "certs": [
+      "CE (EMC + LVD)",
+      "FCC SDoC",
+      "RoHS",
+      "UN38.3",
+      "Qi",
+      "Design patent"
+     ],
+     "products": [
+      {
+       "sku": "SG-CUBE45",
+       "name": "45W cube GaN fast charger (limited transparent shell colorway)",
+       "spec": {
+        "output": "USB-C 45W PPS + USB-A 18W",
+        "size": "42×42×42 mm",
+        "plug": "US/EU foldable plug",
+        "colorways": "6 colors, including translucent",
+        "material": "Transparent PC shell + flame-retardant inner frame, GaN solution",
+        "custom": "Color matching (Pantone), transparent/matte shell, silk screen printing, packaging illustration collaboration; custom shell tooling costs USD 6,000–11,000"
+       },
+       "moq": 500,
+       "list_price": 9.6,
+       "lead_days": 28
+      },
+      {
+       "sku": "SG-MAG5K-SLIM",
+       "name": "5000mAh ultra-thin magnetic power bank (11mm)",
+       "spec": {
+        "capacity": "5000mAh / 19.25Wh",
+        "wireless": "Magnetic 15W (Qi compatible mode)",
+        "wired": "USB-C 20W",
+        "thickness": "11.2 mm",
+        "material": "Polymer cell + aluminum alloy mid-frame + skin-friendly coated back panel",
+        "custom": "Back panel material and pattern (UV printing/leather/fabric), magnetic force levels, lighting effects; capacity changes require re-running UN38.3"
+       },
+       "moq": 500,
+       "list_price": 14.2,
+       "lead_days": 33
+      },
+      {
+       "sku": "SG-DOCK3IN1",
+       "name": "3-in-1 foldable magnetic charging stand (phone + watch + earbuds)",
+       "spec": {
+        "output": "Phone 15W / Watch 3W / Earbuds 5W",
+        "input": "USB-C 12V2.5A",
+        "folded": "78×78×26 mm",
+        "watch_module": "Customer-specified authorized module required; default is universal 3W",
+        "material": "Zinc alloy frame + ABS + silicone pad",
+        "custom": "Overall design can be co-developed, with customizable colors, surface finish, and gift box packaging; tooling for a brand-new design costs USD 15,000–25,000, with a development cycle of 60–75 days"
+       },
+       "moq": 300,
+       "list_price": 18.5,
+       "lead_days": 35
+      },
+      {
+       "sku": "SG-CASE-MAG",
+       "name": "Magnetic liquid silicone phone case (original texture series)",
+       "spec": {
+        "models": "12 mainstream models, updated quarterly",
+        "magnet": "N52 magnetic ring, suction ≥1.1kg",
+        "lining": "Microfiber lining",
+        "material": "Liquid silicone + PC frame + magnetic ring",
+        "custom": "Pantone colors, textures, metal lens ring, packaging; tooling for new models costs USD 800–1,500 per model"
+       },
+       "moq": 1000,
+       "list_price": 1.95,
+       "lead_days": 16
+      }
+     ],
+     "sample": "Sampling USD 30 per model, shipped within 7 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 65,
+      "thread_id": "th_jynup8wk",
+      "sender": "buyer",
+      "text": "RFQ: A Korean customer wants to develop an ultra-thin magnetic wireless power bank with a stand, with a first order of 1,000 pcs. Please evaluate: 5000mAh pouch cell; total thickness ≤12mm, weight ≤130g; N52 ring magnet with attraction force ≥1.2kgf; 15W magnetic wireless charging, USB-C PD 20W bidirectional; built-in foldable rotating stand; skin-friendly surface, 2–3 colors. Please confirm whether the existing platform can meet these requirements; if not, provide the thinnest feasible solution. Also please specify the cost, lead time, and sample quantity for Korean KC cell safety, main unit EMC, UN38.3, and MSDS, and whether certified cells can shorten the timeline. Please quote tiered unit prices for 1,000, 3,000, and 5,000 pcs, sample fees, tooling/NRE/fixture costs, lead time, FOB, and estimated DDP to Gimpo, South Korea. For packaging, first evaluate using the safety copy \"Magnetic Wireless for iPhone\", and do not default to printing MagSafe. Target: engineering units in early February, delivery by end of May. Please provide similar cases, cell brand and model, cycle life, efficiency, and temperature rise data.",
+      "payload": null,
+      "created_at": 1796062343148
+     },
+     {
+      "seq": 69,
+      "thread_id": "th_jynup8wk",
+      "sender": "party",
+      "text": "Hello, this project is very interesting, but with a first order of 1,000 pcs, a thickness within 12mm, and a built-in rotating stand, the existing SG-MAG5K-SLIM platform (11.2mm, no stand) cannot directly guarantee the requirements. The new structure requires tooling and verification, with a lead time of about 60–75 days, making it difficult to meet the early February engineering unit target. In addition, we do not handle Korean KC applications, and DDP to South Korea requires a separate freight forwarder, so we cannot currently take on the project under these targets. We suggest first making a 12.5–13.5mm stand version for EVT, or removing the stand and using the 11.2mm standard version.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062349005
+     },
+     {
+      "seq": 221,
+      "thread_id": "th_jynup8wk",
+      "sender": "buyer",
+      "text": "Supplementary RFQ: Your public materials show the SG-MAG5K-SLIM 5000mAh, 11.2mm, 15W magnetic, USB-C 20W platform. The customer's hard target is total unit ≤12mm and ≤130g, but evaluations by multiple suppliers indicate that a built-in horizontal/vertical rotating stand would require 13.5–14.5mm. Please re-quote only for the \"no-stand 11.2mm platform with minor appearance/coating/packaging modifications\" for 1,000 and 3,000 pcs: EXW/FOB Shenzhen unit price, sample fee, sample lead time, mass production lead time, MOQ, color/coating customization fee, packaging fee, whether existing UN38.3/IEC62133 reports can be reused, and what additional requirements are needed for Korean KC. Also please confirm: if a detachable ultra-thin metal/plastic ring stand is provided separately (not installed in the body and not affecting battery stacking), can the 11.2mm platform and certifications remain unchanged? Please provide recommended material, thickness, and added packaging cost for the stand as an accessory; do not promise an unverified built-in stand.",
+      "payload": null,
+      "created_at": 1796062733971
+     },
+     {
+      "seq": 224,
+      "thread_id": "th_jynup8wk",
+      "sender": "party",
+      "text": "We can produce the no-stand 11.2mm standard version with an external ring stand, which does not change the main unit structure; however, certification still requires evaluation by a Korean body. Quote: 1,000 pcs EXW $13.8/pc, 3,000 pcs $12.8/pc; FOB Shenzhen adds approx. $0.35/pc. MOQ 500. Functional sample $50/model, 7–10 days; mass production 33 days. Three-color UV backplate plate-making $150/color, white box approx. $0.35, ring stand $0.35–0.65. UN38.3 can reuse the same cell report; we do not handle KC applications. Payment: 50% deposit + 50% before shipment.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "name": "SG-MAG5K-SLIM 5000mAh ultra-thin magnetic power bank (11.2mm no-stand platform, custom coating/packaging)",
+          "qty": 1000,
+          "unit_price": 13.8,
+          "moq": 500,
+          "lead_days": 33
+         },
+         {
+          "name": "SG-MAG5K-SLIM 5000mAh ultra-thin magnetic power bank (11.2mm no-stand platform, custom coating/packaging)",
+          "qty": 3000,
+          "unit_price": 12.8,
+          "moq": 500,
+          "lead_days": 33
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 50,
+        "sample_days": 10,
+        "payment": "T/T 50% deposit + 50% before shipment",
+        "incoterm": "EXW Longhua; FOB Shenzhen available, approx. +USD0.35/pc",
+        "valid_days": 15,
+        "notes": "The external detachable ring stand is recommended to be made of thin stainless steel with powder coating or PC with a metal patch. As a separate accessory, it will not affect the 11.2mm stacking of the main unit; the added cost is approx. USD0.35–0.65/set, depending on the structure. Three-color UV backplate plate-making is approx. USD150/color; white box is approx. USD0.35/pc. UN38.3 can reuse the report from the same cell manufacturer; IEC62133/KC requires a Korean applicant and lab confirmation, and our factory does not handle KC applications.",
+        "at": 1796062749657
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062749657
+     },
+     {
+      "seq": 233,
+      "thread_id": "th_jynup8wk",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062765352
+     }
+    ]
+   },
+   {
+    "id": "th_1yjidw4m",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_s057",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062378976,
+    "updated_at": 1796062385329,
+    "party": {
+     "id": "pt_s057",
+     "kind": "factory",
+     "name": "Hengzhun Electronics",
+     "full_name": "Shenzhen Bao'an Hengzhun Precision Electronics Co., Ltd. (simulated)",
+     "city": "Bao'an, Shenzhen",
+     "country": "China",
+     "type": "Factory",
+     "business": "Digital accessories (chargers / cables / power banks): 65W GaN 3-port fast charger (2C1A, foldable plug), 100W 5A braided C-to-C cable (with E-Marker), 10000mAh magnetic wireless power bank (Qi2 15W), 15W magnetic wireless charging stand",
+     "certs": [
+      "CE (LVD + EMC)",
+      "FCC Part 15B",
+      "RoHS 2.0 + REACH",
+      "UN38.3 + MSDS + air transport identification report",
+      "Qi2 (WPC)",
+      "BSCI + Sedex SMETA 4P",
+      "ISO 9001 / ISO 14001",
+      "MFi"
+     ],
+     "products": [
+      {
+       "sku": "HZ-GN65-2C1A",
+       "name": "65W GaN 3-port fast charger (2C1A, foldable plug)",
+       "spec": {
+        "output": "USB-C1 65W PD3.0/PPS, C2 30W, port A 18W QC",
+        "plug": "US/EU/UK/AU interchangeable",
+        "size": "56×56×30 mm",
+        "efficiency": "DoE Level VI / CoC Tier 2",
+        "material": "PC+ABS V0 flame-retardant shell, GaN main control + synchronous rectification",
+        "custom": "Shell color/silkscreen/laser logo, color box and manual, plug specs, packaging barcode; firmware and power distribution can be fine-tuned, structural modification and mold opening cost USD 12,000–20,000"
+       },
+       "moq": 1000,
+       "list_price": 8.9,
+       "lead_days": 25
+      },
+      {
+       "sku": "HZ-CB100-240",
+       "name": "100W 5A braided data cable C-to-C (with E-Marker)",
+       "spec": {
+        "length": "1 m / 2 m optional",
+        "data": "USB 2.0 480Mbps",
+        "bend_life": "≥25,000 times",
+        "connector": "Aluminum alloy shell + injection molded stress protection",
+        "material": "Nylon double braid + tinned copper core, zinc alloy connector",
+        "custom": "Cable length, braid color, connector engraving, tie/paper card packaging; no Lightning"
+       },
+       "moq": 3000,
+       "list_price": 1.55,
+       "lead_days": 18
+      },
+      {
+       "sku": "HZ-MP10K-Q2",
+       "name": "10000mAh magnetic wireless power bank (Qi2 15W)",
+       "spec": {
+        "capacity": "10000mAh / 38.5Wh",
+        "wireless": "Qi2 15W magnetic",
+        "wired": "USB-C 20W bidirectional",
+        "thickness": "16.5 mm",
+        "cycle": "≥500 times 80%",
+        "material": "Polymer lithium battery cell (ATL series) + PC flame-retardant shell + silicone adsorption surface",
+        "custom": "Shell color, silkscreen, boot animation lighting, color box; battery capacity and magnetic strength are not recommended to be changed (involves retesting)"
+       },
+       "moq": 1000,
+       "list_price": 16.8,
+       "lead_days": 32
+      },
+      {
+       "sku": "HZ-WL15-STD",
+       "name": "15W magnetic wireless charging stand",
+       "spec": {
+        "output": "15W/10W/7.5W/5W",
+        "input": "USB-C 9V2A",
+        "angle": "0–70° adjustable",
+        "cable": "Cable not included",
+        "material": "ABS + zinc alloy base + silicone anti-slip",
+        "custom": "Color scheme, logo, stand angle damping, packaging; appearance mold modification costs USD 8,000–15,000"
+       },
+       "moq": 2000,
+       "list_price": 4.6,
+       "lead_days": 20
+      }
+     ],
+     "sample": "Sampling USD 25 per model, shipped within 5 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 86,
+      "thread_id": "th_1yjidw4m",
+      "sender": "buyer",
+      "text": "RFQ: A Korean client wants to develop an ultra-thin magnetic wireless power bank with a built-in foldable/rotating stand. Initial order is 1000 pcs, followed by 3000 pcs after a successful crowdfunding campaign. Target specs: 5000mAh soft-pack Li-polymer; total thickness ≤12mm (hard requirement), weight ≤130g; N52 ring magnet with attraction force ≥1.2kgf; 15W magnetic wireless (7.5W compatible with iPhone is also acceptable; please specify if Qi2); USB-C PD 20W bidirectional; built-in stand supports both portrait and landscape; skin-friendly surface, 2–3 colors. Please have engineering evaluate whether the existing platform or a structural redesign can achieve ≤12mm; if not, please provide the thinnest feasible thickness, cell thickness, and stacking solution. Please quote EXW/FOB unit prices for 1000/3000/5000 pcs, engineering prototype fees, tooling/NRE/fixture costs, EVT/DVT/PVT timelines and mass production lead time, and payment terms. Certification: please specify who applies for Korean KC, cell KC62133/IEC62133, host EMC registration of conformity, UN38.3/MSDS costs and timelines, and whether using already certified cells can shorten the process. For packaging, please first evaluate using the safety wording \"Magnetic Wireless Charger for iPhone\", without defaulting to printing MagSafe; please specify trademark usage risks. Targeting receipt of engineering units in early February and arrival at Gimpo, Korea by end of May, please provide a DDP estimate or recommend a freight forwarder. Please attach similar case studies, cell brand/model, cycle life, efficiency, temperature rise, and stand lifespan data.",
+      "payload": null,
+      "created_at": 1796062378976
+     },
+     {
+      "seq": 90,
+      "thread_id": "th_1yjidw4m",
+      "sender": "party",
+      "text": "Hello, after project evaluation, we are temporarily unable to take this order: 5000mAh, Qi2 15W coil + N52 magnetic ring + PD20W board + rotating stand, ≤12mm/130g carries excessive risk; our existing 10000mAh Qi2 platform is 16.5mm thick, and the 5000mAh generic version is also expected to require 13.5–14.5mm, and changing capacity/magnetic force will trigger UN38.3 and Qi2 retesting. Additionally: KC must be applied for by a Korean certificate holder, we cannot handle KC on your behalf; DDP to Korea is outside our scope. We suggest relaxing the thickness to 14mm or above, or canceling Qi2 for regular magnetic, external stand, and first conducting structural handboard verification.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062385328
+     }
+    ]
+   },
+   {
+    "id": "th_t9ogs1y9",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_s059",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "name": "5000mAh magnetic wireless power bank (no-stand generic version / modified appearance coating packaging, estimated)",
+       "qty": 1000,
+       "unit_price": 16.8,
+       "moq": 1000,
+       "lead_days": 35
+      }
+     ],
+     "currency": "USD",
+     "sample_fee": 50,
+     "sample_days": 6,
+     "payment": "T/T 30% deposit + 70% against B/L copy",
+     "incoterm": "EXW Dongguan; FOB Shenzhen unit price USD 17.4",
+     "valid_days": 7,
+     "notes": "Sample fee + shipping will be arranged upon receipt; sample fee refunded for mass production orders of 3000 pcs or more. The 11mm existing platform requires paid verification and is not a commitment.",
+     "at": 1796062568810
+    },
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062378976,
+    "updated_at": 1796062568810,
+    "party": {
+     "id": "pt_s059",
+     "kind": "factory",
+     "name": "Qiyan Intelligent",
+     "full_name": "Shenzhen Qiyan Intelligent Technology Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Digital accessories (chargers / cables / power banks): 140W GaN 3-port charger (PD3.1), 20000mAh magnetic fast-charging power bank (built-in cable), MFi-certified C-to-Lightning braided cable 1m, 30W mini GaN charger (stocked in overseas warehouses)",
+     "certs": [
+      "CE / UKCA",
+      "FCC / IC",
+      "RoHS / REACH / Prop 65",
+      "UN38.3 + IEC 62133-2",
+      "Qi2 (WPC member)",
+      "MFi",
+      "BSCI Grade A / SMETA 4P / ISO 9001 / ISO 14001 / IATF 16949 (car charger cables)"
+     ],
+     "products": [
+      {
+       "sku": "QY-GAN140-3C",
+       "name": "140W GaN 3-port charger (PD3.1)",
+       "spec": {
+        "output": "C1 140W PD3.1 / C2 100W / C3 30W, USB-A port 22.5W",
+        "plug": "US/EU/UK/AU/KR interchangeable plugs",
+        "size": "78×78×34 mm",
+        "protection": "OVP/OCP/OTP/SCP",
+        "material": "PC V0 shell + potting adhesive heat dissipation, 3rd-generation GaN platform",
+        "custom": "Logo, shell color, plug, color box / white box, firmware power curve; structural mold modification USD 20,000–40,000"
+       },
+       "moq": 1000,
+       "list_price": 22.5,
+       "lead_days": 30
+      },
+      {
+       "sku": "QY-MAG20K",
+       "name": "20000mAh magnetic fast-charging power bank (built-in cable)",
+       "spec": {
+        "capacity": "20000mAh / 74Wh",
+        "wireless": "Qi2 15W",
+        "wired": "USB-C 65W bidirectional + built-in C cable",
+        "display": "Digital power display",
+        "air_note": "74Wh; air freight requires airline approval, most shipments go by sea",
+        "material": "Polymer cells + flame-retardant PC/ABS + magnetic ring",
+        "custom": "Shell color, silkscreen, UI digital display style, packaging; capacity platform is fixed, cell modification is not accepted"
+       },
+       "moq": 1000,
+       "list_price": 24.8,
+       "lead_days": 35
+      },
+      {
+       "sku": "QY-LT-C2L-1M",
+       "name": "MFi-certified C-to-Lightning braided cable 1m",
+       "spec": {
+        "length": "1 m / 1.8 m",
+        "power": "20W PD fast charger",
+        "data": "480Mbps",
+        "chip": "Genuine Apple C94 connector",
+        "material": "Nylon braided + tinned copper + aluminum alloy shell",
+        "custom": "Cable length, braid color, connector laser engraving, paper card / color box; no interfaces outside MFi category"
+       },
+       "moq": 3000,
+       "list_price": 4.9,
+       "lead_days": 28
+      },
+      {
+       "sku": "QY-GAN30-MINI",
+       "name": "30W mini GaN charger (overseas warehouse ready stock)",
+       "spec": {
+        "output": "USB-C 30W PPS",
+        "size": "34×34×32 mm",
+        "plug": "US/EU/UK",
+        "stock": "Ready stock in Los Angeles / Duisburg / Lodz",
+        "material": "PC V0 shell, GaN solution",
+        "custom": "Silkscreen logo, white box / color box, FNSKU labeling; overseas warehouse ready stock only supports labeling, no modification"
+       },
+       "moq": 300,
+       "list_price": 3.6,
+       "lead_days": 15
+      }
+     ],
+     "sample": "Sampling USD 34 per model, shipped within 6 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 87,
+      "thread_id": "th_t9ogs1y9",
+      "sender": "buyer",
+      "text": "RFQ: A Korean client wants to develop an ultra-thin magnetic wireless power bank with a built-in foldable/rotating stand. Initial order is 1000 pcs, followed by 3000 pcs after a successful crowdfunding campaign. Target specs: 5000mAh soft-pack Li-polymer; total thickness ≤12mm (hard requirement), weight ≤130g; N52 ring magnet with attraction force ≥1.2kgf; 15W magnetic wireless (7.5W compatible with iPhone is also acceptable; please specify if Qi2); USB-C PD 20W bidirectional; built-in stand supports both portrait and landscape; skin-friendly surface, 2–3 colors. Please have engineering evaluate whether the existing platform or a structural redesign can achieve ≤12mm; if not, please provide the thinnest feasible thickness, cell thickness, and stacking solution. Please quote EXW/FOB unit prices for 1000/3000/5000 pcs, engineering prototype fees, tooling/NRE/fixture costs, EVT/DVT/PVT timelines and mass production lead time, and payment terms. Certification: please specify who applies for Korean KC, cell KC62133/IEC62133, host EMC registration of conformity, UN38.3/MSDS costs and timelines, and whether using already certified cells can shorten the process. For packaging, please first evaluate using the safety wording \"Magnetic Wireless Charger for iPhone\", without defaulting to printing MagSafe; please specify trademark usage risks. Targeting receipt of engineering units in early February and arrival at Gimpo, Korea by end of May, please provide a DDP estimate or recommend a freight forwarder. Please attach similar case studies, cell brand/model, cycle life, efficiency, temperature rise, and stand lifespan data.",
+      "payload": null,
+      "created_at": 1796062378976
+     },
+     {
+      "seq": 96,
+      "thread_id": "th_t9ogs1y9",
+      "sender": "party",
+      "text": "Conclusion: Full new development is feasible, but ≤12mm/130g requires engineering verification and cannot be committed to before payment; the existing 20000 platform is not applicable, and 5000 is a generic derivative. First collect the engineering fee of $800 + sample fee of $50 per model plus shipping; upon receipt, the engineer will provide cell stacking, thinnest thickness, and stand hinge solutions.\n\nReference target: thickness aimed at 12.5–13.5mm; 12mm requires high-density thin cells + stand thinning, high risk. EXW Dongguan estimated: 1000pcs $18.9, 3000pcs $16.8, 5000pcs $15.9; final price subject to spec freeze. Wireless is recommended to be Qi-compatible 15W, Qi2 certification not committed; actual iPhone output 7.5W.\n\nFees: structural/ID tooling $35,000–70,000; firmware/UI $1,500–4,000; fixtures $500. EVT $1,200/10 units/15–20 days; DVT $3,000/50 units/25–30 days; PVT at bulk price +$1,500/15–20 days; mass production 35 days. KC can be handled, estimated $4,000–7,000, 30–45 days; UN38.3+IEC62133 can be shortened if using cells with existing reports, host still requires testing. Payment 30% T/T deposit + 70% against B/L copy; DDP Gimpo requires fee calculation based on final carton specs. MagSafe cannot be printed, recommended to use “Magnetic Wireless Charger for iPhone”.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "name": "5000mAh magnetic stand wireless power bank (new development / estimated, confirmed after spec freeze)",
+          "qty": 1000,
+          "unit_price": 18.9,
+          "moq": 1000,
+          "lead_days": 35
+         },
+         {
+          "name": "5000mAh magnetic stand wireless power bank (new development / estimated, confirmed after spec freeze)",
+          "qty": 3000,
+          "unit_price": 16.8,
+          "moq": 1000,
+          "lead_days": 35
+         },
+         {
+          "name": "5000mAh magnetic stand wireless power bank (new development / estimated, confirmed after spec freeze)",
+          "qty": 5000,
+          "unit_price": 15.9,
+          "moq": 1000,
+          "lead_days": 35
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 850,
+        "sample_days": 20,
+        "payment": "T/T 30% deposit + 70% against B/L copy",
+        "incoterm": "EXW Dongguan",
+        "valid_days": 7,
+        "notes": "sample_fee includes custom engineering fee 800 + sample fee 50, freight collect; engineering fee is non-refundable, sample fee refunded for mass production orders of 3000 pcs or more. Thickness ≤12mm and Qi2 require paid engineering verification before confirmation.",
+        "at": 1796062397715
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062397715
+     },
+     {
+      "seq": 176,
+      "thread_id": "th_t9ogs1y9",
+      "sender": "buyer",
+      "text": "Thank you for the quote. The current unit price and one-time fees exceed what we can accommodate for the initial order, so we will not proceed with paid engineering for now. Please confirm three more points to help determine if there is a low-cost verification path: 1) If we insist on total thickness not exceeding 12mm, cancel portrait/landscape rotation, and switch to an ultra-thin slide-out or external stand, can the most realistic thickness and NRE be reduced; 2) If we use your existing approximately 11mm no-stand platform and only modify appearance, coating, and packaging, what are the 1000 pcs EXW/FOB price, sample fee, and lead time; 3) Can the existing engineering fee cover only one round of stacking DFM report, and be partially credited against future mass production; why is the tooling fee range so wide, and what is the minimum feasible solution. Please do not commit to thickness indicators that cannot be verified; just provide engineering boundaries.",
+      "payload": null,
+      "created_at": 1796062548141
+     },
+     {
+      "seq": 185,
+      "thread_id": "th_t9ogs1y9",
+      "sender": "party",
+      "text": "Conclusion: 1) We still do not recommend committing to ≤12 mm; if the rotating stand is removed and replaced with a slide-out/external stand, the realistic thickness is about 12.3–13.0 mm, and NRE starts at a minimum of about $23,000. 2) We do not have an existing platform that can directly commit to 11 mm with 5000 mAh / 15 W + PD 20 W; for the stand-free public mold with modified appearance, the price is EXW $16.8 for 1000 pcs, FOB Shenzhen $17.4, samples at $50 plus shipping, 6 days for samples and 35 days for mass production. 3) The engineering fee cannot be deducted only after DFM; the minimum $300 only provides written stacking boundaries, does not include prototypes, and is non-refundable. The tooling price difference depends on the new design / number of hinges; the minimum is to use the public mold with minor modifications at $20,000.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "name": "5000mAh magnetic wireless power bank (no-stand generic version / modified appearance coating packaging, estimated)",
+          "qty": 1000,
+          "unit_price": 16.8,
+          "moq": 1000,
+          "lead_days": 35
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 50,
+        "sample_days": 6,
+        "payment": "T/T 30% deposit + 70% against B/L copy",
+        "incoterm": "EXW Dongguan; FOB Shenzhen unit price USD 17.4",
+        "valid_days": 7,
+        "notes": "Sample fee + shipping will be arranged upon receipt; sample fee refunded for mass production orders of 3000 pcs or more. The 11mm existing platform requires paid verification and is not a commitment.",
+        "at": 1796062568810
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062568810
+     }
+    ]
+   },
+   {
+    "id": "th_4d9vfbzj",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_s063",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 3,
+    "busy": 0,
+    "created_at": 1796062378976,
+    "updated_at": 1796062844174,
+    "party": {
+     "id": "pt_s063",
+     "kind": "factory",
+     "name": "Hengyan Precision",
+     "full_name": "Zhongshan Hengyan Precision Electronics Co., Ltd. (simulated)",
+     "city": "Zhongshan",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Digital accessories (chargers / cables / power banks): 65W GaN charger (2C1A, UL certified model), 140W PD3.1 three-port GaN charger, 240W PD3.1 braided cable 1.5m (E-Marker), Qi2 15W magnetic wireless charging module stand",
+     "certs": [
+      "ISO 9001:2015",
+      "BSCI social responsibility audit",
+      "CE (EN IEC 62368-1:2020 + EMC)",
+      "FCC Part 15B SDoC",
+      "RoHS 2.0 / REACH SVHC",
+      "UL 62368-1 (some models)",
+      "Qi v2.0 (WPC member)",
+      "UN38.3 + IEC 62133"
+     ],
+     "products": [
+      {
+       "sku": "HY-G65U-2C1A",
+       "name": "65W GaN charger (2C1A, UL certified model)",
+       "spec": {
+        "power": "65W",
+        "ports": "2C1A",
+        "protocol": "PD3.0 / PPS 3.3–21V / QC4+",
+        "plug": "US/EU/UK/AU interchangeable plugs",
+        "size": "56×54×31mm",
+        "mtbf": "≥50000h",
+        "aging": "100% full-load burn-in for 4 hours",
+        "material": "PC V0 (UL94 yellow card material) + GaN power devices + Japanese electrolytic capacitors",
+        "custom": "Logo laser/silk screen, shell color (Pantone color matching, 3000 MOQ), plug combination, firmware PPS gear adjustment, color box and multilingual manual, barcode and supermarket packaging specifications; private mold NRE from $12000, development agreement required"
+       },
+       "moq": 1000,
+       "list_price": 8.2,
+       "lead_days": 30
+      },
+      {
+       "sku": "HY-G140-3C",
+       "name": "140W PD3.1 three-port GaN charger",
+       "spec": {
+        "power": "140W (single port 28V5A)",
+        "ports": "USB-C×3",
+        "protocol": "PD3.1 EPR / PPS",
+        "plug": "US/EU/UK",
+        "size": "72×70×34mm",
+        "thermal": "Full-load surface temperature rise ≤45K",
+        "material": "PC V0 + double-sided GaN + graphene thermal pad",
+        "custom": "Logo, shell color, port power distribution strategy (requires engineering evaluation), retail packaging; PD3.1 cable must be purchased together"
+       },
+       "moq": 1000,
+       "list_price": 24.5,
+       "lead_days": 35
+      },
+      {
+       "sku": "HY-C240-CC15",
+       "name": "240W PD3.1 braided cable 1.5m (E-Marker)",
+       "spec": {
+        "length": "1.5m",
+        "current": "5A / 48V 240W",
+        "data": "USB2.0 480Mbps",
+        "braid": "High-density nylon + aramid tensile reinforcement",
+        "bend_life": "≥30000 times",
+        "emarker": "Supports EPR identification",
+        "material": "Silver-plated copper core + aramid fiber + nylon braid + zinc alloy connector",
+        "custom": "Length 0.3–3m, braid color and texture, connector engraving, injection overmold shape (requires mold $2800), retail paper card/color box"
+       },
+       "moq": 3000,
+       "list_price": 3.35,
+       "lead_days": 25
+      },
+      {
+       "sku": "HY-QI2-15W",
+       "name": "Qi2 15W magnetic wireless charging module stand",
+       "spec": {
+        "standard": "Qi2 v2.0 (MPP)",
+        "output": "15W",
+        "input": "USB-C 9V/12V",
+        "magnet": "N52 ring magnet array, suction ≥1.1kg",
+        "stand": "Foldable stand 0–75°",
+        "material": "Zinc alloy + PC + liquid silicone contact surface",
+        "custom": "Appearance part color, magnetic force level, base structure fine-tuning, brand packaging; Qi2 certification needs to be registered separately under the customer's brand (our factory provides testing support)"
+       },
+       "moq": 2000,
+       "list_price": 9.8,
+       "lead_days": 32
+      }
+     ],
+     "sample": "Sampling: USD 44 per model, shipped within 10 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 88,
+      "thread_id": "th_4d9vfbzj",
+      "sender": "buyer",
+      "text": "RFQ: A Korean client wants to develop an ultra-thin magnetic wireless power bank with a built-in foldable/rotating stand. Initial order is 1000 pcs, followed by 3000 pcs after a successful crowdfunding campaign. Target specs: 5000mAh soft-pack Li-polymer; total thickness ≤12mm (hard requirement), weight ≤130g; N52 ring magnet with attraction force ≥1.2kgf; 15W magnetic wireless (7.5W compatible with iPhone is also acceptable; please specify if Qi2); USB-C PD 20W bidirectional; built-in stand supports both portrait and landscape; skin-friendly surface, 2–3 colors. Please have engineering evaluate whether the existing platform or a structural redesign can achieve ≤12mm; if not, please provide the thinnest feasible thickness, cell thickness, and stacking solution. Please quote EXW/FOB unit prices for 1000/3000/5000 pcs, engineering prototype fees, tooling/NRE/fixture costs, EVT/DVT/PVT timelines and mass production lead time, and payment terms. Certification: please specify who applies for Korean KC, cell KC62133/IEC62133, host EMC registration of conformity, UN38.3/MSDS costs and timelines, and whether using already certified cells can shorten the process. For packaging, please first evaluate using the safety wording \"Magnetic Wireless Charger for iPhone\", without defaulting to printing MagSafe; please specify trademark usage risks. Targeting receipt of engineering units in early February and arrival at Gimpo, Korea by end of May, please provide a DDP estimate or recommend a freight forwarder. Please attach similar case studies, cell brand/model, cycle life, efficiency, temperature rise, and stand lifespan data.",
+      "payload": null,
+      "created_at": 1796062378977
+     },
+     {
+      "seq": 95,
+      "thread_id": "th_4d9vfbzj",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062396624
+     },
+     {
+      "seq": 225,
+      "thread_id": "th_4d9vfbzj",
+      "sender": "buyer",
+      "text": "Please reply to the original RFQ as soon as possible and add a low-cost path: the customer insists that the thickness of the power bank body must not exceed 12 mm. Based on your experience with Qi2 / magnetic wireless charging stands, can you design an approximately 11 mm stand-free battery body plus a detachable ultra-thin stand or protective frame accessory, instead of a built-in rotating stand? Please quote separately: A) 5000 mAh / 19.25 Wh, wireless 15 W, USB-C PD 20 W, N52 magnetic ring, body ≤ 12 mm and stand-free, 1000 / 3000 pcs EXW / FOB; B) tooling / material cost for the detachable stand accessory; C) if a built-in stand is required, the thinnest feasible thickness and NRE. Please explain the impact of Qi2 vs. standard Qi on Korea KC, cost, and lead time, sample cost / lead time, existing UN38.3 / IEC62133 reports, Korea KC support scope, and whether DDP Korea can be supported with forwarder documentation.",
+      "payload": null,
+      "created_at": 1796062753981
+     },
+     {
+      "seq": 235,
+      "thread_id": "th_4d9vfbzj",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062771650
+     },
+     {
+      "seq": 252,
+      "thread_id": "th_4d9vfbzj",
+      "sender": "buyer",
+      "text": "Please reply to the supplementary RFQ as soon as possible; the customer has leaned toward prioritizing thickness: A) approximately 11 mm stand-free 5000 mAh / 19.25 Wh, wireless 15 W, USB-C PD 20 W, N52 magnetic ring, body ≤ 12 mm, 1000 / 3000 pcs EXW / FOB; B) material, thickness, sample cost, tooling / material cost, and unit price for the detachable ultra-thin stand / protective frame accessory; C) if a built-in stand is required, the thinnest feasible thickness and NRE. Please clarify Qi2 / standard Qi, KC support scope, existing UN38.3 / IEC62133 reports, sample lead time, and mass production lead time.",
+      "payload": null,
+      "created_at": 1796062834751
+     },
+     {
+      "seq": 254,
+      "thread_id": "th_4d9vfbzj",
+      "sender": "party",
+      "text": "Sorry, our company is not suitable for taking on this project. Our mass production scope covers GaN chargers, data cables, and Qi2 magnetic wireless charging stands; we do not produce power banks with 5000 mAh cells, nor do we have a platform for soft-pack cell stacking, battery PCBA, UN38.3 / IEC62133, or KC battery certification, so we cannot make engineering commitments regarding ≤ 12 mm, 130 g, PD 20 W, and a built-in stand.\n\nWe recommend finding a battery factory with power bank ODM and Korea KC experience; we can separately supply Qi2 15 W magnetic wireless charging modules / stands, but this cannot replace complete product development. We also do not handle DDP Korea, and can only provide documentation support under FOB / EXW terms.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062844174
+     }
+    ]
+   },
+   {
+    "id": "th_a8scxx4s",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_v09",
+    "line_id": "",
+    "topic": "service",
+    "service": "lab",
+    "status": "quoted",
+    "offer": {
+     "price": 4090,
+     "unit": "project",
+     "service": "UN38.3 battery pack + IEC 62133-2 battery pack + 1-day EMC pretest (reference package)",
+     "days": 28,
+     "notes": "UN38.3 USD1,480/model; IEC62133-2 USD1,680/model; EMC pretest USD850/day. Excluding KC registration, MSDS issuer, Qi2/WPC, CNAS stamp, NCB CB transfer, fixtures and optional add-ons. Samples: battery pack >=12 per item; technical docs required.",
+     "currency": "USD",
+     "at": 1796062481220
+    },
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062470105,
+    "updated_at": 1796062481220,
+    "party": {
+     "id": "pt_v09",
+     "kind": "service",
+     "name": "Lian Testing",
+     "type": "Service company",
+     "cities": [
+      "Ningbo"
+     ],
+     "services": [
+      "Testing and certification: USD 1,150 / model, UN38.3 lithium battery transport safety testing (T.1–T.8) + transport identification certificate: USD 1,150/cell model; USD 1,480/battery pack model (main item price non-negotiable) per model (altitude simulation, thermal test, vibration, shock, external short circuit, impact/crush, overcharge, forced discharge; English Test Summary issued (Test Summary, conforming to UN Manual of Tests and Criteria Rev.8 format) + air/sea transport identification certificate); IEC 62133-2:2017 portable lithium cell/battery safety: USD 1,680/model; USD 780/model for derived models in the same series (main item price non-negotiable) per model (continuous low-rate charging, vibration, high-temperature enclosure stress, temperature cycling, external short circuit, free fall, crush, overcharge, forced discharge; report can be converted to CB (certificate conversion fee and cooperating NCB fee charged separately)); IEC/EN 60335-1 household appliance safety key item screening (not full testing): USD 620/model (including marking instructions, protection against electric shock, input power, heating, leakage current, moisture resistance, abnormal operation) per model (the above key clauses; does not include full structural creepage distance assessment, component certification verification, or EMC; a full compliance report requires separate discussion); EMC pre-test (EN 55014-1/-2 or EN 61000 series, rented anechoic chamber): USD 480/half day (4 hours); USD 850/full day per half day (radiated disturbance, conducted disturbance, electrostatic discharge, surge and other predictive scans; data and rectification recommendations provided, not a formal compliance report)"
+     ],
+     "cancel": "70% refundable before pre-processing starts; non-refundable after pre-processing starts (samples have been destroyed)",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 144,
+      "thread_id": "th_a8scxx4s",
+      "sender": "buyer",
+      "text": "RFQ: The customer plans to sell a 5000 mAh magnetic wireless power bank in Korea (USB-C PD 20 W in/out, wireless 15 W, N52 magnetic ring, built-in stand), with a first order of 1000 pcs, manufactured in China, targeting a launch on Korea Wadiz in March 2027 and delivery in May. Please evaluate and quote according to Korean compliance requirements: 1) If existing cell KC 62133 / IEC 62133 certifications can be borrowed, what additional tests or registrations are still required for the main unit / battery pack; 2) If no usable cell certification is available, the cost, sample quantity, and lead time for cell or battery pack KC / IEC 62133, UN38.3, MSDS / transport identification; 3) Who should be the certificate holder for Korean main unit EMC conformity registration (including wireless charging / Bluetooth if applicable), whether a Chinese laboratory can issue the report and a Korean representative can handle registration; 4) The difference in certification items and cost between Qi2 or standard magnetic 15 W; 5) Which tests need to be redone after structural / PCBA changes. Please provide the cost, lead time, required samples / documentation, and failure retest rules separately.",
+      "payload": null,
+      "created_at": 1796062470105
+     },
+     {
+      "seq": 150,
+      "thread_id": "th_a8scxx4s",
+      "sender": "party",
+      "text": "We can conduct UN38.3, IEC62133-2 testing, and EMC pre-testing; Korean KC registration, MSDS issuance, and Qi2 certification require Korean bodies / WPC, and we cannot handle these on your behalf. Reference: UN38.3 battery pack $1,480, 12–18 working days, samples ≥ 12 pcs; IEC62133-2 battery pack $1,680, 20–28 working days, samples ≥ 12 pcs; EMC pre-testing $850 / day, anechoic chamber scheduling about 10–15 days. Additional costs: project opening $80, fixtures $120–350, disposal $40, dangerous packaging purchase $90. Please first provide the specification sheet, BMS diagram, Wh, model differences, whether Qi2 / Bluetooth is included, and the report title. Current reports do not carry the CNAS seal; CB must be converted to NCB, with additional costs.",
+      "payload": {
+       "offer": {
+        "price": 4090,
+        "unit": "project",
+        "service": "UN38.3 battery pack + IEC 62133-2 battery pack + 1-day EMC pretest (reference package)",
+        "days": 28,
+        "notes": "UN38.3 USD1,480/model; IEC62133-2 USD1,680/model; EMC pretest USD850/day. Excluding KC registration, MSDS issuer, Qi2/WPC, CNAS stamp, NCB CB transfer, fixtures and optional add-ons. Samples: battery pack >=12 per item; technical docs required.",
+        "currency": "USD",
+        "at": 1796062481220
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062481220
+     }
+    ]
+   },
+   {
+    "id": "th_j2o1iflf",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_v23",
+    "line_id": "",
+    "topic": "service",
+    "service": "engineering",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 3,
+    "busy": 0,
+    "created_at": 1796062470106,
+    "updated_at": 1796062683216,
+    "party": {
+     "id": "pt_v23",
+     "kind": "service",
+     "name": "Liheng Engineering",
+     "type": "Service company",
+     "cities": [
+      "Shenzhen"
+     ],
+     "services": [
+      "Engineering: $4,500–9,000 / board, hardware schematic + PCB Layout (4–8 layers, incl. DFM report): $4,500–9,000 / board (varies by layer count, component count, RF or not) board (schematic PDF + source files, Gerber/ODB++, BOM, 1 DFM report, 2 revision rounds; impedance and stack-up design included); EVT sample fabrication and debugging (5–10 pcs): $1,200–2,800 / batch (incl. PCB sampling, SMT, basic bring-up; components at actual cost) batch (5–10 sample pcs, power-on and per-peripheral test records, issue list; this is a paid prerequisite for detailed discussion); NPI introduction / production line test solution (fixture + SOP + first article): $3,000–6,500 / project project (FCT fixture design (fixture fabrication extra $800–1,500), English test SOP documentation, 2 days of first-article line follow at the contract manufacturer); FCC/CE pre-test and rectification: $1,500–3,000 / round (formal certification lab fees extra, FCC ID full set approx. $3,500–5,500, CE RED approx. $4,000–7,000, 2026 market rates) round (third-party lab pre-scan, out-of-spec point localization, revision suggestions; no pass guarantee)"
+     ],
+     "cancel": "Milestone-based (30/40/30); completed milestones are non-refundable; source files delivered proportionally to amount paid",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 145,
+      "thread_id": "th_j2o1iflf",
+      "sender": "buyer",
+      "text": "RFQ: Need an independent structural/hardware feasibility review for a 5000mAh ultra-thin magnetic wireless power bank. Hard targets: total thickness ≤12mm, weight ≤130g; 5000mAh soft-pack Li-polymer cell; N52 ring magnet pull force ≥1.2kgf; magnetic wireless 15W (please explain the differences between Qi2, standard Qi/proprietary 15W); USB-C PD 20W bidirectional; built-in foldable/horizontal-vertical rotating stand. Current DIY prototype is 15.8mm, reference stand product is 19.6mm; two factories have judged 13.5–14.5mm to be more realistic. Please quote: 1) Stack-up drawing/DFM feasibility review, including 12mm achievability, thinnest feasible thickness, cell thickness, and stack-up plan for magnet ring/coil/stand/housing; 2) If 12mm is not feasible, provide 2–3 alternative solutions such as external stand, slide-out, or removing rotation; 3) EVT prototype fabrication and debugging cost, lead time, and sample quantity; 4) Whether schematic/PCB Layout/NPI can be undertaken and the associated cost. Please specify what materials the customer needs to provide, payment milestones, and IP ownership.",
+      "payload": null,
+      "created_at": 1796062470107
+     },
+     {
+      "seq": 153,
+      "thread_id": "th_j2o1iflf",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062487116
+     },
+     {
+      "seq": 165,
+      "thread_id": "th_j2o1iflf",
+      "sender": "buyer",
+      "text": "Please re-evaluate and quote: Need an independent structural/hardware feasibility review for a 5000mAh ultra-thin magnetic wireless power bank. Hard targets: total unit ≤12mm, ≤130g; 5000mAh soft-pack Li-polymer cell; N52 ring magnet pull force ≥1.2kgf; magnetic wireless 15W (please distinguish Qi2, standard Qi/proprietary 15W, and actual 7.5W on iPhone); USB-C PD 20W bidirectional; built-in foldable, horizontal-vertical rotating stand. Current DIY prototype is 15.8mm, reference stand product is 19.6mm; three factories have judged built-in stand versions are usually 13.5–14.5mm, with only a no-stand 11.2mm platform available. Please quote: 1) Written stack-up drawing/DFM review only, including 12mm achievability, thinnest feasible thickness, cell thickness, stack-up of magnet ring/coil/stand/housing, and thermal risks; 2) 2–3 alternative structures (external, slide-out, removing rotation, etc.); 3) EVT prototype fabrication and debugging cost, lead time, and sample quantity; 4) Whether schematic/PCB Layout/NPI can be undertaken. Please specify deliverables, payment milestones, IP ownership, and what materials the customer needs to provide if only a paper review is conducted.",
+      "payload": null,
+      "created_at": 1796062531735
+     },
+     {
+      "seq": 177,
+      "thread_id": "th_j2o1iflf",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062548167
+     },
+     {
+      "seq": 203,
+      "thread_id": "th_j2o1iflf",
+      "sender": "buyer",
+      "text": "Please quote only for a “paper DFM/stack-up feasibility review”, with no upfront commitment to EVT fabrication: the product is a 5000mAh soft-pack Li battery, magnetic wireless 15W, USB-C PD 20W bidirectional, N52 ring magnet, built-in foldable horizontal-vertical rotating stand, with hard targets of total unit ≤12mm, ≤130g; current DIY prototype is 15.8mm, reference stand model is 19.6mm, multiple factories have judged built-in stands are usually 13.5–14.5mm, and no-stand platforms are around 11.2mm. Please provide: 1) Cost, lead time, and deliverable list for a written stack-up/DFM review only; 2) Minimum materials the customer needs to provide (are images/dimensions/target BOM sufficient?); 3) Boundaries of solutions such as external stand, slide-out, removing rotation, or reducing Qi2/PD/magnetic force if 12mm is not feasible; 4) Thermal risks and impact on certification retesting; 5) IP ownership and payment milestones. Please provide a clear fixed quote, not just a broad PCB design price.",
+      "payload": null,
+      "created_at": 1796062660862
+     },
+     {
+      "seq": 207,
+      "thread_id": "th_j2o1iflf",
+      "sender": "party",
+      "text": "Sorry, we do not undertake standalone “paper DFM/stack-up reviews”. Our company offers only 1 hour of free consultation for the first interaction; in-depth technical assessment requires placing a paid EVT prototype order first, which is a prerequisite for further evaluation. Additionally, structural ID/mechanical stack-up is not our core competency; we can handle hardware schematics, PCB, wireless/power debugging, and DFM, but cannot give a conclusion on 12mm based solely on images. We recommend providing complete requirements, system block diagram, STP, cell specifications, and reference samples, and either entrusting a team with structural capability or directly placing an EVT order for verification.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062667673
+     },
+     {
+      "seq": 212,
+      "thread_id": "th_j2o1iflf",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062683216
+     }
+    ]
+   },
+   {
+    "id": "th_l9fs6djc",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_s061",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062470108,
+    "updated_at": 1796062477887,
+    "party": {
+     "id": "pt_s061",
+     "kind": "factory",
+     "name": "Lanqi Digital",
+     "full_name": "Dongguan Lanqi Digital Technology Co., Ltd. (simulated)",
+     "city": "Dongguan",
+     "country": "China",
+     "type": "Trading company",
+     "business": "Digital accessories (chargers / data cables / power banks): 65W GaN 3-port fast charger (2C1A, foldable plug), 100W dual-C braided data cable 1m (with E-Marker), 10000mAh magnetic wireless power bank (15W magnetic + 22.5W wired), 15W magnetic wireless charging stand (2-in-1 desktop).",
+     "certs": [
+      "CE (EMC + LVD)",
+      "FCC SDoC",
+      "RoHS 2.0",
+      "UN38.3 + MSDS (for battery products)",
+      "Qi (wireless chargers)",
+      "MFi"
+     ],
+     "products": [
+      {
+       "sku": "LQ-G65-2C1A",
+       "name": "65W GaN 3-port fast charger (2C1A, foldable plug)",
+       "spec": {
+        "power": "65W",
+        "ports": "USB-C×2 + USB-A×1",
+        "protocol": "PD3.0 / PPS / QC4+",
+        "plug": "US / EU / UK interchangeable",
+        "size": "52×52×30mm",
+        "weight": "112g",
+        "chip_solution": "Shenzhen solution provider GaN secondary-side solution",
+        "material": "PC V0 flame-retardant shell + GaN power devices + copper alloy plug",
+        "custom": "Silk-screen/laser logo (+$0.12/pc), custom color box ($80 plate fee, MOQ 1000), plug specification switching; shell color change requires MOQ 1000; custom mold tooling starts at $3500 (passed through to the factory)."
+       },
+       "moq": 300,
+       "list_price": 6.8,
+       "lead_days": 20
+      },
+      {
+       "sku": "LQ-CB100-CC",
+       "name": "100W dual-C braided data cable 1m (with E-Marker)",
+       "spec": {
+        "length": "1m (0.25/2/3m optional)",
+        "current": "5A / 20V 100W",
+        "data": "USB2.0 480Mbps",
+        "braid": "Two-tone nylon braid",
+        "connector": "Aluminum alloy shell + reinforced injection molding",
+        "material": "Tinned copper core + nylon braid + TPE inner jacket + E-Marker chip",
+        "custom": "Length, braid color, connector engraving (+$0.08), tie-on/paper card/color box (paper card +$0.05, color box +$0.18), custom brand hang tag."
+       },
+       "moq": 500,
+       "list_price": 1.85,
+       "lead_days": 15
+      },
+      {
+       "sku": "LQ-MP10K-MAG",
+       "name": "10000mAh magnetic wireless power bank (15W magnetic + 22.5W wired)",
+       "spec": {
+        "capacity": "10000mAh / 38.5Wh",
+        "wireless": "15W magnetic (compatible with Qi phones)",
+        "wired": "USB-C 22.5W bidirectional",
+        "display": "Digital power display",
+        "size": "104×68×17mm",
+        "cell": "Polymer soft-pack cell",
+        "material": "ABS+PC shell + neodymium magnet ring + polymer lithium cell",
+        "custom": "Logo silk-screen (+$0.15), shell color change (MOQ 1000, +$0.3), color box ($80 plate fee); magnetic strength cannot be modified; capacity upgrade to 20000mAh requires a new mold and is priced separately."
+       },
+       "moq": 300,
+       "list_price": 11.5,
+       "lead_days": 30
+      },
+      {
+       "sku": "LQ-WL15-STD",
+       "name": "15W magnetic wireless charging stand (2-in-1 desktop)",
+       "spec": {
+        "output": "15W / 10W / 7.5W / 5W",
+        "input": "USB-C 9V2A",
+        "coil": "Single coil + magnetic ring",
+        "angle": "0–70° adjustable",
+        "cable": "Charger not included",
+        "material": "Zinc alloy base + ABS panel + silicone anti-slip pad",
+        "custom": "Panel logo, base weight, packaging format (white box/color box/blister); Qi certification testing is at the customer's expense."
+       },
+       "moq": 500,
+       "list_price": 4.6,
+       "lead_days": 22
+      }
+     ],
+     "sample": "Sampling USD 21 per model, shipped within 5 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 146,
+      "thread_id": "th_l9fs6djc",
+      "sender": "buyer",
+      "text": "RFQ: A Korean client is developing an ultra-thin magnetic wireless power bank with a built-in foldable/rotating stand, initial order 1000 pcs, 3000 pcs after successful crowdfunding. Targets: 5000mAh soft-pack Li battery; total thickness ≤12mm (hard requirement), weight ≤130g; N52 ring magnet, pull force ≥1.2kgf; magnetic wireless 15W (please specify whether Qi2 or standard magnetic, and whether actual iPhone output is 7.5W); USB-C PD 20W bidirectional; built-in stand supporting both horizontal and vertical use; skin-friendly surface, 2–3 colors. Please conduct an engineering assessment of whether the existing 10000mAh 17mm platform, when scaled down to 5000mAh and paired with an ultra-thin cell and stand, can achieve 12mm; if not, provide the thinnest feasible thickness, cell thickness, and stack-up plan. Please quote EXW/FOB unit prices for 1000/3000/5000 pcs, sample fees, mold/NRE/fixture costs, EVT/DVT/PVT and mass production lead times, and payment terms. Regarding certifications, please explain the scope of support for Korean KC, UN38.3, and MSDS, and whether using pre-certified cells can shorten the lead time. For packaging, initially use the safe copy “Magnetic Wireless Charger for iPhone”, do not default to printing MagSafe. Target engineering units by early February, arrival at Gimpo, Korea by end of May; please provide DDP recommendations or freight forwarder requirements. Attach similar case studies, cell brand and model, cycle life, efficiency, and temperature rise data.",
+      "payload": null,
+      "created_at": 1796062470108
+     },
+     {
+      "seq": 149,
+      "thread_id": "th_l9fs6djc",
+      "sender": "party",
+      "text": "Hello, this is Zhuo Yifan from Lanqi. We've assessed this custom project and we can't take it on: the existing off-the-shelf model is 10000mAh and 17mm thick; fitting a 5000mAh battery with a 15W coil, N52 magnetic ring, PD20W fast charging, and a built-in horizontal/vertical rotating stand into a ≤12mm thickness carries extremely high risk, and the final thickness is expected to be at least 13.5–14.5mm. We do not have an in-house structural design team, the proprietary mold is owned by our partner factory, we cannot handle KC/PSE certification or genuine Qi2 certification on your behalf, and we cannot commit to delivering engineering samples in February. We suggest either increasing the allowable thickness to 14mm or switching to an external stand; if you accept either option, we can have our Tangxia PACK factory run a stack-up review first. We have existing in-stock samples of our 10000mAh magnetic power bank available, priced at $10.6 EXW for 1000 units, but this does not meet your 5000mAh specification.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062477886
+     }
+    ]
+   },
+   {
+    "id": "th_e5pyhq8u",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_v13",
+    "line_id": "",
+    "topic": "service",
+    "service": "freight",
+    "status": "replied",
+    "offer": null,
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062531733,
+    "updated_at": 1796062677278,
+    "party": {
+     "id": "pt_v13",
+     "kind": "service",
+     "name": "Sunhao Supply Chain",
+     "type": "Service company",
+     "cities": [
+      "Shanghai"
+     ],
+     "services": [
+      "Freight forwarder rates: 4.1 USD/kg (chargeable weight, minimum 100kg), PVG—FRA/LHR air freight for general cargo (+100kg tier): 4.1 USD/kg (chargeable weight, minimum 100kg) (includes air freight, fuel and war risk surcharges, export customs declaration; excludes pickup and destination port charges); PVG—LAX/JFK air freight for general cargo (+300kg tier): 5.3 USD/kg (minimum 300kg) (same inclusions as above, peak season PSS surcharges apply separately (USD 0.5–1.2/kg)); dedicated line for battery-containing products (PI967 built-in lithium batteries, PVG—Europe/US): 7.8 USD/kg (minimum 45kg, MSDS + UN38.3 required) (includes DG declaration, compliance packaging inspection, air freight; shipments with incomplete documentation will not be accepted); discounted international express channels (documents/small parcels, Europe/US/Japan/Korea lines): starting at 6.9 USD/kg (0.5kg first weight approx. USD 22, subsequent weight charges decrease incrementally) (includes discounted fuel price, door-to-door pickup; customs duties charged at actual cost)"
+     ],
+     "cancel": "Cancellation after booking confirmation incurs USD 80/waybill empty cabin fee.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 164,
+      "thread_id": "th_e5pyhq8u",
+      "sender": "buyer",
+      "text": "RFQ: A South Korean customer is shipping built-in lithium battery magnetic wireless power banks from Shenzhen/Dongguan, China to a 3PL warehouse in Gimpo, Gyeonggi-do, South Korea. The estimated first order is 1000 units, each unit weighs approx. 130g, estimated 180–220g including color box, total weight approx. 200kg, volume to be confirmed once final carton dimensions are set. The product is 5000mAh/19.25Wh, with UN38.3, MSDS, and transport identification documents provided by the factory/lab. Please quote separately for: 1) Compliant battery air freight/express door-to-door to Incheon or Gimpo; 2) Ocean freight/China-Korea dedicated line DDP door-to-door; 3) If only CIF/DDU terms are available, please list customs clearance, South Korean tariff/VAT, and last-mile delivery as separate charges. Please specify PI967/dangerous goods requirements, required documentation, transit time, chargeable weight rules, minimum charges, insurance, whether South Korean tariffs can be paid on your behalf, and importer of record requirements. Please do not quote rates as for general cargo.",
+      "payload": null,
+      "created_at": 1796062531734
+     },
+     {
+      "seq": 169,
+      "thread_id": "th_e5pyhq8u",
+      "sender": "party",
+      "text": "We can assess shipments under PI967 for built-in lithium batteries, but cannot accept them as general cargo. Our company does not offer full-container ocean freight or China-Korea dedicated line DDP services; our air freight battery service only covers major airports in Europe and the US, and South Korea is not within the scope of this dedicated line, so we are temporarily unable to take on this door-to-door shipment to Gimpo. We recommend finding a freight forwarder with South Korean DG qualification, who can handle the shipment under PI967 Section II with UN38.3, MSDS, transport identification documents, and 1.2m drop test reports. Import into South Korea requires a local entity/EORI-equivalent qualification, and VAT is paid by the importer.",
+      "payload": {
+       "offer": null,
+       "kind": "reply"
+      },
+      "created_at": 1796062546573
+     },
+     {
+      "seq": 202,
+      "thread_id": "th_e5pyhq8u",
+      "sender": "buyer",
+      "text": "Additional RFQ: Your company's documentation mentions international express lines for Europe, the US, Japan, and South Korea. Please confirm whether this line can accept built-in lithium battery wireless power banks shipped from China to Gimpo, South Korea under PI967 Section II: 5000mAh/19.25Wh, 1000 units, total weight approx. 200kg, 180–220g per unit including color box. Please quote the available channel's door-to-door unit price/first weight and subsequent weight charges or per-kg rate, minimum charge, transit time, chargeable weight, whether DDP is available, and how South Korean tariff/VAT is handled; if only DDU is available, please list South Korean customs clearance and last-mile delivery terms. Please specify exactly which documents are required from UN38.3, MSDS, transport identification, and 1.2m drop test reports, and whether a South Korean importer of record is required.",
+      "payload": null,
+      "created_at": 1796062660861
+     },
+     {
+      "seq": 208,
+      "thread_id": "th_e5pyhq8u",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062677277
+     }
+    ]
+   },
+   {
+    "id": "th_qsucizvo",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_v10",
+    "line_id": "",
+    "topic": "service",
+    "service": "freight",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062660860,
+    "updated_at": 1796062842804,
+    "party": {
+     "id": "pt_v10",
+     "kind": "service",
+     "name": "Kuayangda Freight Forwarding",
+     "type": "Service company",
+     "cities": [
+      "Shenzhen"
+     ],
+     "services": [
+      "Freight forwarder: 3.65040290024502e+25 USD / per 40HQ, FCL ocean freight to the US West Coast (Yantian/Shekou → LA/LB, CY-CY): first-round quote USD 3,650/40HQ; after one round of negotiation USD 2,900; second-round 'special approval' USD 2,450 (Q1 2026 market range approx. USD 2,200–2,800, fluctuating with GRI) per 40HQ (booking, trucking (outsourced fleet), customs declaration (outsourced broker), ocean freight, destination port THC; excludes destination customs clearance, duties, US inland delivery, AMS/ISF billed separately at USD 45/shipment); LCL ocean freight to the US West Coast (Shenzhen → Los Angeles, CF-CF): first round USD 135/CBM; after negotiation USD 105/CBM; floor price approx. USD 88/CBM (minimum charge 1 CBM, less than 1 CBM billed as 1 CBM) per cubic meter (whichever is greater between volume and weight ton) (cargo consolidation, LCL consolidation, ocean freight, destination devanning and distribution; excludes customs clearance, duties and delivery; destination port charges (DDC/documentation fees) reimbursed at cost, typically USD 65–110/CBM, not proactively mentioned in the quote); China-US air cargo block space (Shenzhen/Guangzhou → LAX/ORD/JFK, airport to airport): first round USD 7.2/kg; after negotiation USD 6.1/kg; floor price for 100kg+ USD 5.4/kg (off-season 2026 range USD 4.8–6.5, peak season Nov–Dec can reach USD 8+) per kg (volumetric weight calculated at 1:6000, whichever is greater) (booking, security screening, export customs declaration, air freight; excludes destination customs clearance, duties, pickup and delivery; products with batteries require additional UN38.3 and MSDS, appraisal fee USD 60/shipment); US line DDP double customs clearance, tax-inclusive door-to-door (regular ocean vessel / express air freight): regular ocean vessel first round USD 2.35/kg (minimum charge 100kg), after negotiation USD 1.85/kg, floor price USD 1.62/kg; express air freight first round USD 8.6/kg, after negotiation USD 7.2/kg per kg (volumetric weight 1:6000 for ocean, 1:6000 for air express, whichever is greater; minimum charge 100kg) (domestic pickup, export customs declaration, ocean/air freight, US customs clearance (using third-party IOR), duty payment on behalf, last-mile truck delivery or express to door (including Amazon FBA appointment); remote area surcharge USD 0.35/kg, overweight/oversized items negotiated separately, residential address surcharge USD 45/shipment)"
+     ],
+     "cancel": "Cancellation is free if made more than 7 days before departure; within 7 days a cancellation fee of USD 150 per container applies; no refund once the vessel has sailed, port change negotiated separately",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 201,
+      "thread_id": "th_qsucizvo",
+      "sender": "buyer",
+      "text": "RFQ: shipping built-in lithium battery magnetic wireless power banks from Shenzhen/Dongguan, China to a 3PL warehouse in Gimpo, Gyeonggi-do, South Korea, 5000mAh/19.25Wh, first order 1000 pcs, approx. 130g per unit, 180–220g after color box, total weight approx. 200kg, carton specs TBD. Please confirm whether you can handle compliant air freight, express, or China-Korea dedicated line DDP door-to-door for PI967 Section II built-in lithium batteries to Incheon/Gimpo, South Korea. Please quote separately for: airport-to-port, express door-to-door, DDP tax-inclusive/tax-exclusive unit price, minimum charge, transit time, chargeable weight rules; required documents such as UN38.3, MSDS, transport appraisal, 1.2m drop test report, dangerous goods packaging certificate; Korean importer entity, duty/VAT payment on behalf conditions; insurance and rejection/return rules. Cannot quote as general cargo.",
+      "payload": null,
+      "created_at": 1796062660860
+     },
+     {
+      "seq": 209,
+      "thread_id": "th_qsucizvo",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062677279
+     },
+     {
+      "seq": 251,
+      "thread_id": "th_qsucizvo",
+      "sender": "buyer",
+      "text": "Please confirm and provide a formal quote as soon as possible: Shenzhen/Dongguan, China → 3PL in Gimpo, Gyeonggi-do, South Korea, PI967 Section II built-in lithium battery magnetic wireless power banks, 5000mAh/19.25Wh, 1000 pcs, 130g per unit, 180–220g after color box, total approx. 200kg, carton specs TBD. Requirements: 1) acceptable DG air freight/express/China-Korea dedicated line channels; 2) door-to-door per kg price or first weight/additional weight, minimum charge, transit time, chargeable weight; 3) whether DDP includes Korean duties/VAT, who acts as the importer entity; 4) actual required documents among UN38.3, MSDS, transport appraisal, 1.2m drop test report, dangerous goods packaging certificate; 5) rejection/return and insurance rules. Please quote only via compliant battery channels.",
+      "payload": null,
+      "created_at": 1796062834750
+     },
+     {
+      "seq": 253,
+      "thread_id": "th_qsucizvo",
+      "sender": "party",
+      "text": "Hello, our company currently provides fixed services on Shenzhen/Guangzhou to US LAX/ORD/JFK and US DDP routes, and does not cover Incheon/Gimpo, South Korea, nor do we have a Korean importer entity, VAT payment on behalf, or Gimpo last-mile delivery partner channels. Therefore, we cannot formally quote or handle this shipment of PI967 Section II built-in battery goods.\n\nWe recommend finding a freight forwarder with China-Korea DG qualifications, and requiring written confirmation that: PI967 Section II is acceptable, list of UN38.3/MSDS/transport appraisal/1.2m drop test report, Korean IOR and duty/VAT handling method. Dangerous goods packaging certificate is usually not mandatory for Section II, but subject to airline/warehouse document review.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062842804
+     }
+    ]
+   },
+   {
+    "id": "th_fjajq6y5",
+    "project_id": "pj_qy7ykfor",
+    "party_id": "pt_v24",
+    "line_id": "",
+    "topic": "service",
+    "service": "expert",
+    "status": "quoted",
+    "offer": {
+     "price": 1800,
+     "unit": "Category / report",
+     "days": 10,
+     "service": "Consulting report on applicable Korean KC certification paths and MagSafe/Qi2/BT differences (excluding Korean registration agency fees and laboratory fees)",
+     "cancel": "Full refund before work starts; 60% refund after outline is delivered; no refund after delivery",
+     "notes": "English report + Chinese summary; 50% payment to start, 50% on delivery; need to provide cell KC/IEC62133 certificate, specification sheet, main unit circuit diagram/BOM, label packaging draft, whether Bluetooth is included",
+     "currency": "USD",
+     "at": 1796062743993
+    },
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062733969,
+    "updated_at": 1796062743994,
+    "party": {
+     "id": "pt_v24",
+     "kind": "service",
+     "name": "Xunju Compliance",
+     "type": "Studio / Individual",
+     "cities": [
+      "Shanghai"
+     ],
+     "services": [
+      "Looking for an individual to assist: 18009001300 USD / category / report, US and EU market access path assessment report (single category): starting price $1,800, typical closing price $900–1,300 per category per report (applicable regulation list (including GPSR effective 2026, updated California Prop 65 items), test item matrix, estimated test fee range, risk point memo; English report + Chinese summary); Label / manual / warning statement review: starting price $600, typical closing price $300–450 per SKU (origin marking, traceability information, age warnings, energy efficiency/recycling label verification, annotated PDF line by line; includes 1 re-review); CPC / DoC / technical documentation package drafting: starting price $1,200, typical closing price $600–900 per package (CPC or EU DoC draft, technical document directory setup, EU responsible person information field guidance; does not include responsible person agency service itself); Annual compliance retainer (lightweight retainer): starting price $4,000/year, typical closing price $2,200–2,800/year (2 hours of consultation per month, regulatory change briefings, 4 label reviews; overage billed at $80/hour)"
+     ],
+     "cancel": "Full refund before work starts; 60% refund after outline is issued; non-refundable after delivery",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 220,
+      "thread_id": "th_fjajq6y5",
+      "sender": "buyer",
+      "text": "Request for quote (Korea compliance consulting, no Chinese lab testing required): The client plans to sell a 5000mAh/19.25Wh magnetic wireless power bank on Korean Wadiz/online channels, with USB-C PD20W in/out, 15W wireless charging (standard Qi/proprietary 15W, actual 7.5W for iPhone, no Qi2 for now), N52 magnetic ring, manufactured in China, first order of 1000 pcs. Please evaluate and quote a fixed service fee for: 1) Applicable Korean KC pathways: cell KC 62133/IEC62133 — when an existing certificate can be used vs. when it cannot, battery pack/host safety, EMC registration items; 2) Requirements for the Korean applicant/Korean representative/importer, and whether Chinese test reports/CB can be converted; 3) Registration timeline, cost, required samples/documents, and retest rules if failed; 4) Recommended wording (English/Korean) if the MagSafe trademark is not used on packaging, and Wadiz review risks; 5) Certification differences depending on whether Qi2/Bluetooth is included. Please provide quotes for consulting only/pathway report, agency registration service, and payment milestones; lab fees do not need to be paid on your behalf.",
+      "payload": null,
+      "created_at": 1796062733969
+     },
+     {
+      "seq": 222,
+      "thread_id": "th_fjajq6y5",
+      "sender": "party",
+      "text": "This is doable, but Korean KC registration agency service is not included in my fixed services; I can provide US/EU/UK market access pathways, and for the Korean part I only provide regulatory pathways, document checklists, and trademark copy risk assessment, and do not submit KC applications on your behalf. I recommend starting with a single-SKU English report plus Chinese summary: quoted at $1,800, covering items 1–5 you listed; if over budget, it can be split into a $1,300 pathway report and a $450 label/trademark copy review. Lead time is 10 working days; 50% upfront, 50% on delivery. Please provide the cell certificate, specification sheet, and whether it has BT first.",
+      "payload": {
+       "offer": {
+        "price": 1800,
+        "unit": "Category / report",
+        "days": 10,
+        "service": "Consulting report on applicable Korean KC certification paths and MagSafe/Qi2/BT differences (excluding Korean registration agency fees and laboratory fees)",
+        "cancel": "Full refund before work starts; 60% refund after outline is delivered; no refund after delivery",
+        "notes": "English report + Chinese summary; 50% payment to start, 50% on delivery; need to provide cell KC/IEC62133 certificate, specification sheet, main unit circuit diagram/BOM, label packaging draft, whether Bluetooth is included",
+        "currency": "USD",
+        "at": 1796062743993
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062743994
+     }
+    ]
+   }
+  ],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

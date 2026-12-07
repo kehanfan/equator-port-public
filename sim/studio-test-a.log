@@ -1,0 +1,16 @@
+b017 render ✓ 133s
+b017 turnaround ✓ 158s
+b017 3d ✓ 806s
+b017 spec ✗ fetch failed 2970s
+b003 render ✗ fetch failed 15s
+b003 packaging ✗ fetch failed 15s
+b003 spec ✗ fetch failed 15s
+b022 render ✗ fetch failed 15s
+b022 exploded ✗ fetch failed 999s
+b022 3d ✗ Can generate 3D without an image 0s
+b022 spec ✗ fetch failed 372s
+b024 render ✗ fetch failed 15s
+b024 turnaround ✗ fetch failed 15s
+b024 3d ✗ Can generate 3D without an image 0s
+b024 spec ✗ fetch failed 15s
+Done

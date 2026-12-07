@@ -1,0 +1,164 @@
+{
+ "id": "b024",
+ "form": "hardware",
+ "stage": "Idea",
+ "product": "MagSafe-compatible magnetic stand-integrated 5,000mAh portable charger",
+ "steps": [
+  {
+   "step": "render",
+   "item": "it_hkst71vi",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_r55z3jcz/f_behgks9x-Rendering-Draft 1-553079.png",
+   "prompt": "Magnetic wireless power bank with stand, rounded rectangular cuboid, approx. 104×68×12mm, light milk-tea matte skin-friendly surface, gray magnetic ring on the back, integrated hidden foldable metal stand supporting both portrait and landscape placement; centered USB-C port and circular power button on the side, four LED indicators, slightly chamfered edges, clean and slim product rendering.",
+   "refs": 2,
+   "price": 0.23,
+   "secs": 19
+  },
+  {
+   "step": "turnaround",
+   "item": "it_oeh4iq85",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_r55z3jcz/f_i4qx3hhr-Three-view-Draft 1-572977.png",
+   "prompt": "Magnetic wireless power bank, rounded rectangular cuboid, approx. 104×68×12mm, matte milk-tea soft-touch surface, gray magnetic ring on the back, built-in foldable hidden metal stand, centered USB-C port and circular button on the side, four LED indicators, soft chamfers, slim and compact, multi-angle product rotation views.",
+   "refs": 1,
+   "price": 0.18,
+   "secs": 20
+  },
+  {
+   "step": "3d",
+   "item": "it_8x35j9mi",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_r55z3jcz/m3d_7gzfhm1l/model.glb",
+   "stl": "~/work/equator-agent/sim/.studio-data/files/pj_r55z3jcz/m3d_7gzfhm1l/model-200mm.stl",
+   "bbox": [
+    200,
+    93.4,
+    124
+   ],
+   "tris": 499754,
+   "price": 2.4,
+   "secs": 341
+  },
+  {
+   "step": "spec",
+   "item": "it_er5nwqdj",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_r55z3jcz/spec_nqgg4clj/Spec Sheet-v1.pdf",
+   "pages": 8,
+   "gaps": [
+    {
+     "what": "Formal manufacturable ID/MD engineering drawings, dimensional tolerances, wall thickness, draft angle, parting lines, internal stack-up",
+     "who": "ai+human",
+     "note": "AI can generate revised appearance and structural references based on existing renderings/three-view drawings, but the structural engineer must finalize and conduct DFM."
+    },
+    {
+     "what": "Modification plan to avoid reference brands and Apple's appearance: corner radius R, chamfers, engraving positions, parting lines, magnetic ring presentation",
+     "who": "ai+human",
+     "note": "AI can first produce multiple alternative designs; they can only be sent to the factory after confirmation by the boss/designer/legal."
+    },
+    {
+     "what": "Mass production PCBA solution and schematic/BOM/firmware specifications",
+     "who": "human",
+     "note": "Requires power solution vendor development; the existing IP5306 breadboard cannot be used as mass production design."
+    },
+    {
+     "what": "Specific model, dimensions, supplier and certification reports of the pouch cell",
+     "who": "source",
+     "note": "Need to find cells meeting 3.85V 5,000mAh, ≤12mm stack-up, KC 62133-2, UN38.3."
+    },
+    {
+     "what": "Surface finish decision: silicone, soft-touch coating or hard coating",
+     "who": "owner",
+     "note": "AI can compare effects and finishes; the boss must decide based on hand feel, cost, wear resistance and weight; sample blocks are recommended first."
+    },
+    {
+     "what": "Three-color Pantone/RAL color codes and color difference standards",
+     "who": "ai+human",
+     "note": "AI can produce initial color schemes; after boss's confirmation, paint/pigment factories will produce color samples."
+    },
+    {
+     "what": "Whether to keep lilac purple as the third color",
+     "who": "owner",
+     "note": "The boss is concerned about inventory pressure; first order 333×3=999 is inconsistent with the total of 1,000, need to decide how to allocate the 1,000 units."
+    },
+    {
+     "what": "Stand hinge structure, angle positions, damping feel and lifespan standards",
+     "who": "ai+human",
+     "note": "AI can produce structural concepts; the factory/structural engineer must complete hinge and reliability verification."
+    },
+    {
+     "what": "Magnet array drawings, polarity arrangement, suction simulation/measurement",
+     "who": "ai+human",
+     "note": "Magnet suppliers can produce initial drafts and samples; engineers must confirm coil interference, suction and assembly."
+    },
+    {
+     "what": "Custom solution for wireless charging coil and magnetic shielding sheet",
+     "who": "source",
+     "note": "Solution vendors or coil manufacturers must provide solutions based on 12mm thickness, efficiency, temperature rise and magnetic suction."
+    },
+    {
+     "what": "Suction test fixture and test conditions for bare iPhone 15 and with protective case",
+     "who": "ai+human",
+     "note": "AI can organize test SOP; the factory/QC must build the fixture and specify genuine protective case models."
+    },
+    {
+     "what": "EVT functional prototype",
+     "who": "human",
+     "note": "Must use real PCB, custom coils, cells and structural parts made by the factory/solution vendor; 3D-printed breadboards cannot be used as substitutes."
+    },
+    {
+     "what": "Appearance prototype and surface treatment sample blocks",
+     "who": "human",
+     "note": "Need physical comparison of color, hand feel, magnetic ring, stand damping, buttons and LED light uniformity."
+    },
+    {
+     "what": "Applicability of KC 62133-2 cell report and category determination for body safety confirmation",
+     "who": "source",
+     "note": "Need to contact a Korean compliance body/certification lab to confirm whether this product requires separate safety verification."
+    },
+    {
+     "what": "KC EMC registration testing and numbering",
+     "who": "human",
+     "note": "Samples must be sent to the certification body; the obtained KC EMC registration number will be used for Coupang/Smart Store."
+    },
+    {
+     "what": "UN38.3, MSDS, transport identification, and PI967 Section II air freight labels",
+     "who": "source",
+     "note": "Provided/confirmed by the cell manufacturer, testing body, and freight forwarder."
+    },
+    {
+     "what": "Packaging dieline, color box renderings, Korean copy, barcode, and certification mark placement",
+     "who": "ai+human",
+     "note": "AI can generate initial packaging drafts and copy suggestions; final approval is required from the boss, Korean compliance team, and packaging factory."
+    },
+    {
+     "what": "Trademark license for \"MagSafe compatible\" or decision on alternative wording",
+     "who": "owner",
+     "note": "If authorization is not obtained, it is recommended to replace it with \"Magnetic wireless power bank / compatible with iPhone 12 and above\"."
+    },
+    {
+     "what": "Whether a USB-C cable is included",
+     "who": "owner",
+     "note": "Affects the BOM, color box dimensions, user experience, and the $9.5~11 FOB target."
+    },
+    {
+     "what": "Final BOM cost verification and feasibility of the $9.5/$11 FOB target",
+     "who": "source",
+     "note": "The factory must provide a formal quote based on quantity, number of colors, surface finish, stand, cable, and packaging."
+    },
+    {
+     "what": "First order quantity and color allocation",
+     "who": "owner",
+     "note": "Currently 1,000 pcs, 333 pcs per color, totaling 999; need to confirm the remaining 1 pc or adjust to 334/333/333."
+    },
+    {
+     "what": "Reverse schedule for Wadiz launch, samples, certification, mass production, and end-of-May delivery",
+     "who": "owner",
+     "note": "High time risk; the boss needs to decide whether to reduce features, build crowdfunding prototypes first, or adjust the certification/delivery strategy."
+    },
+    {
+     "check": "",
+     "method": "",
+     "standard": ""
+    }
+   ],
+   "secs": 161
+  }
+ ]
+}

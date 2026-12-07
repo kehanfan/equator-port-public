@@ -1,0 +1,166 @@
+{
+ "id": "b052",
+ "form": "formula",
+ "stage": "Concept finalized",
+ "product": "OEM/private-label 3-SKU skincare launch: 30ml vitamin C serum, 50ml ceramide moisturiser, 100ml gel cleanser — custom formulations plus primary packaging",
+ "steps": [
+  {
+   "step": "packaging",
+   "item": "it_ydguff3p",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_wllyut61/f_buo7b4uw-Packaging Rendering-Draft 1-614566.png",
+   "prompt": "20/410 airless pump collar, natural PP homopolymer, PANTONE 5535 C dark green, SPI-B1 polish on visible surfaces; snap-fit design for standard bottle neck, six snap ribs, with tamper-evident flip tab on a living hinge (TBD). Outer diameter 24.4 mm, total height 21.8 mm, paired with a 30 mL amber glass bottle; small precision injection-molded part.",
+   "refs": 1,
+   "price": 0.18,
+   "secs": 29
+  },
+  {
+   "step": "spec",
+   "item": "it_zmbfiytb",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_wllyut61/spec_klivfzh0/Specification-v1.pdf",
+   "pages": 8,
+   "gaps": [
+    {
+     "what": "Complete 6-page engineering drawing PDF with dimensioning, tolerances, cross-sections, and assembly drawings",
+     "who": "ai+human",
+     "note": "AI can organize the drawing list and identify missing items; formal CAD/PDF must be completed by a designer or engineer and confirmed by the brand."
+    },
+    {
+     "what": "3D model of the collar, STEP/STP files, and white assembly model",
+     "who": "ai+human",
+     "note": "AI can generate an initial white model/schematic based on dimensions; structural manufacturability must be confirmed by a structural engineer or mold maker."
+    },
+    {
+     "what": "Collar part breakdown, gate design, parting line, shrinkage rate, and DFM report",
+     "who": "ai+human",
+     "note": "AI can produce an initial DFM checklist; final approval must be provided by the mold factory/structural engineer."
+    },
+    {
+     "what": "Living hinge material, structure, tamper-evident flip tab function, and durability standards",
+     "who": "owner",
+     "note": "The brand needs to decide whether to retain this feature; material and structure solutions will be provided by the engineer/mold maker."
+    },
+    {
+     "what": "Collar mold opening approval",
+     "who": "human",
+     "note": "Current drawings explicitly state that mold opening is not approved; written sign-off from the brand and structural lead is required."
+    },
+    {
+     "what": "PANTONE 5535 C color swatch on PP material and acceptable color difference standards",
+     "who": "ai+human",
+     "note": "AI can provide color matching suggestions; physical color swatches must be sampled by the color masterbatch factory/injection molder and confirmed by the brand."
+    },
+    {
+     "what": "Complete drawings and supply scope for the 30ml amber glass bottle, pump core, straw, gasket, and actuator",
+     "who": "source",
+     "note": "Need to source and confirm whether each part is purchased by the cosmetics factory, packaging supplier, or brand."
+    },
+    {
+     "what": "Dual-column list of 100.0% w/w standard INCI, CAS, functions, and supplier grade names for 3 SKUs",
+     "who": "ai+human",
+     "note": "AI can first organize an initial mapping from trade names to INCI; final review and responsibility for legality and accuracy must be borne by the factory formulator."
+    },
+    {
+     "what": "Explanation for the missing 2.6% formula balance in the Serum",
+     "who": "human",
+     "note": "Most likely water, but this cannot be assumed; the formulator must recalculate and the brand must confirm."
+    },
+    {
+     "what": "Technical solution for co-solvency/anhydrous or low-water formulation of ferulic acid in the 30ml serum",
+     "who": "human",
+     "note": "Must be designed by a cosmetic formulator and validated through sampling and stability testing."
+    },
+    {
+     "what": "3 rounds of sampling for the 30ml serum formula, plus stability and preservative challenge testing",
+     "who": "human",
+     "note": "Based on documentation, sampling takes 4–6 weeks, accelerated stability 12 weeks, and preservative challenge 28 days; must be executed by a laboratory."
+    },
+    {
+     "what": "Trade name, purity, pure ceramide content, and supplier documentation for the ceramide complex used in the moisturizer",
+     "who": "source",
+     "note": "The raw material supplier must provide the specification sheet, recommended dosage, and efficacy/stability data."
+    },
+    {
+     "what": "Complete emulsification, preservative, thickening, and fragrance-free formula for the moisturizer",
+     "who": "human",
+     "note": "An OEM formulator must develop the formula and confirm it through sampling."
+    },
+    {
+     "what": "Specifications for the primary surfactant in the cleansing gel: 30% liquid or powder, active content, secondary surfactants, thickening, and conditioning system",
+     "who": "human",
+     "note": "Current information is insufficient for a quote or sampling; recommend handling in the second batch."
+    },
+    {
+     "what": "Formulation solution for glycinate foam loss at pH 5.5 in the cleanser",
+     "who": "human",
+     "note": "The formulator must adjust the surfactant system or pH; production cannot begin based on the current description."
+    },
+    {
+     "what": "Packaging renderings, three-view drawings, and engineering dimensions for 50ml and 100ml",
+     "who": "ai",
+     "note": "AI can first generate packaging direction images, three-view drawings, and white model mockups; engineering drawings from the packaging manufacturer will still be required later."
+    },
+    {
+     "what": "Die-cut templates, dimensions, materials, printing processes, and packaging renderings for 3 SKU color boxes",
+     "who": "ai+human",
+     "note": "AI can produce packaging renderings and initial die-cut drafts; printing and structure must be confirmed by the packaging manufacturer."
+    },
+    {
+     "what": "Bottle label/silk-screen copy, INCI, claims, barcode, batch number, and Australia/New Zealand compliance review",
+     "who": "human",
+     "note": "The brand must provide the copy, and a compliance service provider or local agent must review it."
+    },
+    {
+     "what": "Documentation proving vegan status, no animal testing, and sugarcane-derived squalane",
+     "who": "source",
+     "note": "Raw material suppliers and the factory must provide proof; verbal promises alone are not sufficient."
+    },
+    {
+     "what": "Authenticity of GMP and ISO certificates and factory audit",
+     "who": "source",
+     "note": "Certificates must be verified with the issuing bodies, and a video or third-party audit must be arranged."
+    },
+    {
+     "what": "Actual MOQ and launch SKU strategy",
+     "who": "owner",
+     "note": "The client is undecided between 3,000/SKU, 5,000/SKU, and reducing cash investment; recommend starting with 2 SKU × 3,000."
+    },
+    {
+     "what": "Pricing basis: FOB, CIF, or Melbourne warehouse door delivery, and whether packaging, color boxes, freight, duties, and testing fees are included",
+     "who": "owner",
+     "note": "The Alibaba quote states CIF Melbourne, but the supplier verbally claims delivery to the Tullamarine warehouse door; the Incoterms are inconsistent."
+    },
+    {
+     "what": "Budget and acceptable mold/sampling/testing fees",
+     "who": "owner",
+     "note": "The AUD 4.20/unit target is uncertain and may only be close to feasible under conditions of off-the-shelf packaging, minor adjustments to an existing base, and 5,000/SKU."
+    },
+    {
+     "what": "Launch date decision: local soft launch in October or a formal campaign in early December",
+     "who": "owner",
+     "note": "Arrival at the Melbourne warehouse on 20 September to support a 14 October campaign is not feasible for a custom formula."
+    },
+    {
+     "what": "Local Dandenong supplier for a 1,000-unit soft launch and off-the-shelf filling solution",
+     "who": "source",
+     "note": "If an October launch is insisted upon, local Australian filling/off-the-shelf packaging resources must be found."
+    },
+    {
+     "what": "Third-party testing laboratory and schedule for stability, preservative challenge, and compliance testing",
+     "who": "source",
+     "note": "Qualifications, turnaround time, costs, and acceptance in the Australian market must be compared."
+    },
+    {
+     "what": "Ocean freight/customs clearance/Melbourne warehouse delivery quotes and responsibility boundaries",
+     "who": "source",
+     "note": "CIF does not equal door-to-warehouse delivery; freight, insurance, duties, GST, customs clearance, and last-mile delivery must be confirmed."
+    },
+    {
+     "what": "Mass production inspection standards and third-party inspection arrangements",
+     "who": "human",
+     "note": "IQC/IPQC/OQC, AQL, sample size, and third-party inspection agency must be determined."
+    }
+   ],
+   "secs": 155
+  }
+ ]
+}

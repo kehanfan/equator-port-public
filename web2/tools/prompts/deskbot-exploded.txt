@@ -1,0 +1,7 @@
+Turn the object in the reference image into a product exploded view.
+Use the same viewing angle, same lighting, and same hyper-realistic product photography texture, with the same object, colors, and materials as in the reference image.
+Evenly pull apart and suspend its main components along a diagonal axis, leaving clear gaps between the parts so that each component’s shape and assembly relationship are visible, while the overall arrangement preserves the original object’s contour direction.
+The components include: head screen, head shell, head-turning servo, mainboard, speaker, body shell, battery, two tracks, and motors.
+Center the entire assembly, occupying about 80% of the frame, with a very faint soft shadow beneath each component.
+The background is a pure warm-white seamless background, color #F2F0EB, uniform and consistent, with no texture, no gradient, and no vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

@@ -1,0 +1,150 @@
+{
+ "id": "b003",
+ "form": "hard_goods",
+ "stage": "Idea",
+ "product": "Termo / botella térmica de acero inoxidable con diseño personalizado",
+ "steps": [
+  {
+   "step": "render",
+   "item": "it_g8nchjlz",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_dykswsky/f_bleauzbe-rendering-draft 1-791551.png",
+   "prompt": "600ml double-wall vacuum stainless steel tumbler, matte finish, with integrated straw lid; full-wrap print of light blue-pink-purple cloud kitten Nube wearing round glasses and a ginger-yellow backpack, dark purple outline; set in a campus commute/gym cold drink scene, fresh natural light, realistic product rendering.",
+   "refs": 1,
+   "price": 0.18,
+   "secs": 20
+  },
+  {
+   "step": "packaging",
+   "item": "it_id2vq8ap",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_dykswsky/f_4mvdewew-packaging rendering-draft 1-809969.png",
+   "prompt": "Minimalist tumbler packaging, white kraft paper box, front printed with light blue-pink-purple cloud kitten Nube wearing round glasses and a ginger-yellow backpack; labeled “TERMO NUBE 600ml” and ValeGuzmán.mx, fresh campus style, small rectangular box, fits straw tumbler, single-color print, eco-friendly material.",
+   "refs": 1,
+   "price": 0.18,
+   "secs": 18
+  },
+  {
+   "step": "spec",
+   "item": "it_y38epygk",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_dykswsky/spec_0ml5wmeo/spec sheet-v1.pdf",
+   "pages": 6,
+   "gaps": [
+    {
+     "what": "600ml standard mold cup selection and specification sheet",
+     "who": "ai+human",
+     "note": "AI can organize a comparison table of candidate cup models and RFQ parameters, but the factory must provide real public mold drawings, dimensions, weight, materials, and lid types, confirmed by the boss/order follow-up."
+    },
+    {
+     "what": "Specific material grades and thicknesses for the cup body, lid, straw, and sealing ring",
+     "who": "source",
+     "note": "Need to source from factories and obtain material specifications, food-contact certifications, and quote differences."
+    },
+    {
+     "what": "Finalize printing process: full-wrap UV, sublimation, or other processes",
+     "who": "ai+human",
+     "note": "AI can compare options based on cost, lead time, and print quality; the factory needs to do an initial DFM/printing feasibility check, confirmed by the boss."
+    },
+    {
+     "what": "Full-wrap printable cup body artwork",
+     "who": "ai",
+     "note": "Need to create a 2D expanded print artwork based on the selected cup model's circumference, height, seam position, and avoidance areas."
+    },
+    {
+     "what": "High-resolution/300dpi actual-size print files",
+     "who": "ai+human",
+     "note": "Currently only PNG front and side views are available; AI can redraw, complete, and layout, but the boss must confirm the character image, colors, and seam effect."
+    },
+    {
+     "what": "CMYK/Pantone spot colors and physical color samples",
+     "who": "ai+human",
+     "note": "AI can provide initial color values, the factory/print service provider produces physical color samples, confirmed by the boss."
+    },
+    {
+     "what": "3D white model or mockup of the cup body",
+     "who": "ai",
+     "note": "Can be used to confirm all-over print composition, front/back, cup lid clearance, and packaging display, but cannot replace engineering drawings."
+    },
+    {
+     "what": "Formal product three-view/engineering dimension drawings",
+     "who": "ai+human",
+     "note": "AI can produce initial drafts based on public mold data, but structural dimensions and tolerances must be confirmed by the factory or structural engineer."
+    },
+    {
+     "what": "Initial DFM manufacturability check",
+     "who": "ai+human",
+     "note": "AI can list a checklist, and the factory needs to confirm cup model, printing, assembly, tolerances, leakage points, and lead time risks."
+    },
+    {
+     "what": "Finalize structure, mold opening/splitting judgment",
+     "who": "human",
+     "note": "If using a public mold, mold opening is usually not required; if changing the lid type or cup model, the factory/structural party must finalize and evaluate the mold."
+    },
+    {
+     "what": "Straw lid component breakdown and sealing solution",
+     "who": "human",
+     "note": "The factory needs to confirm the lid body, straw, flip cover, rubber ring, and other structures based on the actual public mold."
+    },
+    {
+     "what": "Physical sampling",
+     "who": "human",
+     "note": "Must produce cup body print samples, lid assembly samples, and packaging samples, confirmed by the boss before mass production."
+    },
+    {
+     "what": "Actual cold/heat retention test data and marketing claims",
+     "who": "human",
+     "note": "The main cold retention test video should be derived from physical sample testing, and cannot be promised based on renderings."
+    },
+    {
+     "what": "Food contact/import compliance testing",
+     "who": "source",
+     "note": "Need to find a testing agency or obtain compliance reports from the factory for stainless steel, plastic, silicone, print coatings, etc., applicable to the Mexican market."
+    },
+    {
+     "what": "Packaging die-cut drawings, dimensions, and material weight",
+     "who": "ai+human",
+     "note": "AI can produce packaging renderings and initial die-cut drafts based on the cup model, and the packaging factory/factory needs to confirm the structure and cushioning."
+    },
+    {
+     "what": "Packaging single-color printing color code and layout",
+     "who": "ai+human",
+     "note": "AI can layout and provide color values, and the packaging factory will sample after the boss confirms."
+    },
+    {
+     "what": "Spanish copy, user instructions, warning labels, and label compliance",
+     "who": "ai+human",
+     "note": "AI can draft Spanish initial drafts, and the boss or local compliance/freight forwarder confirms whether they meet platform and import requirements."
+    },
+    {
+     "what": "Outer box packing quantity, gross/net weight, box dimensions, and shipping marks",
+     "who": "source",
+     "note": "Need to be provided by the factory based on the selected cup model and packaging, for freight, customs clearance, and warehousing."
+    },
+    {
+     "what": "Verify logistics solution: 5-week delivery to Roma Norte",
+     "who": "human",
+     "note": "Need the freight forwarder or logistics service provider to confirm production cycle, air/sea freight, customs clearance, and last-mile delivery time."
+    },
+    {
+     "what": "Target cost breakdown",
+     "who": "owner",
+     "note": "The boss needs to make trade-offs between FOB, freight, DDP, packaging, printing, platform fees, and profit."
+    },
+    {
+     "what": "First order quantity, total budget, and replenishment plan",
+     "who": "owner",
+     "note": "Requirements not provided, directly affecting factory quotes, freight unit price, and lead time."
+    },
+    {
+     "what": "Backward schedule from launch date to order deadline",
+     "who": "owner",
+     "note": "Targeting a livestream launch in the second week of August; the boss must confirm the exact date and lock in a 5-week plan."
+    },
+    {
+     "what": "Inspection standards and third-party inspection arrangements",
+     "who": "source",
+     "note": "If mid-production or final inspection is needed, source an inspection agency and confirm AQL, sample size, and travel costs."
+    }
+   ],
+   "secs": 111
+  }
+ ]
+}

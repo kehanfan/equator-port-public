@@ -1,0 +1,1139 @@
+{
+ "id": "b078",
+ "tag": "r1",
+ "project_id": "pj_x9w6ei7z",
+ "token": "ENwb3cm3X4SIDCtww8jUwYXSJhh39VaZ",
+ "buyer": {
+  "name": "Gulnar Zhaqsylqova",
+  "type": "Knows who to contact",
+  "role": "Buyer returning from trade shows (Canton Fair / Yiwu International Commodities Fair)",
+  "country": "Kazakhstan",
+  "lang": "ru",
+  "form": "craft",
+  "stage": "Concept finalized",
+  "category": "festive_gifts"
+ },
+ "secs": 1513,
+ "first_reply_secs": 60,
+ "owner_turns": 0,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [],
+ "timeline": [
+  {
+   "t": 65,
+   "type": "start",
+   "text": "Gülnär Zhaqsylyqova (knowing who to contact · procurement staff returning from exhibitions (Canton Fair / Yiwu Fair) · Kazakhstan) project pj_x9w6ei7z, with 7 materials"
+  },
+  {
+   "t": 65,
+   "type": "upload",
+   "text": "01_pialy_ornament_yiwufair.jpg"
+  },
+  {
+   "t": 65,
+   "type": "upload",
+   "text": "02_fetrovye_podveski_stoyka.jpg"
+  },
+  {
+   "t": 65,
+   "type": "upload",
+   "text": "03_podarochnye_korobki_ryady.jpg"
+  },
+  {
+   "t": 65,
+   "type": "upload",
+   "text": "04_led_girlyanda_shtora.jpg"
+  },
+  {
+   "t": 65,
+   "type": "upload",
+   "text": "05_svechi_steklo_vaflya.jpg"
+  },
+  {
+   "t": 65,
+   "type": "upload",
+   "text": "06_bedzh_razmytyy.jpg"
+  },
+  {
+   "t": 65,
+   "type": "upload",
+   "text": "07–23_prochie_vitrinye_kadry.txt"
+  },
+  {
+   "t": 65,
+   "type": "owner",
+   "text": "Hello! 🙏 My daughter and I went to the Yiwu market for the first time on our own — there was so much beautiful stuff, I'll send you photos now. There are bowls with our traditional ornament, just like my grandmother's 😊 I used to buy everything through an agent in Almaty; he's nice, but it's expensive and slow. Now I want to try on my own — can you help? Here are the photos. Tell me how much this would cost and whether you can deliver to Astana; I have a warehouse at Baraholka. Nauryz is coming up, I need it by February 20 🙏 [23 photos]"
+  },
+  {
+   "t": 124,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 126,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 147,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 171,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 196,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 220,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 245,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 269,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 294,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 319,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 343,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 368,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 393,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 418,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 442,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 467,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 491,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 516,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 541,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 565,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 590,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 617,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 641,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 666,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 690,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 715,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 725,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 749,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 773,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 784,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 808,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 833,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 853,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 877,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 895,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 919,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 944,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 968,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 993,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1018,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1042,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1067,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1092,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1116,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1141,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1166,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1190,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1215,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1239,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1264,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1289,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1313,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1338,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1362,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1387,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1411,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1436,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1460,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1485,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1509,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_x9w6ei7z",
+   "user_id": "u_oqraq9rs",
+   "title": "Sourcing goods from Yiwu Fair for Nauryz",
+   "category": "general",
+   "mode": "buy",
+   "summary": "The client visited Yiwu Fair and wants to bring items with national ornamentation and related gift products to a warehouse in Astana by Feb 20. Main interest is piala bowls, but the photos also show felt ornaments, boxes/packaging, LED string lights, candles,",
+   "fields": {
+    "product": {
+     "key": "product",
+     "label": "What we're sourcing",
+     "group": "item",
+     "value": "Ornamented piala/bowls — the main item per the message; additionally in the photos: felt pendants/garlands/yurts, gift boxes and packaging, LED curtain string lights, candles/scents in glass.",
+     "state": "known",
+     "src": "file",
+     "item": "it_mqym6ko; it_rhs9swd; it_nxjfwydv; it_",
+     "to": "",
+     "by": "",
+     "note": "Need to confirm which item counts as the main order.",
+     "private": false,
+     "at": 1796060169461
+    },
+    "style": {
+     "key": "style",
+     "label": "Style",
+     "group": "item",
+     "value": "Kazakh/Central Asian ornament, evoking family/grandmother's tableware; the photos also show turquoise, white-gold, and red geometric variants.",
+     "state": "known",
+     "src": "file",
+     "item": "it_mqym6ko; 07–23_prochie_vitrinye_kadry",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantity",
+     "group": "qty",
+     "value": "Not specified.",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "person",
+     "by": "Before asking for a quote",
+     "note": "Without a quantity, factories will only give indicative prices; need to choose a range option.",
+     "private": false,
+     "at": 1796060169461
+    },
+    "market": {
+     "key": "market",
+     "label": "Target market",
+     "group": "use",
+     "value": "Kazakhstan, Astana; presumably retail/gifts for Nauryz.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Delivery",
+     "group": "deliver",
+     "value": "Astana, warehouse on Baraholka.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Deadline",
+     "group": "time",
+     "value": "Needed by Feb 20, 2027 (current date is Dec 1, 2026).",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "Request DDP / door-to-door delivery to Astana, and separately FOB / EXW prices for comparison.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "shipping": {
+     "key": "shipping",
+     "label": "Shipping method",
+     "group": "deliver",
+     "value": "Compare rail / road and air freight; fragile bowls need reliable packaging.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certification",
+     "group": "comply",
+     "value": "Tableware for food and candles / electronic string lights may require EAC / declaration / refusal letter when imported into the EAEU; confirm document availability with the supplier.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "Samples of the bowls are needed before ordering to check the pattern, size, quality and breakage-proof packaging.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Quality control",
+     "group": "quality",
+     "value": "Pre-shipment inspection: breakage, chips, decal durability, completeness; for string lights, check controllers and wiring.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Packaging",
+     "group": "pack",
+     "value": "Bowls need individual protection and corrugated cartons; the photos show boxes, ribbons and gold bags, but their specs are not legible.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "Type of supplier needed",
+     "group": "who",
+     "value": "A factory or exporter with experience shipping to Kazakhstan / the EAEU, able to consolidate different goods and deliver to Astana.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "known_supplier": {
+     "key": "known_supplier",
+     "label": "Known supplier",
+     "group": "who",
+     "value": "The contact details on the business card photo are not legible; the factory name on the materials cannot be identified.",
+     "state": "known",
+     "src": "file",
+     "item": "07–23_prochie_vitrinye_kadry.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "price_reference": {
+     "key": "price_reference",
+     "label": "Trade show reference points",
+     "group": "qty",
+     "value": "Two frames show a price tag of ¥6.5 per set, and one shows ¥1.2; the link to a specific item is not guaranteed.",
+     "state": "known",
+     "src": "file",
+     "item": "07–23_prochie_vitrinye_kadry.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment",
+     "group": "qty",
+     "value": "Not specified yet; the platform supports protected escrow payment after a supplier is selected.",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "person",
+     "by": "Before placing the order",
+     "note": "",
+     "private": false,
+     "at": 1796060169461
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "Bowls with national ornament",
+     "qty": "to be confirmed",
+     "note": "Main item; material, size, set contents, quantity and ornament variant are needed."
+    },
+    {
+     "id": "l2",
+     "title": "Felt pendants, string lights, yurts and figurines",
+     "qty": "optional",
+     "note": "Gift / decorative assortment from the trade show."
+    },
+    {
+     "id": "l3",
+     "title": "Gift boxes, corrugated board, ribbons, bags",
+     "qty": "optional",
+     "note": "May be a separate purchase or packaging for the bowls."
+    },
+    {
+     "id": "l4",
+     "title": "LED curtain string lights with controllers",
+     "qty": "optional",
+     "note": "Electrical item; documents and quality must be verified."
+    },
+    {
+     "id": "l5",
+     "title": "Candles and fragrances in glass",
+     "qty": "optional",
+     "note": "Fragile / fire-hazardous during shipping; confirm transport arrangements."
+    }
+   ],
+   "estimate": {
+    "unit": "No firm price yet; the fair showed reference points of CNY 1.2 and CNY 6.5 per set, but not tied to a specific SKU.",
+    "one_time": "Samples, sample shipping, possible inspection and consolidation are charged separately.",
+    "timeline": "Stock is available until February 20, but sampling, production and international shipping must start within the next few days.",
+    "basis": "Photo price tags and standard China-to-Kazakhstan procurement/delivery timelines; not a factory offer."
+   },
+   "risks": [
+    "The February 20 deadline requires fast confirmation of specs and quantity; any sample delay may push out shipment.",
+    "The bowls are fragile: reinforced packaging and a breakage compensation rule are needed.",
+    "Tableware, candles and LED string lights may require EAEU/EAC documentation.",
+    "The photos do not show exact factory contacts or full specifications, so the price cannot be confirmed from the fair price tags alone.",
+    "A mixed range across different categories may require consolidation from several suppliers."
+   ],
+   "conflicts": [
+    {
+     "what": "It is unclear whether only the bowls or all items in the photos should be counted.",
+     "options": [
+      "Bowls only, for now",
+      "Bowls + packaging",
+      "Full range from the photos"
+     ]
+    },
+    {
+     "what": "Quantity is not stated; without it, exact pricing and shipping cost cannot be obtained.",
+     "options": [
+      "Small test order",
+      "Medium order for Nauryz",
+      "Large order"
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Review the photos and identify the items",
+     "status": "done"
+    },
+    {
+     "text": "Lock in requirements and risks around timeline/delivery",
+     "status": "doing"
+    },
+    {
+     "text": "Confirm priority products and quantities with the boss",
+     "status": "waiting"
+    },
+    {
+     "text": "Find factories/services after the reply",
+     "status": "todo"
+    },
+    {
+     "text": "Request pricing, samples and delivery to Astana",
+     "status": "todo"
+    },
+    {
+     "text": "Compare quotes and submit for approval",
+     "status": "todo"
+    }
+   ],
+   "status": "draft",
+   "busy": "",
+   "version": 40,
+   "runs": 2,
+   "auto_runs": 0,
+   "images_used": 0,
+   "created_at": 1796060045583,
+   "updated_at": 1796060171375,
+   "lang": "ru",
+   "answered": [],
+   "fails": 0,
+   "category_name": "Other",
+   "tier": "Medium",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 2,
+     "done": 2,
+     "missing": []
+    },
+    "rfq": {
+     "total": 5,
+     "done": 5,
+     "missing": []
+    },
+    "sample": {
+     "total": 6,
+     "done": 6,
+     "missing": []
+    },
+    "order": {
+     "total": 8,
+     "done": 8,
+     "missing": []
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_mqym6ko",
+    "kind": "image",
+    "author": "owner",
+    "name": "01_pialy_ornament_yiwufair.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an on-site photo of a ceramic shop display cabinet, serving as a supply reference on-site photo.\nInformation:\n1. Category: ceramic rice bowls, the same shop also sells matching ceramic tableware sets such as cups and saucers, lidded cups, and plates\n2. Appearance and structure: white porcelain bowl with flared rim and narrowed base, rim decorated with red-brown base and gold scroll pattern border, bowl body with thin gold lines\n3. Dimensions: no markings, illegible\n4. Material: ceramic\n5. Color: main body white, patterns red-brown and gold\n6. Text markings: booth marked \"H2-C317\" \"Chaozhou supply ceramics\"; yellow price tag handwritten \"¥6.5/set\"\n7. Quantity: multiple stacks, specific quantity illegible\n8. Model: none\n9. Requirements: none",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_rhs9swd",
+    "kind": "image",
+    "author": "owner",
+    "name": "02_fetrovye_podveski_stoyka.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an on-site product photo of an exhibition booth, showcasing felt handicrafts for sale:\n1. Category: ethnic-style felt hanging ornaments, also felt small animals and yurt-shaped ornaments\n2. Appearance and structure: hanging ornaments are round or diamond-shaped, surface appliquéd with symmetrical scroll patterns, hanging rope at the top, most have matching color felt tassels hanging below\n3. Material: felt, some patterns with glitter finish\n4. Color: off-white, brick red, lake blue/peacock blue, gold\n5. Text markings: background sign shows \"FELT CRAFT\", Chinese text illegible; price tag marked \"¥1,2\", currency/unit illegible\n6. Quantity, model: not marked\n7. Requirements: none",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_nxjfwydv",
+    "kind": "image",
+    "author": "owner",
+    "name": "03_podarochnye_korobki_ryady.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a real shot of reference products in a store glass display cabinet, showing multiple top-and-bottom lid gift boxes:\n1. Category: Rigid top-and-bottom lid gift boxes, can be used as jewelry/small cultural and creative storage boxes, some boxes are equipped with black flocked inner trays\n2. Appearance structure: Square right-angle top-and-bottom lid, the top surface of the box lid is centered hot-stamped/printed with the same calligraphy \"Xi\" character logo\n3. Colors: There are 5 color schemes: matte black, burgundy, off-white, metallic gold, and antique bronze brown, and the characters are available in two colors: gold and silver\n4. Material: Externally covered with special textured paper, it is a rigid cardboard box\n5. Price tag annotation: \"¥3.8 as ¥9\", other dimensions, specific quantities, and models are illegible, no other additional requirements are noted.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_pamzea5",
+    "kind": "image",
+    "author": "owner",
+    "name": "04_led_girlyanda_shtora.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a product display photo taken at a factory/store site, featuring a lit LED icicle string light with its product carton placed beside it.\nInformation:\n1. Category: LED curtain/icicle decorative string light\n2. Appearance and structure: transparent wires, hanging multi-strand light strings, with a controller and a two-pin power plug\n3. Dimensions and parameters: 3×3M, 300 LEDs in total, voltage 220V\n4. Colors: the main displayed model is warm white (WW); cool white and multicolor models are listed beside it\n5. Text on the carton: 3×3M 300LED WW 220V; contents of the product column and quantity column are illegible; price (handwriting uncertain): ¥15.8\n6. Quantity, model, and other requirements: illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_fosrqfbh",
+    "kind": "image",
+    "author": "owner",
+    "name": "05_svechi_steklo_vaflya.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a real shot of reference scented candle products on a store shelf, with related information:\n1. Category: soy wax scented candles\n2. Appearance and structure: mostly held in straight-sided glass jars with a single wick; jar lids come in three types: bamboo/wood lids, silver metal screw lids, and transparent glass lids; there is also a kraft paper box set of 3 mini trial-size candles\n3. Dimensions: no explicit dimensions; the price tag shows a price range of ¥7.5-9.8, and another identified price range is ¥15-98\n4. Material: wax body is soy wax, container is transparent/amber glass, with bamboo/wood/metal/glass lids\n5. Colors: wax body is mainly off-white and milky white; glass comes in two colors: transparent and amber brown\n6. Text and logo: the white label on the jar reads \"SOY WAX CANDLE VANILLA\"; other text is illegible\n7. Quantity, model, and specific requirements: illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_elidxvfh",
+    "kind": "image",
+    "author": "owner",
+    "name": "06_bedzh_razmytyy.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an on-site product photo of an employee ID badge, with a ceramic display rack in the background.\nUseful information:\n1. Category: clip-on employee ID badge\n2. Appearance and structure: transparent plastic card holder, with a black lanyard, metal clip and hanging ring, and a white paper card inserted inside\n3. Dimensions: not marked\n4. Material: transparent plastic, metal, woven lanyard, paper card surface\n5. Colors: white card surface with black text, black lanyard, metal hardware in metallic color\n6. Text and logo: there is a circular logo on the left; the name \"Lily\" is clearly visible; the rest of the company name, contact phone number, and text above are illegible\n7. Quantity, model, and specific requirements: not shown/illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_negnzhsg",
+    "kind": "doc",
+    "author": "owner",
+    "name": "07–23_prochie_vitrinye_kadry.txt",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Files 07–23: 17 more phone shots: 4 photos of bowls in other patterns (turquoise, gold-on-white, red with geometric motifs), 3 photos of felt items (felt garlands, yurts, animal figurines), 3 photos of boxes and packaging materials (corrugated, ribbons, gold-printed bags), 3 photos of garlands in packaging and close-ups of controllers, 2 photos of candles and fragrances, 1 wide shot of the hall with a Yiwu Fair 2025 banner, 1 photo of a business card on a table (out of focus, contacts unreadable). Some shots were taken on the move; 3–4 are blurry. Two show the same price tag \"¥6.5 / set\", one shows \"¥1.2\". No photo shows the full factory name, domain, email, or WhatsApp. EXIF data shows trip dates and geotags for the Yiwu International Expo Center.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 21,
+    "project_id": "pj_x9w6ei7z",
+    "role": "owner",
+    "text": "Hello! 🙏 My daughter and I went to the Yiwu market for the first time on our own — there was so much beautiful stuff, I'll send you photos now. There are bowls with our traditional ornament, just like my grandmother's 😊 I used to buy everything through an agent in Almaty; he's nice, but it's expensive and slow. Now I want to try on my own — can you help? Here are the photos. Tell me how much this would cost and whether you can deliver to Astana; I have a warehouse at Baraholka. Nauryz is coming up, I need it by February 20 🙏 [23 photos]",
+    "meta": {},
+    "created_at": 1796060110338
+   },
+   {
+    "seq": 33,
+    "project_id": "pj_x9w6ei7z",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060169641
+   },
+   {
+    "seq": 35,
+    "project_id": "pj_x9w6ei7z",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060171374
+   }
+  ],
+  "trace": [
+   {
+    "seq": 82,
+    "project_id": "pj_x9w6ei7z",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060113909,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 83,
+    "project_id": "pj_x9w6ei7z",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060113910,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 84,
+    "project_id": "pj_x9w6ei7z",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060113910,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 85,
+    "project_id": "pj_x9w6ei7z",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060113911,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 86,
+    "project_id": "pj_x9w6ei7z",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060113912,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 87,
+    "project_id": "pj_x9w6ei7z",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060113912,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 88,
+    "project_id": "pj_x9w6ei7z",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Analyze the photo and identify products → Record requirements and risks regarding timeline/delivery → Confirm priority items and quantities with the boss after receiving a response → Find factories/services → Request prices, samples, and delivery to Astana → Compare offers and submit for approval",
+    "created_at": 1796060118802,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 116,
+    "project_id": "pj_x9w6ei7z",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Procurement of goods from Yiwu Fair for Nauryz\", 16 items, 5 purchase items, rough estimate, risk",
+    "created_at": 1796060169461,
+    "title": "Complete the brief"
+   }
+  ],
+  "threads": [],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

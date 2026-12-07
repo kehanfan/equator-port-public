@@ -1,0 +1,2905 @@
+{
+ "id": "b022",
+ "tag": "r2",
+ "project_id": "pj_ol4gkakt",
+ "token": "36FTgfWumoTL23P6bwDupyFSVfcChm7q",
+ "buyer": {
+  "name": "Tan Yaqin",
+  "type": "Just an idea",
+  "role": "Hardware inventor / side-project engineer",
+  "country": "China (domestic brand)",
+  "lang": "zh",
+  "form": "hardware",
+  "stage": "Idea",
+  "category": "small_appliance"
+ },
+ "secs": 1514,
+ "first_reply_secs": 111,
+ "owner_turns": 4,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 268,
+   "where": "Decision Card Option 1",
+   "what": "Option 1 says \"Total USD 300\", but the description says 300+620=920, the amounts don't match, it's confusing.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 268,
+   "where": "Negotiation / Brief",
+   "what": "The quote is directly in USD, I'm a small domestic brand settling in CNY, I still have to convert it myself, and it doesn't say how the 13% tax invoice will be issued later.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 268,
+   "where": "Brief Board",
+   "what": "The whole screen is packed with dense text, certification, engineering, and factory feedback are all piled together, the dated timeline I want most \"certification → mold opening → trial production → warehousing\" is missing, I feel uncertain.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 369,
+   "where": "Chat / Decision Card",
+   "what": "The other party says the PDF has been sent, but there is no attachment or download entry in the chat, yet they directly ask me to confirm the release of payment; I can't see the report content without clicking in, there is no direct entry to view the deliverable before confirming payment.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 369,
+   "where": "Order & Money",
+   "what": "The status shows delivered, USD 300 held, but there is no report PDF/view deliverable button directly attached to the order card, I have to go back to the chat history to find it, which is very awkward.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 581,
+   "where": "Chat Area / System Prompt",
+   "what": "Two consecutive \"connection failed\" errors, it doesn't say which side failed to connect or whether I need to take action, it's a bit alarming; although it says it will automatically resume in one minute, it's already been 9 minutes and I'm still waiting",
+   "severity": "Awkward"
+  },
+  {
+   "t": 581,
+   "where": "Order & Money",
+   "what": "The order shows \"Delivered, Pending Confirmation\", but I don't see an obvious \"View Attachment/PDF\" entry on the current interface, I have to guess where to click, it's easy to miss for first-time users",
+   "severity": "Stuck"
+  },
+  {
+   "t": 581,
+   "where": "Brief Board",
+   "what": "The key conclusion \"Can't make it for Double 11\" is mixed in a large block of text, I almost missed it; this kind of bad news that affects my decision the most should pop up as a separate reminder",
+   "severity": "Awkward"
+  },
+  {
+   "t": 649,
+   "where": "Order & Money / Order Attachment",
+   "what": "The status shows delivered, but there is no obvious attachment download entry or preview button in the chat, it only says in the brief text that the PDF has been re-uploaded, I'm not sure where to click to download and verify.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 649,
+   "where": "Brief Board",
+   "what": "The year for \"Warehousing on October 10\" is written vaguely, and it also notes that it should be understood according to the current project, such a critical time node is not directly locked, it's alarming.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 649,
+   "where": "Negotiation - Lianjian Testing",
+   "what": "The other party's latest reply is interspersed with a large block of 429 model error text, like system failure information directly exposed to me, I can't understand it and it affects my judgment on whether the quote is valid.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 693,
+   "where": "Brief Board",
+   "what": "The whole screen is packed with dense text, the key conclusions (3C required, can't make it, whether the cold brew version can proceed) are buried in large blocks of text, I have to search for them myself, it's alarming.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 693,
+   "where": "Chat / System Prompt",
+   "what": "Two consecutive \"connection failed\" messages earlier, now another 11 minutes have passed with no response, I don't know if the agent is still working, it feels very awkward.",
+   "severity": "Stuck"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 16,
+   "type": "start",
+   "text": "Tan Yaqin (Only ideas · Hardware inventor / Engineer side hustle · China (domestic brand)) project pj_ol4gkakt, with 8 materials"
+  },
+  {
+   "t": 16,
+   "type": "upload",
+   "text": "IMG_20260317_224105_breadboard.jpg"
+  },
+  {
+   "t": 16,
+   "type": "upload",
+   "text": "IMG_20260317_224330_dongdongban_closeup.jpg"
+  },
+  {
+   "t": 16,
+   "type": "upload",
+   "text": "IMG_20260317_225012_vs_competitor.jpg"
+  },
+  {
+   "t": 16,
+   "type": "upload",
+   "text": "screenshot_tmall_competitor_detail.jpg"
+  },
+  {
+   "t": 16,
+   "type": "upload",
+   "text": "screenshot_tmall_reviews_noise_water.jpg"
+  },
+  {
+   "t": 16,
+   "type": "upload",
+   "text": "screenshot_xhs_coffee_corner_note.jpg"
+  },
+  {
+   "t": 16,
+   "type": "upload",
+   "text": "screenshot_xhs_my_teaser_notes.jpg"
+  },
+  {
+   "t": 16,
+   "type": "upload",
+   "text": "competitor_tmall_link_share_card.txt"
+  },
+  {
+   "t": 16,
+   "type": "owner",
+   "text": "Hi~ I'm based in Shanghai. I previously made a coffee scale, and now I want to make my second product, a milk frother. I soldered the board myself and all the functions work hahaha. I'm looking for a factory that can do small-batch trial production, starting with 500 units, and scaling up later. By the way, I want to ask if this kind of small appliance needs 3C certification? My previous sourcing agent told me 'no, no need', but I saw competing product detail pages all listing 3C, so I'm a bit confused 😅 Can you help me sort this out?"
+  },
+  {
+   "t": 121,
+   "type": "thread",
+   "text": "Start negotiation: Tuolan Electrical (Cixi)"
+  },
+  {
+   "t": 121,
+   "type": "thread",
+   "text": "Start negotiation: Xunpu Electrical (Foshan Shunde)"
+  },
+  {
+   "t": 121,
+   "type": "thread",
+   "text": "Start negotiation: Lanshuo Smart Electric (Foshan Shunde)"
+  },
+  {
+   "t": 121,
+   "type": "thread",
+   "text": "Start negotiation: Mulan Trading (Zhongshan)"
+  },
+  {
+   "t": 121,
+   "type": "thread",
+   "text": "Start negotiation: Lianjian Testing ()"
+  },
+  {
+   "t": 121,
+   "type": "thread",
+   "text": "Start negotiation: Liheng Engineering ()"
+  },
+  {
+   "t": 127,
+   "type": "agent",
+   "text": "I've sorted out the brief first, and asked 4 small home appliance factories, 1 certification lab, and 1 engineering company. Don't just take one \"not needed\" for 3C: 220V, about 500W, heating liquid with a motor, a formal CCC determination must be done before launch, it's most likely unavoidable. Now waiting for their quotes and timelines, I'll help you compare prices when they come back."
+  },
+  {
+   "t": 194,
+   "type": "approval",
+   "text": "New decision card: \"First decision: whether to order the 3C determination\" [0] Order the 3C applicability determination [1] Determination plus safety screening [2] Don't order for now, keep looking for factories"
+  },
+  {
+   "t": 197,
+   "type": "agent",
+   "text": "None of the four factories took the 500-unit full package; the reasons center on new mold opening, 3C, waterproofing/noise reduction, and small volume. Certification and engineering parties have quoted: 3C determination at USD 300, 3–5 working days; PCB engineering around USD 7,000–9,000. I suggest ordering the 3C determination first; please choose on the decision card on the right."
+  },
+  {
+   "t": 233,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the"
+  },
+  {
+   "t": 268,
+   "type": "ux",
+   "text": "Awkward | Decision card option 1 | Option 1 says \"total USD 300\", but the description says 300+620=920; the amounts don't match and it's confusing."
+  },
+  {
+   "t": 268,
+   "type": "ux",
+   "text": "Minor issue | Negotiation/brief | The quote directly lists USD; I'm a small domestic brand settling in CNY, so I have to convert it myself, and it doesn't say how the 13% tax invoice will be issued later."
+  },
+  {
+   "t": 268,
+   "type": "ux",
+   "text": "Awkward | Brief board | The whole screen is packed with dense text; certification, engineering, and factory feedback are all piled together. The dated timeline I want most—\"certification → mold opening → trial production → warehousing\"—is missing, so I feel unsure."
+  },
+  {
+   "t": 268,
+   "type": "think",
+   "text": "Spending USD 300 to lock down the 3C issue first is worth it; it's better than reworking after the board is laid out. The 620 screening can wait until the determination result comes out; let's save for now.",
+   "mood": 3
+  },
+  {
+   "t": 268,
+   "type": "owner",
+   "text": "Haha okay, let's order this USD 300 determination first; don't do the 620 screening for now. If the result says 3C is really needed, we'll talk then. I really know nothing about this—what exactly will I get after the determination? Is it a piece of paper saying \"do it\" or \"don't do it\"? And if it needs to be done, how long and how much does the whole 3C certification take? I need to be in the warehouse by October 10 for Double 11; is that still possible?"
+  },
+  {
+   "t": 268,
+   "type": "owner",
+   "text": "Decision: ap_wydlfghf chose [0] Order the USD 300 CCC applicability determination first; don't add the screening for now.",
+   "via": "approval",
+   "result": "First payment: identity verification passed with one click (demo; licensed institutions will be connected for verification when launched). Ordered the testing and certification from Lian Testing (EQ-LAB-261201-0001); USD 300 goes into escrow."
+  },
+  {
+   "t": 268,
+   "type": "system",
+   "text": "First payment: identity verification passed with one click (demo; licensed institutions will be connected for verification when launched). Ordered the testing and certification from Lian Testing (EQ-LAB-261201-0001); USD 300 goes into escrow."
+  },
+  {
+   "t": 268,
+   "type": "approval",
+   "text": "Decision card answered \"First decision: whether to order the 3C determination\" [0] Order the 3C applicability determination [1] Determination plus safety screening [2] Don't order for now, keep looking for factories"
+  },
+  {
+   "t": 268,
+   "type": "order",
+   "text": "EQ-LAB-261201-0001 Lian Testing booked "
+  },
+  {
+   "t": 290,
+   "type": "order",
+   "text": "EQ-LAB-261201-0001 Lian Testing in_progress "
+  },
+  {
+   "t": 311,
+   "type": "system",
+   "text": "I can't connect on my end right now; I've noted everything you said and will automatically continue in one minute—no need to resend."
+  },
+  {
+   "t": 318,
+   "type": "approval",
+   "text": "New decision card: \"EQ-LAB-261201-0001 testing and certification delivered: confirm?\" [0] Confirm, release USD 300 [1] Not yet, don't release"
+  },
+  {
+   "t": 318,
+   "type": "order",
+   "text": "EQ-LAB-261201-0001 Lian Testing delivered "
+  },
+  {
+   "t": 369,
+   "type": "ux",
+   "text": "Stuck | Conversation/decision card | The other party says the PDF has been sent, but I can't see the attachment or download entry in the conversation; yet I'm directly asked to confirm the release. Without clicking in, I don't know the report content; there's no direct entry to view the deliverable before confirming payment."
+  },
+  {
+   "t": 369,
+   "type": "ux",
+   "text": "Awkward | Orders and payments | The status shows delivered and USD 300 held, but there's no report PDF or \"view deliverable\" button directly on the order card; I have to go back to the chat history to find it, which is awkward."
+  },
+  {
+   "t": 369,
+   "type": "think",
+   "text": "The report is here but I haven't seen the PDF content yet, so I can't release payment directly; first have the agent explain the conclusion clearly, especially whether 3C is really needed and whether the timing works.",
+   "mood": 3
+  },
+  {
+   "t": 369,
+   "type": "owner",
+   "text": "Decision: ap_s69elq9y chose [1] Don't release payment yet. I haven't seen the report content; please summarize the PDF conclusion for me: whether it falls under the CCC catalog, what the basis is, the formal certification cost and total cycle, and whether warehousing by October 10 is feasible; also, the original report should be downloadable for records.",
+   "via": "approval",
+   "result": "\"\""
+  },
+  {
+   "t": 369,
+   "type": "approval",
+   "text": "Decision card answered \"EQ-LAB-261201-0001 testing and certification delivered: confirm?\" [0] Confirm, release USD 300 [1] Not yet, don't release"
+  },
+  {
+   "t": 500,
+   "type": "system",
+   "text": "Still can't connect. Your materials and requirements are saved; I'll continue once the connection is restored. If it's urgent, you can first check the quotes that have come back in \"Negotiation\"."
+  },
+  {
+   "t": 581,
+   "type": "ux",
+   "text": "Awkward | Conversation area/system prompt | Two consecutive \"can't connect\" errors, without saying which side can't connect or whether I need to do anything; it's a bit alarming. Although it says it will automatically continue in one minute, it's already been 9 minutes and I'm still waiting."
+  },
+  {
+   "t": 581,
+   "type": "ux",
+   "text": "Stuck | Orders and payments | The order shows \"delivered, pending confirmation\", but I don't see an obvious \"view attachment/PDF\" entry on the current screen; I have to guess where to click, which is easy to miss for first-time users."
+  },
+  {
+   "t": 581,
+   "type": "ux",
+   "text": "Awkward | Brief board | The key conclusion \"too late for Double 11\" is buried in a long block of text; I almost missed it. This kind of bad news that most affects my decision should pop up as a separate alert."
+  },
+  {
+   "t": 581,
+   "type": "think",
+   "text": "The report has been delivered; I need to open the attachment and check it before releasing payment, and also ask clearly what to do about the Double 11 timing issue.",
+   "mood": 2
+  },
+  {
+   "t": 581,
+   "type": "owner",
+   "text": "Oh, I just saw the order status on the right changed to Delivered. Let me download that PDF and take a quick look, hold on. Also, I just saw the brief says “the heated version basically won’t make it through the normal process” — what??? Then what am I supposed to do for Double 11??? I already posted a teaser on Xiaohongshu and my followers are asking about it… Is the cold-brew version route still viable? Don’t make me approve the engineering fee right now, I need a minute to process this 😭"
+  },
+  {
+   "t": 649,
+   "type": "ux",
+   "text": "Stuck | Order & Payment / Order Attachments | The status shows Delivered, but there’s no obvious attachment download entry or preview button in the conversation. It only says in the brief text that the PDF has been re-uploaded, and I’m not sure where to click to download and verify it."
+  },
+  {
+   "t": 649,
+   "type": "ux",
+   "text": "Awkward | Brief Board | “Entering warehouse on October 10” has a vague year, and there’s a note saying to interpret it based on the current project. The timeline is so critical but it’s not directly locked in, which is really unsettling."
+  },
+  {
+   "t": 649,
+   "type": "ux",
+   "text": "Minor Issue | Negotiation - Li’an Testing | The other party’s latest update includes a long block of 429 model error text, like system failure information exposed directly to me. I can’t understand it and it affects my judgment on whether the quote is valid."
+  },
+  {
+   "t": 649,
+   "type": "think",
+   "text": "The report concludes that 3C certification is most likely required and the heated version basically won’t make it for Double 11. I need to confirm receipt of the PDF first, then follow up on whether the cold-brew version can still save Double 11. Don’t approve the engineering fee yet.",
+   "mood": 2
+  },
+  {
+   "t": 693,
+   "type": "ux",
+   "text": "Awkward | Brief Board | The whole screen is packed with dense text, and the key conclusions (3C required, won’t make it, whether the cold-brew version is viable) are buried in long paragraphs. I have to search for them myself, which is really unsettling."
+  },
+  {
+   "t": 693,
+   "type": "ux",
+   "text": "Stuck | Conversation / System Notification | There were two consecutive “connection failed” messages earlier, and now another 11 minutes have passed with no response. I don’t know if the agent is still handling it, and it feels really awkward with the silence."
+  },
+  {
+   "t": 693,
+   "type": "think",
+   "text": "The report concludes that 3C certification is most likely required and the heated version basically won’t make it for Double 11. I need to confirm first whether the cold-brew version route can still make the deadline. Don’t approve the engineering fee yet.",
+   "mood": 2
+  },
+  {
+   "t": 693,
+   "type": "owner",
+   "text": "I read the report and my heart sank haha… Anyway, first help me work out the cold-brew version route clearly: if we switch to making a cold-brew version without heating now, ① do we still need 3C? If yes, what testing is required, how much does it cost, and how long does it take? ② Give me a reverse-scheduled timeline from now to the October 10 warehouse entry, including the cost of each step; ③ How much per unit for 500 cold-brew units, and what’s the total investment? My budget for the first order is under 80,000, and if it exceeds 90,000 I’ll have to discuss it with my husband overnight. Don’t think I’m being too fussy 😭 I still want the wood-grain base and gift box, can we keep those?"
+  },
+  {
+   "t": 754,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 778,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 802,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 827,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 851,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 875,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 900,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 924,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 949,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 973,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 997,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1022,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1046,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1070,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1095,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1119,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1143,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1168,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1192,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1217,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1241,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1265,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1290,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1314,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1339,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1363,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1388,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1412,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1437,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1461,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1486,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1510,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_ol4gkakt",
+   "user_id": "u_szyflppb",
+   "title": "Small-batch trial production of hot/cold milk frother (first batch 500 units)",
+   "category": "electronics",
+   "mode": "make",
+   "summary": "Li’an has added: the official PDF has been re-uploaded as an order attachment, number LAB-CCC-2026-1128, dated 2026-11-28, with a business seal not a CNAS seal; the conclusion leans toward being in the CCC catalog. Official CCC typically costs USD 7,000–15,000 and takes 4–7 months. Working backward from the October 10 warehouse entry, starting PCB/EVT for the heated version now basically won’t make it.",
+   "fields": {
+    "product": {
+     "key": "product",
+     "label": "Product",
+     "group": "item",
+     "value": "Household fully automatic hot/cold dual-use electric milk frother, can froth milk and heat milk",
+     "state": "known",
+     "src": "file",
+     "item": "screenshot_tmall_competitor_detail.jpg",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "prototype": {
+     "key": "prototype",
+     "label": "Prototype Status",
+     "group": "item",
+     "value": "The founder has already built and tested an STM32 temperature control board; currently on a breadboard/perfboard stage, including a 220V to 12V isolation module, AMS1117-3.3, relay, heating element, and NTC probe",
+     "state": "known",
+     "src": "file",
+     "item": "IMG_20260317_224330_dongdongban_closeup.",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "First Batch Quantity",
+     "group": "qty",
+     "value": "First batch 500 units, with plans to scale up later",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "market": {
+     "key": "market",
+     "label": "Sales market",
+     "group": "use",
+     "value": "Online sales in mainland China (Tmall, Xiaohongshu, and other channels)",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "The founder is based in Shanghai, and both competitors and seeding platforms are domestic platforms; need the founder to confirm whether sales are only domestic",
+     "private": false,
+     "at": 1796062256965
+    },
+    "functions": {
+     "key": "functions",
+     "label": "Core Functions",
+     "group": "item",
+     "value": "Stop heating at 65°C; cold-brew timer 90 seconds; hot/cold dual-use; need to add dry-boil protection",
+     "state": "known",
+     "src": "file",
+     "item": "IMG_20260317_224330_dongdongban_closeup.",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "capacity": {
+     "key": "capacity",
+     "label": "Capacity",
+     "group": "item",
+     "value": "Frothing capacity approx. 240ml, heating capacity approx. 300ml (reference from competitors, to be finalized)",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "power": {
+     "key": "power",
+     "label": "Electrical Specifications",
+     "group": "item",
+     "value": "220V~50Hz, competitor power approx. 500W; the founder’s prototype uses 220V to 12V isolated power supply and controls heating",
+     "state": "known",
+     "src": "file",
+     "item": "screenshot_tmall_competitor_detail.jpg",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "style": {
+     "key": "style",
+     "label": "Appearance Direction",
+     "group": "item",
+     "value": "Cream-white cup body + walnut/wood-grain base, with handle, leaning toward a home countertop decor style",
+     "state": "known",
+     "src": "file",
+     "item": "screenshot_xhs_my_teaser_notes.jpg",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "material": {
+     "key": "material",
+     "label": "Contact Materials",
+     "group": "item",
+     "value": "Food-contact parts prioritize 304 stainless steel; cup body/handle/lid structure pending industrial design",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "noise": {
+     "key": "noise",
+     "label": "Noise Target",
+     "group": "quality",
+     "value": "Focus on quiet operation; internal test target below 55dB, current photo records measured 58.3dB, needs structural and motor optimization",
+     "state": "known",
+     "src": "file",
+     "item": "IMG_20260317_225012_vs_competitor.jpg",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "waterproof": {
+     "key": "waterproof",
+     "label": "Waterproof Pain Point",
+     "group": "quality",
+     "value": "Competitor bases get water in after rinsing, circuit boards rust; need to make the base water-resistant, seal wiring, and design cleaning boundaries",
+     "state": "known",
+     "src": "file",
+     "item": "screenshot_tmall_reviews_noise_water.jpg",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "safety": {
+     "key": "safety",
+     "label": "Safety Protection",
+     "group": "comply",
+     "value": "Must add dry-boil protection, over-temperature protection, fuse/thermostat, abnormal power-off, and other safety design",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "Handwritten note clearly states dry-boil protection has not yet been coded",
+     "private": false,
+     "at": 1796062256965
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certifications and testing",
+     "group": "comply",
+     "value": "Sales in mainland China require first determining CCC catalog/implementation rule applicability; household liquid heating appliances with 220V heating and around 500W most likely cannot be treated as ordinary uncertified small home appliances. It is recommended to prepare as if CCC is required, and add GB safety/EMC testing",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "Final determination is made by the certification body based on product structure diagrams, circuit diagrams, nameplate, and functions",
+     "private": false,
+     "at": 1796062256965
+    },
+    "engineering": {
+     "key": "engineering",
+     "label": "Mass Production Engineering",
+     "group": "item",
+     "value": "Need to transition from perfboard to PCB, complete BOM, enclosure/structure, heating components, motor mixing components, wiring harness, protection, tooling testing, and aging process",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Sampling stage",
+     "group": "quality",
+     "value": "Recommend first making engineering prototypes/small-batch trial prototypes, completing safety, noise, temperature control, waterproof/cleaning, and lifespan verification before the 500-unit batch",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection standard",
+     "group": "quality",
+     "value": "First batch 100% function/safety/high voltage/grounding or insulation (depending on structure)/aging testing, AQL sampling inspection before shipment",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Packaging",
+     "group": "pack",
+     "value": "Individual color box or white box with shockproof lining; gift box version TBD",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "person",
+     "by": "Before placing the order",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "value": "Shanghai",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Warehousing milestone",
+     "group": "time",
+     "value": "The boss confirmed that warehousing must be completed by October 10 for Double 11 (the year is understood as the next launch milestone for the current project and must be locked in the schedule).",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "If it refers to October 10, 2027, the timeline is relatively sufficient; if the goal is to catch 2026, it is already too late.",
+     "private": false,
+     "at": 1796062473026
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "Factory Requirements",
+     "group": "who",
+     "value": "Can handle small-batch trial production of 500 units of small electronic home appliances, with capabilities for PCB/structural engineering collaboration, assembly testing, aging, and compliance support; volume production can be ramped up later.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "ip": {
+     "key": "ip",
+     "label": "Confidentiality and ownership",
+     "group": "terms",
+     "value": "The boss already has a self-developed circuit prototype, and an NDA is required during the RFQ stage; ownership of the PCB, structure, molds, and firmware must be agreed upon before sampling/order placement.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062256965
+    },
+    "factory_result": {
+     "key": "factory_result",
+     "label": "Feedback from complete machine factories",
+     "group": "item",
+     "value": "Tuolan, Xunpo, Lanshuo, and Mila n all do not undertake the current full-package NPI for 500 units of the new milk frother; the main reasons are the lack of similar public molds/cases, the difficulty of spreading mold engineering costs over 500 units, and the need to redo waterproofing, noise reduction, and CCC certification. Some are only willing to reassess at the mature public mold or partial final assembly stage.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "From A2A negotiation th_qnrpb1tk/th_qgnt5628/th_5j3y235u/th_drs9pz8l",
+     "private": false,
+     "at": 1796062357932
+    },
+    "lab_offer": {
+     "key": "lab_offer",
+     "label": "Certification service quote",
+     "group": "comply",
+     "value": "Li'an Testing: CCC applicability determination USD300/item, 3–5 working days; 60335-1 key item screening USD620/model, 7–10 working days; EMC pre-testing USD480/half day or USD850/day; case opening fee USD80 deductible, report copies and sample disposal charged separately.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "th_myddstcj; CCC certification issuance, factory inspection, and food contact material testing must be referred to partner institutions and charged separately.",
+     "private": false,
+     "at": 1796062357932
+    },
+    "engineering_offer": {
+     "key": "engineering_offer",
+     "label": "Engineering service quote",
+     "group": "item",
+     "value": "Liheng Engineering: schematic + PCB redrawing/BOM/safety and protection design USD7,000–9,000/board, 35–50 working days; EVT 5–10 pcs USD2,800–4,500/batch, 14–21 working days; NPI USD5,000–6,500/project, fixtures USD1,200–1,500; CCC pre-scan rectification USD2,500–5,000/round.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "th_ky0x6cyf; payment milestones 30/40/30, negotiable to 20/40/40; an EVT sample order must be placed first for in-depth technical evaluation.",
+     "private": false,
+     "at": 1796062357932
+    },
+    "next_path": {
+     "key": "next_path",
+     "label": "Recommended path",
+     "group": "item",
+     "value": "First conduct CCC applicability determination and PCB/EVT engineering, and complete safety protection, BOM, structural boundaries, and test records; after EVT, use the complete documentation to find factories with liquid heating and stirring experience to quote for DVT/PVT and 500-unit trial production.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "Avoid directly taking perfboard to factories, which may result in no one taking on the project or later certification rework.",
+     "private": false,
+     "at": 1796062357932
+    },
+    "lab_order": {
+     "key": "lab_order",
+     "label": "Certification service order",
+     "group": "comply",
+     "value": "Order EQ-LAB-261201-0001 status is delivered and pending confirmation, and USD300 is still in escrow; Li'an stated that the PDF is already in the order attachments, and the boss needs to open and verify it before deciding whether to confirm the release of funds.",
+     "state": "known",
+     "src": "user",
+     "item": "th_myddstcj",
+     "to": "person",
+     "by": "Before releasing funds",
+     "note": "If the attachment cannot be opened or the content does not match, continue to ask Li'an to re-upload/explain.",
+     "private": false,
+     "at": 1796062708146
+    },
+    "determination_deliverable": {
+     "key": "determination_deliverable",
+     "label": "Determine deliverables",
+     "group": "comply",
+     "value": "Li'an stated that the official PDF has been re-uploaded as an order attachment; there is no permission to download, and it is recommended to retain it within 30 days, after which it can be resent for free. Report number LAB-CCC-2026-1128, dated 2026-11-28, made out to the client, stamped with a business seal, not a CNAS seal.",
+     "state": "known",
+     "src": "user",
+     "item": "th_myddstcj",
+     "to": "person",
+     "by": "Before releasing funds",
+     "note": "The boss needs to actually open the PDF in the order attachment to check, not an external link.",
+     "private": false,
+     "at": 1796062708146
+    },
+    "full_ccc_schedule": {
+     "key": "full_ccc_schedule",
+     "label": "Formal CCC cycle and cost",
+     "group": "comply",
+     "value": "The common total cost is approximately USD7,000–15,000, usually including application agency, type testing, and initial factory audit guidance; excluding rectification retesting, random testing of key components, and packaging/fixtures. The cycle is usually 4–7 months, calculated from the freezing of documentation/BOM, qualified samples, and full payment.",
+     "state": "known",
+     "src": "user",
+     "item": "th_myddstcj",
+     "to": "",
+     "by": "",
+     "note": "A formal certification body is still required to provide a split quote based on the final product.",
+     "private": false,
+     "at": 1796062708146
+    },
+    "deadline_feasibility": {
+     "key": "deadline_feasibility",
+     "label": "Feasibility of warehousing on October 10",
+     "group": "time",
+     "value": "Back-calculating from October 10, the BOM/structure must be frozen by the end of May at the latest, samples submitted in early June, and the factory audit completed by mid-to-late August; since PCB/EVT is only being started now, it is basically too late for the heated version to obtain certification and enter the warehouse through the normal path.",
+     "state": "known",
+     "src": "user",
+     "item": "th_myddstcj",
+     "to": "",
+     "by": "",
+     "note": "Options include delaying the launch, running finalization/sample submission and factory audit in parallel, or evaluating a non-heated cold foam version.",
+     "private": false,
+     "at": 1796062708146
+    },
+    "ccc_conclusion": {
+     "key": "ccc_conclusion",
+     "label": "Core conclusion of CCC determination",
+     "group": "comply",
+     "value": "This 220V, approximately 500W household milk frother with liquid heating and motor stirring is tentatively classified under the CCC catalog as \"household and similar use equipment—liquid heaters/electric food processing equipment\" according to current regulations; the final determination is subject to the final structure, rated parameters, and acceptance criteria of the implementation rules.",
+     "state": "known",
+     "src": "user",
+     "item": "th_myddstcj",
+     "to": "",
+     "by": "",
+     "note": "This is an applicability determination opinion, not a CCC certificate.",
+     "private": false,
+     "at": 1796062708146
+    },
+    "ccc_basis": {
+     "key": "ccc_basis",
+     "label": "CCC basis and reservation conditions",
+     "group": "comply",
+     "value": "Based on GB 4706.1 and applicable special requirements, the stirring/control part is additionally evaluated for EMC; the PCB, temperature control, dry-run/over-temperature/fuse protection, waterproofing, and nameplate of the current prototype are not finalized, and final design changes will affect acceptance and rectification.",
+     "state": "known",
+     "src": "user",
+     "item": "th_myddstcj",
+     "to": "",
+     "by": "",
+     "note": "The specific special standards and qualifiers need to be checked in the official PDF.",
+     "private": false,
+     "at": 1796062708146
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "Complete machine assembly of hot and cold milk frother (500 units)",
+     "qty": "500 units",
+     "note": "None of the four factories has quoted or taken on the job yet; we will re-approach suitable factories once the EVT materials and certification path are confirmed."
+    },
+    {
+     "id": "l2",
+     "title": "Engineering prototype / mass production engineering service",
+     "qty": "EVT 5–10 pcs; 1 PCB engineering board",
+     "note": "Liheng has provided a budget range; in-depth technical evaluation requires placing an EVT prototype order first."
+    },
+    {
+     "id": "l3",
+     "title": "CCC applicability assessment and preliminary testing for the Chinese market",
+     "qty": "1 item",
+     "note": "Applicability assessment has been ordered; key item screening for 60335-1 is temporarily not being done. Li'an Testing says the PDF has been uploaded to the order attachments; payment will be released after verification."
+    }
+   ],
+   "estimate": {
+    "unit": "No comparable factory quote for 500 complete units.",
+    "one_time": "USD300 assessment fee has been placed in escrow; formal CCC typically costs around USD7,000–15,000, usually including application agency service, type testing, and initial factory audit guidance, but excluding rectification retesting, random testing of critical components, and packaging/fixtures.",
+    "timeline": "Assessment has been delivered; formal CCC usually takes 4–7 months, counted from when the BOM/structure is frozen, qualified samples are ready, and payment is made. Based on the October 10 warehousing date, it is basically too late for the heated version.",
+    "basis": "Latest reply from Li'an Testing th_myddstcj; formal certification costs still need to be quoted later based on the final BOM and structure."
+   },
+   "risks": [
+    "First open the order attachment to verify the formal PDF: report number, date, header, business seal, conclusion, basis, and retention conditions, then decide whether to release the USD300 payment.",
+    "This PDF is a CCC applicability assessment opinion, not a CCC certificate; products cannot be listed or claimed as CCC certified based on this document.",
+    "Formal CCC requires type testing, application and certification issuance, initial factory audit, and critical component certificates/random testing; an unfinalized product design will lead to rectification and retesting.",
+    "Working backward from the October 10 warehousing date, it is basically too late to start PCB/EVT for the heated version now, so we should not externally promise an on-time Double 11 launch.",
+    "USD7,000–15,000 is a common rough range, excluding rectification retesting, random testing of critical components, and packaging/fixtures; final costs require a detailed quote from the certification body."
+   ],
+   "conflicts": [
+    {
+     "what": "The October 10 warehousing date for Double 11 conflicts with the CCC certification cycle for the heated version.",
+     "options": [
+      "Postpone the launch of the heated version.",
+      "Freeze the BOM/structure as soon as possible and run sample submission and factory audit in parallel.",
+      "First evaluate the non-heated cold brew version."
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Ask Li'an to re-assess 3C certification and testing costs and timelines for the cold brew version.",
+     "status": "doing"
+    },
+    {
+     "text": "Ask Liheng to recalculate engineering and prototype costs for the non-heated low-voltage solution.",
+     "status": "todo"
+    },
+    {
+     "text": "Find small-batch factories for cold brew/mixing cups and request quotes.",
+     "status": "todo"
+    },
+    {
+     "text": "Compile the backward schedule, per-unit cost, and total investment.",
+     "status": "todo"
+    },
+    {
+     "text": "Evaluate whether the wood-grain base and gift box can be retained.",
+     "status": "todo"
+    }
+   ],
+   "status": "active",
+   "busy": "",
+   "version": 162,
+   "runs": 11,
+   "auto_runs": 1,
+   "images_used": 0,
+   "created_at": 1796062178457,
+   "updated_at": 1796062911131,
+   "lang": "zh",
+   "answered": [],
+   "fails": 9,
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 2,
+     "missing": [
+      "function"
+     ]
+    },
+    "rfq": {
+     "total": 10,
+     "done": 5,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "battery",
+      "enclosure"
+     ]
+    },
+    "sample": {
+     "total": 14,
+     "done": 7,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "battery",
+      "enclosure",
+      "dev_stages",
+      "firmware"
+     ]
+    },
+    "order": {
+     "total": 17,
+     "done": 7,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "battery",
+      "enclosure",
+      "reliability",
+      "tooling",
+      "ownership",
+      "payment",
+      "incoterm"
+     ]
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_s1id2zrc",
+    "kind": "image",
+    "author": "owner",
+    "name": "IMG_20260317_224105_breadboard.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a **photo of a physical electronics experiment setup (breadboard prototype build scene)**. Useful information is as follows:\n1. Category: MCU temperature control / heating control experimental circuit\n2. Components:\n    - Blue Arduino Nano-compatible development board plugged into a white standard breadboard, connected to a black USB cable\n    - 8-pin through-hole black IC and 2 color-band resistors, all plugged into the breadboard\n    - Single-channel blue relay module soldered on a green perfboard; relay marked: 10A 250VAC, 10A 30VDC, 5VDC\n    - Silver aluminum-shell heating element (with soldered red wire and white input wire)\n    - Black thermistor temperature probe fixed to the stainless steel metal cup wall with yellow high-temperature tape, with yellow, black, and red leads\n3. Wiring: multicolored DuPont wires (red/black/orange/yellow/green) connecting the modules\n4. Scene: wooden tabletop, with a white porcelain cup of milk coffee nearby\n5. Visible markings on the board: development board printed with \"NANO V3.0\"; characters recognized on this unit: SOVDC; other small text is illegible\n6. Quantity, specific model parameters, and fabrication requirements: not marked, illegible.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_vjmx7mwu",
+    "kind": "image",
+    "author": "owner",
+    "name": "IMG_20260317_224330_dongdongban_closeup.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a **photo of a physical STM32 temperature control circuit prototype hand-soldered on a perfboard**, with a handwritten functional requirements note attached; a stainless steel milk heating pot is visible in the background.\nUseful information:\n1. Category: self-made heating temperature control device control board, adapted for milk/beverage heating scenarios\n2. Hardware components:\n    - Power supply: AC-DC 220V to 12V 3W isolated module; AMS1117-3.3 voltage regulator chip\n    - Main controller: STM32 MCU\n    - Components: 470μF/25V electrolytic capacitor, 104 (0.1μF) monolithic capacitor, red wire, 4-pin SWD debug header\n    - Carrier: green universal perfboard, modules fixed with cable ties\n3. Interface markings: 12V IN power input, SWD debug port\n4. Handwritten functional requirements:\n    - Stop heating when milk temperature reaches 65°C\n    - Cold brew function timed for 90 seconds\n    - Dry-run protection function not yet programmed\n5. Other component parameters and board dimensions: illegible.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_0an0naxk",
+    "kind": "image",
+    "author": "owner",
+    "name": "IMG_20260317_225012_vs_competitor.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a field test photo from a factory/R&D workbench, recording a noise test of a small beverage-making device in a disassembled state. Useful information:\n1. Category: small tea/coffee automatic brewing device with internal structure exposed after disassembly\n2. Appearance and structure: white plastic outer frame, with black brackets and silver metal heating/transmission base visible inside; a transparent glass beaker with a pouring spout is placed on top, containing a metal vertical shaft + annular spring structure, with light brown foamy liquid remaining at the bottom of the cup\n3. Test requirements: wall note marks target noise <55dB; phone decibel meter measured value is 58.3dB, interface shows peak/average: MAX\n4. Surrounding accessories: two 304 stainless steel cups, one with a small component fixed to the cup body with tape; both cups contain foamy milk/beverage\n5. Other dimensions, model, and brand logo are illegible.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_aq3vzye",
+    "kind": "image",
+    "author": "owner",
+    "name": "screenshot_tmall_competitor_detail.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a screenshot of a product detail page on the Tmall e-commerce platform, serving as a reference image of an in-stock home milk frother. The buyer additionally marked their focus on the wood grain of the supporting wooden board.\nRelated information:\n1. Category: Household fully automatic hot and cold electric milk frother, capable of frothing milk, coffee latte art, and heating milk.\n2. Appearance and structure: Off-white square main unit, equipped with a stainless steel top cover and black control knob panel, a transparent liquid receiving cup with a black handle on the side, placed on a wooden pad.\n3. Parameters: 220V~50Hz, power 500W; frothing capacity 240ml, heating capacity 300ml; net weight 0.92kg.\n4. Material: Contact parts are made of 304 stainless steel.\n5. Colors: Off-white, silver, black, transparent.\n6. Label text: Marked with Double 11 early purchase, original price 599, current price 399, price after coupon 359, monthly sales 2000+; with CCC certification, certificate number partially masked; buyer's handwritten red text \"This wood grain!!\".\n7. Others: Free gift with order, gift shipped via SF Express with free shipping; brand name is illegible, specific function text on the control panel is illegible.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_igbtmwaw",
+    "kind": "image",
+    "author": "owner",
+    "name": "screenshot_tmall_reviews_noise_water.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a screenshot of product reviews on an e-commerce platform, accompanied by real photos of the milk frother taken by the buyer and a disassembly photo of the internal circuit board of the faulty base, marking the existing pain points of the product.\nValid information:\n1. Category: Electric milk frother.\n2. Appearance and structure: Transparent glass jug body, equipped with a black handle and lid, stainless steel metal base, with a stirring shaft inside the jug, and capacity markings on the jug body.\n3. Size markings: Visible markings on the jug body are 100 and 200, markings at higher positions are illegible.\n4. Existing problems: ① High operating noise, similar to a small electric drill; ② The base is not waterproof, prone to water ingress after flushing, causing circuit board rust and power failure, and water ingress is not covered by the warranty.\n5. Selling price: CNY 399.\n6. Total reviews: 8869 reviews in total, 412 follow-up reviews, 1863 reviews with photos/videos.\n7. Milk frothing effect: Acceptable.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_rvfcakq",
+    "kind": "image",
+    "author": "owner",
+    "name": "screenshot_xhs_coffee_corner_note.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a screenshot of a good item sharing post on a social platform, serving as reference product material.\nInformation:\n1. Category: Milk frother.\n2. Appearance and structure: Cylindrical milky white body, equipped with a transparent top cover, with an external knitted cup sleeve, placed on a round wooden coaster, with a round power button.\n3. Function: Can froth milk for both hot and cold.\n4. Label text: \"Brewista\" is printed on the body, and \"Coffee\" and coffee cup patterns are printed on the knitted sleeve.\n5. Price: CNY 399.\n6. Review: High appearance level, can be used as a countertop ornament, the author says it is slightly expensive but worth it.\n7. Size, model, material, purchase quantity: Illegible/not mentioned.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_ksffcpjo",
+    "kind": "image",
+    "author": "owner",
+    "name": "screenshot_xhs_my_teaser_notes.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a screenshot of a Xiaohongshu personal homepage and notes, serving as product reference/requirement inspiration material.\nInformation:\n- Category: Quiet milk frother (heating small home appliance).\n- Appearance and structure: Cream white cup body + walnut base, with a handle, buttons/interfaces on the base.\n- Markings: Capacity 240ml, heating temperature 65°C, focused on quietness.\n- Color and material: Cream white, walnut.\n- Text: Day1 I want to make a quiet milk frother; Day2 decided! Cream white + walnut, see you on Double 11; cream white cup that can heat.\n- Others: The author is an embedded engineer, users are asking for pre-sale and urging launch; model and quantity are illegible.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_m9z31o9n",
+    "kind": "doc",
+    "author": "owner",
+    "name": "competitor_tmall_link_share_card.txt",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Link description: A product card shared from a mobile phone, titled \"[A certain domestic brand] Fully automatic hot and cold electric milk frother for home use\", with a thumbnail of a cream-white product with a wood-grain base and a price tag of ¥399. She added a note: \"This is the one, help me check how much the cost is. I calculated that the ex-factory price should be around 120 hahaha\". The linked product page includes SKU options in three colors: \"cream white / cherry blossom pink / vintage green\", specifications \"basic model / gift box model (+¥40)\", and service tags \"7-day no-reason return / shipping insurance / one-year warranty\". At the bottom of the page, \"store ratings 4.8 / 4.7 / 4.6\" are shown.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 10,
+    "project_id": "pj_ol4gkakt",
+    "role": "owner",
+    "text": "Hi~ I'm based in Shanghai. I previously made a coffee scale, and now I want to make my second product, a milk frother. I soldered the board myself and all the functions work hahaha. I'm looking for a factory that can do small-batch trial production, starting with 500 units, and scaling up later. By the way, I want to ask if this kind of small appliance needs 3C certification? My previous sourcing agent told me 'no, no need', but I saw competing product detail pages all listing 3C, so I'm a bit confused 😅 Can you help me sort this out?",
+    "meta": {},
+    "created_at": 1796062194843
+   },
+   {
+    "seq": 29,
+    "project_id": "pj_ol4gkakt",
+    "role": "agent",
+    "text": "I've sorted out the brief first, and asked 4 small home appliance factories, 1 certification lab, and 1 engineering company. Don't just take one \"not needed\" for 3C: 220V, about 500W, heating liquid with a motor, a formal CCC determination must be done before launch, it's most likely unavoidable. Now waiting for their quotes and timelines, I'll help you compare prices when they come back.",
+    "meta": {},
+    "created_at": 1796062305726
+   },
+   {
+    "seq": 51,
+    "project_id": "pj_ol4gkakt",
+    "role": "agent",
+    "text": "None of the four factories took the 500-unit full package; the reasons center on new mold opening, 3C, waterproofing/noise reduction, and small volume. Certification and engineering parties have quoted: 3C determination at USD 300, 3–5 working days; PCB engineering around USD 7,000–9,000. I suggest ordering the 3C determination first; please choose on the decision card on the right.",
+    "meta": {},
+    "created_at": 1796062375126
+   },
+   {
+    "seq": 67,
+    "project_id": "pj_ol4gkakt",
+    "role": "owner",
+    "text": "Haha okay, let's order this USD 300 determination first; don't do the 620 screening for now. If the result says 3C is really needed, we'll talk then. I really know nothing about this—what exactly will I get after the determination? Is it a piece of paper saying \"do it\" or \"don't do it\"? And if it needs to be done, how long and how much does the whole 3C certification take? I need to be in the warehouse by October 10 for Double 11; is that still possible?",
+    "meta": {},
+    "created_at": 1796062446755
+   },
+   {
+    "seq": 68,
+    "project_id": "pj_ol4gkakt",
+    "role": "owner",
+    "text": "Decision: First decide on the first step: determine whether 3C certification is required → Order CCC applicability determination (first order the USD 300 CCC applicability determination, no screening added for now).",
+    "meta": {
+     "approval": "ap_wydlfghf"
+    },
+    "created_at": 1796062446760
+   },
+   {
+    "seq": 69,
+    "project_id": "pj_ol4gkakt",
+    "role": "system",
+    "text": "First payment: identity verification passed with one click (demo; licensed institutions will be connected for verification when launched). Ordered the testing and certification from Lian Testing (EQ-LAB-261201-0001); USD 300 goes into escrow.",
+    "meta": {},
+    "created_at": 1796062446760
+   },
+   {
+    "seq": 79,
+    "project_id": "pj_ol4gkakt",
+    "role": "system",
+    "text": "I can't connect on my end right now; I've noted everything you said and will automatically continue in one minute—no need to resend.",
+    "meta": {
+     "error": true,
+     "retry": true
+    },
+    "created_at": 1796062488850
+   },
+   {
+    "seq": 84,
+    "project_id": "pj_ol4gkakt",
+    "role": "owner",
+    "text": "Decision: EQ-LAB-261201-0001 testing and certification delivered: Confirm? → Not yet, don't release payment yet. I haven't seen the report content yet, please summarize the PDF conclusion for me: whether it belongs to the CCC catalog, what is the basis, the official certification cost and total cycle, and whether it is in time for warehousing on October 10; in addition, the original report must also be available for download and retention.",
+    "meta": {
+     "approval": "ap_s69elq9y"
+    },
+    "created_at": 1796062546987
+   },
+   {
+    "seq": 117,
+    "project_id": "pj_ol4gkakt",
+    "role": "system",
+    "text": "Still can't connect. Your materials and requirements are saved; I'll continue once the connection is restored. If it's urgent, you can first check the quotes that have come back in \"Negotiation\".",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796062678001
+   },
+   {
+    "seq": 126,
+    "project_id": "pj_ol4gkakt",
+    "role": "owner",
+    "text": "Oh, I just saw the order status on the right changed to Delivered. Let me download that PDF and take a quick look, hold on. Also, I just saw the brief says “the heated version basically won’t make it through the normal process” — what??? Then what am I supposed to do for Double 11??? I already posted a teaser on Xiaohongshu and my followers are asking about it… Is the cold-brew version route still viable? Don’t make me approve the engineering fee right now, I need a minute to process this 😭",
+    "meta": {},
+    "created_at": 1796062759109
+   },
+   {
+    "seq": 144,
+    "project_id": "pj_ol4gkakt",
+    "role": "owner",
+    "text": "I read the report and my heart sank haha… Anyway, first help me work out the cold-brew version route clearly: if we switch to making a cold-brew version without heating now, ① do we still need 3C? If yes, what testing is required, how much does it cost, and how long does it take? ② Give me a reverse-scheduled timeline from now to the October 10 warehouse entry, including the cost of each step; ③ How much per unit for 500 cold-brew units, and what’s the total investment? My budget for the first order is under 80,000, and if it exceeds 90,000 I’ll have to discuss it with my husband overnight. Don’t think I’m being too fussy 😭 I still want the wood-grain base and gift box, can we keep those?",
+    "meta": {},
+    "created_at": 1796062871482
+   }
+  ],
+  "trace": [
+   {
+    "seq": 27,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize prototypes, competitors, and the demand for the first batch of 500 units → Determine 3C certification requirements and trial production risks → Find 3-4 small home appliance/electronics factories and compliance service providers → Issue small-batch trial production and certification inquiries → Compare quotes after receiving them and let the boss make a decision.",
+    "created_at": 1796062213010,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 40,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Small-batch trial production of hot and cold milk frother (first batch of 500 units)\", 21 items, 3 purchase items, rough estimate, risk.",
+    "created_at": 1796062256965,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 51,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · small home appliance milk frother 220V heating motor 500 units small-batch trial production PCBA structure engineering Shanghai China",
+    "created_at": 1796062263469,
+    "title": "Search the network"
+   },
+   {
+    "seq": 52,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · testing and certification · Shanghai · CCC certification household liquid heating appliance milk frother GB safety EMC certification determination",
+    "created_at": 1796062263499,
+    "title": "Search the network"
+   },
+   {
+    "seq": 53,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · engineering · Shanghai · small home appliance product engineering PCB structural design safety rectification small-batch trial production",
+    "created_at": 1796062263501,
+    "title": "Search the network"
+   },
+   {
+    "seq": 59,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize prototypes, competitors, and the demand for the first batch of 500 units → Determine 3C certification requirements and trial production risks → Find 3-4 small home appliance/electronics factories and compliance service providers → Issue small-batch trial production and certification inquiries → Compare quotes after receiving them and let the boss make a decision.",
+    "created_at": 1796062267022,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 88,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "4 companies: Hello, we are in Shanghai and plan to develop a household 220V hot and cold electric milk frother. Currently, the customer's self-developed STM32 temperature control board has been run through on a breadboard, with functions including stopping heating at 65°C and 90-second cold frothing, and dry heating protection needs to be added later.",
+    "created_at": 1796062299502,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 89,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: Hello, we have a household 220V hot and cold electric milk frother planned for online sales in mainland China, with heating and motor stirring, reference specifications 220V~50Hz, about 500W, frothing 240ml/heating 300ml.",
+    "created_at": 1796062299505,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 90,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: Hello, we have a household 220V hot and cold electric milk frother that needs to be advanced from a self-made breadboard prototype to small-batch trial production. Existing STM32 control board, 220V to 12V isolation module, AMS1117-3.3, relay.",
+    "created_at": 1796062299506,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 95,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize prototypes, competitors, and the demand for the first batch of 500 units → Determine 3C certification requirements and trial production risks → Find 3-4 small home appliance/electronics factories and compliance service providers → Issue small-batch trial production and certification inquiries → Compare quotes after receiving them and let the boss make a decision.",
+    "created_at": 1796062302252,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 108,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Tuolan Electrical Appliance",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062306522,
+    "title": "decline"
+   },
+   {
+    "seq": 111,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Milan Trading",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062308405,
+    "title": "decline"
+   },
+   {
+    "seq": 113,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Xunpo Electric",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062308848,
+    "title": "decline"
+   },
+   {
+    "seq": 123,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Lian Testing",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062313343,
+    "title": "reply"
+   },
+   {
+    "seq": 125,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Liheng Engineering",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062314630,
+    "title": "reply"
+   },
+   {
+    "seq": 128,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Lanshuo Smart Electric",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062317512,
+    "title": "decline"
+   },
+   {
+    "seq": 181,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Small-batch trial production of hot and cold milk frother (first batch of 500 units)\", 4 items, 3 purchase items, rough estimate, risk.",
+    "created_at": 1796062357932,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 186,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize the prototype, competitor products, and requirements for the first batch of 500 units → determine 3C certification requirements and trial production risks → request quotes from small appliance factories, certification bodies, and engineering service providers → record reasons for factory rejections and service quotes → ask the boss to decide whether to start with 3C determination or EVT engineering → once EVT materials are ready, re-approach suitable complete machine factories",
+    "created_at": 1796062361891,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 211,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "request_approval",
+    "text": "First decision to make: whether to proceed with the 3C determination",
+    "created_at": 1796062371980,
+    "title": "Please make the call"
+   },
+   {
+    "seq": 304,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "money",
+    "name": "escrow",
+    "text": "Order EQ-LAB-261201-0001: USD 300 placed in escrow",
+    "created_at": 1796062446760,
+    "title": "escrow"
+   },
+   {
+    "seq": 339,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Opposite side",
+    "kind": "progress",
+    "name": "EQ-LAB-261201-0001",
+    "text": "Order EQ-LAB-261201-0001 has been opened. The CCC applicability determination document checklist has been sent to you. We are currently waiting for the milk frother prototype samples to be delivered to the Ningbo Yinzhou laboratory. The receiving information and batch label requirements have also been shared. I will update you once the samples arrive and are verified.",
+    "created_at": 1796062468556,
+    "title": "EQ-LAB-261201-0001"
+   },
+   {
+    "seq": 346,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Organize the prototype, competitor products, and requirements for the first batch of 500 units → determine 3C certification requirements and trial production risks → request quotes from small appliance factories, certification bodies, and engineering service providers → record reasons for factory rejections and service quotes → ask the boss to decide whether to start with 3C determination or EVT engineering → confirm deliverables, official CCC timeline and costs, and warehouse entry schedule with Li'an → once EVT materials are ready, re-approach suitable complete machine factories",
+    "created_at": 1796062473025,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 347,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Brief name: \"Small-batch trial production of hot/cold milk frothers (first batch of 500 units)\", 4 items, 1 purchase item, rough estimate, risk",
+    "created_at": 1796062473026,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 372,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Opposite side",
+    "kind": "progress",
+    "name": "EQ-LAB-261201-0001",
+    "text": "Order EQ-LAB-261201-0001: The milk frother prototype samples have been received and verified upon warehouse entry. The appearance, batch labels, and accompanying documents are complete. We have now started the structural verification and preliminary testing of key 60335-1 items for the CCC applicability determination. I will share the initial issue list once completed.",
+    "created_at": 1796062485887,
+    "title": "EQ-LAB-261201-0001"
+   },
+   {
+    "seq": 374,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062481247aff09cf7b5714dd9c720d0eaa1420ccb89da93\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062488848,
+    "title": "model"
+   },
+   {
+    "seq": 379,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Opposite side",
+    "kind": "progress",
+    "name": "EQ-LAB-261201-0001",
+    "text": "Order EQ-LAB-261201-0001: The CCC applicability determination report has been completed. The conclusion and subsequent GB 4706.1/EMC testing pathway have been compiled into a PDF and sent to you. This order is for a written determination opinion, not a CCC certificate. Please confirm release of payment once you have verified receipt.",
+    "created_at": 1796062495928,
+    "title": "EQ-LAB-261201-0001"
+   },
+   {
+    "seq": 385,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Review the Li'an CCC determination report and conclusion → follow up on official CCC costs, timeline, and reverse scheduling → update the brief and risk notes → remind the boss to confirm release of payment for testing deliverables → evaluate the PCB/EVT engineering start timeline in parallel",
+    "created_at": 1796062501877,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 414,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062509969b484278984b49ccab102c53b80c7b9099e6d26\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062517572,
+    "title": "model"
+   },
+   {
+    "seq": 467,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Request the report PDF and download method from Li'an → follow up on the basis for the CCC conclusion, official costs, and timeline → verify the feasibility of the October 10 warehouse entry reverse schedule → update the brief risks and delivery status → once the report is received, ask the boss to decide on payment release",
+    "created_at": 1796062553691,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 483,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "The boss has not yet confirmed payment release and needs to review the report content first. Please supplement and provide the following: 1) A downloadable link/attachment for the original official PDF report to ensure the buyer can retain it long-term. Please confirm whether the report bears the institution's seal, report number, date, and header. 2) Please directly excerpt the core conclusion of the report: this household 2",
+    "created_at": 1796062568587,
+    "title": "Tell them"
+   },
+   {
+    "seq": 496,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Lian Testing",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062582421,
+    "title": "reply"
+   },
+   {
+    "seq": 502,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Brief name: \"Small-batch trial production of hot/cold milk frothers (first batch of 500 units)\", 4 items, rough estimate, risk",
+    "created_at": 1796062587998,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 518,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606259604183236ed7e14891c8f88f0a72f9e042e4d3b949\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062603638,
+    "title": "model"
+   },
+   {
+    "seq": 524,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Request the report PDF and download method from Li'an → follow up on the basis for the CCC conclusion, official costs, and timeline → verify the feasibility of the October 10 warehouse entry reverse schedule → update the brief risks and delivery status → once the report is received, ask the boss to decide on payment release",
+    "created_at": 1796062617114,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 525,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Thank you for the excerpt. The boss has not yet seen the official PDF, so payment release cannot be confirmed for now. Please send the \"long-term download link\" directly to this conversation now, and confirm that the link can be downloaded without special permissions and how long it is valid. If the link has expired, please re-upload it. Additionally, please provide the following three points: 1) Report number, header, and issuance",
+    "created_at": 1796062617115,
+    "title": "Tell them"
+   },
+   {
+    "seq": 541,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Lian Testing",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062630754,
+    "title": "reply"
+   },
+   {
+    "seq": 560,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062638761b484278984b49ccab102c53b80c7b909b6b24c\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062646346,
+    "title": "party"
+   },
+   {
+    "seq": 573,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Small-batch trial production of hot/cold milk frother (first batch of 500 units)\", 6 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796062655174,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 584,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Request the report PDF and download method from Li'an → follow up on the basis for the CCC conclusion, official costs, and timeline → verify the feasibility of the October 10 warehouse entry reverse schedule → update the brief risks and delivery status → once the report is received, ask the boss to decide on payment release",
+    "created_at": 1796062662308,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 602,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062670400fd2bd636d0b0065d7569a1f9cc0e9b82470da9\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062678000,
+    "title": "model"
+   },
+   {
+    "seq": 607,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Check Li'an's latest reply and report attachment status → update the brief's deliverables, costs, and reverse schedule → explain the determination report and 3C path to the boss → wait for the boss to verify the PDF before deciding on payment release",
+    "created_at": 1796062684087,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 638,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Small-batch trial production of hot/cold milk frother (first batch of 500 units)\", 6 items, 1 purchase item, rough estimate, risk",
+    "created_at": 1796062708146,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 647,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062716302b484278984b49ccab102c53b80c7b9099bbe93\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062723935,
+    "title": "model"
+   },
+   {
+    "seq": 715,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062767457f9ead4448922f8f0cebf0ae02d9ef39c7542d9\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062775040,
+    "title": "model"
+   },
+   {
+    "seq": 752,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062791922cabb32cc2b1ab4e6c21fe3786b46709caec764\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062799543,
+    "title": "model"
+   },
+   {
+    "seq": 835,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Ask Li'an to re-determine 3C and testing fee cycles for the cold-froth version → ask Liheng to recalculate engineering and prototype costs for the no-heating low-voltage solution → find small-batch factories for cold-froth/stirring cups and request quotes → compile the reverse schedule, per-unit cost, and total investment → assess whether the wood-grain base and gift box can be retained",
+    "created_at": 1796062876817,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 858,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · cold frother, electric milk frother, stirring cup, small motor, small home appliance, 500 units, small-batch trial production, assembly, Shanghai, China",
+    "created_at": 1796062901082,
+    "title": "Search the network"
+   },
+   {
+    "seq": 859,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "After reviewing the heated version determination, the boss wants to evaluate a \"cold-froth version without heating.\" Please provide a revised compliance scope and quote for online sales in mainland China, and try to give a budget range today: Product to be revised: household electric cold-froth/cold milk frother, retaining only motor stirring/frothing with 90-second timer; remove heating element,",
+    "created_at": 1796062901117,
+    "title": "Tell them"
+   },
+   {
+    "seq": 860,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "The boss wants to switch to evaluating a \"no-heating cold-froth version.\" Please recalculate the engineering path and rough budget for this direction (no need to go deep into design yet, just give a range): Product: household electric cold-froth/cold milk frother, only motor stirring/frothing, 90-second timer, button/indicator light/stall protection; remove heating element, NTC",
+    "created_at": 1796062901118,
+    "title": "Tell them"
+   },
+   {
+    "seq": 863,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 02179606290198591086942d6b69e2d45a41d49ebee6cb967678b\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062902054,
+    "title": "party"
+   },
+   {
+    "seq": 864,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 02179606290276391086942d6b69e2d45a41d49ebee6cb97eb466\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062902818,
+    "title": "party"
+   },
+   {
+    "seq": 893,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796062909247b484278984b49ccab102c53b80c7b909d30587\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062909378,
+    "title": "model"
+   },
+   {
+    "seq": 898,
+    "project_id": "pj_ol4gkakt",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796062911059b484278984b49ccab102c53b80c7b909685991\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062911130,
+    "title": "model"
+   }
+  ],
+  "threads": [
+   {
+    "id": "th_qnrpb1tk",
+    "project_id": "pj_ol4gkakt",
+    "party_id": "pt_s071",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062299503,
+    "updated_at": 1796062306522,
+    "party": {
+     "id": "pt_s071",
+     "kind": "factory",
+     "name": "Tuolan Electrical Appliance",
+     "full_name": "Cixi Tuolan Electrical Appliance Co., Ltd. (simulated)",
+     "city": "Cixi",
+     "country": "China",
+     "type": "Factory",
+     "business": "Small home appliances: 1.7L stainless steel electric kettle (auto shut-off), 4.5L mechanical knob air fryer, 3L top-fill ultrasonic humidifier",
+     "certs": [
+      "ISO 9001:2015",
+      "BSCI",
+      "CB (IEC 60335)",
+      "CE-LVD/EMC + GS",
+      "EAC",
+      "KC"
+     ],
+     "products": [
+      {
+       "sku": "TL-KT17A",
+       "name": "1.7L stainless steel electric kettle (auto shut-off)",
+       "spec": {
+        "Capacity": "1.7L",
+        "Power": "220-240V 1850W / 110-120V 1500W",
+        "Inner pot": "One-piece drawn 304 stainless steel",
+        "Plug": "EU/UK/US/AU according to destination country",
+        "Function": "Auto shut-off when boiling, boil-dry protection, 360° base",
+        "material": "304 stainless steel + food-grade PP handle",
+        "custom": "Shell color, silk-screen/laser logo, color box, plug voltage, instruction manual language; first order can be relaxed to 100–300 units but unit price follows the 100-unit tier"
+       },
+       "moq": 100,
+       "list_price": 8.9,
+       "lead_days": 35
+      },
+      {
+       "sku": "TL-AF45D",
+       "name": "4.5L mechanical knob air fryer",
+       "spec": {
+        "Capacity": "4.5L",
+        "Power": "1400W(220V)/1300W(110V)",
+        "Control": "Dual mechanical knobs 0–60min / 80–200°C",
+        "Frying basket": "Non-stick coating, removable and washable",
+        "Dimensions": "Approx. 30×28×33cm",
+        "material": "PP shell + aluminum-plated inner pot non-stick frying basket",
+        "custom": "Panel silk-screen, knob color matching, custom color box, voltage and plug; touch-screen models require separate mold opening, MOQ raised to 2000"
+       },
+       "moq": 100,
+       "list_price": 26.5,
+       "lead_days": 45
+      },
+      {
+       "sku": "TL-HM30U",
+       "name": "3L top-fill ultrasonic humidifier",
+       "spec": {
+        "Capacity": "3L",
+        "Mist output": "280ml/h adjustable",
+        "Noise": "≤35dB",
+        "Function": "Auto shut-off when water is low, optional warm night light",
+        "Power supply": "220-240V or 110-120V",
+        "material": "ABS shell + PP water tank",
+        "custom": "Shell color, logo, night light color, packaging; fragrance box accessories can be added as options"
+       },
+       "moq": 300,
+       "list_price": 9.8,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling: USD 43 per item, shipped within 8 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 16,
+      "thread_id": "th_qnrpb1tk",
+      "sender": "buyer",
+      "text": "Hello, we are based in Shanghai and plan to develop a 220V household electric milk frother with both hot and cold functions. The customer's in-house STM32 temperature control board has already been validated on a perfboard, with functions including stopping heating at 65°C and 90-second cold frothing; dry-boil protection will be added later. Design direction: cream-white cup body + walnut/wood-grain base; reference capacity of 240ml for frothing and 300ml for heating, power around 500W; food-contact parts should be 304 stainless steel. The first batch is planned as a small trial production run of 500 units, with potential for larger volumes later.\n\nPlease evaluate and provide a quote:\n1) Can you handle small-batch NPI from the existing prototype through PCB, structure, and full assembly? What materials do you need the customer to provide?\n2) For the 500-unit trial production, what is the approximate unit price range, and which materials are included/excluded? What are the tiered prices for 500/1000/3000 units?\n3) Engineering costs: one-time fees for schematic/PCB redrawing or board review, structural prototypes, tooling/fixtures, test racks, aging racks, etc.\n4) How many units are recommended for the sampling stage, and what are the costs and lead time? What is the lead time for the 500-unit trial production?\n5) Safety design: how do you handle dry-boil protection, over-temperature protection, fuses/thermostats, water ingress protection, electrical clearance, and food-contact material certifications?\n6) CCC certification for sales in mainland China: based on your experience, please advise whether this type of product falls under the CCC catalog. Can the factory support sample submission, remediation, and provide key component certificates? If uncertain, can you work with a laboratory to first determine applicability?\n7) The noise target is below 55dB; can you optimize the motor, stirring shaft, damping, and structure to achieve this?\n8) Payment terms, warranty, defective product handling, NDA, and ownership of PCB/structure/firmware.\n\nPlease indicate whether your company is a factory or a trading company, whether you have produced similar milk frothers/stirring and heating small appliances, and whether you can provide case studies or production line photos. Thank you.",
+      "payload": null,
+      "created_at": 1796062299503
+     },
+     {
+      "seq": 33,
+      "thread_id": "th_qnrpb1tk",
+      "sender": "party",
+      "text": "Unable to take on this project. Reasons:\n1. Milk frothers are not in our current product category (we only make 1.7L kettles, 4.5L air fryers, and 3L humidifiers), so we have no existing public molds or similar mass production experience.\n2. There is no ID industrial design; you need to provide the complete 3D models for the appearance, cup body, and base structure. We do not take on projects involving NPI from perfboard to finished product, waterproofing, and <55dB noise reduction, as we have no acoustic testing equipment.\n3. We are not qualified to handle CCC certification for mainland China, and we do not accept first orders that require CCC-compliant shipments.\nSuggestion: Find a factory with experience in liquid heating and stirring appliances that can also handle CCC certification. We can only supply our existing public mold products.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062306522
+     }
+    ]
+   },
+   {
+    "id": "th_qgnt5628",
+    "project_id": "pj_ol4gkakt",
+    "party_id": "pt_s074",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062299503,
+    "updated_at": 1796062308849,
+    "party": {
+     "id": "pt_s074",
+     "kind": "factory",
+     "name": "Xunpo Electric",
+     "full_name": "Foshan Shunde Xunpo Electrical Appliance Co., Ltd. (simulated)",
+     "city": "Shunde, Foshan",
+     "country": "China",
+     "type": "Factory",
+     "business": "Small appliances: 1.5L glass electric kettle (blue-light base), 1800W standing garment steamer (dual-rod), 4.5L evaporative mist-free humidifier",
+     "certs": [
+      "ISO 9001:2015",
+      "BSCI",
+      "ETL (UL standard)",
+      "CB + CE + GS",
+      "KC",
+      "SASO / SABER"
+     ],
+     "products": [
+      {
+       "sku": "XP-KT15G",
+       "name": "1.5L glass electric kettle (blue-light base)",
+       "spec": {
+        "Capacity": "1.5L",
+        "Power": "1850W(220V)/1500W(120V)",
+        "Kettle body": "High borosilicate glass",
+        "Heating plate": "Hidden 304 stainless steel",
+        "Function": "Strix-class equivalent thermostat, boil-dry protection, blue LED",
+        "material": "High borosilicate glass + 304 stainless steel heating plate + PP base",
+        "custom": "Base color, logo, color box, voltage/plug, LED color; thermostat brand can be specified (price difference charged separately)"
+       },
+       "moq": 500,
+       "list_price": 9.6,
+       "lead_days": 30
+      },
+      {
+       "sku": "XP-GS18F",
+       "name": "1800W standing garment steamer (dual-rod)",
+       "spec": {
+        "Power": "1800W(220V)/1400W(120V)",
+        "Steam output": "35g/min",
+        "Water tank": "1.6L",
+        "Stand": "Aluminum alloy dual telescopic rods",
+        "Function": "5 steam levels, trouser crease clip, drip protection",
+        "material": "ABS head + aluminum rods + stainless steel nozzle",
+        "custom": "Head color, nozzle panel, logo, packaging, steam levels; hanger accessories can be configured per channel requirements"
+       },
+       "moq": 500,
+       "list_price": 21.5,
+       "lead_days": 35
+      },
+      {
+       "sku": "XP-HM45E",
+       "name": "4.5L evaporative mist-free humidifier",
+       "spec": {
+        "Capacity": "4.5L",
+        "Humidification capacity": "350ml/h evaporative",
+        "Noise": "Sleep mode ≤28dB",
+        "Function": "Constant humidity setting, filter replacement reminder, top-fill",
+        "Filter": "Washable fiber evaporative core",
+        "material": "ABS housing + PP water tank + fiber evaporative filter",
+        "custom": "Housing color, humidity display unit, logo, color box, filter specs; App-enabled models require evaluation and a separate project"
+       },
+       "moq": 1000,
+       "list_price": 17.8,
+       "lead_days": 35
+      }
+     ],
+     "sample": "Sampling: USD 57 per item, shipped within 9 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 17,
+      "thread_id": "th_qgnt5628",
+      "sender": "buyer",
+      "text": "Hello, we are based in Shanghai and plan to develop a 220V household electric milk frother with both hot and cold functions. The customer's in-house STM32 temperature control board has already been validated on a perfboard, with functions including stopping heating at 65°C and 90-second cold frothing; dry-boil protection will be added later. Design direction: cream-white cup body + walnut/wood-grain base; reference capacity of 240ml for frothing and 300ml for heating, power around 500W; food-contact parts should be 304 stainless steel. The first batch is planned as a small trial production run of 500 units, with potential for larger volumes later.\n\nPlease evaluate and provide a quote:\n1) Can you handle small-batch NPI from the existing prototype through PCB, structure, and full assembly? What materials do you need the customer to provide?\n2) For the 500-unit trial production, what is the approximate unit price range, and which materials are included/excluded? What are the tiered prices for 500/1000/3000 units?\n3) Engineering costs: one-time fees for schematic/PCB redrawing or board review, structural prototypes, tooling/fixtures, test racks, aging racks, etc.\n4) How many units are recommended for the sampling stage, and what are the costs and lead time? What is the lead time for the 500-unit trial production?\n5) Safety design: how do you handle dry-boil protection, over-temperature protection, fuses/thermostats, water ingress protection, electrical clearance, and food-contact material certifications?\n6) CCC certification for sales in mainland China: based on your experience, please advise whether this type of product falls under the CCC catalog. Can the factory support sample submission, remediation, and provide key component certificates? If uncertain, can you work with a laboratory to first determine applicability?\n7) The noise target is below 55dB; can you optimize the motor, stirring shaft, damping, and structure to achieve this?\n8) Payment terms, warranty, defective product handling, NDA, and ownership of PCB/structure/firmware.\n\nPlease indicate whether your company is a factory or a trading company, whether you have produced similar milk frothers/stirring and heating small appliances, and whether you can provide case studies or production line photos. Thank you.",
+      "payload": null,
+      "created_at": 1796062299504
+     },
+     {
+      "seq": 37,
+      "thread_id": "th_qgnt5628",
+      "sender": "party",
+      "text": "Hello, we are a factory in Shunde, Foshan (210 employees, making electric kettles, garment steamers, and evaporative humidifiers), not a trading company. However, this hot/cold milk frother is an all-new structure with motor stirring and heating, and is not based on any existing public mold. With only 500 units and the need for PCB redesign, waterproofing, noise reduction, and CCC engineering, we are conservative about deep development. At this stage, we do not recommend that our factory take on the full NPI package, so as not to delay your Double 11 timeline.\n\nBoundaries we can support: If the project is later changed to be derived from an existing public mold platform (such as a glass electric kettle), or if we only take on part of the final assembly/testing, we can reassess. We suggest your company find a factory that already has public molds for milk frothers or stirring/heating products, and first sign an NDA to lock the BOM and CCC applicability. We have no comparable milk frother cases to provide, and we do not want to mislead you.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062308849
+     }
+    ]
+   },
+   {
+    "id": "th_5j3y235u",
+    "project_id": "pj_ol4gkakt",
+    "party_id": "pt_s073",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062299504,
+    "updated_at": 1796062317513,
+    "party": {
+     "id": "pt_s073",
+     "kind": "factory",
+     "name": "Lanshuo Smart Electric",
+     "full_name": "Foshan Shunde Lanshuo Smart Electric Co., Ltd. (simulated)",
+     "city": "Shunde, Foshan",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Small appliances: 5.8L touch-screen visible air fryer, 1.2L heating blender (with soundproof cover), 2200W handheld garment steamer (folding board 2-in-1)",
+     "certs": [
+      "ISO 9001 / ISO 14001",
+      "BSCI + Sedex(SMETA 4-pillar)",
+      "ETL (UL standard)",
+      "CB + CE + GS",
+      "LFGB / FDA food contact",
+      "GS (garment steamer LS-GS series)"
+     ],
+     "products": [
+      {
+       "sku": "LS-AF58T",
+       "name": "5.8L touch-screen visible air fryer",
+       "spec": {
+        "Capacity": "5.8L",
+        "Power": "1700W(220V)/1500W(120V)",
+        "Control": "Touch panel with 8 preset menus",
+        "Viewing window": "Visible window + oven light",
+        "Frying basket": "Double-layer non-stick removable dishwasher-safe",
+        "material": "Cold-rolled steel powder-coated shell + aluminized non-stick inner pot + tempered glass viewing window",
+        "custom": "UI language, panel logo, color box / mail-order box (passes drop test), voltage plug, menu curves adjusted to customer's recipe"
+       },
+       "moq": 1000,
+       "list_price": 34.5,
+       "lead_days": 50
+      },
+      {
+       "sku": "LS-BL12H",
+       "name": "1.2L heated blender (soundproof hood model)",
+       "spec": {
+        "Capacity": "1.75L cold blending / 1.2L hot drinks",
+        "Power": "Blending 1000W + Heating 800W",
+        "Speed": "28000rpm",
+        "Noise": "With soundproof hood ≤72dB",
+        "Programs": "9 programs including soy milk / thick soup / smoothie",
+        "material": "Borosilicate glass jar + 304 stainless steel blade assembly + ABS base",
+        "custom": "Customizable programs, panel language, jar scale units (oz/ml), voltage, color box; blade angle adjustable based on ingredient requirements"
+       },
+       "moq": 500,
+       "list_price": 46,
+       "lead_days": 55
+      },
+      {
+       "sku": "LS-GS22P",
+       "name": "2200W handheld garment steamer (2-in-1 with folding ironing board)",
+       "spec": {
+        "Power": "2200W(220V)/1500W(120V)",
+        "Steam output": "32g/min continuous",
+        "Water tank": "260ml detachable",
+        "Function": "Folding ironing board, both flat and hanging ironing, descaling reminder",
+        "material": "PC shell + ceramic glaze ironing plate + stainless steel heating element",
+        "custom": "Shell color, ironing plate coating, logo, packaging, steam level curve"
+       },
+       "moq": 1000,
+       "list_price": 15.8,
+       "lead_days": 45
+      }
+     ],
+     "sample": "Sampling USD 88 per model, shipped within 12 days.",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 18,
+      "thread_id": "th_5j3y235u",
+      "sender": "buyer",
+      "text": "Hello, we are based in Shanghai and plan to develop a 220V household electric milk frother with both hot and cold functions. The customer's in-house STM32 temperature control board has already been validated on a perfboard, with functions including stopping heating at 65°C and 90-second cold frothing; dry-boil protection will be added later. Design direction: cream-white cup body + walnut/wood-grain base; reference capacity of 240ml for frothing and 300ml for heating, power around 500W; food-contact parts should be 304 stainless steel. The first batch is planned as a small trial production run of 500 units, with potential for larger volumes later.\n\nPlease evaluate and provide a quote:\n1) Can you handle small-batch NPI from the existing prototype through PCB, structure, and full assembly? What materials do you need the customer to provide?\n2) For the 500-unit trial production, what is the approximate unit price range, and which materials are included/excluded? What are the tiered prices for 500/1000/3000 units?\n3) Engineering costs: one-time fees for schematic/PCB redrawing or board review, structural prototypes, tooling/fixtures, test racks, aging racks, etc.\n4) How many units are recommended for the sampling stage, and what are the costs and lead time? What is the lead time for the 500-unit trial production?\n5) Safety design: how do you handle dry-boil protection, over-temperature protection, fuses/thermostats, water ingress protection, electrical clearance, and food-contact material certifications?\n6) CCC certification for sales in mainland China: based on your experience, please advise whether this type of product falls under the CCC catalog. Can the factory support sample submission, remediation, and provide key component certificates? If uncertain, can you work with a laboratory to first determine applicability?\n7) The noise target is below 55dB; can you optimize the motor, stirring shaft, damping, and structure to achieve this?\n8) Payment terms, warranty, defective product handling, NDA, and ownership of PCB/structure/firmware.\n\nPlease indicate whether your company is a factory or a trading company, whether you have produced similar milk frothers/stirring and heating small appliances, and whether you can provide case studies or production line photos. Thank you.",
+      "payload": null,
+      "created_at": 1796062299504
+     },
+     {
+      "seq": 46,
+      "thread_id": "th_5j3y235u",
+      "sender": "party",
+      "text": "Hello, we are a factory integrating industry and trade in Shunde, Foshan (860 employees, with our own mold shop/lab/12 final assembly lines). We have long made air fryers, heating blenders, and garment steamers, and have engineering experience with stirring + heating products. However, this hot/cold milk frother is not within our existing public mold product line; it is a brand-new development that requires opening a complete new tool, so the NPI investment is significant.\n\nWe are sorry that we cannot take on the 500-unit first trial production: our MOQ is 500 units per model, but that applies to mature public mold revisions. For a newly tooled product, 500 units in the first batch is far from enough to amortize the tooling and engineering investment. We will not jump the queue for this volume, and if we force it, neither delivery nor quality can be guaranteed, which would be irresponsible to you.\n\nA few honest points for your decision:\n1) CCC: A 220V household liquid heating/stirring appliance of about 500W most likely falls within the CCC catalog (the specific classification needs the lab to make an applicability determination per the implementation rules; we cannot guarantee it based on experience). We can cooperate on sample submission, rectification, and providing key safety component certificates, but the CCC certificate holder, fees, and timeline need to be discussed separately. We mainly export, and are more familiar with ETL/GS/CB/CE; domestic CCC is not our main area.\n2) Capability boundary: We do not make Wi-Fi/App-connected models. A wired heating/stirring product like a milk frother itself is feasible; however, <55dB noise, base rinse waterproofing, dry-burn protection, etc. all require redoing engineering verification from structure to PCB. We suggest doing EVT/DVT prototypes first before discussing trial production.\n3) Feasible cooperation path suggestions:\n   - Option A: If your rolling 12-month volume can reach 5,000+ units, we can set it up as a brand-new development project. Tooling costs are about $25,000–60,000, and NRE is around $35,000–80,000. First sign an NDA, complete a specification confirmation sheet, and then quote the complete unit price.\n   - Option B: At the 500-unit first batch stage, we suggest you find an electronics assembly factory specializing in small-batch NPI to complete the PCB transfer and first trial production. Once the product is finalized, verified, and volume picks up, transfer it to us for tooling and mass production, so the total cost is more reasonable.\n\nIf you prefer Option A, please provide: estimated target 12-month volume, final capacity/power definition, ID drawings or reference machine photos, self-developed board schematic and BOM, CCC certificate holder requirements, and target tax-included price range delivered to Shanghai. We will then evaluate project approval. We can sign an NDA first, and you are also welcome to visit our Shunde factory and lab (please book 3 working days in advance).",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062317513
+     }
+    ]
+   },
+   {
+    "id": "th_drs9pz8l",
+    "project_id": "pj_ol4gkakt",
+    "party_id": "pt_s075",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062299505,
+    "updated_at": 1796062308405,
+    "party": {
+     "id": "pt_s075",
+     "kind": "factory",
+     "name": "Milan Trading",
+     "full_name": "Zhongshan Milan Trading Co., Ltd. (simulated)",
+     "city": "Zhongshan",
+     "country": "China",
+     "type": "Trading company",
+     "business": "Small home appliances: 4.2L retro knob air fryer (in-house ID design), 1.0L temperature-controlled pour-over kettle (gooseneck), 2.8L wood-grain aroma humidifier (ambient light model)",
+     "certs": [
+      "CE / CB",
+      "ETL",
+      "ISO 9001"
+     ],
+     "products": [
+      {
+       "sku": "ML-AF42R",
+       "name": "4.2L retro knob air fryer (in-house ID design)",
+       "spec": {
+        "Capacity": "4.2L",
+        "Power": "1400W(220V)/1300W(120V)",
+        "Control": "Retro dual knobs + temperature dial",
+        "Appearance": "Cream white / dark green / matte black, off-the-shelf",
+        "Frying basket": "Non-stick, detachable",
+        "material": "PP shell with rubberized paint + aluminum-plated non-stick fry basket",
+        "custom": "Color (Pantone matching), knob texture, logo, gift box packaging, manual design; minor structural changes can be evaluated (hand-built prototype first)"
+       },
+       "moq": 500,
+       "list_price": 29.5,
+       "lead_days": 50
+      },
+      {
+       "sku": "ML-KT10T",
+       "name": "1.0L temperature-controlled pour-over kettle (gooseneck)",
+       "spec": {
+        "Capacity": "1.0L",
+        "Power": "1200W(220V)/1000W(120V)",
+        "Thermostat": "±1°C PID temperature control, 40–100°C",
+        "Spout": "Gooseneck",
+        "Base": "LCD temperature display, 60min keep-warm",
+        "material": "304 stainless steel body + walnut wood-grain handle + PP base",
+        "custom": "Handle material/color, base UI, temperature unit °F/°C, full brand packaging; crowdfunding clients can start with 20 engineering samples"
+       },
+       "moq": 500,
+       "list_price": 24.8,
+       "lead_days": 45
+      },
+      {
+       "sku": "ML-HM28W",
+       "name": "2.8L wood-grain aroma humidifier (ambient light model)",
+       "spec": {
+        "Capacity": "2.8L",
+        "Mist output": "250ml/h",
+        "Lighting": "Simulated flame ambient light / warm light, two modes",
+        "Function": "Timer 1/3/6h, auto shut-off when water runs out",
+        "Noise": "≤32dB",
+        "material": "PP water-transfer wood-grain shell + ABS base",
+        "custom": "Wood grain texture, lighting effects, essential oil compartment design, packaging; can bundle essential oils as gift set (essential oils quoted separately)"
+       },
+       "moq": 1000,
+       "list_price": 12.6,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling USD 70 per model, shipped within 7 days.",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 19,
+      "thread_id": "th_drs9pz8l",
+      "sender": "buyer",
+      "text": "Hello, we are based in Shanghai and plan to develop a 220V household electric milk frother with both hot and cold functions. The customer's in-house STM32 temperature control board has already been validated on a perfboard, with functions including stopping heating at 65°C and 90-second cold frothing; dry-boil protection will be added later. Design direction: cream-white cup body + walnut/wood-grain base; reference capacity of 240ml for frothing and 300ml for heating, power around 500W; food-contact parts should be 304 stainless steel. The first batch is planned as a small trial production run of 500 units, with potential for larger volumes later.\n\nPlease evaluate and provide a quote:\n1) Can you handle small-batch NPI from the existing prototype through PCB, structure, and full assembly? What materials do you need the customer to provide?\n2) For the 500-unit trial production, what is the approximate unit price range, and which materials are included/excluded? What are the tiered prices for 500/1000/3000 units?\n3) Engineering costs: one-time fees for schematic/PCB redrawing or board review, structural prototypes, tooling/fixtures, test racks, aging racks, etc.\n4) How many units are recommended for the sampling stage, and what are the costs and lead time? What is the lead time for the 500-unit trial production?\n5) Safety design: how do you handle dry-boil protection, over-temperature protection, fuses/thermostats, water ingress protection, electrical clearance, and food-contact material certifications?\n6) CCC certification for sales in mainland China: based on your experience, please advise whether this type of product falls under the CCC catalog. Can the factory support sample submission, remediation, and provide key component certificates? If uncertain, can you work with a laboratory to first determine applicability?\n7) The noise target is below 55dB; can you optimize the motor, stirring shaft, damping, and structure to achieve this?\n8) Payment terms, warranty, defective product handling, NDA, and ownership of PCB/structure/firmware.\n\nPlease indicate whether your company is a factory or a trading company, whether you have produced similar milk frothers/stirring and heating small appliances, and whether you can provide case studies or production line photos. Thank you.",
+      "payload": null,
+      "created_at": 1796062299505
+     },
+     {
+      "seq": 35,
+      "thread_id": "th_drs9pz8l",
+      "sender": "party",
+      "text": "Hello, thank you for your trust. First, an honest note: Mylan is a product-development trading company based in Zhongshan, not a factory; our production lines are at partner factories in Shunde/Zhongshan. We mainly make air fryers, pour-over coffee kettles, and aroma humidifiers, and have no comparable mass-production cases for milk frothers.\n\nFor this item, we suggest not taking on the full NPI package for now, for three reasons: ① 220V/500W liquid heating + motor stirring is a high-risk structure that requires redoing the safety circuit and dry-burn protection; it cannot simply reuse a perfboard; ② applicability to the Chinese mainland CCC catalog needs to be determined by a lab first, and our existing certificates are in the CE/CB/ETL system, so we do not handle CCC agency services; ③ 500 units including tooling and test jigs is not economical for factory scheduling or amortization.\n\nIf you are willing, we can only do the upfront work: ID/structural proposal, prototype verification, and coordinating with a third-party lab for CCC applicability determination. For mass production, we suggest finding a factory qualified for liquid heating appliances.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062308405
+     }
+    ]
+   },
+   {
+    "id": "th_myddstcj",
+    "project_id": "pj_ol4gkakt",
+    "party_id": "pt_v09",
+    "line_id": "",
+    "topic": "service",
+    "service": "lab",
+    "status": "negotiating",
+    "offer": {
+     "price": 300,
+     "unit": "item",
+     "days": 5,
+     "service": "CCC applicability determination",
+     "notes": "PDF re-uploaded as an order attachment; report number LAB-CCC-2026-1128, with business seal, not CNAS seal. The CCC budget of USD 7,000–15,000 is an estimate from our partner organization; rectification retesting and random testing of key components are charged separately.",
+     "currency": "USD",
+     "at": 1796062630754,
+     "cancel": "70% refunded before preprocessing starts; non-refundable after preprocessing starts (sample has been destroyed)."
+    },
+    "buyer_turns": 4,
+    "busy": 0,
+    "created_at": 1796062299506,
+    "updated_at": 1796062902053,
+    "party": {
+     "id": "pt_v09",
+     "kind": "service",
+     "name": "Lian Testing",
+     "type": "Service company",
+     "cities": [
+      "Ningbo"
+     ],
+     "services": [
+      "Testing and certification: USD 1,150 / model, UN38.3 lithium battery transport safety testing (T.1–T.8) + transport identification certificate: USD 1,150/cell model; USD 1,480/battery pack model (main item price non-negotiable) per model (altitude simulation, thermal test, vibration, shock, external short circuit, impact/crush, overcharge, forced discharge; English Test Summary issued (Test Summary, conforming to UN Manual of Tests and Criteria Rev.8 format) + air/sea transport identification certificate); IEC 62133-2:2017 portable lithium cell/battery safety: USD 1,680/model; USD 780/model for derived models in the same series (main item price non-negotiable) per model (continuous low-rate charging, vibration, high-temperature enclosure stress, temperature cycling, external short circuit, free fall, crush, overcharge, forced discharge; report can be converted to CB (certificate conversion fee and cooperating NCB fee charged separately)); IEC/EN 60335-1 household appliance safety key item screening (not full testing): USD 620/model (including marking instructions, protection against electric shock, input power, heating, leakage current, moisture resistance, abnormal operation) per model (the above key clauses; does not include full structural creepage distance assessment, component certification verification, or EMC; a full compliance report requires separate discussion); EMC pre-test (EN 55014-1/-2 or EN 61000 series, rented anechoic chamber): USD 480/half day (4 hours); USD 850/full day per half day (radiated disturbance, conducted disturbance, electrostatic discharge, surge and other predictive scans; data and rectification recommendations provided, not a formal compliance report)"
+     ],
+     "cancel": "70% refundable before pre-processing starts; non-refundable after pre-processing starts (samples have been destroyed)",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 20,
+      "thread_id": "th_myddstcj",
+      "sender": "buyer",
+      "text": "Hello, we have a household 220V hot/cold electric milk frother planned for online sales in mainland China, with heating and motorized stirring, reference specs 220V~50Hz, approx. 500W, frothing 240ml/heating 300ml, food-contact parts in 304 stainless steel. The customer's in-house STM32 control board is currently at the prototype stage, with functions to stop heating at 65°C and cold froth for 90 seconds, and dry-run protection is being added.\n\nPlease quote and advise:\n1) Does this product require mandatory CCC certification in the Chinese market? Please state the basis for determination by product category, function, heating power and structure; what technical documents are needed for a formal determination?\n2) If it falls under CCC, please provide the certification process, test standards, sample quantity, lead time, fees, factory inspection requirements, critical component requirements and recommended time-to-market.\n3) If a determination cannot be made based on the description alone, please quote the price and lead time for a \"CCC applicability determination\" service.\n4) Also please quote the fees for GB 4706.1 and special standards related to liquid heating/stirring, EMC and other pre-tests or preliminary tests.\n5) Recommendations and fees for testing food-contact materials against Chinese GB standards.\n6) A list of safety issues that should be addressed in advance at the prototype stage.\n\nWe currently only need to assess the compliance path and budget; formal documents can be provided later under an NDA. Thank you.",
+      "payload": null,
+      "created_at": 1796062299506
+     },
+     {
+      "seq": 44,
+      "thread_id": "th_myddstcj",
+      "sender": "party",
+      "text": "Hello, Mi Zheng. A formal CCC determination cannot be made based on the description alone: 220V, approx. 500W with liquid heating, it is tentatively treated as a household liquid heater under CCC, and it is necessary to verify whether it falls under GB 4706.1 and the corresponding special requirements; the stirring motor also involves EMC. A formal determination requires the nameplate, structural exploded view, heating/temperature control/fuse protection, PCB, BOM, and critical component certificates.\n\nOur company can first conduct an applicability determination + 60335-1 key item/EMC preliminary test; CCC certification, factory inspection and food-contact material GB testing need to be referred to partner bodies, with fees charged separately.\n\nQuote:\n- CCC applicability determination: USD 300, 3–5 working days\n- IEC/EN 60335-1 key item screening (not full testing, not a CCC report): USD 620/model, 7–10 working days\n- EMC pre-test: USD 480/half day; USD 850/day, subject to anechoic chamber availability, usually 10–15 working days\n- Case opening fee USD 80, deductible; report copy USD 25/copy; sample disposal USD 40.\n\nIt is recommended to first provide the specification sheet, circuit diagram, temperature control protection scheme and structural waterproofing description.",
+      "payload": {
+       "offer": {
+        "price": 300,
+        "unit": "item",
+        "days": 5,
+        "service": "CCC applicability determination",
+        "notes": "Applicability determination USD 300/item, 3–5 working days; 60335-1 key item screening USD 620/model, 7–10 working days; EMC pre-test USD 480/half day or USD 850/day; case opening fee USD 80 deductible, report copy USD 25/copy, sample disposal USD 40. CCC certification, factory inspection and food-contact material testing need to be referred to partner bodies and charged separately.",
+        "currency": "USD",
+        "at": 1796062313344
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062313344
+     },
+     {
+      "seq": 126,
+      "thread_id": "th_myddstcj",
+      "sender": "platform",
+      "text": "Platform: confirmed and ordered by the buyer (EQ-LAB-261201-0001), USD 300 has been deposited into escrow and will be released by milestone: full amount (after you confirm delivery). Please start work.",
+      "payload": {
+       "kind": "order",
+       "order": "od_qpqirxz"
+      },
+      "created_at": 1796062446760
+     },
+     {
+      "seq": 142,
+      "thread_id": "th_myddstcj",
+      "sender": "party",
+      "text": "Order EQ-LAB-261201-0001 has been opened. The CCC applicability determination document checklist has been sent to you. We are currently waiting for the milk frother prototype samples to be delivered to the Ningbo Yinzhou laboratory. The receiving information and batch label requirements have also been shared. I will update you once the samples arrive and are verified.",
+      "payload": {
+       "kind": "progress",
+       "stage": "Waiting for samples to arrive at the laboratory"
+      },
+      "created_at": 1796062468556
+     },
+     {
+      "seq": 152,
+      "thread_id": "th_myddstcj",
+      "sender": "party",
+      "text": "Order EQ-LAB-261201-0001: The milk frother prototype samples have been received and verified upon warehouse entry. The appearance, batch labels, and accompanying documents are complete. We have now started the structural verification and preliminary testing of key 60335-1 items for the CCC applicability determination. I will share the initial issue list once completed.",
+      "payload": {
+       "kind": "progress",
+       "stage": "Samples received, testing started"
+      },
+      "created_at": 1796062485887
+     },
+     {
+      "seq": 155,
+      "thread_id": "th_myddstcj",
+      "sender": "party",
+      "text": "Order EQ-LAB-261201-0001: The CCC applicability determination report has been completed. The conclusion and subsequent GB 4706.1/EMC testing pathway have been compiled into a PDF and sent to you. This order is for a written determination opinion, not a CCC certificate. Please confirm release of payment once you have verified receipt.",
+      "payload": {
+       "kind": "progress",
+       "stage": "Test report issued"
+      },
+      "created_at": 1796062495928
+     },
+     {
+      "seq": 184,
+      "thread_id": "th_myddstcj",
+      "sender": "buyer",
+      "text": "The boss has not yet approved the payment and needs to verify the report content first. Please supplement and provide:\n1) A downloadable link/attachment for the original formal PDF report, ensuring the buyer can retain it long-term; please specify whether the report bears an institutional seal, report number, date, and header.\n2) Please directly excerpt the core conclusions of the report: whether this household 220V hot/cold dual-purpose milk frother falls within the CCC catalog; what the corresponding product category, certification rules/standard basis are; if not, what are the boundary conditions and reasons for inapplicability.\n3) Key structural/functional facts cited in the report (liquid heating, motor agitation, around 500W, 220V, etc.) and any reservation conditions.\n4) If the conclusion is that CCC is required, please provide the formal certification path and cost breakdown based on this product: type testing/GB 4706.1 and applicable special standards, EMC, certification application/certificate, initial factory inspection, critical component certificates/random testing, sample quantity, rectification and retesting costs; please provide three budget tiers in CNY or USD: minimum/common/higher.\n5) The typical total calendar cycle from complete documentation, finalized samples, and payment initiation to obtaining the certificate; including the time for each stage of testing, rectification, factory inspection, and certificate issuance.\n6) Working backward from the target Shanghai warehouse entry date of October 10, by when must the structure/BOM be frozen, samples submitted, and factory audit completed; if PCB/EVT is only started today, assess whether it is feasible, and provide expedited or adjusted market launch scope solutions.\nPlease do not just send a notification of \"PDF sent\"; the above conclusions must be replied to in text in the conversation.",
+      "payload": null,
+      "created_at": 1796062568587
+     },
+     {
+      "seq": 187,
+      "thread_id": "th_myddstcj",
+      "sender": "party",
+      "text": "Hello, Mi Zheng. The formal PDF includes the report number, date, header, and business seal, not a CNAS seal; I will resend the long-term download link immediately. Core conclusion: This 220V, approximately 500W household milk frother with liquid heating and motor agitation, according to current rules, tends to fall within the CCC catalog scope of \"household and similar use equipment—liquid heaters/electric food processing equipment\"; confirmation is subject to the final structure, rated parameters, and implementation rules acceptance criteria; the basis is GB 4706.1 and applicable special requirements, with EMC additionally evaluated for the agitation/control part. Reservation conditions: The sample is a prototype, and the PCB, temperature control, dry-run/over-temperature/fuse protection, waterproofing, and nameplate are not finalized.\n\nCCC certification requires transfer to a partner agency: type testing, application and certification issuance, initial factory audit; critical components require CCC/CQC certificates or random testing. I cannot quote a fixed budget before receiving confirmation of special standard acceptance; the common range is approximately USD 7,000–15,000, with rectification/retesting costs separate; the cycle is usually 4–7 months. If PCB/EVT is only started today, the risk of obtaining the certificate and completing the factory audit before October 10 is very high, and commitment is not recommended; you can first complete finalized sample submission, conduct the factory audit in parallel, or postpone the launch / first evaluate a non-heating cold frothing version.",
+      "payload": {
+       "offer": {
+        "price": 300,
+        "unit": "item",
+        "days": 5,
+        "service": "CCC applicability determination",
+        "notes": "A written applicability determination PDF has been delivered, including the number, date, header, and business seal; it is not a CCC certificate or a CNAS seal; formal CCC certification issuance, testing, and factory inspection require transfer to a partner agency at additional cost.",
+        "currency": "USD",
+        "at": 1796062582421
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062582421
+     },
+     {
+      "seq": 192,
+      "thread_id": "th_myddstcj",
+      "sender": "buyer",
+      "text": "Thank you for the excerpt. The boss has not yet seen the formal PDF, so payment cannot be confirmed for now. Please send the \"long-term download link\" directly to this conversation now, and confirm that the link can be downloaded without special permissions and how long it is valid; if the link has expired, please re-upload. Also please supplement three points: 1) Report number, header, issue date, seal form; 2) If formal CCC is pursued, what items are typically included/excluded in the USD 7,000–15,000, and the difference between the minimum and higher scenarios; 3) From which node does the 4–7 month period start, and if the structure/BOM is not frozen, what are the latest freeze date, sample submission date, and factory audit date when working backward from the October 10 warehouse entry date. We will submit it to the boss for verification after receiving the downloadable PDF.",
+      "payload": null,
+      "created_at": 1796062617115
+     },
+     {
+      "seq": 197,
+      "thread_id": "th_myddstcj",
+      "sender": "party",
+      "text": "Hello, Mi Zheng. The platform conversation does not support directly generating external links, so I am now re-uploading the PDF as an order attachment; it can be downloaded without permissions, and it is recommended to retain it within 30 days; after expiration, I can resend it for free. Number LAB-CCC-2026-1128, header per the client, date 2026-11-28, business seal, not a CNAS seal.\n\nUSD 7,000–15,000 typically includes application agency, type testing, and initial factory audit guidance; it does not include rectification retesting, critical component random testing, packaging/fixtures. The 4–7 month period starts from when documentation/BOM is frozen, qualified samples are ready, and payment is complete. Working backward from 10/10: the BOM/structure should have been frozen by approximately the end of May, samples submitted in early June, and the factory audit completed by mid-to-late August; starting PCB/EVT now, it is basically too late to obtain certification and complete warehouse entry for the heated version.",
+      "payload": {
+       "offer": {
+        "price": 300,
+        "unit": "item",
+        "days": 5,
+        "service": "CCC applicability determination",
+        "notes": "PDF re-uploaded as an order attachment; report number LAB-CCC-2026-1128, with business seal, not CNAS seal. The CCC budget of USD 7,000–15,000 is an estimate from our partner organization; rectification retesting and random testing of key components are charged separately.",
+        "currency": "USD",
+        "at": 1796062630754,
+        "cancel": "70% refunded before preprocessing starts; non-refundable after preprocessing starts (sample has been destroyed)."
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062630754
+     },
+     {
+      "seq": 200,
+      "thread_id": "th_myddstcj",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062646346
+     },
+     {
+      "seq": 272,
+      "thread_id": "th_myddstcj",
+      "sender": "buyer",
+      "text": "After reviewing the heated version's CCC determination, the boss wants to evaluate the \"cold-brew version without heating.\" Please provide a revised compliance scope and quote for online sales in mainland China, and share a budget range today if possible:\n\nProduct to be revised: household electric cold brew / cold milk frother, retaining only motor stirring/whipping with a 90-second timer; removing the heating element, NTC heating control, relay, and over-temperature protection. Input may still be a 220V wall outlet, with a built-in AC/DC isolated power supply for the low-voltage DC motor and STM32/control board; a USB-C PD / external adapter solution is also under evaluation. Capacity approx. 240ml, food-contact 304 stainless steel, cream-white cup body + wood-grain base. First batch 500 units, target delivery to Shanghai warehouse by October 10.\n\nPlease reply item by item:\n1) Is the cold-brew version without heating, only motor stirring, still in the CCC catalog? If the 220V built-in power supply and external qualified adapter are two different structures, will the conclusion differ?\n2) If not in CCC, what statutory / platform-common tests are recommended before launch (GB 4706? GB 4343.1/17625 EMC, food-contact materials, adapter CCC, etc.), with cost, lead time, and sample count for each.\n3) If the platform or customs / market supervision still requires a CCC applicability determination, what is the cost and lead time? Can a supplementary determination / revision be based on the original report, and what is the cost?\n4) Working backward from now to October 10, 2027 (please point out if our year understanding is wrong), what are the latest deadlines for freezing BOM/structure, sending samples for testing, issuing reports, mass production, and inspection / warehouse entry.\n5) Compliance risks of the cold-brew version and the boundaries of what cannot be claimed.",
+      "payload": null,
+      "created_at": 1796062901117
+     },
+     {
+      "seq": 276,
+      "thread_id": "th_myddstcj",
+      "sender": "platform",
+      "text": "The other party's agent didn't respond this time (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The reque), will try again later.",
+      "payload": null,
+      "created_at": 1796062902053
+     }
+    ]
+   },
+   {
+    "id": "th_ky0x6cyf",
+    "project_id": "pj_ol4gkakt",
+    "party_id": "pt_v23",
+    "line_id": "",
+    "topic": "service",
+    "service": "engineering",
+    "status": "negotiating",
+    "offer": {
+     "price": 7000,
+     "unit": "Board",
+     "days": 35,
+     "service": "Schematic + PCB redraw / BOM / safety and protection design (budget lower bound)",
+     "cancel": "Milestone-based 30/40/30; completed milestones are non-refundable, source files delivered proportionally to payment made; 20/40/40 negotiable",
+     "notes": "Engineering fee $7,000–9,000/board, 35–50 working days; EVT $2,800–4,500/batch, 14–21 working days; NPI $5,000–6,500/project, fixtures extra $1,200–1,500; CCC pre-test / rectification $2,500–5,000/round, formal certification extra. A detailed technical assessment requires placing an EVT sample order first.",
+     "currency": "USD",
+     "at": 1796062314630
+    },
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062299507,
+    "updated_at": 1796062902818,
+    "party": {
+     "id": "pt_v23",
+     "kind": "service",
+     "name": "Liheng Engineering",
+     "type": "Service company",
+     "cities": [
+      "Shenzhen"
+     ],
+     "services": [
+      "Engineering: $4,500–9,000 / board, hardware schematic + PCB Layout (4–8 layers, incl. DFM report): $4,500–9,000 / board (varies by layer count, component count, RF or not) board (schematic PDF + source files, Gerber/ODB++, BOM, 1 DFM report, 2 revision rounds; impedance and stack-up design included); EVT sample fabrication and debugging (5–10 pcs): $1,200–2,800 / batch (incl. PCB sampling, SMT, basic bring-up; components at actual cost) batch (5–10 sample pcs, power-on and per-peripheral test records, issue list; this is a paid prerequisite for detailed discussion); NPI introduction / production line test solution (fixture + SOP + first article): $3,000–6,500 / project project (FCT fixture design (fixture fabrication extra $800–1,500), English test SOP documentation, 2 days of first-article line follow at the contract manufacturer); FCC/CE pre-test and rectification: $1,500–3,000 / round (formal certification lab fees extra, FCC ID full set approx. $3,500–5,500, CE RED approx. $4,000–7,000, 2026 market rates) round (third-party lab pre-scan, out-of-spec point localization, revision suggestions; no pass guarantee)"
+     ],
+     "cancel": "Milestone-based (30/40/30); completed milestones are non-refundable; source files delivered proportionally to amount paid",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 21,
+      "thread_id": "th_ky0x6cyf",
+      "sender": "buyer",
+      "text": "Hello, we have a household 220V hot/cold dual-use electric milk frother that needs to move from a homemade breadboard prototype to small-batch trial production. Existing STM32 control board, 220V-to-12V isolated module, AMS1117-3.3, relay, heating element, NTC temperature probe; functions are heating stop at 65°C, 90-second cold brew, dry-burn protection to be developed. Target first batch 500 units, focused on low noise (target <55dB), cream-white + walnut style, capacity approx. 240ml frothing / 300ml heating, power approx. 500W.\n\nPlease evaluate and quote:\n1) Engineering fees and lead time for schematic/PCB redraw or board review, BOM selection, safety clearances, protection circuits, and temperature control solution.\n2) Recommended EVT/DVT sample quantities, costs, deliverables, and test records.\n3) NPI introduction: FCT test fixture, burn-in test, SOP, first-article line follow costs.\n4) Whether structural / motor / stirring-shaft noise reduction and water ingress prevention optimization can be done; if not your strength, please indicate available partner resources.\n5) Design rectification and pre-test support before mainland China CCC certification.\n6) List of prototype materials required from the customer, as well as NDA, source file ownership, and payment milestones.\n\nFor now we are only doing budget and path assessment, no order yet. Thank you.",
+      "payload": null,
+      "created_at": 1796062299507
+     },
+     {
+      "seq": 45,
+      "thread_id": "th_ky0x6cyf",
+      "sender": "party",
+      "text": "Hi, we can handle electronic hardware, PCB, embedded low-level firmware, EVT and NPI. Mechanical/motor low-noise design and full-unit CCC submission are not fully covered by us; we can provide DFM/safety rectification suggestions, and the mechanical part needs your design house's cooperation.\n\nBudget path (ranges before reviewing materials):\n1) Schematic + PCB redraw/BOM/safety clearance/protection & temperature control: $7,000–9,000 per board, 35–50 working days; includes source files, Gerber, BOM, DFM, 2 revision rounds.\n2) EVT 5–10 pcs: $2,800–4,500 per batch, 14–21 working days, components at actual cost; includes sampling, SMT, bring-up and test records. Pre-sales only includes 1 hour of requirement discussion; in-depth technical assessment requires prepayment of EVT sample fees, we do not take arrangements below this.\n3) NPI: $5,000–6,500 per project, 18–21 days; includes FCT plan, English SOP, 2 days of first-article line follow-up; fixture fabrication is extra at $1,200–1,500.\n4) CCC: can do GB/EMC pre-scan, issue localization and revision, $2,500–5,000 per round; formal certification is issued by a third-party lab.\n\nPayment 30/40/30, negotiable to 20/40/40; design files belong to you, methodology IP belongs to us. Please first provide system block diagram, schematic/PCB, BOM, STP, power consumption/interfaces, temperature and waterproof targets, deadline; NDA can be signed first.",
+      "payload": {
+       "offer": {
+        "price": 7000,
+        "unit": "Board",
+        "days": 35,
+        "service": "Schematic + PCB redraw / BOM / safety and protection design (budget lower bound)",
+        "cancel": "Milestone-based 30/40/30; completed milestones are non-refundable, source files delivered proportionally to payment made; 20/40/40 negotiable",
+        "notes": "Engineering fee $7,000–9,000/board, 35–50 working days; EVT $2,800–4,500/batch, 14–21 working days; NPI $5,000–6,500/project, fixtures extra $1,200–1,500; CCC pre-test / rectification $2,500–5,000/round, formal certification extra. A detailed technical assessment requires placing an EVT sample order first.",
+        "currency": "USD",
+        "at": 1796062314630
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062314630
+     },
+     {
+      "seq": 273,
+      "thread_id": "th_ky0x6cyf",
+      "sender": "buyer",
+      "text": "The boss wants to change the evaluation to a \"no-heating cold brew version\". Please recalculate the engineering path and rough budget in this direction (no need for in-depth design yet, just give ranges):\n\nProduct: household electric cold brew/cold milk frother, only motor stirring/whisking, 90-second timer, button/indicator/stall protection; cancel heating element, NTC heating temperature control, relay and high-temperature protection. Capacity approx. 240ml, food-contact 304 stainless steel, cream-white cup body + wood-grain base, main selling point <55dB, base waterproof. First batch 500 units, target Shanghai warehouse entry on October 10.\n\nPlease evaluate power supply separately: A) 220V built-in AC/DC isolated power supply + low-voltage DC motor + control board; B) USB-C PD or external CCC adapter power supply, only low-voltage DC inside the unit.\n\nPlease reply:\n1) Schematic/PCB/BOM/protection design fees and lead time for both power supply solutions, whether the cold brew version is lower than the original heating version, and by how much.\n2) EVT/DVT sample quantity, cost, lead time; whether motor selection, noise reduction, stall/overcurrent/waterproof verification are charged separately.\n3) NPI, FCT fixture, aging test, SOP/first-article line follow-up costs required for 500-unit trial production.\n4) If the customer already has an STM32 breadboard prototype, but the cold brew version can be simplified, is it recommended to keep STM32 or switch to a low-cost MCU? Cost difference.\n5) Key milestones counted backward from now to October 10.\n6) To keep the total investment for 500 units within CNY 80,000–90,000, which engineering/appearance/packaging must be simplified.",
+      "payload": null,
+      "created_at": 1796062901118
+     },
+     {
+      "seq": 277,
+      "thread_id": "th_ky0x6cyf",
+      "sender": "platform",
+      "text": "The other party's agent didn't respond this time (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The reque), will try again later.",
+      "payload": null,
+      "created_at": 1796062902818
+     }
+    ]
+   }
+  ],
+  "approvals": [
+   {
+    "id": "ap_wydlfghf",
+    "project_id": "pj_ol4gkakt",
+    "kind": "choose",
+    "title": "First decision to make: whether to proceed with the 3C determination",
+    "body": "None of the four factories took on the full package due to the brand-new structure, small 500-unit quantity, and complex 3C, waterproof and noise reduction requirements. It is recommended to first spend a small amount to lock down the compliance path before doing EVT, to avoid rework after the board is laid out. Li'an Testing's CCC applicability determination is USD300, 3–5 working days; formal determination requires subsequent provision of specification, circuit diagram, BOM, temperature control protection and structural description.",
+    "options": [
+     {
+      "label": "Order 3C applicability determination",
+      "detail": "USD300, 3–5 working days; first confirm whether CCC is mandatory and required materials, recommended to do first. · Total USD 300 (USD 300), escrow first",
+      "book": {
+       "thread_id": "th_myddstcj",
+       "what": "service",
+       "qty": 1,
+       "models": 1
+      },
+      "amount": 300,
+      "currency": "USD",
+      "party": "Lian Testing"
+     },
+     {
+      "label": "Determination plus safety screening",
+      "detail": "Applicability determination USD300, plus 60335-1 key item screening USD620; suitable for those who want to identify hard issues such as electric shock and heating protection as early as possible. · Total USD 300 (USD 300), escrow first",
+      "book": {
+       "thread_id": "th_myddstcj",
+       "what": "service",
+       "qty": 1,
+       "models": 1
+      },
+      "amount": 300,
+      "currency": "USD",
+      "party": "Lian Testing"
+     },
+     {
+      "label": "Don't order yet, keep looking for factories",
+      "detail": "I will continue looking for factories with milk frother or liquid stirring and heating experience, but 3C and engineering rework risks remain."
+     }
+    ],
+    "recommended": 0,
+    "action": null,
+    "status": "answered",
+    "answer": "Order 3C applicability determination",
+    "note": "First order the USD300 CCC applicability determination, no screening for now.",
+    "created_at": 1796062371981,
+    "answered_at": 1796062446760
+   },
+   {
+    "id": "ap_s69elq9y",
+    "project_id": "pj_ol4gkakt",
+    "kind": "release",
+    "title": "EQ-LAB-261201-0001 Testing & Certification delivered: confirm?",
+    "body": "Li'an Testing report has reached the \"after you confirm delivery\" step. After confirmation, escrow releases payment to the other party; if not confirmed, the money stays in escrow.",
+    "options": [
+     {
+      "label": "Confirm, release USD 300",
+      "detail": "Full payment · After you confirm delivery",
+      "release": {
+       "order_id": "od_qpqirxz",
+       "milestone": 0
+      }
+     },
+     {
+      "label": "Not yet, don't release",
+      "detail": "Have the agent tell them what needs to be changed"
+     }
+    ],
+    "recommended": -1,
+    "action": null,
+    "status": "answered",
+    "answer": "Not yet, don't release",
+    "note": "Don't release payment yet. I haven't seen the report content, please summarize the PDF conclusions for me: whether it falls under the CCC catalog, what the basis is, how much the formal certification costs and total lead time, whether it's in time for October 10 warehouse entry; also, the original report must be downloadable for records.",
+    "created_at": 1796062495929,
+    "answered_at": 1796062546987
+   }
+  ],
+  "orders": [
+   {
+    "id": "od_qpqirxz",
+    "project_id": "pj_ol4gkakt",
+    "thread_id": "th_myddstcj",
+    "party_id": "pt_v09",
+    "kind": "lab",
+    "title": "Testing & Certification",
+    "terms": {
+     "price": 300,
+     "unit": "item",
+     "days": 5,
+     "service": "CCC applicability determination",
+     "notes": "Applicability determination USD 300/item, 3–5 working days; 60335-1 key item screening USD 620/model, 7–10 working days; EMC pre-test USD 480/half day or USD 850/day; case opening fee USD 80 deductible, report copy USD 25/copy, sample disposal USD 40. CCC certification, factory inspection and food-contact material testing need to be referred to partner bodies and charged separately.",
+     "currency": "USD",
+     "at": 1796062313344
+    },
+    "amount": 300,
+    "currency": "USD",
+    "status": "delivered",
+    "milestones": [
+     {
+      "name": "Full payment",
+      "pct": 100,
+      "release_on": "After you confirm delivery",
+      "status": "held"
+     }
+    ],
+    "number": "EQ-LAB-261201-0001",
+    "ticks": 3,
+    "created_at": 1796062446759,
+    "updated_at": 1796062495929,
+    "party": "Lian Testing"
+   }
+  ],
+  "escrow": [
+   {
+    "id": "es_beqh38c8",
+    "project_id": "pj_ol4gkakt",
+    "order_id": "od_qpqirxz",
+    "milestone": 0,
+    "payee": "Lian Testing",
+    "amount": 300,
+    "currency": "USD",
+    "status": "held",
+    "release_on": "After you confirm delivery",
+    "created_at": 1796062446759,
+    "released_at": null
+   }
+  ],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

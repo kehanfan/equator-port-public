@@ -1,0 +1,23 @@
+{
+ "id": "b003",
+ "form": "hard_goods",
+ "stage": "Idea",
+ "product": "Termo / botella térmica de acero inoxidable con diseño personalizado",
+ "steps": [
+  {
+   "step": "render",
+   "error": "fetch failed",
+   "secs": 15
+  },
+  {
+   "step": "packaging",
+   "error": "fetch failed",
+   "secs": 15
+  },
+  {
+   "step": "spec",
+   "error": "fetch failed",
+   "secs": 15
+  }
+ ]
+}

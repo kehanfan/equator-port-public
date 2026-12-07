@@ -1,0 +1,7 @@
+Create an exploded view of the object shown in the reference image.
+Use the same viewing angle, same lighting, and same hyper-realistic product photography quality, with the exact same object, colors, and materials as the reference image.
+Pull its main components evenly apart along a diagonal axis and arrange them as if floating, with clear spacing between parts so each component’s shape and assembly relationship are visible, while the overall arrangement preserves the original object’s silhouette and directional flow.
+Components include: screen cover and display panel, keyboard panel, trackpad, motherboard (with processor and memory chips), cooling fan and heat pipe, two batteries, solid-state drive, and bottom shell.
+Keep the whole assembly centered, occupying about 82% of the frame, with a very faint soft shadow beneath each component.
+The background is a clean warm-white seamless backdrop in color #F2F0EB, uniform throughout, with no texture, gradient, or vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

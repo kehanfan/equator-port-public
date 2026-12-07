@@ -1,0 +1,2 @@
+VFX asset: a cluster of tiny glowing particles and star-like specks of light, resembling light dust splashing up when matter has just condensed into form. The particles vary in size, with the brightest few bearing extremely fine cross-shaped star flares; the colors range from cool white to electric blue (#00AAFF).
+The particles naturally scatter outward from the center, becoming sparser and dimmer the farther they are from the center. Pure black background #000000, with nothing at all besides the light dust; no text and no watermarks.

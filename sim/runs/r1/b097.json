@@ -1,0 +1,866 @@
+{
+ "id": "b097",
+ "tag": "r1",
+ "project_id": "pj_zabnzj7w",
+ "token": "VyeYCVVg7S7A7OUls8YKhfmlUZ3rsXlg",
+ "buyer": {
+  "name": "Marissa Okonkwo-Vance",
+  "type": "Make it according to this",
+  "role": "Amazon seller",
+  "country": "United States",
+  "lang": "en",
+  "form": "craft",
+  "stage": "Concept finalized",
+  "category": "jewelry"
+ },
+ "secs": 1513,
+ "first_reply_secs": 1,
+ "owner_turns": 0,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [
+  "Material \"12_overall_collection_group.jpg\" was not generated: image generation failed {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your ac"
+ ],
+ "ux": [],
+ "timeline": [
+  {
+   "t": 119,
+   "type": "start",
+   "text": "Marissa Okonkwo-Vance (follow this · Amazon seller · US) project pj_zabnzj7w, with 11 materials"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "01_necklace_flatlay_white.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "02_clasp_macro_GFstamp.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "03_pearl_luster_compare.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "04_stud_back_925stamp.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "05_stud_front_pair.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "06_caliper_note_handwritten.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "07_necklace_on_model.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "08_tarnish_defect_evidence.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "09_pearl_size_lineup.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "10_extender_tail_detail.jpg"
+  },
+  {
+   "t": 119,
+   "type": "upload",
+   "text": "11_packaging_current.jpg"
+  },
+  {
+   "t": 119,
+   "type": "owner",
+   "text": "Hi — sourcing inquiry, and I'll keep it tight. I'm looking to move off my current Shenzhen agent and go direct. Attached are photos of two live SKUs: a 14K GF paperclip chain w/ a 7–7.5mm freshwater pearl drop, and a 925 post pearl stud w/ 3 micron GF plating. Need 1:1 replication, chain length changed to 16\"+2\". MOQ 800/800 for the first PO, target $4.80 and $3.20 FOB Yantian. PP samples to Brooklyn in 10 days, bulk ex-factory 35. Inspection AQL 2.5/4.0, third party. Can your factories hold GF weight ratio ≥5% and provide mill certs? Send me the CTN spec and CBM when you have it."
+  },
+  {
+   "t": 120,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 124,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 129,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 149,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 174,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 198,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 222,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 247,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 271,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 296,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 320,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 344,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 369,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 393,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 421,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 445,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 469,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 494,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 518,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 543,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 567,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 591,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 616,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 640,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 664,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 689,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 713,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 725,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 749,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 773,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 784,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 808,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 832,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 853,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 877,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 895,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 919,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 944,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 968,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 993,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1018,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1042,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1067,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1092,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1116,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1141,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1166,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1190,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1215,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1239,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1264,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1288,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1313,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1337,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1362,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1386,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1411,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1435,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1460,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1484,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1509,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_zabnzj7w",
+   "user_id": "u_bduufel",
+   "title": "Hi — sourcing inqu",
+   "category": "general",
+   "mode": "",
+   "summary": "",
+   "fields": {},
+   "lines": [],
+   "estimate": {},
+   "risks": [],
+   "conflicts": [],
+   "asks": [],
+   "plan": [],
+   "status": "draft",
+   "busy": "",
+   "version": 45,
+   "runs": 3,
+   "auto_runs": 0,
+   "images_used": 0,
+   "created_at": 1796060045584,
+   "updated_at": 1796060174207,
+   "lang": "en",
+   "answered": [],
+   "fails": 0,
+   "category_name": "Other",
+   "tier": "Medium",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 2,
+     "done": 0,
+     "missing": [
+      "product",
+      "quantity"
+     ]
+    },
+    "rfq": {
+     "total": 5,
+     "done": 0,
+     "missing": [
+      "product",
+      "quantity",
+      "market",
+      "deadline",
+      "ship_to"
+     ]
+    },
+    "sample": {
+     "total": 6,
+     "done": 1,
+     "missing": [
+      "product",
+      "quantity",
+      "market",
+      "deadline",
+      "ship_to"
+     ]
+    },
+    "order": {
+     "total": 8,
+     "done": 0,
+     "missing": [
+      "product",
+      "quantity",
+      "market",
+      "deadline",
+      "ship_to",
+      "samples",
+      "qc",
+      "payment"
+     ]
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_4wwprth",
+    "kind": "image",
+    "author": "owner",
+    "name": "01_necklace_flatlay_white.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_obhqfpkg",
+    "kind": "image",
+    "author": "owner",
+    "name": "02_clasp_macro_GFstamp.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a close-up product detail photo of a jewelry lobster clasp held between fingers, used to show the engraved markings on jewelry accessories.\nUseful information:\n1. Category: lobster spring clasp for jewelry, connected to a thin gold chain\n2. Appearance and structure: classic teardrop-shaped lobster clasp, with a press-to-open spring tab, connecting rings at both ends, one end already attached to a thin chain\n3. Material marking: engraved \"1/20 14K GF\", i.e., gold-filled material with 14K gold at 1/20 thickness\n4. Color: warm gold tone, matte metal with a used sheen\n5. Markings: in addition to the above text, there is a maker's mark with a letter inside a diamond shape; the letter inside the diamond is illegible\n6. Dimensions: not marked, specific dimensions are illegible\n7. Quantity, model, and other requirements: not mentioned",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_qb0jik8t",
+    "kind": "image",
+    "author": "owner",
+    "name": "03_pearl_luster_compare.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_yruoeomq",
+    "kind": "image",
+    "author": "owner",
+    "name": "04_stud_back_925stamp.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_aek56hla",
+    "kind": "image",
+    "author": "owner",
+    "name": "05_stud_front_pair.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_fzfhao2",
+    "kind": "image",
+    "author": "owner",
+    "name": "06_caliper_note_handwritten.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_ryxxm4gy",
+    "kind": "image",
+    "author": "owner",
+    "name": "07_necklace_on_model.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_4joxnb8y",
+    "kind": "image",
+    "author": "owner",
+    "name": "08_tarnish_defect_evidence.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_hk1fl3fu",
+    "kind": "image",
+    "author": "owner",
+    "name": "09_pearl_size_lineup.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_ik2cxxjk",
+    "kind": "image",
+    "author": "owner",
+    "name": "10_extender_tail_detail.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_fghvbfdw",
+    "kind": "image",
+    "author": "owner",
+    "name": "11_packaging_current.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Error reading: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Reque. The file is retained as is.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 28,
+    "project_id": "pj_zabnzj7w",
+    "role": "owner",
+    "text": "Hi — sourcing inquiry, and I'll keep it tight. I'm looking to move off my current Shenzhen agent and go direct. Attached are photos of two live SKUs: a 14K GF paperclip chain w/ a 7–7.5mm freshwater pearl drop, and a 925 post pearl stud w/ 3 micron GF plating. Need 1:1 replication, chain length changed to 16\"+2\". MOQ 800/800 for the first PO, target $4.80 and $3.20 FOB Yantian. PP samples to Brooklyn in 10 days, bulk ex-factory 35. Inspection AQL 2.5/4.0, third party. Can your factories hold GF weight ratio ≥5% and provide mill certs? Send me the CTN spec and CBM when you have it.",
+    "meta": {},
+    "created_at": 1796060164723
+   },
+   {
+    "seq": 29,
+    "project_id": "pj_zabnzj7w",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060165201
+   },
+   {
+    "seq": 31,
+    "project_id": "pj_zabnzj7w",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060169116
+   },
+   {
+    "seq": 38,
+    "project_id": "pj_zabnzj7w",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060174207
+   }
+  ],
+  "trace": [],
+  "threads": [],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

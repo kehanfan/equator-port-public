@@ -1,0 +1,305 @@
+<title>Equator Agent Field Test Report</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: Equator’s off-white paper background + black top band. Start with conclusions and current state, then go through each blocker one by one (what the buyer saw → evidence → Reason → What changed → status, with before-and-after screenshots), and end with three checklists, the change list, verification, and next steps */
+:root {
+  --bg: #F4F4F2; --paper: #FFFFFF; --ink: #0A0A0A; --ink-2: #33332F; --muted: #73736D; --faint: #ABABA4;
+  --rule: rgba(10,10,10,.09); --rule-2: rgba(10,10,10,.18);
+  --accent: #00AAFF; --accent-ink: #0079C2; --accent-soft: rgba(0,170,255,.09); --accent-line: rgba(0,170,255,.4);
+  --night: #050607; --night-ink: rgba(255,255,255,.9); --night-muted: rgba(255,255,255,.55); --night-rule: rgba(255,255,255,.12);
+  --stuck: #B4410C; --stuck-soft: #FDEFE8; --odd: #A15C07; --odd-soft: #FFF4E0; --minor: #5E5E58; --minor-soft: #EDEDE9;
+  --ok: #2F7D4F; --ok-soft: #EAF5EE; --wait: #6A4FB0; --wait-soft: #F1EDFA;
+  --serif: 'EB Garamond', 'Songti SC', 'Noto Serif SC', STSong, Georgia, serif;
+  --sans: 'Inter', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0B0C0E; --paper: #141619; --ink: #ECECE8; --ink-2: #C9C9C3; --muted: #93938D; --faint: #5F5F5A; --rule: rgba(255,255,255,.08); --rule-2: rgba(255,255,255,.17);
+  --accent: #33BBFF; --accent-ink: #6CCDFF; --accent-soft: rgba(0,170,255,.14); --accent-line: rgba(51,187,255,.45); --night: #000;
+  --stuck: #F08A5D; --stuck-soft: rgba(240,138,93,.14); --odd: #E4A855; --odd-soft: rgba(228,168,85,.14); --minor: #A9A9A2; --minor-soft: rgba(255,255,255,.07);
+  --ok: #74C795; --ok-soft: rgba(116,199,149,.14); --wait: #B4A2EE; --wait-soft: rgba(180,162,238,.14); color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0B0C0E; --paper: #141619; --ink: #ECECE8; --ink-2: #C9C9C3; --muted: #93938D; --faint: #5F5F5A; --rule: rgba(255,255,255,.08); --rule-2: rgba(255,255,255,.17);
+  --accent: #33BBFF; --accent-ink: #6CCDFF; --accent-soft: rgba(0,170,255,.14); --accent-line: rgba(51,187,255,.45); --night: #000;
+  --stuck: #F08A5D; --stuck-soft: rgba(240,138,93,.14); --odd: #E4A855; --odd-soft: rgba(228,168,85,.14); --minor: #A9A9A2; --minor-soft: rgba(255,255,255,.07);
+  --ok: #74C795; --ok-soft: rgba(116,199,149,.14); --wait: #B4A2EE; --wait-soft: rgba(180,162,238,.14); color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--night); }
+.w { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eb { font: 500 10.5px/1.4 var(--mono); letter-spacing: .15em; text-transform: uppercase; color: var(--muted); }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+a { color: var(--accent-ink); }
+code { font: 500 12.5px/1.4 var(--mono); background: var(--minor-soft); padding: 1px 5px; border-radius: 2px; word-break: break-word; }
+
+.hero { background: var(--night); color: var(--night-ink); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 44px); padding-bottom: 34px; }
+.hero .eb { color: var(--night-muted); }
+.hero h1 { font: 400 clamp(34px, 5.4vw, 60px)/1.05 var(--serif); letter-spacing: -.015em; margin: 12px 0 14px; color: #fff; text-wrap: balance; }
+.hero h1 em { font-style: italic; color: var(--accent); }
+.hero p { max-width: 72ch; margin: 0 0 8px; opacity: .88; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 24px; border: 1px solid var(--night-rule); border-radius: 2px; }
+.kpis > div { padding: 14px 16px; border-left: 1px solid var(--night-rule); min-width: 0; }
+.kpis > div:first-child { border-left: 0; }
+.kpis b { display: block; font: 400 34px/1 var(--serif); color: #fff; margin: 6px 0 4px; font-variant-numeric: tabular-nums; }
+.kpis span { font-size: 12.5px; color: var(--night-muted); }
+@media (max-width: 760px) { .kpis { grid-template-columns: 1fr 1fr; } .kpis > div:nth-child(3) { border-left: 0; } .kpis > div:nth-child(n+3) { border-top: 1px solid var(--night-rule); } }
+.block { margin-top: 22px; border: 1px solid rgba(240,138,93,.55); background: rgba(240,138,93,.1); border-radius: 2px; padding: 14px 16px; max-width: 900px; }
+.block b { color: #F7A47E; font-weight: 600; }
+.block p { margin: 6px 0 0; font-size: 14px; }
+
+section.s { padding-block: 36px; border-bottom: 1px solid var(--rule); }
+section.s h2 { font: 400 clamp(26px, 3.4vw, 34px)/1.12 var(--serif); margin: 6px 0 10px; text-wrap: balance; }
+section.s h2 em { font-style: italic; color: var(--accent); }
+.lede { max-width: 72ch; color: var(--ink-2); margin: 0 0 18px; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+.steps > div { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 14px 16px; min-width: 0; }
+.steps b { font: 400 19px/1.2 var(--serif); display: block; margin-bottom: 6px; }
+.steps p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+
+.tbl { overflow-x: auto; border: 1px solid var(--rule); border-radius: 2px; background: var(--paper); margin-top: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 500 10px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .sub { display: block; font-size: 12px; color: var(--muted); }
+
+.c { display: inline-flex; align-items: center; font: 500 10.5px/1 var(--mono); letter-spacing: .03em; padding: 4px 6px; border-radius: 2px; white-space: nowrap; border: 1px solid var(--rule-2); color: var(--ink-2); }
+.c.stuck { color: var(--stuck); background: var(--stuck-soft); border-color: transparent; }
+.c.odd { color: var(--odd); background: var(--odd-soft); border-color: transparent; }
+.c.minor { color: var(--minor); background: var(--minor-soft); border-color: transparent; }
+.c.ok { color: var(--ok); background: var(--ok-soft); border-color: transparent; }
+.c.wait { color: var(--wait); background: var(--wait-soft); border-color: transparent; }
+.c.no { color: var(--muted); border-style: dashed; }
+
+.f { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; margin-top: 14px; display: grid; grid-template-columns: minmax(0, 1fr); }
+.f.k { box-shadow: inset 3px 0 0 var(--stuck); }
+.f.b { box-shadow: inset 3px 0 0 var(--odd); }
+.f.x { box-shadow: inset 3px 0 0 var(--faint); }
+.f .hd { padding: 16px 18px 6px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.f .hd .id { font: 500 11px/1 var(--mono); color: var(--faint); }
+.f .hd h3 { font: 400 22px/1.25 var(--serif); margin: 0; flex: 1 1 320px; min-width: 0; text-wrap: balance; }
+.f .bd { padding: 4px 18px 16px; display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 6px 14px; font-size: 14px; }
+.f .bd dt { color: var(--muted); font-size: 12.5px; padding-top: 2px; }
+.f .bd dd { margin: 0; min-width: 0; }
+@media (max-width: 560px) { .f .bd { grid-template-columns: minmax(0, 1fr); } .f .bd dt { padding-top: 6px; } }
+q { quotes: '“' '”'; font: italic 400 16px/1.5 var(--serif); color: var(--ink-2); }
+.shots { display: flex; flex-wrap: wrap; gap: 12px; padding: 4px 18px 18px; align-items: flex-start; }
+figure { margin: 0; flex: 0 1 auto; min-width: 0; }
+figure img { display: block; border: 1px solid var(--rule-2); border-radius: 2px; background: var(--bg); height: auto; }
+figure.ph img { width: 260px; max-width: 100%; }
+figure.dk { flex: 1 1 520px; } figure.dk img { width: 100%; }
+figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; max-width: 520px; }
+figcaption b { font: 500 10.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; margin-right: 6px; }
+figcaption b.bf { color: var(--stuck); } figcaption b.af { color: var(--ok); }
+
+.lists { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 860px) { .lists { grid-template-columns: 1fr; } }
+.lists > div { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 16px 18px; min-width: 0; }
+.lists h3 { font: 400 22px/1.2 var(--serif); margin: 0 0 10px; }
+.lists ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; font-size: 14px; }
+.lists li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: baseline; }
+.good { display: grid; gap: 8px; margin: 0; padding-left: 1.1em; max-width: 80ch; }
+.next { display: grid; gap: 10px; counter-reset: n; margin: 0; padding: 0; list-style: none; max-width: 86ch; }
+.next li { counter-increment: n; display: grid; grid-template-columns: 2em minmax(0, 1fr); gap: 8px; }
+.next li::before { content: counter(n); font: 400 22px/1.1 var(--serif); color: var(--accent); }
+footer { padding-block: 26px 60px; font-size: 12.5px; color: var(--muted); }
+</style>
+<style>
+/* Version 3 Addendum */
+.flow { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; counter-reset: f; }
+@media (max-width: 980px) { .flow { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .flow { grid-template-columns: 1fr; } }
+.flow > div { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 12px 14px; min-width: 0; counter-increment: f; }
+.flow > div::before { content: counter(f); font: 400 24px/1 var(--serif); color: var(--accent); display: block; margin-bottom: 6px; }
+.flow b { display: block; font-size: 14px; margin-bottom: 4px; }
+.flow p { margin: 0; font-size: 12.5px; color: var(--ink-2); }
+.flow .who { display: inline-block; margin-top: 6px; font: 500 10px/1 var(--mono); letter-spacing: .06em; padding: 3px 5px; border-radius: 2px; }
+.who.u { color: var(--accent-ink); background: var(--accent-soft); } .who.a { color: var(--odd); background: var(--odd-soft); } .who.p { color: var(--ok); background: var(--ok-soft); }
+.bar2 { display: flex; height: 26px; border-radius: 2px; overflow: hidden; margin: 14px 0 8px; font: 500 10.5px/26px var(--mono); color: #fff; }
+.bar2 span { white-space: nowrap; overflow: hidden; text-align: center; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 14px; }
+@media (max-width: 760px) { .grid2, .grid3 { grid-template-columns: 1fr; } }
+.grid2 figure img, .grid3 figure img { width: 100%; }
+.mph { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.mph figure img { width: 230px; max-width: 100%; }
+.up { display: grid; gap: 10px; margin-top: 14px; }
+.up > div { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 14px 16px; display: grid; grid-template-columns: 11em minmax(0, 1fr); gap: 4px 16px; }
+@media (max-width: 640px) { .up > div { grid-template-columns: 1fr; } }
+.up b { font: 400 18px/1.25 var(--serif); }
+.up p { margin: 0; font-size: 14px; color: var(--ink-2); }
+.up .ev { grid-column: 2; font-size: 12.5px; color: var(--muted); }
+@media (max-width: 640px) { .up .ev { grid-column: 1; } }
+td .ok2 { color: var(--ok); } td .md { color: var(--odd); } td .no2 { color: var(--stuck); }
+</style>
+<header class="hero"><div class="w">
+  <div class="eb">Equator Agent · Version 3 · 2026-12-01</div>
+  <h1>Fill in the gaps first, get your confirmation,<em>then source the goods</em></h1>
+  <p>This version fixes all the issues found in the second round of testing, and rebuilds the flow along the direction you set across these rounds: where AI can do the work, it drafts first for you to review; every line item in the brief is fixed, formatted, and shows its source and reasoning; you check off each item, and once all are checked, it is signed off; after the readiness check passes, you click ‘Start sourcing’, and only then does the platform send out the RFQ package. Where the model cannot do the work, it asks a human. Everything produced serves production, not marketing materials.</p>
+  <div class="kpis">
+    <div><span class="eb">Product changes</span><b>21</b><span>The 6 remaining items from round 2 + the 15 items you raised across these rounds</span></div>
+    <div><span class="eb">Fill in the gaps</span><b>6,192</b><span>Each missing item is assessed one by one to decide who fills it</span></div>
+    <div><span class="eb">Drafting test run</span><b>8 + 1</b><span>One case for each of the eight formats + your sandworm figurine</span></div>
+    <div><span class="eb">Test</span><b>20 + 14</b><span>20 smoke-test steps · 14 unit tests, all passed</span></div>
+  </div>
+</div></header>
+<main>
+
+<section class="s"><div class="w">
+  <div class="eb">The flow (logic first)</div>
+  <h2>One item, from a sentence to an order,<em>Who does what at each step</em></h2>
+  <p class="lede">Someone who arrives with 3D files and a spec sheet, and someone who only has an idea, follow the same path: fill in whatever is missing. Where AI can fill it, it drafts first; where a person is needed, it asks a human; where sourcing is needed, it goes sourcing; everything about your intent and decisions can only be stated and clicked by you.</p>
+  <div class="flow">
+    <div><b>Read materials</b><p>Images, PDFs, PSD, Excel, STL, audio (transcribed locally), links.</p><span class="who a">Platform + AI</span></div>
+    <div><b>Fill in the brief</b><p>Fixed line items, formatted values; sources verified by the platform; AI guesses come with reasoning.</p><span class="who a">AI suggestion</span></div>
+    <div><b>Draft</b><p>Renderings, three-view drawings, color schemes, packaging, style sheets, exploded views, 3D white models, spec sheets, barcodes. Shown to you in the conversation.</p><span class="who a">AI draft</span></div>
+    <div><b>Check off, sign off</b><p>You check off each item, each sub-item, each thing to buy; once all are checked, v1 is signed off.</p><span class="who u">Only you</span></div>
+    <div><b>Start sourcing</b><p>Readiness score above 70 + signed off, you click ‘Send formal RFQ’; if it does not pass, you can ‘do a quick inquiry first’.</p><span class="who u">Only you</span></div>
+    <div><b>Quotes, decision, escrow, release</b><p>Factories quote against the RFQ package; you decide; funds go into escrow; payment is released only after you confirm the deliverables have arrived.</p><span class="who p">Platform rules</span></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">Fill in the gaps</div>
+  <h2>6,192 missing items ‘they themselves did not know about’,<em>Who fills them</em></h2>
+  <p class="lede">From the answer sheets of 200 simulated buyers, every piece of information or file the buyer didn’t know themselves but that was essential to closing the order was judged item by item by the model against one shared rubric: AI produces directly, AI drafts then a specialist reviews, provided at factory quote, people and services, sourced externally, or only the boss can decide. Before judging, what the model can and cannot actually do today was written into the rubric.</p>
+  <div class="bar2">
+    <span style="flex:1763;background:#6b6b64">Factory 28%</span><span style="flex:1488;background:#6A4FB0">People and services 24%</span><span style="flex:1430;background:#A15C07">AI draft + human review 23%</span><span style="flex:989;background:#0079C2">Boss decides 15%</span><span style="flex:275;background:#2F7D4F">Sourced 4%</span><span style="flex:247;background:#00AAFF">AI 3%</span>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>Who fills them</th><th>Count</th><th>Typical</th><th>How it’s handled in the product</th></tr></thead>
+    <tbody>
+      <tr><td>Provided at factory quote</td><td class="n">1,763</td><td>Unit price by part number, mold fees, process feasibility, lead time, packaging plan</td><td>Marked “hand to factory” in the brief, doesn’t count against readiness score, no need to ask the boss</td></tr>
+      <tr><td>People and services</td><td class="n">1,488</td><td>Testing and certification (labs, most common), inspection, structural / Electronics engineers, freight forwarders and customs clearance, lawyers</td><td>Service providers in the network: start sourcing card; Equator’s own people: ask a human</td></tr>
+      <tr><td>AI draft + specialist review</td><td class="n">1,430</td><td>Performance specs, test items, standard clauses, initial DFM review, BOM structure, part breakdown plan</td><td>Agent drafts and notes who needs to review it; structural sign-off and similar are handled by “ask a human”</td></tr>
+      <tr><td>Boss decides</td><td class="n">989</td><td>Budget, quantity, trade-offs, launch timing, brand</td><td>Question card (date can be picked directly); click an item in the brief and fill it in the required format</td></tr>
+      <tr><td>Sourced externally</td><td class="n">275</td><td>Cell, fabric, fragrance suppliers; GS1 barcode ranges; testing labs</td><td>Marked “source externally”; barcode numbers must not be invented, if none exist tell them to register</td></tr>
+      <tr><td>AI produces directly</td><td class="n">247</td><td>Size charts, carton marks, AQL clauses, landed cost estimates, style drawings</td><td>Agent drafts directly, you can decide after reviewing</td></tr>
+    </tbody></table></div>
+  <p class="lede" style="margin-top:12px">Conclusion: AI can handle about a quarter on its own, but the bulk only counts once a specialist has reviewed it, and only 3% can be truly decided directly. This table is written into the agent’s rules: when something is missing, it first sorts it by these categories, then decides whether to do it itself, ask you, hand it to the factory, or find someone. This step is the model judging against the rubric; the actual drafting test below is where it really gets made and checked.</p>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">Drafting test run</div>
+  <h2>Actually made,<em>checking one by one whether they are usable</em></h2>
+  <p class="lede">one simulated buyer with reference materials for each of the eight brief types, plus your sandworm figurine, run through the design studio: renderings → three-view drawings / colorways / Packaging / style drawings → 3D → spec sheets. Rendering takes about 20 seconds per image, 3D 6–13 minutes each, spec sheet 1.5–3 minutes (6-page PDF).</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Case</th><th>Brought</th><th>What came out</th><th>Usable?</th><th>Issue</th></tr></thead>
+    <tbody>
+      <tr><td>Sandworm TAXI figurine<span class="sub">Your project · Crafts</span></td><td>One scene illustration PSD</td><td>Rendering, three-view, 3D drafts (changed to half-buried per your feedback)</td><td><span class="ok2">Usable</span></td><td>First version came out as a bee: the PSD wasn’t treated as a reference image. Fixed: PSD converted to image first, and the prompt clearly states ‘sandworm’</td></tr>
+      <tr><td>Insulated bottle · Mexico<span class="sub">b003 · Molded item · Idea</span></td><td>Character art, brief PDF</td><td>Rendering, packaging, spec sheet</td><td><span class="ok2">Usable</span></td><td>The model wrote ‘600ml’ on the packaging itself; packaging text needs human review</td></tr>
+      <tr><td>Plush cloud · France<span class="sub">b017 · Soft goods · Idea</span></td><td>Only competitor images</td><td>Rendering, three-view, 3D, spec sheet</td><td><span class="md">1–2 revision rounds</span></td><td>The ‘cloud’ shape wasn’t obvious; three views are consistent</td></tr>
+      <tr><td>Milk frother · Domestic<span class="sub">b022 · Hardware · Idea</span></td><td>Breadboard photo</td><td>Renderings, exploded view, 3D, spec sheet</td><td><span class="ok2">The look is fine</span></td><td>The exploded view is only illustrative; the internal structure needs an engineer</td></tr>
+      <tr><td>Magnetic power bank · South Korea<span class="sub">b024 · Hardware · Idea</span></td><td>Prototype photos, reference images</td><td>Rendering, three-view, 3D, spec sheet</td><td><span class="ok2">Usable</span></td><td>Hard specs like 12 mm thickness need an engineer to verify</td></tr>
+      <tr><td>Furniture · Italy<span class="sub">b055 · Furniture · Specs available</span></td><td>Photos, STEP description, color palette PDF</td><td>Color options, spec sheet</td><td><span class="ok2">Usable</span></td><td>—</td></tr>
+      <tr><td>Jewelry · United States<span class="sub">b097 · Crafts · Copy exactly</span></td><td>12 photos of the actual item</td><td>Three-view drawings, 3D, spec sheet</td><td><span class="no2">For reference only</span></td><td>Link 3.2 mm — this level of precision can’t be given accurately; generating 3D from three-view drawings produced four necklaces → Rule added: 3D is generated only from single-item renderings</td></tr>
+      <tr><td>Skincare OEM · Australia<span class="sub">b052 · Formula · Has specs</span></td><td>BOM, packaging PDFs, voice</td><td>Packaging, spec sheet</td><td><span class="ok2">Packaging is usable</span></td><td>The formula itself needs an OEM factory’s R&D and lab</td></tr>
+      <tr><td>Capsule collection · South Africa<span class="sub">b002 · Apparel · Idea</span></td><td>Only a paragraph</td><td>Style drawings, spec sheet</td><td><span class="ok2">Can serve as a tech pack draft</span></td><td>Size chart needs factory grading</td></tr>
+    </tbody></table></div>
+  <div class="grid3">
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b>Brought</b>Your FC2.psd (scene illustration)</figcaption></figure>
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">before</b>The PSD was not used as a reference and was drawn as a bee instead</figcaption></figure>
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>Render draft 1: follows the original image’s sandworm, saddle pad, TAXI sign, and passenger</figcaption></figure>
+  </div>
+  <div class="grid2">
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Three-view draft 2 (confirmed by you)</figcaption></figure>
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>3D test results: the milk frother’s white model looks great; the jewelry generated from the three-view was made as four pieces (rules have been added). Several other 3D files are 30–40 MB, so lightweight versions are needed on the page (see “Not yet done” below)</figcaption></figure>
+  </div>
+  <figure class="dk" style="margin-top:14px"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Reference materials and drafts produced: insulated bottle, plush toy, milk frother, furniture color scheme, jewelry</figcaption></figure>
+  <figure class="dk" style="margin-top:14px"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Power bank, skincare packaging (text is all placeholder), apparel style sheet, and page 1 of four specification sheets. The specification sheet’s appearance page originally included competitor screenshots, which have been replaced with only the design drafts you signed off on</figcaption></figure>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">What changed</div>
+  <h2>21 changes,<em>In the order you requested</em></h2>
+  <div class="up">
+    <div><b>Brief standardization</b><p>Items are fixed (one set per category), and values are terms: standard options, numbers + units, length × width × height in mm, dates, or references to specific materials. If written as sentences or with custom item names, the platform will reject them. Old briefs from before the update are automatically organized when first opened (20 of the 24 items in your sandworm brief are already terms).</p><span class="ev">“Usually it’s just a term, not a sentence” “Clear categories, formatted, standardized, and editable by the user”</span></div>
+    <div><b>Sources verified by the platform</b><p>“You said” must be traceable to your original words or selected options; “file original text” must be traceable to text in the file; information read from images counts only as “AI image reading”; anything not found is marked “AI inference” and must include basis, reasoning, assumptions, confidence level, and alternative options.</p><span class="ev">“This is all AI-inferred human behavior, you understand?”</span></div>
+    <div><b>Check off and sign off each item</b><p>Everything the AI writes is a suggestion; it only counts once you check it off. Agents cannot modify items you have confirmed—they can only suggest “change to…” and wait for your approval. Once all items are checked, version 1 is signed off, and formal RFQs use only the signed-off version; any later change to an item is marked “N items changed after sign-off.” Sub-items can be broken down infinitely, with formatting following the level above.</p><span class="ev">“Every requirement must be checked off and confirmed by a person before we sign off”</span></div>
+    <div><b>Drafts discussed in the conversation</b><p>Renderings, three-view drawings, 3D models, and specification sheets are first sent to the conversation: use this one / Make changes (write feedback, revise based on the previous draft)/ No. Only signed-off items go into materials; unsigned items are not sent to the factory.</p><span class="ev">“The negotiation counterpart becomes the AI, and then you add it after the negotiation is done”</span></div>
+    <div><b>Design studio (for production only)</b><p>Image generation (Seedream), 3D white model + STL in real dimensions (Seed3D), specification sheet PDF, barcode images. Reference images use your own images; PSDs are converted first. Marketing materials such as scene images and videos are not produced.</p><span class="ev">“First help me create renderings, then generate engineering documents the factory can understand” “We are only responsible for manufacturing this product”</span></div>
+    <div><b>RFQ readiness and four checkpoints</b><p>0–100 points; rough estimate 30 / Inquiry 70 and all required fields confirmed, signed off / Sampling 85 / Place order 95. A bar at the top of the board shows which items are still missing and who is filling each one (AI drafts, / Needs your decision / Factory quote / find a service / you source), tap to fill. Explain why once, the first time a sourcing card appears.</p><span class="ev">There should be a scoring mechanism... to remind users why this matters.</span></div>
+    <div><b>You tap to start sourcing.</b><p>The agent cannot send an RFQ on its own; it can only show a ‘Start sourcing?’ card: send a formal RFQ (with the RFQ pack)./ Ask roughly first (just the range)./ Fill them in first. Factories can set a minimum score (large factories with MOQ above 1,000 default to accepting only formal RFQs scoring 70 or above). The RFQ pack is a structured document for the factory, not the whole conversation; no budget, recordings and your own notes are excluded, and budget figures in the summary are masked.</p><span class="ev">Let the user start and decide on starting sourcing.</span></div>
+    <div><b>Ask a human + Equator service desk.</b><p>Below the chat box, ‘Ask a human’: designers, structural engineers, sourcing advisors, QC and compliance, customer service. When the agent judges that the model cannot handle it, it can only show a card suggesting this. Humans see the ticket and the full project picture at the service desk, reply directly in your conversation, and the files they send are also drafts.</p><span class="ev">Some things need a human to get involved, to do design and support.</span></div>
+    <div><b>Hover over terms.</b><p>STL, DFM, AQL, FOB, MOQ, bill of lading... hover the mouse to pop up a plain-language sentence or two (tap on mobile), with access to the full glossary.</p><span class="ev">Hovering over a term shows a tooltip with an explanation.</span></div>
+    <div><b>Negotiation page translation (N8).</b><p>Factory messages and messages your agent sends to the factory are translated into your language if they are not, with the original expandable for comparison. Tested: a Russian buyer had 10 Chinese quotations translated in one go.</p></div>
+    <div><b>Review deliverables before releasing payment (N9).</b><p>At each payment release milestone, the other side must submit deliverables (inspection report, bill of lading, sample inspection sheet...). Only once they are all submitted does a release card appear, which can be opened directly; your agent reads them first, checks them against the specs, and tells you whether to release. Tested: a Dubai inspection sheet came in as an English report reading ‘Non-conforming, shipment recommended to be held’.</p></div>
+    <div><b>Local currency and RMB tax-inclusive (N15).</b><p>Choose your currency; amounts are converted alongside at the day’s exchange rate. Domestic buyers can settle the whole order in RMB tax-inclusive prices (special VAT invoice, / ordinary invoice); factories quote in RMB tax-inclusive, the base price is converted back to USD for comparison at the exchange rate and 13% tax, and escrow is recorded in RMB.</p></div>
+    <div><b>Barcodes and HS codes.</b><p>Barcode numbers can only use ranges registered under your GS1 account (an incorrect check digit is rejected by the platform); once available, a vector barcode image for printing is generated. HS codes are suggested by the agent and confirmed by the customs broker.</p></div>
+    <div><b>Recording transcription (X2).</b><p>On-device FunASR, never leaves this machine; Chinese, English, Cantonese, Japanese, Korean. Tested: 75 seconds of English audio transcribed in 2.7 seconds.</p></div>
+    <div><b>Automatic model switching.</b><p>If one provider runs out of credit, switch to another; if both are unavailable, the top bar shows ‘Brain not connected’, probing every 3 minutes, and once restored, picks up automatically where it was stuck (tested today: it recovered automatically within minutes of your top-up, and all three projects resumed).</p></div>
+    <div><b>Minor fixes.</b><p>English. / Russian singular/plural (X4); date picker directly on question cards; slimmed-down status each time the agent is woken (read materials summarized, rejected factories kept to one reason, about 14,000 words); internal model names hidden from the top bar (X3); input box buttons on mobile reduced to icons only.</p></div>
+  </div>
+  <div class="mph">
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Readiness, four checkpoints, what is still missing and who will fill it in, confirmation and sign-off</figcaption></figure>
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Formatted value, source, suggested change</figcaption></figure>
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Date-question card, start sourcing card</figcaption></figure>
+  </div>
+  <figure class="dk" style="margin-top:14px"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Desktop: 3D drafts and sourcing cards in the left conversation; brief on the right; each item in View reasoning marked as verified by the platform or not</figcaption></figure>
+  <div class="grid2">
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Ask a human: choose the type of person, write what you want them to do</figcaption></figure>
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Equator service desk: tickets, briefs (which item the boss has confirmed), materials, conversations, replies</figcaption></figure>
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Hover over a term</figcaption></figure>
+    <figure><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption>Barcode image (EAN-13, generated from the confirmed number, vector)</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">Third round of simulation · with checkpoints / Without gate</div>
+  <h2>Same group of 6 buyers,<em>Each flow ran for 20 minutes</em></h2>
+  <p class="lede">With gate = New flow (check off, sign off, you click Start sourcing, RFQ package); no checkpoints = Old flow (agent sends RFQs on its own). Buyers: Thailand speaker, Korea power bank, Australia skincare, Kazakhstan LED repeat order, France plush toy, China milk frother. Both groups used about 10.8 million input tokens (more than the earlier estimate of 6–8 million), and each model step took 50–100 seconds.</p>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th>With gate</th><th>Without gate</th></tr></thead>
+    <tbody>
+      <tr><td>Buyers who sent RFQs</td><td class="n">1 / 6</td><td class="n">2 / 6</td></tr>
+      <tr><td>RFQ · rejected · quoted</td><td class="n">3 · 2 · 1</td><td class="n">7 · 5 · 2</td></tr>
+      <tr><td>First quote</td><td class="n">9.4 minutes · 1 round</td><td class="n">15.2 minutes · 2 rounds</td></tr>
+      <tr><td>You confirmed the brief</td><td>Most buyers confirmed more than half (26/26, 27/28, 17/21), but no one clicked sign off within 20 minutes</td><td>Old flow ignores confirmations</td></tr>
+      <tr><td>Blockers recorded by buyers (stuck)</td><td class="n">117 (31)</td><td class="n">87 (24)</td></tr>
+    </tbody></table></div>
+  <p class="lede" style="margin-top:12px"><b>Conclusion (to be honest):</b>20 minutes was only enough to reach around the inquiry stage, and the sample is too small to show any difference in rejection rate (67% vs 71%). The new flow adds check-off and sign-off, and buyers had not yet reached sourcing within 20 minutes, so more blockers were concentrated on the brief. What was really useful in this round was surfacing the issues below (all fixed); the comparison of rejection rate and number of quote rounds needs a longer run to become visible.</p>
+  <div class="up">
+    <div><b>First reply too slow</b><p>The old rule required every item to include its source and reasoning, and the agent would output 2,700 tokens at once, staying silent until the entire brief was filled in, so no one received a reply for 5 minutes. Fix: on the first pass, speak up after filling in only the most critical items (at most 4 steps), with short reasoning. After the fix, the first reply takes 92–300 seconds.</p></div>
+    <div><b>It says there are cards, but there aren’t.</b><p>A Korean buyer’s card got stuck because the 4th option was written in Chinese as ‘you decide for me’, the whole card was rejected by the language check, and the agent still said ‘there are three cards below’. Fix: ‘you decide for me’ is automatically converted into the buyer’s language, and only the option written in the wrong language is removed; if it didn’t succeed, don’t say there are cards.</p></div>
+    <div><b>The dashboard still shows the old value after five edits.</b><p>‘Thickness no more than 12 mm’ was saved as ‘height 12 mm’, later edits were rejected by the format check, yet the agent said it was fixed. Fix: dimensions recognize both ‘thick’ and ‘≤’; if it wasn’t saved, don’t say it’s fixed; for items an English buyer wrote in Chinese, only reject those items instead of rejecting the whole turn.</p></div>
+    <div><b>Sample dates and bulk delivery dates are mixed up.</b><p>Added a ‘sample arrival’ item, separate from ‘bulk arrival / listing date’; dates without a year are calculated as the nearest one after today (‘Double 11’ was pushed to 2027).</p></div>
+    <div><b>Design drafts flooding the screen.</b><p>9 color drafts came out in 13 minutes, with no way to tell which is the latest or what changed. Fix: don’t produce the next draft until you’ve given feedback on the previous one; each new draft clearly states ‘changed according to your “…”’.</p></div>
+    <div><b>Rendered images don’t match the brief.</b><p>The buyer said cream-white body, but the image came out as clear glass. Fix: when rendering, always carry over the colors, materials, dimensions, and appearance points specified in the brief.</p></div>
+    <div><b>Purchase items can’t be deleted, and there are duplicate Chinese and English entries.</b><p>The agent said it deleted them, but they’re still on the dashboard; the same item is listed once in Chinese and once in English. Fix: the agent can delete unconfirmed purchase items; names must use your language, and renames must include the id.</p></div>
+    <div><b>Saying ‘agree’ in chat doesn’t count.</b><p>Buyer says ‘all correct’ in chat, but the brief is still pending confirmation and they have to tick each item one by one. Change: if we can find your explicit agreement in your own words, that counts as your tick, marked as ‘confirmed by you in chat’.</p></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">Test</div>
+  <h2>Anything that doesn’t need model validation,<em>All written as tests.</em></h2>
+  <div class="tbl"><table><tbody>
+    <tr><td>Smoke test. <code>node tools/smoke.mjs</code></td><td>20 / 20 passed. Newly added: brief standardization (non-standard items, written as sentences, and speculation without reasoning are all sent back; ‘what you said’ must be traceable in your original words), ticking and sign-off, drafts must be confirmed by the person, start sourcing (agent can’t send on its own, RFQ package doesn’t include budget, factory thresholds), ask a human and service desk, deliverables, RMB tax-inclusive sheet.</td></tr>
+    <tr><td>Unit checks <code>node tools/unit.mjs</code></td><td>14 / 14 passed.</td></tr>
+    <tr><td>Real model live test.</td><td>Negotiation page translation, deliverables (inspection report), old brief data cleanup, Sandworm full draft workflow, 8 case drafts, audio transcription.</td></tr>
+    <tr><td>phone 375 wide</td><td>Chat, question cards, sourcing cards, kanban readiness, brief, editing, service desk — every screen reviewed, no horizontal scrolling.</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">Not done · not verified.</div>
+  <h2>To be honest,<em>These are still missing.</em></h2>
+  <ol class="next">
+    <li><span><b>Third round only ran for 20 minutes.</b>See above: the first half’s issues were all caught and fixed; second-half comparisons like rejection rate and quote rounds need each buyer to run for 40+ minutes (estimated ~6 million tokens per group of 2 buyers).</span></li>
+    <li><span><b>A lightweight version of the 3D preview has been built.</b>The original Seed3D file is 30–40 MB; the system now automatically generates a preview of about 60,000 faces and 2–3 MB for display on the page, while the original file is kept for download and STL conversion (tested on the milk frother: 28 MB → 2.5 MB, in under 1 second).</span></li>
+    <li><span><b>Speech-to-text supports only Chinese, English, Cantonese, Japanese, and Korean.</b>Russian and Spanish voice messages cannot be transcribed yet; a larger model is needed.</span></li>
+    <li><span><b>The interface needs to be redone.</b>The new WebGL interface is being built in another session and can already be opened <code>localhost:4350/v2</code>; it was stopped midway once due to a network region block, then resumed after recovery. Switch only after you’ve given the nod.</span></li>
+    <li><span><b>Not tested on real devices.</b>Only viewed on a phone-sized viewport in local Chrome.</span></li>
+    <li><span><b>Account and subscription</b>Added by another session (the trial plan includes 2 million tokens per month) and has its own 36-step test; we have asked it to confirm whether your own demo account will be limited by quota.</span></li>
+  </ol>
+  <p class="lede" style="margin-top:16px">The second version of the report (two simulated rounds, 33 blockers) is still available:<a href="index.v2.html">Open the second version</a>.</p>
+</div></section>
+</main>
+<footer><div class="w">Equator Agent · Third version report · Data and program are in equator-agent/(sim/fillmap.json completes the map, sim/studio-runs/ actual draft output, tools/smoke.mjs smoke test)</div></footer>

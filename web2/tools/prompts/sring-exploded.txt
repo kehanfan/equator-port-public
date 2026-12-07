@@ -1,0 +1,7 @@
+Turn this object from the reference image into a product exploded view.
+Use the same viewing angle, same lighting, and same hyper-realistic product photography texture, with the exact same object, colors, and materials as the reference image.
+Pull its main components evenly apart along a diagonal axis and arrange them floating, with clear spacing between the parts so each component’s shape and assembly relationship are visible, while the overall arrangement preserves the original object’s contour direction.
+The components include: titanium alloy outer ring, flexible circuit board, optical heart-rate sensor, curved battery, transparent resin inner ring, and charging dock.
+Keep the whole composition centered, occupying about 80% of the frame, with a very faint, soft shadow beneath each component.
+The background is a pure warm-white seamless background, color #F2F0EB, uniform and consistent, with no texture, no gradient, and no vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

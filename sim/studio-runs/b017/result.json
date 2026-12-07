@@ -1,0 +1,150 @@
+{
+ "id": "b017",
+ "form": "soft",
+ "stage": "Idea",
+ "product": "Original character plush toy — a round sleepy cloud creature ('Dodo') with stubby limbs, embroidered face, weighted bottom",
+ "steps": [
+  {
+   "step": "render",
+   "item": "it_4vgrq3we",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_koo1ezgn/f_niknqai6-rendering-draft 1-591773.png",
+   "prompt": "Original cloud plush toy \"Dodo\", round chubby spherical sitting pose, lavender purple ultra-soft short plush, light peach accents; four short thick limbs about 4 cm, closed-eye smile fully embroidered, no plastic eyes, weighted bottom for fullness, curved seams with natural folds; 22 cm sitting height, 18 cm width, soft and healing texture, desktop companion.",
+   "refs": 2,
+   "price": 0.23,
+   "secs": 133
+  },
+  {
+   "step": "turnaround",
+   "item": "it_odxaf92y",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_koo1ezgn/f_henitnpu-three-view drawing-draft 1-749618.png",
+   "prompt": "Original plush toy \"Dodo\": round chubby sleepy cloud creature, lavender purple ultra-soft short plush, light peach accents; four short thick limbs, closed-eye smile fully embroidered, no plastic eyes; weighted bottom for fullness, 22 cm sitting height, 18 cm width, minimalist and cute, with side seam woven label.",
+   "refs": 1,
+   "price": 0.18,
+   "secs": 158
+  },
+  {
+   "step": "3d",
+   "item": "it_l299doa6",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_koo1ezgn/m3d_crqdpzdy/model.glb",
+   "stl": "~/work/equator-agent/sim/.studio-data/files/pj_koo1ezgn/m3d_crqdpzdy/model-200mm.stl",
+   "bbox": [
+    198.7,
+    180.9,
+    200
+   ],
+   "tris": 500000,
+   "price": 2.4,
+   "secs": 806
+  },
+  {
+   "step": "spec",
+   "item": "it_lhpjudbx",
+   "file": "~/work/Equator Website Design/equator-agent/sim/.studio-data/files/pj_koo1ezgn/spec_me42ufze/spec sheet-v1.pdf",
+   "pages": 6,
+   "gaps": [
+    {
+     "what": "Production-ready flat engineering pattern / piece layout and embroidery files",
+     "who": "ai+human",
+     "note": "AI can generate a draft based on existing three-view drawings / 3D model; the factory pattern maker must finalize"
+    },
+    {
+     "what": "3D model and proportion correction for 220 mm sitting height and 180 mm width",
+     "who": "ai+human",
+     "note": "Current 3D longest edge is about 200 mm and not an engineering drawing; dimensions must be unified before sending to the factory for sampling"
+    },
+    {
+     "what": "Specific placement and area of light peach accents",
+     "who": "owner",
+     "note": "The brief only specifies a secondary colorway, without clarifying whether it is used on the face, cheeks, belly, or accessories; needs boss confirmation"
+    },
+    {
+     "what": "Embroidery thread color codes, stitch size, and 1:1 embroidery artwork",
+     "who": "ai+human",
+     "note": "AI can generate embroidery mockups and colorways; boss / factory must approve the sealed sample"
+    },
+    {
+     "check": "",
+     "what": "Fabric weight, pile height, composition label parameters, and PP cotton weight",
+     "who": "ai+human",
+     "note": "Recommend the factory provide 2–3 hand-feel options and seal samples"
+    },
+    {
+     "what": "Pattern breakdown and sewing process plan",
+     "who": "human",
+     "note": "Factory pattern maker / sample sewer must determine piece layout, seam allowances, and weighted bag fixation based on the shape"
+    },
+    {
+     "what": "DFM / toy safety preliminary review and structural finalization",
+     "who": "human",
+     "note": "Especially 0+ small parts, pull force, bead leakage, and sharp point risks; must be confirmed by a professional toy factory or compliance consultant"
+    },
+    {
+     "what": "Physical pre-production sample / weighted hand-feel sample",
+     "who": "human",
+     "note": "Physical sampling is required to confirm sitting pose, firmness, 120 g weight, and overall proportions"
+    },
+    {
+     "what": "Physical color swatches",
+     "who": "human",
+     "note": "Dye or color-match to Pantone 7451 C / 489 C; boss must sign off on samples"
+    },
+    {
+     "what": "Woven label vector artwork and compliant text layout",
+     "who": "ai+human",
+     "note": "AI can handle layout; boss confirms logo and legal / compliance information"
+    },
+    {
+     "what": "Hang tag and brand story card copy / design",
+     "who": "ai+human",
+     "note": "AI can draft French copy; boss confirms; must comply with labeling regulations"
+    },
+    {
+     "what": "Brand tissue paper and open-window kraft box structure / graphic design",
+     "who": "ai+human",
+     "note": "AI can generate packaging mockups; the factory must create die cuts and physical samples"
+    },
+    {
+     "what": "Carton dimensions, packing quantity, gross / net weight, front and side shipping marks",
+     "who": "human",
+     "note": "Not provided in the brief; the factory must calculate based on packaging dimensions"
+    },
+    {
+     "what": "EN 71-1/2/3, REACH SVHC testing, and CE technical documentation / DoC",
+     "who": "source",
+     "note": "Must contact accredited labs such as SGS / Bureau Veritas / TÜV and compliance service providers; estimated testing fee €800–1200 per colorway; verify whether charged per color or per material"
+    },
+    {
+     "what": "Supplier sourcing and quotes",
+     "who": "source",
+     "note": "Need to source a plush factory capable of minky fabric, embroidery, weighted bags, and supporting CE testing"
+    },
+    {
+     "what": "Compliance certificates for glass microbeads, non-woven fabric, fabric, embroidery thread, and other materials",
+     "who": "source",
+     "note": "Supplier must provide material declarations and testable samples."
+    },
+    {
+     "what": "Decision on splitting quantity and colors across orders.",
+     "who": "owner",
+     "note": "Target: Lavender 300 / Peach 200; if MOQ does not allow color splitting, 500 all Lavender; boss must finalize based on factory MOQ."
+    },
+    {
+     "what": "Confirm FOB vs DDP trade terms and budget.",
+     "who": "owner",
+     "note": "Target ex-factory price €4.5–5.5/unit FOB; DDP Paris including duty, VAT, and customs clearance; boss must confirm acceptable terms."
+    },
+    {
+     "what": "Backward planning for launch and production.",
+     "who": "owner",
+     "note": "Factory shipment by end of August, warehouse arrival mid-October to catch the Christmas season; confirm order date, testing cycle, and buffer time."
+    },
+    {
+     "what": "Unloading conditions for the Paris delivery address.",
+     "who": "owner",
+     "note": "Confirm whether the ground-floor commercial unit in Paris 11e can receive delivery trucks, and whether there are appointment/unloading restrictions or an elevator."
+    }
+   ],
+   "secs": 90
+  }
+ ]
+}

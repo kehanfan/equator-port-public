@@ -1,0 +1,3284 @@
+{
+ "id": "b047",
+ "tag": "r3g",
+ "project_id": "pj_c2eqnu6n",
+ "token": "i_ITXBIHSFdHZ9JEGxoPJKHZfmEkvHl8",
+ "buyer": {
+  "name": "Nattapong Srisombat",
+  "type": "Bringing specifications",
+  "role": "Hardware startup team",
+  "country": "Thailand",
+  "lang": "en",
+  "form": "hardware",
+  "stage": "Concept finalized",
+  "category": "audio"
+ },
+ "secs": 1218,
+ "first_reply_secs": 92,
+ "owner_turns": 2,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 120,
+   "where": "Chat — agent message",
+   "what": "Says '3 quick decisions below' but no question cards actually appeared in the chat.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 120,
+   "where": "Brief board",
+   "what": "Readiness 4/100 even though I uploaded a full spec PDF and stated qty/target — feels like nothing got parsed into the brief.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 883,
+   "where": "Conversation / question card",
+   "what": "The previous message said the question cards should appear, but they weren't actually visible. They only came out after waiting one round, and had to be explained again.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 883,
+   "where": "Brief dashboard",
+   "what": "The AI estimated deadline is 2027-03-01, which is over a year off from the actual 2026-01-25. Almost confirmed the wrong date.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 883,
+   "where": "Brief dashboard",
+   "what": "The l1-l5 and l6-l10 items split out for purchase are clearly the same thing listed twice in Chinese and English, which looks confusing.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 883,
+   "where": "Question 3 decision card",
+   "what": "The one-time fee is written as a 10k-30k range, which is too wide and far from my mental mold fee cap of 4.5k. It also doesn't break down how much the mold/NRE/certification each are, so I can't judge.",
+   "severity": "Awkward"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "type": "start",
+   "text": "Nattapong Srisombat (with specs · hardware startup team · Thailand) project pj_c2eqnu6n, with 1 material"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "SW-SP20_Spec_v1.2.pdf"
+  },
+  {
+   "t": 0,
+   "type": "owner",
+   "text": "Hi, I want make bluetooth speaker 20W IPX7, private mold, my own brand. Spec file ready, can send now.\n\nFirst order 1000pcs. My target 8.2 USD FOB Shenzhen. Please give me your best price straight, I already talk 4 suppliers this week, one give me 9.8 but I think can lower.\n\nCan you do 8.2?"
+  },
+  {
+   "t": 92,
+   "type": "agent",
+   "text": "Got your spec SW-SP20 — 20W IPX7 Bluetooth speaker, private mold, 1000 pcs first order, FOB Shenzhen, target $8.20. I pulled the key specs from the PDF: Ø82×195mm, ABS+PC with silicone bumper, 5000mAh battery, BT 5.3, RGB ring, 3 colors, NBTC cert for Thailand, Thai/English packaging.\n\nQuick reality check: at 1000 pcs with a brand-new private mold plus NBTC/QDID/UN38.3, $8.20 FOB is very aggressive — the $9.80 quote is closer to typical. I won't know real pricing until factories see the full spec, and I can't commit a price for them. To send accurate quotes in one round (and avoid the wide guesses you got before), I need 3 quick decisions below."
+  },
+  {
+   "t": 120,
+   "type": "ux",
+   "text": "Stuck | Chat — agent message | Says '3 quick decisions below' but no question cards actually appeared in the chat."
+  },
+  {
+   "t": 120,
+   "type": "ux",
+   "text": "Awkward | Brief board | Readiness 4/100 even though I uploaded a full spec PDF and stated qty/target — feels like nothing got parsed into the brief."
+  },
+  {
+   "t": 120,
+   "type": "think",
+   "text": "He says 3 decisions but I don't see any question cards yet — and he's already pushing $9.80, I need to hold my price anchor.",
+   "mood": 3
+  },
+  {
+   "t": 120,
+   "type": "owner",
+   "text": "I don't see the 3 questions? Send them. And 9.80 too expensive — my friend gets same spec 9.20. My target 8.20 FOB, give me best price first time. I have spec PDF, ask what you need."
+  },
+  {
+   "t": 332,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 849,
+   "type": "agent",
+   "text": "Got your spec and your message — noted the friend's $9.20 same-spec quote and your $8.20 FOB target. The 3 questions should appear right below this message: how to approach factories on price, your delivery deadline, and how to handle the one-time tooling/cert fees. Once you pick, I'll finish the brief and start matching suitable OEM speaker factories. On price: I'll push hard, but at 1000 pcs with a brand-new mold, $8.20 is roughly 11% under your friend's number — asking for 3000/5000 tier pricing is the most realistic lever, so consider that option."
+  },
+  {
+   "t": 883,
+   "type": "ux",
+   "text": "Minor issue | Conversation / Question card | The previous message said the question card should appear, but I didn't actually see it. It only showed up after waiting one round, and I had to explain it all over again."
+  },
+  {
+   "t": 883,
+   "type": "ux",
+   "text": "Blocker | Brief board | The AI guessed the deadline as 2027-03-01, which is over a year off from the actual 2026-01-25. I almost confirmed the wrong date."
+  },
+  {
+   "t": 883,
+   "type": "ux",
+   "text": "Awkward | Brief board | The extracted purchase items l1-l5 and l6-l10 are clearly the same thing listed twice in Chinese and English, which looks messy."
+  },
+  {
+   "t": 883,
+   "type": "ux",
+   "text": "Awkward | Question 3 decision card | The one-time fee range of 10k-30k is way too broad. It's far off from my mental tooling cost cap of 4.5k, and it doesn't break down how much is tooling/NRE/certification, so I can't judge."
+  },
+  {
+   "t": 883,
+   "type": "think",
+   "text": "Three questions finally showed. I'll take tier pricing as leverage but keep pushing 8.20, deadline is Songkran so within 3 months, and tooling must be amortized — no separate cash upfront.",
+   "mood": 3
+  },
+  {
+   "t": 883,
+   "type": "owner",
+   "text": "At 1000 pcs with a brand-new private mold plus NBTC/QDID/UN38.3, $8.20 FOB is below the $9.20–9.80 you've been quoted. How do you want factories approached? → Quote 1000 pcs, also ask 3000/5000 price",
+   "via": "ask"
+  },
+  {
+   "t": 883,
+   "type": "owner",
+   "text": "When do you need the goods in Thailand (or ready for shipment)? → Within 3 months",
+   "via": "ask"
+  },
+  {
+   "t": 883,
+   "type": "owner",
+   "text": "Tooling + NRE + certifications are one-time fees on top of unit price (roughly $10k–30k). How do you want to handle them? → Amortize into unit price",
+   "via": "ask"
+  },
+  {
+   "t": 883,
+   "type": "owner",
+   "text": "OK picked. But listen: 1000 first, monthly 2000-3000 after — show me 3000/5000 price, but first order still push 8.20. Goods must ship before 25 Jan 2026 for Songkran. Tooling: NO separate fee, amortize into first order. 10k-30k extra is crazy, my friend paid nothing extra. Also I need real BOM breakdown + battery test video, not guesses."
+  },
+  {
+   "t": 883,
+   "type": "owner",
+   "text": "Change: deadline = 2026-01-25 (must ship before this date to hit Songkran)",
+   "via": "edit"
+  },
+  {
+   "t": 883,
+   "type": "owner",
+   "text": "Checked: quantity, incoterm, tooling, payment, style, battery, material, supplier_req l1, l2, l3, l4, l5",
+   "via": "confirm",
+   "n": 13
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_c2eqnu6n",
+   "user_id": "u_dj649bqn",
+   "title": "Sonicwave SW-SP20 Private-Mold Bluetooth",
+   "category": "electronics",
+   "mode": "make",
+   "summary": "Sonicwave SW-SP20 private-mold portable outdoor Bluetooth speaker: 20W, IPX7, 5000mAh, BT 5.3, RGB ring, 3 Pantone SKUs; first order 1000 pcs FOB Shenzhen at target 8.20 USD, with 3000/5000 tier pricing; sells mainly Thailand (Laos/Cambodia",
+   "fields": {
+    "battery": {
+     "key": "battery",
+     "label": "Battery",
+     "group": "item",
+     "value": "5,000 mAh",
+     "v": {
+      "n": 5000,
+      "unit": "mAh"
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "3.7 V 5000 mAh LiPo, measured ≥4800 mAh",
+        "item": "it_5pn66zeh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "3.7V LiPo, measured capacity ≥4800mAh",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138595715,
+     "confirmed": true,
+     "locked": true
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Need-by / listing date",
+     "group": "time",
+     "value": "2026-01-25",
+     "v": {
+      "date": "2026-01-25"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "Before formal RFQ",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "(what you filled in on the brief)",
+        "ok": true
+       }
+      ],
+      "logic": ""
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138769032,
+     "confirmed": true,
+     "locked": true
+    },
+    "size": {
+     "key": "size",
+     "label": "Dimensions",
+     "group": "item",
+     "value": "82 × 195 mm",
+     "v": {
+      "l": 82,
+      "h": 195
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "Ø82 × 195 mm H; tolerance ±0.5 mm; weight ≤620 g",
+        "item": "it_5pn66zeh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Diameter 82mm, height 195mm, tolerance ±0.5mm, weight ≤620g",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632830,
+     "confirmed": false
+    },
+    "color": {
+     "key": "color",
+     "label": "Color",
+     "group": "item",
+     "value": "Pantone color code",
+     "v": {
+      "codes": [
+       "pantone"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "Black Pantone 6C, Army Green 5743C, Coral Orange 171C",
+        "item": "it_5pn66zeh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Three SKUs: 6C / 5743C / 171C",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632831,
+     "confirmed": false
+    },
+    "logo": {
+     "key": "logo",
+     "label": "Logo / customization",
+     "group": "item",
+     "value": "Silk screen / pad printing, woven label / sticker label",
+     "v": {
+      "codes": [
+       "print",
+       "label"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "Logo/text: Sonicwave; Thai regulatory label",
+        "item": "it_5pn66zeh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Sonicwave logo printed on unit plus Thai regulatory label",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632831,
+     "confirmed": false
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantity",
+     "group": "qty",
+     "value": "1,000 pcs",
+     "v": {
+      "n": 1000,
+      "unit": "pcs"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "First order 1000pcs",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "First order 1000 pcs across 3 color SKUs, split TBD",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632831,
+     "confirmed": true,
+     "locked": true
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "FOB (loaded at Chinese port)",
+     "v": {
+      "codes": [
+       "FOB"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "8.2 USD FOB Shenzhen",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Port: Shenzhen",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632831,
+     "confirmed": true,
+     "locked": true
+    },
+    "market": {
+     "key": "market",
+     "label": "Where it's sold to",
+     "group": "use",
+     "value": "Southeast Asia",
+     "v": {
+      "codes": [
+       "SEA"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Thai regulatory label; bilingual Thai/English box",
+        "item": "it_5pn66zeh",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Main market Thailand",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632832,
+     "confirmed": false
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Individual package",
+     "group": "pack",
+     "value": "Color Box",
+     "v": {
+      "codes": [
+       "color_box"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "bilingual Thai/English box",
+        "item": "it_5pn66zeh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Thai/English bilingual color box; accessory list to be completed",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632833,
+     "confirmed": false
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "3 pcs",
+     "v": {
+      "n": 3,
+      "unit": "pcs"
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "EVT → DVT → PVT, three rounds",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Three build rounds EVT/DVT/PVT; unit count per round per factory plan",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632833,
+     "confirmed": false
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection standard",
+     "group": "quality",
+     "value": "Third-party inspection (AQL 2.5 / 4.0)",
+     "v": {
+      "codes": [
+       "aql"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "Third-party pre-shipment inspection + 100% functional test",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Third-party pre-shipment inspection plus 100% functional test at factory",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632833,
+     "confirmed": false
+    },
+    "tooling": {
+     "key": "tooling",
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "value": "Other: all-new private mold + NRE",
+     "v": {
+      "codes": [],
+      "other": [
+       "all-new private mold + NRE"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "One-time fees (tooling, NRE, certification) are usually USD 10k-100k",
+        "item": "",
+        "ok": false,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "private mold",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Cost to be quoted; industry rough USD 15k–40k incl. certs",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632833,
+     "confirmed": true,
+     "locked": true
+    },
+    "hs_code": {
+     "key": "hs_code",
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "value": "8518.22",
+     "v": {
+      "text": "851822"
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "HS code suggested by product and material, marked for customs broker confirmation",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Active multi-speaker cabinet commonly 8518.22; broker to confirm",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632833,
+     "confirmed": false
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment method",
+     "group": "qty",
+     "value": "Other: 30% deposit + 70% against B/L copy",
+     "v": {
+      "codes": [],
+      "other": [
+       "30% deposit + 70% vs B/L copy"
+      ],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "payment is required",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Standard export term proposed; owner to confirm",
+      "assume": [],
+      "alt": [],
+      "confidence": "low",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138632833,
+     "confirmed": true,
+     "locked": true
+    },
+    "style": {
+     "key": "style",
+     "label": "Style / design",
+     "group": "item",
+     "value": "Based on SW-SP20_Spec_v1.2.pdf",
+     "v": {
+      "items": [
+       "it_5pn66zeh"
+      ]
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "cylindrical; RGB ring, 5 keys",
+        "item": "it_5pn66zeh",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Cylindrical body with RGB ring and 5-key control per spec",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138659408,
+     "confirmed": true,
+     "locked": true
+    },
+    "ownership": {
+     "key": "ownership",
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "value": "Sign an NDA; design belongs to me; tooling belongs to me.",
+     "v": {
+      "codes": [
+       "nda",
+       "design",
+       "mould"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "Mold and design files belong to the buyer after full payment",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Template default for private-mold projects; owner to confirm",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138659409,
+     "confirmed": false
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "value": "Thailand port TBD",
+     "v": {
+      "text": "Thailand port TBD"
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "bilingual Thai/English box",
+        "item": "it_5pn66zeh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Main market Thailand; exact port/warehouse not given",
+      "assume": [],
+      "alt": [],
+      "confidence": "low",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138659409,
+     "confirmed": false
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "value": "Factory-direct, export experience, relevant certifications, accepts small orders, can do customization / OEM",
+     "v": {
+      "codes": [
+       "direct",
+       "export",
+       "certs",
+       "small",
+       "oem"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "private mold, my own brand",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "look",
+        "quote": "NBTC, Bluetooth QDID, UN38.3",
+        "item": "it_5pn66zeh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Needs OEM/private-mold factory with export and cert experience accepting 1000 pcs",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138679158,
+     "confirmed": true,
+     "locked": true
+    },
+    "material": {
+     "key": "material",
+     "label": "Material",
+     "group": "item",
+     "value": "ABS, silicone, other: PC+PTFE",
+     "v": {
+      "codes": [
+       "abs",
+       "silicone"
+      ],
+      "other": [
+       "PC+PTFE"
+      ],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "textured ABS+PC housing (VDI 27), Shore 50A silicone overmold; PTFE grille",
+        "item": "it_5pn66zeh",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Spec names ABS, PC, silicone overmold and PTFE grille directly",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138698117,
+     "confirmed": true,
+     "locked": true
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certifications and testing",
+     "group": "comply",
+     "value": "UN38.3, MSDS, other: NBTC Thailand certification",
+     "v": {
+      "codes": [
+       "un383",
+       "msds"
+      ],
+      "other": [
+       "NBTC Thailand certification"
+      ],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "NBTC, Bluetooth QDID, UN38.3, MSDS",
+        "item": "it_5pn66zeh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "QDID is a Bluetooth SIG listing, tracked separately in cert details",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138698117,
+     "confirmed": false
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "PCBA solution and mainboard (BT5.3 / amplifier / RGB)",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Speaker electronics core, solution vendor selects components",
+     "status": "confirmed"
+    },
+    {
+     "id": "l2",
+     "title": "Private mold enclosure structural parts (ABS+PC+silicone overmold+PTFE mesh)",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Includes newly opened molds",
+     "status": "confirmed"
+    },
+    {
+     "id": "l3",
+     "title": "3.7V 5000mAh Li-po battery",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "UN38.3/MSDS required",
+     "status": "confirmed"
+    },
+    {
+     "id": "l4",
+     "title": "Packaging and accessories (Thai-English bilingual color box, cables, manual)",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Spec requires bilingual packaging",
+     "status": "confirmed"
+    },
+    {
+     "id": "l5",
+     "title": "Final assembly, testing and packaging",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "service",
+     "why": "Finished product assembly + IPX7 100% / sampling inspection",
+     "status": "confirmed"
+    },
+    {
+     "id": "l6",
+     "title": "PCBA mainboard",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "BT5.3 SoC, amp, RGB driver; solution house BOM",
+     "status": "proposed"
+    },
+    {
+     "id": "l7",
+     "title": "Private-mold enclosure set",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "ABS+PC housing, silicone overmold, PTFE grille, new tooling",
+     "status": "proposed"
+    },
+    {
+     "id": "l8",
+     "title": "5000mAh LiPo battery",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "3.7V, measured ≥4800mAh, needs UN38.3/MSDS",
+     "status": "proposed"
+    },
+    {
+     "id": "l9",
+     "title": "Color box and accessories",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Thai/English bilingual box, cable, manual",
+     "status": "proposed"
+    },
+    {
+     "id": "l10",
+     "title": "Assembly, test and packing",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "service",
+     "why": "Final assembly incl. IPX7 and functional QC",
+     "status": "proposed"
+    }
+   ],
+   "estimate": {
+    "unit": "1000pcs target 8.20 USD FOB Shenzhen incl. amortized tooling/certs; market quotes 9.20–9.80 excl. one-time; also request 3000/5000 tiers",
+    "one_time": "Target: zero separate fee, amortized into first-order unit price; industry indication USD 15k–40k if quoted separately (≈USD 15–40/pc at 1000)",
+    "timeline": "Ship before 2026-01-25 (≈8 weeks from 2025-12-01); new private mold + certs normally 3–6 months — deadline at high risk",
+    "basis": "Owner target 8.20; friend 9.20; 4-supplier quote 9.80; tooling/cert amortization per owner"
+   },
+   "risks": [
+    "Deadline 2026-01-25 is ~8 weeks away including New Year; brand-new mold + NBTC/QDID/UN38.3 normally takes 3–6 months. Likely impossible without skipping PVT or ",
+    "8.20 USD at 1000 pcs with tooling/NRE/certs amortized is ~11–16% below the 9.20–9.80 quotes which likely exclude one-time fees; factories will probably counter ",
+    "Friend paying 'nothing extra' usually means factory absorbed tooling against a volume commitment or reused an existing mold — true zero-fee brand-new private mo",
+    "NBTC needs a Thai local licensee; QDID needs Bluetooth SIG membership and listing fee — who pays/holds must be settled before production.",
+    "Spec lacks frequency response, SNR, battery life hours, accessory list, and color split across 3 SKUs — like-for-like quotes need these closed.",
+    "5000mAh LiPo is dangerous cargo: sea LCL may be restricted; UN38.3/MSDS/IEC62133 must be ready before booking."
+   ],
+   "conflicts": [
+    {
+     "what": "8.20 USD (incl. amortized tooling/certs) vs market 9.20–9.80 (excl. one-time) at 1000 pcs",
+     "options": [
+      "Hold 8.20 and let factories counter/decline",
+      "Accept 8.50–9.00 target zone if tooling amortized",
+      "Pay tooling separately to lower unit price"
+     ]
+    },
+    {
+     "what": "Ship by 2026-01-25 vs 3–6 month normal private-mold + cert timeline",
+     "options": [
+      "Fast-track: derived/modified existing mold, certs in parallel, skip PVT (risky)",
+      "Push ship date and air-freight critical batch for Songkran",
+      "Ship non-cert stock first, cert-labeled units after (compliance risk)"
+     ]
+    },
+    {
+     "what": "Zero separate tooling fee vs factory demand for NRE upfront",
+     "options": [
+      "Amortize all into unit price (owner preference)",
+      "Refundable tooling deposit returned at e.g. 5000 pcs",
+      "Factory owns mold, lower price but no exclusivity"
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Read spec PDF and capture key requirements",
+     "status": "done"
+    },
+    {
+     "text": "Fill brief from spec + owner message",
+     "status": "doing"
+    },
+    {
+     "text": "Ask owner blocking questions (market certs, deadline, tooling budget)",
+     "status": "todo"
+    },
+    {
+     "text": "Search matching speaker factories",
+     "status": "todo"
+    },
+    {
+     "text": "Draft RFQ and propose sourcing card",
+     "status": "todo"
+    },
+    {
+     "text": "Compare quotes, negotiate, approval card",
+     "status": "todo"
+    }
+   ],
+   "status": "draft",
+   "busy": "think",
+   "version": 77,
+   "runs": 2,
+   "auto_runs": 0,
+   "images_used": 0,
+   "created_at": 1796137886500,
+   "updated_at": 1796139084400,
+   "lang": "en",
+   "answered": [
+    {
+     "q": "At 1000 pcs with a brand-new private mold plus NBTC/QDID/UN38.3, $8.20 FOB is below the $9.20–9.80 you've been quoted. How do you want factories approached?",
+     "a": "Quote 1000 pcs, also ask 3000/5000 price"
+    },
+    {
+     "q": "When do you need the goods in Thailand (or ready for shipment)?",
+     "a": "Within 3 months"
+    },
+    {
+     "q": "Tooling + NRE + certifications are one-time fees on top of unit price (roughly $10k–30k). How do you want to handle them?",
+     "a": "Amortize into unit price"
+    }
+   ],
+   "fails": 0,
+   "currency": "USD",
+   "vat": "",
+   "cur_lock": 0,
+   "signoff": null,
+   "sim_gate": "",
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 1,
+     "missing": [
+      "product",
+      "function"
+     ]
+    },
+    "rfq": {
+     "total": 10,
+     "done": 5,
+     "missing": [
+      "product",
+      "function",
+      "performance",
+      "pcba",
+      "enclosure"
+     ]
+    },
+    "sample": {
+     "total": 14,
+     "done": 6,
+     "missing": [
+      "product",
+      "function",
+      "performance",
+      "pcba",
+      "enclosure",
+      "dev_stages",
+      "firmware",
+      "power"
+     ]
+    },
+    "order": {
+     "total": 17,
+     "done": 11,
+     "missing": [
+      "product",
+      "function",
+      "performance",
+      "pcba",
+      "enclosure",
+      "reliability"
+     ]
+    }
+   },
+   "score": {
+    "score": 38,
+    "gates": {
+     "estimate": {
+      "zh": "Rough estimate",
+      "min": 30,
+      "ok": false,
+      "unconfirmed": [],
+      "missing": [
+       {
+        "key": "product",
+        "label": "What is it",
+        "who": "owner",
+        "how": "Say what you want to make / buy"
+       },
+       {
+        "key": "function",
+        "label": "Function and Performance",
+        "who": "ai",
+        "how": "The agent drafts a feature list based on your ideas, you confirm"
+       }
+      ]
+     },
+     "rfq": {
+      "zh": "Request a quote",
+      "min": 70,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "market",
+        "label": "Where it's sold to"
+       },
+       {
+        "key": "certs",
+        "label": "Certifications and testing"
+       }
+      ],
+      "missing": [
+       {
+        "key": "product",
+        "label": "What is it",
+        "who": "owner",
+        "how": "Say what you want to make / buy"
+       },
+       {
+        "key": "function",
+        "label": "Function and Performance",
+        "who": "ai",
+        "how": "The agent drafts a feature list based on your ideas, you confirm"
+       },
+       {
+        "key": "performance",
+        "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+        "who": "ai",
+        "how": "The agent drafts specifications, the engineer / factory verifies"
+       },
+       {
+        "key": "pcba",
+        "label": "Circuit and Components (PCBA / BOM)",
+        "who": "factory",
+        "how": "Solution vendor / factory provides solution and BOM based on features"
+       },
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure",
+        "who": "ai",
+        "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure"
+       }
+      ]
+     },
+     "sample": {
+      "zh": "Sampling",
+      "min": 85,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "market",
+        "label": "Where it's sold to"
+       },
+       {
+        "key": "certs",
+        "label": "Certifications and testing"
+       }
+      ],
+      "missing": [
+       {
+        "key": "product",
+        "label": "What is it",
+        "who": "owner",
+        "how": "Say what you want to make / buy"
+       },
+       {
+        "key": "function",
+        "label": "Function and Performance",
+        "who": "ai",
+        "how": "The agent drafts a feature list based on your ideas, you confirm"
+       },
+       {
+        "key": "performance",
+        "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+        "who": "ai",
+        "how": "The agent drafts specifications, the engineer / factory verifies"
+       },
+       {
+        "key": "pcba",
+        "label": "Circuit and Components (PCBA / BOM)",
+        "who": "factory",
+        "how": "Solution vendor / factory provides solution and BOM based on features"
+       },
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure",
+        "who": "ai",
+        "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure"
+       },
+       {
+        "key": "dev_stages",
+        "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+        "who": "ai",
+        "how": "Agent to schedule development phases and NRE milestones"
+       },
+       {
+        "key": "firmware",
+        "label": "Firmware / App",
+        "who": "factory",
+        "how": "Off-the-shelf firmware from the solution provider; custom development requires a separate developer"
+       },
+       {
+        "key": "power",
+        "label": "Power Supply, Target Market Voltage, and Plug",
+        "who": "ai",
+        "how": "Agent sets voltage and plug based on destination market"
+       }
+      ]
+     },
+     "order": {
+      "zh": "Place an order",
+      "min": 95,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "market",
+        "label": "Where it's sold to"
+       },
+       {
+        "key": "certs",
+        "label": "Certifications and testing"
+       },
+       {
+        "key": "samples",
+        "label": "Samples"
+       },
+       {
+        "key": "qc",
+        "label": "Inspection standard"
+       },
+       {
+        "key": "ownership",
+        "label": "Confidentiality, design and tooling ownership"
+       }
+      ],
+      "missing": [
+       {
+        "key": "product",
+        "label": "What is it",
+        "who": "owner",
+        "how": "Say what you want to make / buy"
+       },
+       {
+        "key": "function",
+        "label": "Function and Performance",
+        "who": "ai",
+        "how": "The agent drafts a feature list based on your ideas, you confirm"
+       },
+       {
+        "key": "performance",
+        "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+        "who": "ai",
+        "how": "The agent drafts specifications, the engineer / factory verifies"
+       },
+       {
+        "key": "pcba",
+        "label": "Circuit and Components (PCBA / BOM)",
+        "who": "factory",
+        "how": "Solution vendor / factory provides solution and BOM based on features"
+       },
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure",
+        "who": "ai",
+        "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure"
+       },
+       {
+        "key": "reliability",
+        "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+        "who": "ai",
+        "how": "Agent to list test items; testing must be done in a lab"
+       }
+      ]
+     }
+    },
+    "next": "estimate",
+    "todo": [
+     {
+      "key": "product",
+      "label": "What is it",
+      "who": "owner",
+      "how": "Say what you want to make / buy"
+     },
+     {
+      "key": "function",
+      "label": "Function and Performance",
+      "who": "ai",
+      "how": "The agent drafts a feature list based on your ideas, you confirm"
+     },
+     {
+      "key": "pcba",
+      "label": "Circuit and Components (PCBA / BOM)",
+      "credit": 0,
+      "who": "factory",
+      "how": "Solution vendor / factory provides solution and BOM based on features",
+      "weight": 3
+     },
+     {
+      "key": "enclosure",
+      "label": "Housing and Structure",
+      "credit": 0,
+      "who": "ai",
+      "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure",
+      "weight": 3
+     },
+     {
+      "key": "performance",
+      "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+      "credit": 0,
+      "who": "ai",
+      "how": "The agent drafts specifications, the engineer / factory verifies",
+      "weight": 3
+     },
+     {
+      "key": "market",
+      "label": "Where it's sold to",
+      "credit": 0.5,
+      "who": "owner",
+      "how": "Which countries to sell in",
+      "weight": 3
+     },
+     {
+      "key": "certs",
+      "label": "Certifications and testing",
+      "credit": 0.5,
+      "who": "ai",
+      "how": "The agent lists the certifications needed; the testing itself is done by a lab",
+      "weight": 3
+     },
+     {
+      "key": "firmware",
+      "label": "Firmware / App",
+      "credit": 0,
+      "who": "factory",
+      "how": "Off-the-shelf firmware from the solution provider; custom development requires a separate developer",
+      "weight": 2
+     }
+    ],
+    "spec": false,
+    "model3d": false,
+    "design": true
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "hs_code": {
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "private": false
+    },
+    "barcode": {
+     "label": "Barcode number (GTIN)",
+     "group": "pack",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   },
+   "schema": {
+    "purpose": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "inside",
+       "zh": "For own use / internal sampling",
+       "en": "Own use / internal sample",
+       "ru": "For personal use / internal sample"
+      },
+      {
+       "code": "merch",
+       "zh": "Fan merchandise",
+       "en": "Fan merch",
+       "ru": "Fan merchandise"
+      },
+      {
+       "code": "retail",
+       "zh": "Retail stores",
+       "en": "Retail stores",
+       "ru": "Retail"
+      },
+      {
+       "code": "ecom",
+       "zh": "E-commerce",
+       "en": "E-commerce",
+       "ru": "Online store"
+      },
+      {
+       "code": "wholesale",
+       "zh": "Wholesale",
+       "en": "Wholesale",
+       "ru": "Wholesale"
+      },
+      {
+       "code": "corporate",
+       "zh": "Corporate gifts / custom",
+       "en": "Corporate gifts",
+       "ru": "Corporate gifts"
+      },
+      {
+       "code": "crowd",
+       "zh": "Crowdfunding",
+       "en": "Crowdfunding",
+       "ru": "Crowdfunding"
+      },
+      {
+       "code": "gift",
+       "zh": "Gift giving",
+       "en": "Gifts",
+       "ru": "Gifts"
+      }
+     ],
+     "l": {
+      "en": "Purpose & channel",
+      "ru": "Purpose and channel"
+     }
+    },
+    "market": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not for sale (own use / internal)",
+       "en": "Not for sale",
+       "ru": "Not for sale"
+      },
+      {
+       "code": "CN",
+       "zh": "China",
+       "en": "China",
+       "ru": "China"
+      },
+      {
+       "code": "US",
+       "zh": "United States",
+       "en": "USA",
+       "ru": "USA"
+      },
+      {
+       "code": "EU",
+       "zh": "European Union",
+       "en": "EU",
+       "ru": "EU"
+      },
+      {
+       "code": "UK",
+       "zh": "United Kingdom",
+       "en": "UK",
+       "ru": "UK"
+      },
+      {
+       "code": "JP",
+       "zh": "Japan",
+       "en": "Japan",
+       "ru": "Japan"
+      },
+      {
+       "code": "KR",
+       "zh": "South Korea",
+       "en": "Korea",
+       "ru": "Korea"
+      },
+      {
+       "code": "SEA",
+       "zh": "Southeast Asia",
+       "en": "Southeast Asia",
+       "ru": "Southeast Asia"
+      },
+      {
+       "code": "ME",
+       "zh": "Middle East",
+       "en": "Middle East",
+       "ru": "Middle East"
+      },
+      {
+       "code": "EAEU",
+       "zh": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+       "en": "Kazakhstan / Russia (EAEU)",
+       "ru": "Kazakhstan / Russia (EAEU)"
+      },
+      {
+       "code": "AU",
+       "zh": "Australia / New Zealand",
+       "en": "Australia / NZ",
+       "ru": "Australia / NZ"
+      },
+      {
+       "code": "LATAM",
+       "zh": "Latin America",
+       "en": "Latin America",
+       "ru": "Latin America"
+      },
+      {
+       "code": "AF",
+       "zh": "Africa",
+       "en": "Africa",
+       "ru": "Africa"
+      }
+     ],
+     "l": {
+      "en": "Markets",
+      "ru": "Markets"
+     }
+    },
+    "product": {
+     "type": "text",
+     "max": 16,
+     "options": null,
+     "l": {
+      "en": "Product",
+      "ru": "Product"
+     }
+    },
+    "style": {
+     "type": "ref",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Design reference",
+      "ru": "Design sample"
+     }
+    },
+    "size": {
+     "type": "dims",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Size",
+      "ru": "Size"
+     }
+    },
+    "material": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "resin",
+       "zh": "resin",
+       "en": "Resin",
+       "ru": "Resin"
+      },
+      {
+       "code": "pu",
+       "zh": "PU (polyurethane)",
+       "en": "PU",
+       "ru": "PU"
+      },
+      {
+       "code": "pvc",
+       "zh": "PVC",
+       "en": "PVC",
+       "ru": "PVC"
+      },
+      {
+       "code": "abs",
+       "zh": "ABS",
+       "en": "ABS",
+       "ru": "ABS"
+      },
+      {
+       "code": "pp",
+       "zh": "PP",
+       "en": "PP",
+       "ru": "PP"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone",
+       "en": "Silicone",
+       "ru": "Silicone"
+      },
+      {
+       "code": "ss304",
+       "zh": "Stainless steel 304",
+       "en": "Stainless 304",
+       "ru": "304 stainless steel"
+      },
+      {
+       "code": "al",
+       "zh": "Aluminum",
+       "en": "Aluminium",
+       "ru": "Aluminum"
+      },
+      {
+       "code": "zinc",
+       "zh": "Zinc alloy",
+       "en": "Zinc alloy",
+       "ru": "Zinc alloy"
+      },
+      {
+       "code": "wood",
+       "zh": "Wood",
+       "en": "Wood",
+       "ru": "Wood"
+      },
+      {
+       "code": "bamboo",
+       "zh": "Bamboo",
+       "en": "Bamboo",
+       "ru": "Bamboo"
+      },
+      {
+       "code": "ceramic",
+       "zh": "Ceramic",
+       "en": "Ceramic",
+       "ru": "Ceramics"
+      },
+      {
+       "code": "glass",
+       "zh": "Glass",
+       "en": "Glass",
+       "ru": "Glass"
+      },
+      {
+       "code": "plush",
+       "zh": "Plush",
+       "en": "Plush",
+       "ru": "Plush"
+      },
+      {
+       "code": "cotton",
+       "zh": "Cotton",
+       "en": "Cotton",
+       "ru": "Cotton"
+      },
+      {
+       "code": "polyester",
+       "zh": "Polyester",
+       "en": "Polyester",
+       "ru": "Polyester"
+      },
+      {
+       "code": "leather",
+       "zh": "Leather",
+       "en": "Leather",
+       "ru": "Leather"
+      },
+      {
+       "code": "paper",
+       "zh": "Paper",
+       "en": "Paper",
+       "ru": "Paper"
+      }
+     ],
+     "l": {
+      "en": "Material",
+      "ru": "Material"
+     }
+    },
+    "color": {
+     "type": "enum",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "as_ref",
+       "zh": "Colors per reference image",
+       "en": "As in the reference",
+       "ru": "As per sample"
+      },
+      {
+       "code": "pantone",
+       "zh": "Pantone color code",
+       "en": "Pantone numbers",
+       "ru": "Per Pantone"
+      },
+      {
+       "code": "multi",
+       "zh": "Provide several color options",
+       "en": "Several colourways",
+       "ru": "Multiple colors"
+      },
+      {
+       "code": "tbd",
+       "zh": "TBD",
+       "en": "To be decided",
+       "ru": "Undecided"
+      }
+     ],
+     "l": {
+      "en": "Colour",
+      "ru": "Color"
+     }
+    },
+    "logo": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "None"
+      },
+      {
+       "code": "print",
+       "zh": "Silk screen / pad printing",
+       "en": "Screen / pad print",
+       "ru": "Silk screen / pad printing"
+      },
+      {
+       "code": "emb",
+       "zh": "Embroidery",
+       "en": "Embroidery",
+       "ru": "Embroidery"
+      },
+      {
+       "code": "laser",
+       "zh": "Laser",
+       "en": "Laser",
+       "ru": "Laser"
+      },
+      {
+       "code": "foil",
+       "zh": "Hot Stamping",
+       "en": "Foil",
+       "ru": "Embossing / debossing"
+      },
+      {
+       "code": "label",
+       "zh": "Woven label / tag",
+       "en": "Woven label",
+       "ru": "Woven label"
+      },
+      {
+       "code": "pack",
+       "zh": "Print on packaging only",
+       "en": "Packaging only",
+       "ru": "On packaging only"
+      }
+     ],
+     "l": {
+      "en": "Logo / branding",
+      "ru": "Logo"
+     }
+    },
+    "packaging": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No packaging",
+       "en": "None",
+       "ru": "No packaging"
+      },
+      {
+       "code": "opp",
+       "zh": "Clear bag",
+       "en": "Clear bag",
+       "ru": "Clear bag"
+      },
+      {
+       "code": "header",
+       "zh": "Hang tag",
+       "en": "Header card",
+       "ru": "Hang card"
+      },
+      {
+       "code": "color_box",
+       "zh": "Color Box",
+       "en": "Printed box",
+       "ru": "Color box"
+      },
+      {
+       "code": "window_box",
+       "zh": "Window box",
+       "en": "Window box",
+       "ru": "Window box"
+      },
+      {
+       "code": "kraft",
+       "zh": "Kraft paper box",
+       "en": "Kraft box",
+       "ru": "Kraft box"
+      },
+      {
+       "code": "gift_box",
+       "zh": "gift box",
+       "en": "Gift box",
+       "ru": "Gift box"
+      },
+      {
+       "code": "mailer",
+       "zh": "Mailer box",
+       "en": "Mailer box",
+       "ru": "Mailer box"
+      }
+     ],
+     "l": {
+      "en": "Retail packaging",
+      "ru": "Packaging"
+     }
+    },
+    "carton": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Carton & marks",
+      "ru": "Carton & shipping marks"
+     }
+    },
+    "labels": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "barcode",
+       "zh": "Barcode (UPC / EAN)",
+       "en": "Barcode (UPC/EAN)",
+       "ru": "Barcode"
+      },
+      {
+       "code": "care",
+       "zh": "Wash label",
+       "en": "Care label",
+       "ru": "Care label"
+      },
+      {
+       "code": "warning",
+       "zh": "Warning label",
+       "en": "Warning label",
+       "ru": "Warning"
+      },
+      {
+       "code": "origin",
+       "zh": "Country of origin label",
+       "en": "Country of origin",
+       "ru": "Country of origin"
+      },
+      {
+       "code": "manual",
+       "zh": "User Manual",
+       "en": "Manual",
+       "ru": "Instruction"
+      },
+      {
+       "code": "tracking",
+       "zh": "Tracking label (CPSIA)",
+       "en": "Tracking label (CPSIA)",
+       "ru": "CPSIA marking"
+      }
+     ],
+     "l": {
+      "en": "Labels / barcode",
+      "ru": "Labels / barcode"
+     }
+    },
+    "certs": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "Not needed"
+      },
+      {
+       "code": "cpc",
+       "zh": "CPC / CPSIA",
+       "en": "CPC / CPSIA",
+       "ru": "CPC / CPSIA"
+      },
+      {
+       "code": "astm",
+       "zh": "ASTM F963",
+       "en": "ASTM F963",
+       "ru": "ASTM F963"
+      },
+      {
+       "code": "en71",
+       "zh": "EN71",
+       "en": "EN71",
+       "ru": "EN71"
+      },
+      {
+       "code": "ce",
+       "zh": "CE",
+       "en": "CE",
+       "ru": "CE"
+      },
+      {
+       "code": "ukca",
+       "zh": "UKCA",
+       "en": "UKCA",
+       "ru": "UKCA"
+      },
+      {
+       "code": "fcc",
+       "zh": "FCC",
+       "en": "FCC",
+       "ru": "FCC"
+      },
+      {
+       "code": "rohs",
+       "zh": "RoHS",
+       "en": "RoHS",
+       "ru": "RoHS"
+      },
+      {
+       "code": "reach",
+       "zh": "REACH",
+       "en": "REACH",
+       "ru": "REACH"
+      },
+      {
+       "code": "fda",
+       "zh": "FDA food contact",
+       "en": "FDA food contact",
+       "ru": "FDA food contact"
+      },
+      {
+       "code": "lfgb",
+       "zh": "LFGB",
+       "en": "LFGB",
+       "ru": "LFGB"
+      },
+      {
+       "code": "eac",
+       "zh": "EAC",
+       "en": "EAC",
+       "ru": "EAC"
+      },
+      {
+       "code": "ccc",
+       "zh": "CCC",
+       "en": "CCC",
+       "ru": "CCC"
+      },
+      {
+       "code": "pse",
+       "zh": "PSE",
+       "en": "PSE",
+       "ru": "PSE"
+      },
+      {
+       "code": "kc",
+       "zh": "KC",
+       "en": "KC",
+       "ru": "KC"
+      },
+      {
+       "code": "un383",
+       "zh": "UN38.3",
+       "en": "UN38.3",
+       "ru": "UN38.3"
+      },
+      {
+       "code": "msds",
+       "zh": "MSDS",
+       "en": "MSDS",
+       "ru": "MSDS"
+      },
+      {
+       "code": "prop65",
+       "zh": "California Prop 65",
+       "en": "Prop 65",
+       "ru": "Prop 65"
+      }
+     ],
+     "l": {
+      "en": "Certifications",
+      "ru": "Certifications"
+     }
+    },
+    "ip": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "own",
+       "zh": "My own design",
+       "en": "My own design",
+       "ru": "My own design"
+      },
+      {
+       "code": "licensed",
+       "zh": "Authorized",
+       "en": "Licensed",
+       "ru": "Licensed"
+      },
+      {
+       "code": "unsure",
+       "zh": "Not sure",
+       "en": "Not sure",
+       "ru": "Not sure"
+      },
+      {
+       "code": "na",
+       "zh": "Not applicable",
+       "en": "Not applicable",
+       "ru": "Not applicable"
+      }
+     ],
+     "l": {
+      "en": "IP / licence",
+      "ru": "Rights / license"
+     }
+    },
+    "samples": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Samples",
+      "ru": "Samples"
+     }
+    },
+    "qc": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "aql",
+       "zh": "Third-party inspection (AQL 2.5 / 4.0)",
+       "en": "Third-party inspection (AQL 2.5/4.0)",
+       "ru": "Inspection (AQL 2.5/4.0)"
+      },
+      {
+       "code": "factory",
+       "zh": "Factory self-inspection",
+       "en": "Factory self-check",
+       "ru": "Factory self-inspection"
+      },
+      {
+       "code": "photo",
+       "zh": "Acceptance based on photos / videos",
+       "en": "Photo / video check",
+       "ru": "Photo/video inspection"
+      },
+      {
+       "code": "none",
+       "zh": "No inspection",
+       "en": "No inspection",
+       "ru": "No inspection"
+      }
+     ],
+     "l": {
+      "en": "Quality check",
+      "ru": "Quality control"
+     }
+    },
+    "quantity": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Quantity",
+      "ru": "Quantity"
+     }
+    },
+    "target_price": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Target price / budget",
+      "ru": "Target price / budget"
+     }
+    },
+    "payment": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "escrow_30_70",
+       "zh": "Platform escrow: 30% deposit, 70% balance payment",
+       "en": "Escrow: 30% deposit, 70% balance",
+       "ru": "Escrow: 30% / 70%"
+      },
+      {
+       "code": "escrow_full",
+       "zh": "Platform escrow: full payment, released after delivery",
+       "en": "Escrow: full, released on delivery",
+       "ru": "Escrow: 100% after delivery"
+      },
+      {
+       "code": "other",
+       "zh": "Other",
+       "en": "Other",
+       "ru": "Other"
+      }
+     ],
+     "l": {
+      "en": "Payment",
+      "ru": "Payment"
+     }
+    },
+    "tooling": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No tooling needed",
+       "en": "No tooling",
+       "ru": "No tooling"
+      },
+      {
+       "code": "existing",
+       "zh": "Use existing / off-the-shelf mold",
+       "en": "Existing mould",
+       "ru": "Existing mold"
+      },
+      {
+       "code": "new",
+       "zh": "New tooling",
+       "en": "New mould",
+       "ru": "New mold"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone mold casting",
+       "en": "Silicone mould",
+       "ru": "Silicone mold"
+      },
+      {
+       "code": "unsure",
+       "zh": "Factory recommendation needed",
+       "en": "Factory to advise",
+       "ru": "As advised by the factory"
+      }
+     ],
+     "l": {
+      "en": "Tooling",
+      "ru": "Tooling"
+     }
+    },
+    "deadline": {
+     "type": "date",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Needed by",
+      "ru": "Lead time"
+     }
+    },
+    "timeline": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Timeline",
+      "ru": "Schedule"
+     }
+    },
+    "ship_to": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Deliver to",
+      "ru": "Where to deliver"
+     }
+    },
+    "incoterm": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "EXW",
+       "zh": "EXW (Ex Works)",
+       "en": "EXW",
+       "ru": "EXW"
+      },
+      {
+       "code": "FOB",
+       "zh": "FOB (loaded at Chinese port)",
+       "en": "FOB",
+       "ru": "FOB"
+      },
+      {
+       "code": "CIF",
+       "zh": "CIF (to destination port)",
+       "en": "CIF",
+       "ru": "CIF"
+      },
+      {
+       "code": "DAP",
+       "zh": "DAP (delivered to door, tax excluded)",
+       "en": "DAP",
+       "ru": "DAP"
+      },
+      {
+       "code": "DDP",
+       "zh": "DDP (delivered to door, tax included)",
+       "en": "DDP",
+       "ru": "DDP"
+      }
+     ],
+     "l": {
+      "en": "Incoterm",
+      "ru": "Incoterms"
+     }
+    },
+    "shipping": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "sea",
+       "zh": "Ocean freight",
+       "en": "Sea",
+       "ru": "By sea"
+      },
+      {
+       "code": "air",
+       "zh": "Air freight",
+       "en": "Air",
+       "ru": "By air"
+      },
+      {
+       "code": "express",
+       "zh": "Express",
+       "en": "Express",
+       "ru": "By express"
+      },
+      {
+       "code": "rail",
+       "zh": "Rail freight",
+       "en": "Rail",
+       "ru": "By rail"
+      },
+      {
+       "code": "pickup",
+       "zh": "Self-pickup",
+       "en": "Pick-up",
+       "ru": "Self-pickup"
+      }
+     ],
+     "l": {
+      "en": "Shipping",
+      "ru": "Delivery"
+     }
+    },
+    "hs_code": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "barcode": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "supplier_req": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "direct",
+       "zh": "Direct from factory",
+       "en": "Direct factory",
+       "ru": "Direct factory"
+      },
+      {
+       "code": "export",
+       "zh": "Export experience",
+       "en": "Export experience",
+       "ru": "Export experience"
+      },
+      {
+       "code": "certs",
+       "zh": "Relevant certifications",
+       "en": "Has the certifications",
+       "ru": "Certifications available"
+      },
+      {
+       "code": "small",
+       "zh": "Accepts small orders",
+       "en": "Accepts small orders",
+       "ru": "Small batches"
+      },
+      {
+       "code": "oem",
+       "zh": "Customization / OEM available",
+       "en": "Custom / OEM",
+       "ru": "Custom / OEM"
+      }
+     ],
+     "l": {
+      "en": "Supplier requirements",
+      "ru": "Factory requirements"
+     }
+    },
+    "known_supplier": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Named supplier",
+      "ru": "Specific factory"
+     }
+    },
+    "defects": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Defects",
+      "ru": "Defects"
+     }
+    },
+    "ownership": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "nda",
+       "zh": "Signs NDA",
+       "en": "NDA",
+       "ru": "NDA"
+      },
+      {
+       "code": "design",
+       "zh": "Design belongs to me",
+       "en": "Design is mine",
+       "ru": "My design"
+      },
+      {
+       "code": "mould",
+       "zh": "Mold belongs to me",
+       "en": "Mould is mine",
+       "ru": "My mold"
+      },
+      {
+       "code": "exclusive",
+       "zh": "Exclusivity",
+       "en": "Exclusive",
+       "ru": "Exclusive rights"
+      }
+     ],
+     "l": {
+      "en": "NDA & ownership",
+      "ru": "NDA and IP rights"
+     }
+    },
+    "decider": {
+     "type": "text",
+     "max": 40,
+     "options": null,
+     "l": {
+      "en": "Decision maker",
+      "ru": "Who makes the decision"
+     }
+    },
+    "function": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "pcba": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "battery": {
+     "type": "number",
+     "unit": "mAh",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Battery",
+      "ru": "Battery"
+     }
+    },
+    "firmware": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "enclosure": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "performance": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "power": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "reliability": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "dev_stages": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    }
+   },
+   "brief": {
+    "total": 20,
+    "confirmed": 9,
+    "todo": [
+     "size",
+     "color",
+     "logo",
+     "market",
+     "packaging",
+     "samples",
+     "qc",
+     "hs_code",
+     "ownership",
+     "ship_to",
+     "certs"
+    ],
+    "proposals": [],
+    "lines_todo": [
+     "l6",
+     "l7",
+     "l8",
+     "l9",
+     "l10"
+    ],
+    "can_signoff": false,
+    "signoff": null
+   }
+  },
+  "items": [
+   {
+    "id": "it_5pn66zeh",
+    "kind": "pdf",
+    "author": "owner",
+    "name": "SW-SP20_Spec_v1.2.pdf",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Material type: Product specification PDF (text screenshots), plus a described competitor teardown reference photo; no actual product photo/design drawing image is shown.\n\nUseful information:\n- Product: Sonicwave SW-SP20 portable outdoor Bluetooth speaker; private mold required.\n- Structure: cylindrical; Ø82 × 195 mm H; tolerance ±0.5 mm; weight ≤620 g.\n- Materials: textured ABS+PC housing (VDI 27), Shore 50A silicone overmold bumper; PTFE waterproof grille membrane.\n- Colors/SKUs: Black Pantone 6C, Army Green 5743C, Coral Orange 171C.\n- Features: RGB ring, 5 keys, USB-C 5V/2A, AUX, TF up to 128 GB; 2×45 mm drivers, 2×Ø50 mm radiators, 20 W, IPX7, BT 5.3, TWS.\n- Battery: 3.7 V 5000 mAh LiPo, measured ≥4800 mAh.\n- Logo/text: Sonicwave; Thai regulatory label; English voice prompts.\n- Packaging: 20 pcs/carton; bilingual Thai/English box.\n- Certifications: NBTC, Bluetooth QDID, UN38.3, MSDS, IEC 62133, IPX7 report, RoHS 2.0, Thai labeling.\n- Attached reference: disassembled cylindrical speaker, two 45 mm drivers, dual side passive radiators, “3.7V 5000mAh” battery; red arrow and blue note “bass like this one”; PCB branding blurred/unclear.\n\nText layer (excerpt): SPECIFICATION SHEET\nSONICWAVE AUDIO (THAILAND) CO., LTD. Product Specification — SW-SP20 Portable Bluetooth Speaker\nDocument No.: SW-SP20-SPEC-001 | Rev: 1.2 | Date: 2025-11-08\nPrepared by: Nattapong Srisombat, Founder\n--- PAGE 1: OVERVIEW ---\nModel: SW-SP20\nCategory: Portable Outdoor Bluetooth Speaker Target Market: Thailand (primary), Laos & Cambodia (secondary) Brand: Sonicwave\nPrivate mold required — no public housing accepted.\n--- PAGE 2: MECHANICAL / ID ---\nForm Factor: Cylindrical Overall Dimensions: Ø82 mm × 195 mm (H)\nTolerance: ±0.5 mm on outer dimensions\nNet Weight Target: ≤620 g (incl. battery) Three-view drawing attached (front / side / top) with dimension callouts. [NOTE: Three-view is 2D line drawing only; no 3D STEP/IGES file provided.]\nHousing Material: ABS+PC blend, textured finish (VDI 27 or equivalent) Bumper: Silicone overmold, Shore 50A Colors (3 SKUs):\n- Black (ref. Pantone Black 6C)\n- Army Green (ref. Pantone 5743C) - Coral Orange (ref. Pantone 171C)\nTop face: RGB LED ring surrounding driver grille, 6 lighting modes Bottom face: Label area for brand logo silkscreen + regulatory nameplate (Thai language)\nButtons (top panel, 5 keys): | Key | Short Press | Long Press (3s) | Double Press | |-----|------------|-----------------|--------------|\n| Power | — | Power ON/OFF | — |\n| Vol+ | Volume up | Next track | — | | Vol− | Volume down | Prev track | — |\n| Play/Pause | Play/Pause | — | TWS pairing | | Light | Cycle RGB mode | RGB OFF | — |\nPorts (bottom, recessed with silicone plugs): - USB Type-C (charging only, 5V/2A) - 3.5mm AUX input - MicroSD (TF) card slot, max 128GB\n--- PAGE 3: ACOUSTICS ---\nDriver Configuration: 2× 45mm full-range drivers, 4Ω, 10W rated each\nPassive Radiators: 2× Ø50mm passive bass diaphragms Total Output Power: 20W (2×10W)\nMax SPL: ≥88 dB @ 1m (pink noise, A-weighted) THD: <1% @ 1kHz at rated output Tuning Target: Bass boost +4 dB @ 80 Hz relative to flat response [Handwritten note on competitor teardown photo: arrow pointing to passive radiator with text \"bass like this one\"]\nFrequency Response: Not specified in this document. SNR: Not specified.\n--- PAGE 4: BLUETOOTH & CONNECTIVITY ---\nBluetooth Version: 5.3\nChipset: Acceptable platforms — Jieli (Jerry) AC6956 series or Bluetrum AB56xx series or equivalent Profiles: A2DP 1.3, AVRCP 1.6, HFP 1.7\nCodec: SBC, AAC TWS: Yes — two SW-SP20 units pair for stereo L/R\nRange: ≥10m open field",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "pages": 3,
+     "frames": 0,
+     "previews": 3
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 13,
+    "project_id": "pj_c2eqnu6n",
+    "role": "owner",
+    "text": "Hi, I want make bluetooth speaker 20W IPX7, private mold, my own brand. Spec file ready, can send now.\n\nFirst order 1000pcs. My target 8.2 USD FOB Shenzhen. Please give me your best price straight, I already talk 4 suppliers this week, one give me 9.8 but I think can lower.\n\nCan you do 8.2?",
+    "meta": {},
+    "created_at": 1796137886516
+   },
+   {
+    "seq": 24,
+    "project_id": "pj_c2eqnu6n",
+    "role": "agent",
+    "text": "Got your spec SW-SP20 — 20W IPX7 Bluetooth speaker, private mold, 1000 pcs first order, FOB Shenzhen, target $8.20. I pulled the key specs from the PDF: Ø82×195mm, ABS+PC with silicone bumper, 5000mAh battery, BT 5.3, RGB ring, 3 colors, NBTC cert for Thailand, Thai/English packaging.\n\nQuick reality check: at 1000 pcs with a brand-new private mold plus NBTC/QDID/UN38.3, $8.20 FOB is very aggressive — the $9.80 quote is closer to typical. I won't know real pricing until factories see the full spec, and I can't commit a price for them. To send accurate quotes in one round (and avoid the wide guesses you got before), I need 3 quick decisions below.",
+    "meta": {},
+    "created_at": 1796137978102
+   },
+   {
+    "seq": 25,
+    "project_id": "pj_c2eqnu6n",
+    "role": "owner",
+    "text": "I don't see the 3 questions? Send them. And 9.80 too expensive — my friend gets same spec 9.20. My target 8.20 FOB, give me best price first time. I have spec PDF, ask what you need.",
+    "meta": {},
+    "created_at": 1796138006321
+   },
+   {
+    "seq": 84,
+    "project_id": "pj_c2eqnu6n",
+    "role": "agent",
+    "text": "Got your spec and your message — noted the friend's $9.20 same-spec quote and your $8.20 FOB target. The 3 questions should appear right below this message: how to approach factories on price, your delivery deadline, and how to handle the one-time tooling/cert fees. Once you pick, I'll finish the brief and start matching suitable OEM speaker factories. On price: I'll push hard, but at 1000 pcs with a brand-new mold, $8.20 is roughly 11% under your friend's number — asking for 3000/5000 tier pricing is the most realistic lever, so consider that option.",
+    "meta": {},
+    "created_at": 1796138734962
+   },
+   {
+    "seq": 88,
+    "project_id": "pj_c2eqnu6n",
+    "role": "owner",
+    "text": "At 1000 pcs with a brand-new private mold plus NBTC/QDID/UN38.3, $8.20 FOB is below the $9.20–9.80 you've been quoted. How do you want factories approached? → Quote 1000 pcs, also ask 3000/5000 price",
+    "meta": {},
+    "created_at": 1796138769023
+   },
+   {
+    "seq": 89,
+    "project_id": "pj_c2eqnu6n",
+    "role": "owner",
+    "text": "When do you need the goods in Thailand (or ready for shipment)? → Within 3 months",
+    "meta": {},
+    "created_at": 1796138769026
+   },
+   {
+    "seq": 90,
+    "project_id": "pj_c2eqnu6n",
+    "role": "owner",
+    "text": "Tooling + NRE + certifications are one-time fees on top of unit price (roughly $10k–30k). How do you want to handle them? → Amortize into unit price",
+    "meta": {},
+    "created_at": 1796138769028
+   },
+   {
+    "seq": 91,
+    "project_id": "pj_c2eqnu6n",
+    "role": "owner",
+    "text": "OK picked. But listen: 1000 first, monthly 2000-3000 after — show me 3000/5000 price, but first order still push 8.20. Goods must ship before 25 Jan 2026 for Songkran. Tooling: NO separate fee, amortize into first order. 10k-30k extra is crazy, my friend paid nothing extra. Also I need real BOM breakdown + battery test video, not guesses.",
+    "meta": {},
+    "created_at": 1796138769030
+   }
+  ],
+  "trace": [
+   {
+    "seq": 21,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796137902671,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 23,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796137905640,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 54,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796137965950,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 55,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read spec PDF and capture key requirements → Fill brief from spec + owner message → Ask owner blocking questions (market certs, deadline, tooling budget) → Search matching speaker factories → Draft RFQ and propose sourcing card → Compare quotes, negotiate, approval card",
+    "created_at": 1796137971520,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 61,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138009212,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 67,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138080483,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 73,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138113256,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 76,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 Private-Mold Bluetooth Speaker, 1000 pcs\", 23 items, 3 purchase items",
+    "created_at": 1796138150484,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 77,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "update_brief",
+    "text": "Not done: the boss uses English (or whatever Latin-script language he uses), but these are in Chinese. Rewrite them in his language and run it again (factory names and model numbers can stay as-is): title, summary, product.value, function.value, pcba.value, performance.value, enclosure.value, power.value, target_price.value, hs_code.value, product.why.logic, target_price.why.logic",
+    "created_at": 1796138150485,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 82,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 Private-Mold Bluetooth Speaker, 1000 pcs\", 23 items, 3 purchase items",
+    "created_at": 1796138182253,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 89,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138268801,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 90,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "At 1000 pcs with a brand-new private mold plus NBTC/QDID/UN38.3, $8.20 FOB is below the $9.20–9.80 you've been quoted. How do you want factories approached? / When do you need the goods in Thailand (or ready for shipment)? / Tooling + NRE + certifications are one-time fees on top of unit price (roughly $10k–30k). How do you want to handle them?",
+    "created_at": 1796138268802,
+    "title": "Ask you"
+   },
+   {
+    "seq": 97,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138324439,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 106,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138376289,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 127,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138455440,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 139,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 Private-Mold Bluetooth Speaker\", 32 items, 5 purchase items, rough estimate, risk",
+    "created_at": 1796138526302,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 156,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 Private-Mold Bluetooth Speaker\", 32 items, 5 purchase items, rough estimate, risk",
+    "created_at": 1796138595713,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 161,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "30 items, 5 purchase items",
+    "created_at": 1796138632828,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 166,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "18 items",
+    "created_at": 1796138659407,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 173,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "15 items",
+    "created_at": 1796138679156,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 181,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "13 items",
+    "created_at": 1796138698116,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 184,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "11 items",
+    "created_at": 1796138714059,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 187,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "11 items",
+    "created_at": 1796138728676,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 200,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138773054,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 201,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138775176,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 218,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 Private-Mold Bluetooth Speaker\", 33 items, rough estimate, risk",
+    "created_at": 1796138865853,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 253,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138936121,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 268,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139005797,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 285,
+    "project_id": "pj_c2eqnu6n",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139084399,
+    "title": "Complete the brief"
+   }
+  ],
+  "threads": [],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "tickets": [],
+  "roles": {
+   "designer": {
+    "zh": "Designer",
+    "en": "Designer",
+    "ru": "Designer",
+    "does": "Finalize shape and appearance, packaging and logo design, figurine sculpt refinement"
+   },
+   "engineer": {
+    "zh": "Structural engineer",
+    "en": "Mechanical engineer",
+    "ru": "Mechanical Design Engineer",
+    "does": "Finalize structure, part splitting and mold parting, STEP engineering drawings, DFM"
+   },
+   "sourcing": {
+    "zh": "Sourcing consultant",
+    "en": "Sourcing advisor",
+    "ru": "Procurement Consultant",
+    "does": "Finding factories and materials outside the network, negotiation strategy, factory visit arrangements"
+   },
+   "qc": {
+    "zh": "Quality inspection and compliance",
+    "en": "QC & compliance",
+    "ru": "Quality & Certification",
+    "does": "Certification path, testing plan, inspection standards"
+   },
+   "support": {
+    "zh": "Customer service",
+    "en": "Support",
+    "ru": "Support",
+    "does": "Account, escrow, payment, platform usage"
+   }
+  },
+  "can_draw": true,
+  "image_limit": 12,
+  "fx": {
+   "cur": "USD",
+   "date": "2026-12-01",
+   "rates": {},
+   "symbols": {
+    "USD": "$",
+    "CNY": "¥",
+    "EUR": "€",
+    "GBP": "£",
+    "KZT": "₸",
+    "RUB": "₽",
+    "AED": "AED ",
+    "THB": "฿",
+    "KRW": "₩",
+    "JPY": "JP¥",
+    "AUD": "A$",
+    "MXN": "MX$",
+    "BRL": "R$",
+    "INR": "₹",
+    "VND": "₫",
+    "IDR": "Rp ",
+    "TRY": "₺",
+    "SAR": "SAR "
+   },
+   "vat_cn": 0.13
+  },
+  "currencies": [
+   "USD",
+   "CNY",
+   "EUR",
+   "GBP",
+   "KZT",
+   "RUB",
+   "AED",
+   "THB",
+   "KRW",
+   "JPY",
+   "AUD",
+   "MXN",
+   "BRL",
+   "INR",
+   "VND",
+   "IDR",
+   "TRY",
+   "SAR"
+  ]
+ }
+}

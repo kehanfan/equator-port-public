@@ -1,0 +1,12 @@
+b003 render ✓ 20s
+b003 packaging ✓ 18s
+b003 spec ✓ 111s
+b022 render ✓ 18s
+b022 exploded ✓ 25s
+b022 3d ✓ 390s
+b022 spec ✓ 110s
+b024 render ✓ 19s
+b024 turnaround ✓ 20s
+b024 3d ✓ 341s
+b024 spec ✓ 161s
+Done

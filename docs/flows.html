@@ -1,0 +1,421 @@
+<title>Registration and purchase flow for buyers and sellers</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+/* Layout: a single column you read top to bottom, rules first then process; flow diagrams and long tables scroll horizontally on their own. Keep the paper white, ink black, and sky blue from the Equator Agent product. */
+:root {
+  --bg: #F4F4F2; --paper: #FFFFFF; --ink: #0A0A0A; --ink2: #34342F; --muted: #6E6E68; --rule: rgba(10,10,10,.10); --rule2: rgba(10,10,10,.18);
+  --accent: #0079C2; --accent-soft: rgba(0,170,255,.10); --lane: rgba(10,10,10,.028);
+  --ok: #2F7D4F; --ok-soft: #EAF5EE; --warn: #9A5806; --warn-soft: #FFF4DF; --plan: #5B4BD6; --plan-soft: #F1EFFD;
+  --serif: 'EB Garamond', 'Songti SC', 'Noto Serif SC', STSong, Georgia, serif;
+  --sans: 'Inter', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0B0D10; --paper: #14171B; --ink: #ECEDEE; --ink2: #C9CBCE; --muted: #8E9298; --rule: rgba(255,255,255,.10); --rule2: rgba(255,255,255,.20);
+  --accent: #4CC3FF; --accent-soft: rgba(0,170,255,.16); --lane: rgba(255,255,255,.035);
+  --ok: #63C48B; --ok-soft: rgba(99,196,139,.14); --warn: #E4A94F; --warn-soft: rgba(228,169,79,.14); --plan: #A79CFF; --plan-soft: rgba(167,156,255,.15); color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0B0D10; --paper: #14171B; --ink: #ECEDEE; --ink2: #C9CBCE; --muted: #8E9298; --rule: rgba(255,255,255,.10); --rule2: rgba(255,255,255,.20);
+  --accent: #4CC3FF; --accent-soft: rgba(0,170,255,.16); --lane: rgba(255,255,255,.035);
+  --ok: #63C48B; --ok-soft: rgba(99,196,139,.14); --warn: #E4A94F; --warn-soft: rgba(228,169,79,.14); --plan: #A79CFF; --plan-soft: rgba(167,156,255,.15); color-scheme: dark }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 980px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 40px 72px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 400; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(34px, 6vw, 52px); line-height: 1.08; }
+h2 { font-size: clamp(26px, 4vw, 34px); line-height: 1.15; }
+h3 { font-size: 22px; line-height: 1.25; }
+p { margin: 0; max-width: 68ch; color: var(--ink2); }
+.eb { font: 500 11px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 17px; margin-top: 14px; }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+code { font: 13px var(--mono); background: var(--accent-soft); padding: 1px 5px; border-radius: 2px; }
+
+header.top { display: grid; gap: 10px; padding-bottom: 28px; border-bottom: 1px solid var(--rule2); }
+.sum { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+.sum > div { background: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
+.sum b { font-size: 15px; }
+.sum span { font-size: 13.5px; color: var(--ink2); }
+
+.part { margin-top: 56px; display: grid; gap: 18px; }
+.part > .eb { color: var(--accent); }
+.block { display: grid; gap: 12px; margin-top: 14px; }
+
+.tbl { overflow-x: auto; border: 1px solid var(--rule); border-radius: 3px; background: var(--paper); }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--rule); }
+th { font: 500 10.5px/1.5 var(--mono); letter-spacing: .1em; color: var(--muted); background: var(--lane); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.k { font-weight: 600; white-space: nowrap; color: var(--ink); }
+td { color: var(--ink2); }
+tr.g td { background: var(--lane); font: 500 11px/1.5 var(--mono); letter-spacing: .08em; color: var(--muted); }
+.price { font-family: var(--serif); font-size: 18px; color: var(--ink); white-space: nowrap; }
+.price small { font: 12px var(--sans); color: var(--muted); }
+
+/* Thresholds: what identity is required at which point */
+.ladder { display: grid; gap: 10px; }
+.track { background: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: 14px 16px; display: grid; gap: 10px; }
+.track > b { font-size: 14px; }
+.steps { display: flex; flex-wrap: wrap; align-items: stretch; gap: 6px; }
+.st { flex: 1 1 150px; min-width: 0; border: 1px solid var(--rule2); border-radius: 3px; padding: 8px 10px; display: grid; gap: 2px; font-size: 13px; }
+.st i { font-style: normal; font: 500 10px/1.5 var(--mono); letter-spacing: .08em; color: var(--muted); }
+.st.gate { border-color: var(--accent); background: var(--accent-soft); }
+.st.gate i { color: var(--accent); }
+
+/* Process: every step = Who · does what · platform rules · current progress */
+ol.flow { list-style: none; margin: 0; padding: 0; counter-reset: s; display: grid; gap: 0; background: var(--paper); border: 1px solid var(--rule); border-radius: 3px; }
+ol.flow > li { counter-increment: s; display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; gap: 4px 12px; padding: 12px 14px; border-bottom: 1px solid var(--rule); }
+ol.flow > li:last-child { border-bottom: 0; }
+ol.flow > li::before { content: counter(s); font: 500 12px/24px var(--mono); width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--rule2); text-align: center; color: var(--muted); }
+ol.flow > li.me::before { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.do { display: grid; gap: 3px; min-width: 0; }
+.do b { font-size: 14.5px; }
+.do .who { font: 500 10.5px/1.5 var(--mono); letter-spacing: .08em; color: var(--muted); }
+.do .rule { font-size: 13px; color: var(--ink2); }
+.do .rule::before { content: 'Rules '; font: 500 10px var(--mono); letter-spacing: .08em; color: var(--accent); }
+.tag { align-self: start; font: 500 10.5px/1 var(--mono); letter-spacing: .06em; padding: 5px 7px; border-radius: 2px; white-space: nowrap; }
+.tag.done { background: var(--ok-soft); color: var(--ok); }
+.tag.demo { background: var(--warn-soft); color: var(--warn); }
+.tag.plan { background: var(--plan-soft); color: var(--plan); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 12.5px; color: var(--muted); }
+.legend span { display: inline-flex; gap: 6px; align-items: center; }
+.dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--accent); background: var(--accent-soft); display: inline-block; }
+
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.two > div { min-width: 0; display: grid; gap: 12px; align-content: start; }
+
+figure { margin: 0; display: grid; gap: 8px; }
+.fig { overflow-x: auto; background: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: 14px; color: var(--ink); }
+.fig svg { display: block; width: 100%; min-width: 560px; max-width: 760px; height: auto; margin: 0 auto; }
+figcaption { font-size: 13px; color: var(--muted); max-width: 80ch; }
+svg .lane { fill: var(--lane); }
+svg .box { fill: var(--paper); stroke: var(--rule2); }
+svg .box.me { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+svg .box.pf { fill: var(--lane); stroke: var(--rule2); stroke-dasharray: 3 2; }
+svg .t { fill: currentColor; font: 12.5px var(--sans); }
+svg .th { fill: var(--muted); font: 500 11px var(--mono); letter-spacing: .08em; }
+svg .n { fill: var(--muted); font: 500 11px var(--mono); }
+svg .ln { stroke: currentColor; stroke-opacity: .55; fill: none; stroke-width: 1.2; }
+svg .ln.money { stroke: var(--accent); stroke-opacity: 1; stroke-width: 1.8; }
+svg .ln.back { stroke-dasharray: 5 4; }
+svg .lab { fill: currentColor; font: 12px var(--sans); }
+svg .lab.ac { fill: var(--accent); font-weight: 600; }
+svg .node { fill: var(--paper); stroke: currentColor; stroke-opacity: .55; }
+svg .node.esc { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+svg .nt { fill: currentColor; font: 600 14px var(--sans); }
+svg .ns { fill: var(--muted); font: 11.5px var(--sans); }
+svg .ah { fill: currentColor; fill-opacity: .7; }
+svg .ah.ac { fill: var(--accent); fill-opacity: 1; }
+
+.todo { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.todo li { background: var(--paper); border: 1px solid var(--rule); border-left: 3px solid var(--plan); border-radius: 3px; padding: 10px 14px; font-size: 14px; color: var(--ink2); }
+.todo b { color: var(--ink); }
+footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--rule2); font-size: 13px; color: var(--muted); }
+
+@media (max-width: 760px) {
+  .sum, .two { grid-template-columns: 1fr; }
+  ol.flow > li { grid-template-columns: 28px minmax(0, 1fr); }
+  ol.flow > li .tag { grid-column: 2; justify-self: start; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+<header class="top">
+  <span class="eb">Equator Agent · Product Flow · 2026-12-02</span>
+  <h1>Registration and purchase flow for buyers and sellers</h1>
+  <p class="lede">From the first time you open the page, to choosing a plan and paying for a subscription, to a single order moving from RFQ to release and settlement. Rules first, then the process in four parts, and finally pricing and current progress.</p>
+  <div class="sum">
+    <div><b>Three levels of identity</b><span>Browsing and describing a brief do not require an account; open an account in one tap when the agent starts working; real-name or company verification is only required at the first payment (for sellers: before listing).</span></div>
+    <div><b>Buyers pay for a subscription, sellers pay a transaction fee</b><span>Buyers pay a monthly AI subscription and no additional platform fee on transactions; sellers can join for free and are charged from the payment when a deal closes: 3% for free onboarding, 2% for paid plans.</span></div>
+    <div><b>Money, outbound messages, and signed orders all require your own tap</b><span>The agent can only propose, negotiate, and produce cards; sending a formal RFQ, selecting a supplier, making a payment, or releasing funds all require your own tap before the platform executes.</span></div>
+  </div>
+</header>
+
+<!-- ───────── Part 1: Rules ───────── -->
+<section class="part" id="rules">
+  <span class="eb">Part 1 · Rules</span>
+  <h2>Buyers and sellers each answer three questions</h2>
+  <p>Both sides answer the same three questions: in whose name, whose AI is used, and where the system and data are hosted. The three questions are independent, and changing one does not affect the other two. But the options differ for buyers and sellers, because what each side fears leaking is different.</p>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th>Buyer (the person placing the order)</th><th>Seller (factory, service provider)</th></tr></thead>
+    <tbody>
+      <tr><td class="k">In whose name</td><td>Individual or company. Individual = pay in your own name, for one person to use; company = sign orders, pay, and invoice in the company name, for colleagues to use together.</td><td>Only companies. Sole proprietorships and studios are also treated as companies, since they need to issue proforma invoices (PI), receive escrow payments, and handle exports.</td></tr>
+      <tr><td class="k">How to get in</td><td>One-tap entry, no forms. Browsing pages, stating requirements, and viewing rough estimates do not require an account.</td><td>Register by uploading a business license (name, license number, address, and legal representative are read automatically), then enter with one tap.</td></tr>
+      <tr><td class="k">When to verify</td><td>Before the first payment: individuals complete real-name verification; companies complete company verification.</td><td>Before listing products or receiving RFQs: company verification (legal representative, actual controller) and platform review; before receiving the first payment: bank account verification.</td></tr>
+      <tr><td class="k">AI / Whose agent is used</td><td>Use Equator’s AI (monthly plan) · Connect your own AI</td><td>Use an Equator-hosted agent · Hosted agent but connected to your own AI · Connect your own agent (existing ERP, CRM, or custom AI integrated via API)</td></tr>
+      <tr><td class="k">Where the system and data are hosted</td><td>Equator cloud · Private deployment (companies only)</td><td>Equator cloud · Private deployment</td></tr>
+      <tr><td class="k">Most sensitive data</td><td>Budget, drawings, formulas, BOMs, unreleased products</td><td>Floor price, cost, capacity, customer lists, process documents</td></tr>
+      <tr><td class="k">How the platform protects data</td><td>Budgets and confidential items are never sent to sellers; data stays within the company during private deployment.</td><td>Floor prices are not visible to buyers, and quotes below the floor price cannot be submitted; floor prices do not enter Equator servers during private deployment.</td></tr>
+      <tr><td class="k">What to pay</td><td>AI plan (monthly); no additional platform fee on transactions</td><td>Onboarding plan (free option available) + transaction fee (2–3% of payment)</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="block">
+    <h3>When which identity is required</h3>
+    <p>Thresholds are placed only at the steps where they are truly needed; earlier steps do not block access. Blue marks the thresholds.</p>
+    <div class="ladder">
+      <div class="track"><b>Buyer</b><div class="steps">
+        <div class="st"><i>No account required</i>Open pages, state requirements, upload materials, view rough estimates</div>
+        <div class="st"><i>One-tap account (automatic)</i>Agent completes briefs, asks questions, finds factories, compares prices</div>
+        <div class="st gate"><i>Threshold · Before the first payment</i>Individual real-name verification / Company verification</div>
+        <div class="st"><i>Verified</i>Payment goes into escrow, release on confirmation</div>
+      </div></div>
+      <div class="track"><b>Seller</b><div class="steps">
+        <div class="st"><i>Business license</i>Sign up, one-tap entry</div>
+        <div class="st gate"><i>Threshold · Before listing</i>Company verification (legal representative, beneficial owner) + platform review</div>
+        <div class="st"><i>Approved</i>Upload documents to list, set floor price, receive RFQs, quote</div>
+        <div class="st gate"><i>Threshold · Before getting paid</i>Payout account verification (corporate account)</div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="block">
+    <h3>How money moves</h3>
+    <figure>
+      <div class="fig"><svg viewBox="0 0 760 330" width="760" role="img" aria-label="Money flow: buyer payment goes into escrow, released to seller by milestone upon buyer confirmation minus transaction fee, refunded to buyer if cancelled; subscription fees paid directly to Equator by both sides">
+        <defs>
+          <marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+          <marker id="m2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah ac"/></marker>
+        </defs>
+        <rect class="node" x="300" y="14" width="160" height="54" rx="3"/>
+        <text class="nt" x="380" y="38" text-anchor="middle">Equator</text>
+        <text class="ns" x="380" y="56" text-anchor="middle">Platform</text>
+        <rect class="node" x="20" y="170" width="150" height="64" rx="3"/>
+        <text class="nt" x="95" y="198" text-anchor="middle">Buyer</text>
+        <text class="ns" x="95" y="216" text-anchor="middle">Individual or company</text>
+        <rect class="node esc" x="290" y="170" width="180" height="64" rx="3"/>
+        <text class="nt" x="380" y="198" text-anchor="middle">Escrow account</text>
+        <text class="ns" x="380" y="216" text-anchor="middle">Opened by a licensed institution, the model can’t touch it</text>
+        <rect class="node" x="590" y="170" width="150" height="64" rx="3"/>
+        <text class="nt" x="665" y="198" text-anchor="middle">Seller</text>
+        <text class="ns" x="665" y="216" text-anchor="middle">Factory / Service provider</text>
+        <!-- Payment -->
+        <line class="ln money" x1="170" y1="190" x2="288" y2="190" marker-end="url(#m2)"/>
+        <text class="lab ac" x="229" y="182" text-anchor="middle">Payment $12,150</text>
+        <!-- Release -->
+        <line class="ln money" x1="470" y1="190" x2="588" y2="190" marker-end="url(#m2)"/>
+        <text class="lab ac" x="529" y="182" text-anchor="middle">Released only when buyer clicks</text>
+        <!-- Refund -->
+        <line class="ln back" x1="290" y1="218" x2="172" y2="218" marker-end="url(#m1)"/>
+        <text class="lab" x="231" y="236" text-anchor="middle">Cancelled: refunded</text>
+        <!-- Transaction fee -->
+        <line class="ln" x1="380" y1="170" x2="380" y2="70" marker-end="url(#m1)"/>
+        <text class="lab" x="388" y="124">Transaction fee $243 (2%)</text>
+        <!-- Subscription -->
+        <path class="ln" d="M95,170 V41 H298" marker-end="url(#m1)"/>
+        <text class="lab" x="105" y="104">Buyer subscription (monthly)</text>
+        <path class="ln" d="M665,170 V41 H462" marker-end="url(#m1)"/>
+        <text class="lab" x="655" y="104" text-anchor="end">Seller subscription (free tier available)</text>
+        <!-- Milestone -->
+        <text class="lab" x="380" y="270" text-anchor="middle">Production order released in two parts: 30% deposit $3,645 (after pre-production sample is confirmed) · 70% balance $8,505 (after inspection passes and B/L is uploaded)</text>
+        <text class="lab" x="380" y="292" text-anchor="middle">Sampling and services: full amount released in one go (after the buyer confirms receipt / post-delivery)</text>
+        <text class="lab ac" x="380" y="318" text-anchor="middle">Seller receives $11,907 = $12,150 − 2% transaction fee (deducted proportionally at each release)</text>
+      </svg></div>
+      <figcaption>Payment goes only into escrow; neither the platform nor the agent can touch it on their own. Every release must be confirmed by the buyer personally. The transaction fee is deducted proportionally from the amount released to the seller; the buyer pays exactly what is quoted. The example uses the amounts from the demo vacuum flask brief (USD 12,150), with the fee rate at 2% for the seller Professional plan.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ───────── Part 2: Process ───────── -->
+<section class="part" id="flows">
+  <span class="eb">Part 2 · Process</span>
+  <h2>A complete transaction</h2>
+  <p>Four swimlanes: the buyer, the buyer’s agent, the Equator platform, and the seller. Blue cells are the steps you must click yourself; if you don’t, the process stops there. Dashed cells are steps the platform runs automatically by the rules.</p>
+  <figure>
+    <div class="fig"><svg viewBox="0 0 760 812" width="760" role="img" aria-label="Swimlane diagram of a transaction: the buyer states the requirement, the agent completes the brief, you sign it off, the platform issues a sourcing card, you click send RFQ, the platform sends the RFQ package and holds the budget, the seller quotes, the agent negotiates and compares, the platform issues a decision card, you select and pay, funds go into escrow, the seller delivers, the platform verifies the deliverables and issues a release card, you confirm the release, the platform releases funds and deducts the transaction fee">
+      <defs><marker id="m3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+      <rect class="lane" x="36" y="0" width="181" height="812"/>
+      <rect class="lane" x="398" y="0" width="181" height="812"/>
+      <text class="th" x="126" y="24" text-anchor="middle">Buyer</text>
+      <text class="th" x="307" y="24" text-anchor="middle">Buyer’s agent</text>
+      <text class="th" x="488" y="24" text-anchor="middle">Equator platform</text>
+      <text class="th" x="669" y="24" text-anchor="middle">Seller (agent + buyer)</text>
+      <g>
+        <text class="n" x="16" y="72" text-anchor="middle">1</text>
+        <path class="ln" d="M126.5,84 V92 H307.5 V100" marker-end="url(#m3)"/>
+        <rect class="box" x="44" y="50" width="165" height="34" rx="3"/>
+        <text class="t" x="126.5" y="72" text-anchor="middle">State the requirement, upload materials</text>
+        <text class="n" x="16" y="122" text-anchor="middle">2</text>
+        <path class="ln" d="M307.5,134 V142 H126.5 V150" marker-end="url(#m3)"/>
+        <rect class="box" x="225" y="100" width="165" height="34" rx="3"/>
+        <text class="t" x="307.5" y="122" text-anchor="middle">Review materials, complete the brief, ask questions</text>
+        <text class="n" x="16" y="172" text-anchor="middle">3</text>
+        <path class="ln" d="M126.5,184 V192 H488.5 V200" marker-end="url(#m3)"/>
+        <rect class="box me" x="44" y="150" width="165" height="34" rx="3"/>
+        <text class="t" x="126.5" y="172" text-anchor="middle">Answer questions, tick to sign off</text>
+        <text class="n" x="16" y="222" text-anchor="middle">4</text>
+        <path class="ln" d="M488.5,234 V242 H126.5 V250" marker-end="url(#m3)"/>
+        <rect class="box pf" x="406" y="200" width="165" height="34" rx="3"/>
+        <text class="t" x="488.5" y="222" text-anchor="middle">Issue sourcing card: shortlist and readiness</text>
+        <text class="n" x="16" y="272" text-anchor="middle">5</text>
+        <path class="ln" d="M126.5,284 V292 H488.5 V300" marker-end="url(#m3)"/>
+        <rect class="box me" x="44" y="250" width="165" height="34" rx="3"/>
+        <text class="t" x="126.5" y="272" text-anchor="middle">Click ‘Send RFQ’</text>
+        <text class="n" x="16" y="322" text-anchor="middle">6</text>
+        <path class="ln" d="M488.5,334 V342 H669.5 V350" marker-end="url(#m3)"/>
+        <rect class="box pf" x="406" y="300" width="165" height="34" rx="3"/>
+        <text class="t" x="488.5" y="322" text-anchor="middle">Send RFQ package (hold the budget)</text>
+        <text class="n" x="16" y="372" text-anchor="middle">7</text>
+        <path class="ln" d="M669.5,384 V392 H307.5 V400" marker-end="url(#m3)"/>
+        <rect class="box" x="587" y="350" width="165" height="34" rx="3"/>
+        <text class="t" x="669.5" y="372" text-anchor="middle">Quote (blocked if below floor price)</text>
+        <text class="n" x="16" y="422" text-anchor="middle">8</text>
+        <path class="ln" d="M307.5,434 V442 H488.5 V450" marker-end="url(#m3)"/>
+        <rect class="box" x="225" y="400" width="165" height="34" rx="3"/>
+        <text class="t" x="307.5" y="422" text-anchor="middle">Follow up, negotiate, compare</text>
+        <text class="n" x="16" y="472" text-anchor="middle">9</text>
+        <path class="ln" d="M488.5,484 V492 H126.5 V500" marker-end="url(#m3)"/>
+        <rect class="box pf" x="406" y="450" width="165" height="34" rx="3"/>
+        <text class="t" x="488.5" y="472" text-anchor="middle">Issue decision card (calculate payment from quotes)</text>
+        <text class="n" x="16" y="522" text-anchor="middle">10</text>
+        <path class="ln" d="M126.5,534 V542 H488.5 V550" marker-end="url(#m3)"/>
+        <rect class="box me" x="44" y="500" width="165" height="34" rx="3"/>
+        <text class="t" x="126.5" y="522" text-anchor="middle">Select, verify identity, pay</text>
+        <text class="n" x="16" y="572" text-anchor="middle">11</text>
+        <path class="ln" d="M488.5,584 V592 H669.5 V600" marker-end="url(#m3)"/>
+        <rect class="box pf" x="406" y="550" width="165" height="34" rx="3"/>
+        <text class="t" x="488.5" y="572" text-anchor="middle">Funds enter escrow, order number issued</text>
+        <text class="n" x="16" y="622" text-anchor="middle">12</text>
+        <path class="ln" d="M669.5,634 V642 H488.5 V650" marker-end="url(#m3)"/>
+        <rect class="box" x="587" y="600" width="165" height="34" rx="3"/>
+        <text class="t" x="669.5" y="622" text-anchor="middle">Arrange production, deliver deliverables</text>
+        <text class="n" x="16" y="672" text-anchor="middle">13</text>
+        <path class="ln" d="M488.5,684 V692 H126.5 V700" marker-end="url(#m3)"/>
+        <rect class="box pf" x="406" y="650" width="165" height="34" rx="3"/>
+        <text class="t" x="488.5" y="672" text-anchor="middle">Release card is issued only after all deliverables are received</text>
+        <text class="n" x="16" y="722" text-anchor="middle">14</text>
+        <path class="ln" d="M126.5,734 V742 H488.5 V750" marker-end="url(#m3)"/>
+        <rect class="box me" x="44" y="700" width="165" height="34" rx="3"/>
+        <text class="t" x="126.5" y="722" text-anchor="middle">Confirm release</text>
+        <text class="n" x="16" y="772" text-anchor="middle">15</text>
+        <rect class="box pf" x="406" y="750" width="165" height="34" rx="3"/>
+        <text class="t" x="488.5" y="772" text-anchor="middle">Release funds to seller, deduct transaction fee</text>
+      </g>
+    </svg></div>
+    <figcaption>The buyer only clicks four times: sign off, send the RFQ, select and pay, confirm release. Everything else — asking, sourcing, negotiating, comparing quotes — is handled by the agent. The platform intervenes at three points: no budget in the RFQ package, quotes below the floor price cannot be sent, and no release card until deliverables are complete.</figcaption>
+  </figure>
+
+  <div class="legend"><span><i class="dot"></i>Only moves forward when the buyer clicks</span><span><span class="tag done">Done</span>In the code and tested working</span><span><span class="tag demo">Demo</span>Works end to end, but simulated</span><span><span class="tag plan">Proposed</span>Designed, not yet built</span></div>
+
+  <div class="two">
+    <div>
+      <h3>① Buyer sign-up and plan activation</h3>
+      <ol class="flow">
+        <li><div class="do"><span class="who">Buyer</span><b>Open the home page, say a sentence or drop in materials</b><span class="rule">No account needed; the browser remembers them automatically, no forms to fill</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Platform</span><b>An account is created automatically when the agent starts working</b><span class="rule">Default: Individual · Equator AI · Free plan · Cloud</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Buyer</span><b>Choose in Account & Plan depending on the situation</b><span class="rule">One-click presets for five common scenarios; selecting a company requires entering the company name</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Buyer</span><b>Upgrade plan: choose a tier → Payment → Invoicing</b><span class="rule">Individual: Alipay, WeChat, bank card, international card (USD); companies additionally get bank transfer, and the enterprise plan is billed annually. Companies needing a VAT special invoice must first complete company verification and provide a tax ID</span></div><span class="tag demo">Demo</span></li>
+        <li><div class="do"><span class="who">Platform</span><b>Takes effect immediately on successful payment, with a receipt</b><span class="rule">Invoice number EQ-SUB-…; switching back to the free plan takes effect on the 1st of next month, the current month remains fully usable, and the change can be revoked</span></div><span class="tag demo">Demo</span></li>
+        <li><div class="do"><span class="who">Platform</span><b>When quota runs out: the agent stops and says so</b><span class="rule">Upgrade, pay-as-you-go top-up, or connect your own AI; paused items resume automatically once sorted out</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Buyer</span><b>Connect your own AI</b><span class="rule">Enter the endpoint, model name, and API Key; test connectivity and tool calling before switching over; if it cannot connect, it will not fall back to Equator AI</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Company</span><b>Invite colleagues, assign permissions</b><span class="rule">Who does the work, who decides, who pays; login via corporate email or SSO</span></div><span class="tag plan">Proposed</span></li>
+        <li><div class="do"><span class="who">Company</span><b>Private deployment</b><span class="rule">Sign a contract → We deploy on-site → connect to the on-premise model → and go live; by default it does not connect to Equator cloud AI or generate images</span></div><span class="tag demo">Demo</span></li>
+      </ol>
+    </div>
+    <div>
+      <h3>② Buyer procurement (one shipment)</h3>
+      <ol class="flow">
+        <li><div class="do"><span class="who">Buyer</span><b>Tell it what you want to make, upload drawings, photos, PDFs, videos</b><span class="rule">The agent only replies after it has finished reading the materials</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">The buyer’s agent</span><b>Fills in the brief, asks questions, gives rough estimates</b><span class="rule">Each item is marked with its source (what the buyer said, what is in the materials, what is inferred)</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Buyer</span><b>Answers questions, checks off items one by one, and signs off</b><span class="rule">Formal RFQs use only the signed-off version; any change requires re-signing off</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Buyer</span><b>Click ‘Send RFQ’ on the sourcing card</b><span class="rule">The platform offers options based on readiness (start with a rough inquiry / formal RFQ) and a supplier list; the agent cannot send on its own</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Platform</span><b>Sends the RFQ package to the seller</b><span class="rule">Structured materials, excluding budget and private items</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">The buyer’s agent</span><b>Receives quotes, follows up, negotiates, compares</b><span class="rule">Up to 8 rounds back and forth with the same supplier; without the buyer’s involvement, the agent can run up to 8 follow-ups on its own</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Buyer</span><b>Select a supplier on the decision card</b><span class="rule">The platform calculates the amount based on the supplier’s quote; it does not trust numbers filled in by the model</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Buyer</span><b>First payment: verification → Paid into escrow</b><span class="rule">The first time you click an option with an amount, a verification prompt appears: personal real-name / company verification (one-click in demo), no more prompts afterwards; an order number is issued (sample EQ-SMP, bulk order EQ-PO)</span></div><span class="tag demo">Demo</span></li>
+        <li><div class="do"><span class="who">Seller</span><b>Production scheduling, progress updates, deliverables</b><span class="rule">Pre-production sample photos, inspection report, bill of lading; the platform only issues the release card once everything is submitted</span></div><span class="tag demo">Demo</span></li>
+        <li class="me"><div class="do"><span class="who">Buyer</span><b>Confirm release, or ‘Hold off on release’</b><span class="rule">Bulk order: 30% deposit → 70% balance; samples and services: full payment in one go</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Platform</span><b>Settled; if cancelled, it is refunded</b><span class="rule">If something goes wrong after payout: dispute, clawback</span></div><span class="tag plan">Disputes not built yet</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="two">
+    <div>
+      <h3>③ Seller onboarding and activation plans</h3>
+      <ol class="flow">
+        <li><div class="do"><span class="who">Seller</span><b>Register by uploading the business license</b><span class="rule">On-device OCR reads out the full company name, license number, address and legal representative; the person checks each item; sellers must be companies</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Seller</span><b>Add the legal representative’s ID and the beneficial owner, then submit for review</b><span class="rule">ID numbers are stored as last digits only; no listings or RFQs until approved (one-click approve in demo)</span></div><span class="tag demo">Demo</span></li>
+        <li><div class="do"><span class="who">Seller</span><b>How the agent runs</b><span class="rule">Platform escrow · Escrow but with your own AI (the other side’s agent calls your own model) · Your own agent via API (one API key, platform doesn’t reply for you)</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Seller</span><b>Upload price lists and product materials; the agent lists products from the materials</b><span class="rule">Factories: categories, products, tiered pricing, MOQ, lead time, sampling, factory visits; service providers: services and price lists, cities (auto-listing from materials not built yet)</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Seller</span><b>Set authorization limits</b><span class="rule">Floor price, max discount, payment terms, Incoterms, shortest lead time per product; only your own agent and the platform know the floor price</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Seller</span><b>Choose a plan and link a payout account</b><span class="rule">Free plan works right away; paid plans go through activation (no charges in demo); corporate accounts store last digits only, account name must match the license (verified in demo)</span></div><span class="tag demo">Demo</span></li>
+        <li><div class="do"><span class="who">Platform</span><b>Go live and start receiving RFQs</b><span class="rule">Matching is based on briefs and materials; no ranking for sale</span></div><span class="tag done">Done</span></li>
+      </ol>
+    </div>
+    <div>
+      <h3>④ Seller order-taking and payout</h3>
+      <ol class="flow">
+        <li><div class="do"><span class="who">The seller’s agent</span><b>Receives an RFQ package and decides whether to take it</b><span class="rule">Declines with a reason if it can’t do it; free plan auto-accepts 30 per month, the rest go to My to-do</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">The seller’s agent</span><b>Quotes and answers follow-ups</b><span class="rule">The platform blocks quotes below floor price from being sent</span></div><span class="tag done">Done</span></li>
+        <li class="me"><div class="do"><span class="who">Seller</span><b>Terms beyond authorization are decided by the person</b><span class="rule">In the seller workspace, the person takes over to reply, quote, close or decline; the person can break their own floor price, the agent cannot</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Platform</span><b>Notifies the seller once the buyer selects and pays</b><span class="rule">Money is already in escrow, so the seller can start production with confidence</span></div><span class="tag done">Done</span></li>
+        <li><div class="do"><span class="who">Seller</span><b>Schedule production, report progress, upload deliverables</b><span class="rule">If deliverables are missing, the platform chases three times, then tells the buyer’s agent</span></div><span class="tag demo">Demo</span></li>
+        <li><div class="do"><span class="who">Platform</span><b>Payout after buyer confirmation, plus transaction fee</b><span class="rule">Released by milestone; the workspace calculates the transaction fee and net payout from the plan (actual deductions happen at settlement, not yet integrated)</span></div><span class="tag demo">Demo</span></li>
+        <li><div class="do"><span class="who">Seller</span><b>Withdraw to a corporate account</b><span class="rule">The escrow account is operated by a licensed institution</span></div><span class="tag plan">Not done</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── Part 3: Pricing ───────── -->
+<section class="part" id="price">
+  <span class="eb">Part 3 · Pricing</span>
+  <h2>Pricing for both sides</h2>
+  <p>Pricing for both sides has been set (2026-12-02) and is written in the product’s plan data (<code>equator-agent/server/plans.json</code>). The buyer’s plan can already be selected in the product; the seller’s plan and transaction fee are not yet integrated into the seller account and payout. RMB and USD are priced with their own rounding, not converted by exchange rate.</p>
+  <div class="two">
+    <div>
+      <h3>Buyer</h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Proposal</th><th>Pricing</th><th>Included</th></tr></thead>
+        <tbody>
+          <tr class="g"><td colspan="3">Individual</td></tr>
+          <tr><td class="k">Free</td><td class="price">¥0</td><td>About 3 projects per month of AI usage</td></tr>
+          <tr><td class="k">Individual Pro</td><td class="price">¥199<small> / Month · $29</small></td><td>About 21 projects per month</td></tr>
+          <tr><td class="k">Individual · Bring your own AI</td><td class="price">¥69<small> / Month · $9</small></td><td>Unlimited projects</td></tr>
+          <tr class="g"><td colspan="3">Company</td></tr>
+          <tr><td class="k">Team Free</td><td class="price">¥0</td><td>3 people, about 7 projects per month</td></tr>
+          <tr><td class="k">Team</td><td class="price">¥699<small> / Month · $99</small></td><td>5 people, about 71 projects per month; each extra person ¥139 / Month</td></tr>
+          <tr><td class="k">Enterprise</td><td class="price">¥8,500<small> / Month, billed annually · $1,200</small></td><td>25 people, about 714 projects per month</td></tr>
+          <tr><td class="k">Company · Bring your own AI</td><td class="price">¥349<small> / Month · $49</small></td><td>5 users, unlimited projects; +1 user ¥69 / Month</td></tr>
+          <tr><td class="k">Private deployment</td><td class="price">¥from ¥200,000<small> / per year · $28,000</small></td><td>50 users, deployment and implementation, one year of updates and support</td></tr>
+          <tr><td colspan="3" class="small muted">Pay-as-you-go after the plan is used up: ¥14 / 1 million tokens. Buyers pay no platform fee on closed deals.</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div>
+      <h3>Seller <span class="tag done">Signed off</span></h3>
+      <div class="tbl"><table>
+        <thead><tr><th>Proposal</th><th>Pricing</th><th>Included</th><th>Transaction fee</th></tr></thead>
+        <tbody>
+          <tr><td class="k">Free to join</td><td class="price">¥0</td><td>An escrow agent automatically handles 30 inquiries per month</td><td>3%</td></tr>
+          <tr><td class="k">Pro</td><td class="price">¥999<small> / per month · $139</small></td><td>Unlimited inquiries, 5 sales reps, multilingual</td><td>2%</td></tr>
+          <tr><td class="k">Connect your own agent</td><td class="price">¥499<small> / per month · $69</small></td><td>via API / MCP integration, unlimited inquiries</td><td>2%</td></tr>
+          <tr><td class="k">Private deployment</td><td class="price">¥from ¥200,000<small> / per year</small></td><td>Same plan as buyers; one company can be both a buyer and a seller</td><td>2%</td></tr>
+          <tr><td colspan="4" class="small muted">Transaction fees are calculated on the order value and include escrow settlement; they are deducted proportionally from each disbursement. We do not sell rankings: buyers’ agents must trust that matching is impartial.</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small muted">Why sellers can afford this: one inquiry session uses roughly tens of thousands to around 100,000 tokens (estimated), costing each factory a few cents; what sellers really care about is inquiry quality and payment certainty, so we charge on closed deals.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── Part 4: Decisions to make and what’s not done ───────── -->
+<section class="part" id="todo">
+  <span class="eb">Part 4 · Decisions for you</span>
+  <h2>Four things still for you to decide</h2>
+  <ul class="todo">
+    <li><b>Who issues invoices and which entity receives payment</b>: Domestic customers pay in RMB with VAT invoices; overseas customers pay in USD. The receiving entity and escrow provider must match the licenses.</li>
+    <li><b>How strict should verification be</b>: Right now, buyer verification before the first payment passes with one click (demo); for a real launch, we need to integrate identity and company verification services.</li>
+    <li><b>Limits for the free plan</b>: About 3 projects per month for buyers and 30 inquiries per month for sellers — is that enough to get people using it before they pay.</li>
+    <li><b>Which part should we tackle first</b>: real money flow (plans and escrow connected to licensed institutions, transaction fees charged, withdrawals); sellers uploading price lists so agents can auto-list; interfaces for sellers’ own agents to report progress and upload deliverables.</li>
+  </ul>
+</section>
+
+<footer>The buyer side (accounts and plans, plan activation, billing, pre-payment verification, alerts when quota runs out) and the seller side (/seller: seven-step onboarding, going live, RFQ workspace, orders and payments) are all already integrated into the WebGL interface (equator-agent’s web2, the current homepage). Items marked done in the flow have been run through in equator-agent (buyer, escrow, accounts and plans) and equator-port (seller registration, review, listing, authorization boundaries); escrow is a simulated ledger, authentication passes in one click, and the seller’s agent is simulated in Equator Agent. Costs are estimated at around 700,000 tokens per project based on actual measurements, not reconciled against model bills.</footer>
+</div>

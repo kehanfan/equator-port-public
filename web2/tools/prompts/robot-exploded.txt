@@ -1,0 +1,7 @@
+Turn this object from the reference image into a product exploded view.
+Use the same viewing angle, same lighting, and same hyper-realistic product photography texture, with the same object, colors, and materials as in the reference image.
+Evenly pull apart and suspend its main components along a diagonal axis, leaving clear gaps between parts so that each component’s shape and assembly relationship are visible, while the overall arrangement preserves the original object’s silhouette and directional flow.
+The components include: the head face shield and sensor module, chest shell, battery pack inside the torso, computing motherboard, joint actuators for the shoulders, elbows, and wrists, two arms, two five-fingered dexterous hands, waist actuator, shells for both legs plus knee and ankle actuators, and two feet.
+Keep the whole assembly centered, occupying about 82% of the frame, with a very faint soft shadow beneath each component.
+The background is a pure warm-white seamless backdrop in color #F2F0EB, uniform and consistent, with no texture, gradient, or vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

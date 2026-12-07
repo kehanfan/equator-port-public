@@ -1,0 +1,45 @@
+{
+ "id": "b017",
+ "form": "soft",
+ "stage": "Idea",
+ "product": "Original character plush toy — a round sleepy cloud creature ('Dodo') with stubby limbs, embroidered face, weighted bottom",
+ "steps": [
+  {
+   "step": "render",
+   "item": "it_4vgrq3we",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_koo1ezgn/f_niknqai6-rendering-draft 1-591773.png",
+   "prompt": "Original cloud plush toy \"Dodo\", round chubby spherical sitting pose, lavender purple ultra-soft short plush, light peach accents; four short thick limbs about 4 cm, closed-eye smile fully embroidered, no plastic eyes, weighted bottom for fullness, curved seams with natural folds; 22 cm sitting height, 18 cm width, soft and healing texture, desktop companion.",
+   "refs": 2,
+   "price": 0.23,
+   "secs": 133
+  },
+  {
+   "step": "turnaround",
+   "item": "it_odxaf92y",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_koo1ezgn/f_henitnpu-three-view drawing-draft 1-749618.png",
+   "prompt": "Original plush toy \"Dodo\": round chubby sleepy cloud creature, lavender purple ultra-soft short plush, light peach accents; four short thick limbs, closed-eye smile fully embroidered, no plastic eyes; weighted bottom for fullness, 22 cm sitting height, 18 cm width, minimalist and cute, with side seam woven label.",
+   "refs": 1,
+   "price": 0.18,
+   "secs": 158
+  },
+  {
+   "step": "3d",
+   "item": "it_l299doa6",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_koo1ezgn/m3d_crqdpzdy/model.glb",
+   "stl": "~/work/equator-agent/sim/.studio-data/files/pj_koo1ezgn/m3d_crqdpzdy/model-200mm.stl",
+   "bbox": [
+    198.7,
+    180.9,
+    200
+   ],
+   "tris": 500000,
+   "price": 2.4,
+   "secs": 806
+  },
+  {
+   "step": "spec",
+   "error": "fetch failed",
+   "secs": 2970
+  }
+ ]
+}

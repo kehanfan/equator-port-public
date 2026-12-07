@@ -1,0 +1,1282 @@
+{
+ "id": "b055",
+ "tag": "r1",
+ "project_id": "pj_4nkwuwpk",
+ "token": "LtgWuhpF--dwqgA5oqKfQtFzjGv0Qdbs",
+ "buyer": {
+  "name": "Ludovica Berengo",
+  "type": "Bringing specifications",
+  "role": "Product Manager at an established brand",
+  "country": "Italy",
+  "lang": "it",
+  "form": "furniture",
+  "stage": "Concept finalized",
+  "category": "furniture"
+ },
+ "secs": 1513,
+ "first_reply_secs": 75,
+ "owner_turns": 0,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [],
+ "timeline": [
+  {
+   "t": 44,
+   "type": "start",
+   "text": "Ludovica Berengo (with specs · mature brand product manager · Italy) project pj_4nkwuwpk, with 6 attachments"
+  },
+  {
+   "t": 44,
+   "type": "upload",
+   "text": "BR_AccentCollection_R7.step.txt"
+  },
+  {
+   "t": 44,
+   "type": "upload",
+   "text": "BR_AC_SL78_scocca.jpg"
+  },
+  {
+   "t": 44,
+   "type": "upload",
+   "text": "Finitura_OL-CERA_2024.pdf"
+  },
+  {
+   "t": 44,
+   "type": "upload",
+   "text": "BR_AccentCollection_R7_SKU.csv"
+  },
+  {
+   "t": 44,
+   "type": "upload",
+   "text": "IMG_Salone2025_pad7_stand.jpg"
+  },
+  {
+   "t": 44,
+   "type": "upload",
+   "text": "https___www.berengo-ravasi.example_it_collezioni_casa.jpg"
+  },
+  {
+   "t": 44,
+   "type": "owner",
+   "text": "Ciao caro! 😊 Ti scrivo da Milano, siamo Berengo & Ravasi, facciamo arredamento da quasi cinquant'anni — l'anno scorso al Salone ci hai forse visti, eravamo nel padiglione 7, un disastro di stand ma bellissimi prodotti ahah.\n\nAllora: ho una piccola collezione nuova, due tavolini e una sedia lounge. Ti mando il STEP e la scheda della nostra finitura olio-cera, quella è sacra, non si tocca.\n\nPrima di parlare di prezzi però io devo avere il campione in mano, sai com'è — il legno si giudica toccandolo, non in foto. Tre pezzi, uno per modello, li pago io ovviamente, anche il corriere. Mi dici chi può farli e in quanto tempo? Poi con calma vediamo i numeri per la serie 🙏"
+  },
+  {
+   "t": 119,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 144,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 165,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 189,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 214,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 239,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 264,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 288,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 313,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 337,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 362,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 387,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 411,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 436,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 460,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 485,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 510,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 534,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 559,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 583,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 608,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 632,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 657,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 681,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 706,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 725,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 749,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 773,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 784,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 808,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 835,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 853,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 877,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 895,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 919,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 944,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 968,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 993,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1018,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1042,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1067,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1092,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1116,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1141,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1166,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1190,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1215,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1239,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1264,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1289,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1313,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1338,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1362,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1387,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1411,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1436,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1460,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1485,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1509,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_4nkwuwpk",
+   "user_id": "u_ntf5gthe",
+   "title": "Berengo & Ravasi — Accent Collection R7:",
+   "category": "general",
+   "mode": "make",
+   "summary": "Collezione di 3 articoli d'arredamento (2 tavolini + 1 sedia lounge) per marchio italiano. Fase: 1 campione per modello, DDP Milano, pagamento campione+corriere a carico B&R. La finitura OL-CERA 2024 è vincolante (scheda riservata leggibile",
+   "fields": {
+    "product": {
+     "key": "product",
+     "label": "Prodotto",
+     "group": "item",
+     "value": "Collezione Accent R7: tavolino tondo BR-AC-TA45, tavolino quadrato BR-AC-TB38, sedia lounge BR-AC-SL78",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "style": {
+     "key": "style",
+     "label": "Stile",
+     "group": "item",
+     "value": "Design italiano contemporaneo accent; legno chiaro/noce + base metallo RAL 1013 opaco + bouclé avorio",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "size": {
+     "key": "size",
+     "label": "Dimensioni",
+     "group": "item",
+     "value": "TA45 Ø450×h520; TB38 380×380×h480; SL78 L600×h780, seduta h430. Manca profondità SL78 e spessore tubo TA45",
+     "state": "known",
+     "src": "file",
+     "item": "it_ywdidyag",
+     "to": "",
+     "by": "",
+     "note": "Quote mancanti da chiudere prima del campione: P sedia, spessore tubo Ø22, piastra SL78 placeholder",
+     "private": false,
+     "at": 1796060142400
+    },
+    "material": {
+     "key": "material",
+     "label": "Materiali",
+     "group": "item",
+     "value": "TA45: frassino massello 20mm MC8±2% + acciaio Ø22. TB38: noce impiall. 0.6mm su multistrato betulla 18mm + acciaio Ø18. SL78: multistrato curvato 12 strati 12mm, PU35 60mm+memory 50mm, bouclé 68%WO 32%PES avorio, gambe Ø20",
+     "state": "known",
+     "src": "file",
+     "item": "it_ywdidyag",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "color": {
+     "key": "color",
+     "label": "Colore / finitura",
+     "group": "item",
+     "value": "Metallo RAL 1013 opaco verniciato a polvere; legno finitura OL-CERA 2024 (scheda riservata, contenuto PDF non leggibile)",
+     "state": "known",
+     "src": "file",
+     "item": "it_uoognvkc",
+     "to": "",
+     "by": "",
+     "note": "PDF OL-CERA ricevuto ma testo vuoto: serve estratto leggibile o nome prodotto/codice fornitore",
+     "private": false,
+     "at": 1796060142400
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Campioni",
+     "group": "quality",
+     "value": "1 pz per articolo = 3 pezzi totali, costo campione + corriere a carico B&R, DDP Milano",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantità serie",
+     "group": "qty",
+     "value": "Prima serie 320 pz (TA45 120 + TB38 120 + SL78 80); previsione anno 1400 pz",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "market": {
+     "key": "market",
+     "label": "Mercato",
+     "group": "use",
+     "value": "Italia / UE (marchio Berengo & Ravasi, Milano; canale arredamento)",
+     "state": "known",
+     "src": "profile",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certificazioni",
+     "group": "comply",
+     "value": "FSC CoC, EUDR, REACH, EN 1021-1/-2, BS 5852 (bouclé), E1 pannelli, EN 71-3",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Imballo",
+     "group": "pack",
+     "value": "Doppia onda, angolari cartone, NO EPS",
+     "state": "known",
+     "src": "file",
+     "item": "it_ywdidyag",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Consegna serie",
+     "group": "time",
+     "value": "Magazzino Cernusco s/N entro 10/03/2026; campione prima possibile (target prezzo dopo approvazione)",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Destinazione",
+     "group": "deliver",
+     "value": "Campioni DDP Milano (ufficio B&R); serie Cernusco sul Naviglio",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Termini",
+     "group": "deliver",
+     "value": "Campioni DDP Milano; serie FOB da definire dopo campione",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "Requisiti fabbrica",
+     "group": "who",
+     "value": "Capacità legno massello+impiallacciato+multistrato curvato, verniciatura metallo, tappezzeria; FSC CoC attivo; export UE; gradita esperienza brand italiani",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "ownership": {
+     "key": "ownership",
+     "label": "IP / riservatezza",
+     "group": "terms",
+     "value": "Disegno B&R proprietario (SolidWorks 2024); finitura OL-CERA riservata; da NDA prima di condividere STEP completo",
+     "state": "known",
+     "src": "file",
+     "item": "it_ywdidyag",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Controllo qualità",
+     "group": "quality",
+     "value": "Ispezione terza parte pre-shipment per la serie; per i campioni approvazione tattile/visiva B&R a Milano",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Pagamento",
+     "group": "qty",
+     "value": "Campioni: B&R paga campione + corriere tramite piattaforma (escrow). Serie: da definire",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "tooling": {
+     "key": "tooling",
+     "label": "Attrezzature / stampi",
+     "group": "qty",
+     "value": "Dima/stampo per scocca curvata SL78 (12 strati) — costo da chiedere in RFQ; proprietà B&R",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "factory",
+     "by": "Before placing the order",
+     "note": "",
+     "private": false,
+     "at": 1796060142400
+    },
+    "target_price": {
+     "key": "target_price",
+     "label": "Listini riferimento",
+     "group": "qty",
+     "value": "Listino IVA incl. €420/€450/€980; target FOB da definire dopo campione",
+     "state": "known",
+     "src": "file",
+     "item": "it_ggnv7kyd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": true,
+     "at": 1796060142400
+    },
+    "finish_detail": {
+     "key": "finish_detail",
+     "label": "Dettaglio OL-CERA",
+     "group": "item",
+     "value": "Olio-cera: olio di lino polimerizzato 42% + carnauba T1 (pf 82-86°C) 9% + cera d'api + altri componenti; VOC ≈415 g/L; ciclo con carteggiature, rese e tempi come da FT-OL-CERA-2024 Rev.3",
+     "state": "known",
+     "src": "file",
+     "item": "it_uoognvkc",
+     "to": "",
+     "by": "",
+     "note": "Condividere la scheda solo con la fabbrica scelta sotto NDA; in RFQ citare 'finitura olio-cera riservata, scheda dopo NDA'",
+     "private": false,
+     "at": 1796060189319
+    },
+    "upholstery_spec": {
+     "key": "upholstery_spec",
+     "label": "Specifica tappezzeria SL78",
+     "group": "item",
+     "value": "Scocca multistrato curvato 12 strati 12mm; PU35 60mm + memory 50mm; bouclé avorio 68%WO 32%PES; requisiti fuoco EN1021-1/-2 + BS5852",
+     "state": "known",
+     "src": "file",
+     "item": "it_uoognvkc",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060189319
+    },
+    "powder_spec": {
+     "key": "powder_spec",
+     "label": "Verniciatura metallo",
+     "group": "item",
+     "value": "Polvere RAL1013 opaco, pretrattamento + spessore film e cura come da FT; standard di verifica da scheda",
+     "state": "known",
+     "src": "file",
+     "item": "it_uoognvkc",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060189319
+    },
+    "missing_dims": {
+     "key": "missing_dims",
+     "label": "Quote mancanti",
+     "group": "item",
+     "value": "Da definire prima del campione: profondità SL78, spessore tubo TA45 Ø22, piastra attacco SL78 (placeholder)",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "factory",
+     "by": "Before sampling",
+     "note": "Chiedere alla fabbrica di proporre valori di serie sulla base del rendering; B&R approva sul campione",
+     "private": false,
+     "at": 1796060189319
+    },
+    "hardware_pl": {
+     "key": "hardware_pl",
+     "label": "Ferramenta/piedini PL",
+     "group": "item",
+     "value": "Ferramenta e piedini forniti da terzista polacco, spedizione B&R. Per il campione da decidere: kit PL vs equivalenti locali",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "person",
+     "by": "Before asking for a quote",
+     "note": "",
+     "private": false,
+     "at": 1796060189320
+    },
+    "nda": {
+     "key": "nda",
+     "label": "NDA",
+     "group": "terms",
+     "value": "NDA prima di condividere STEP completo e scheda OL-CERA",
+     "state": "known",
+     "src": "file",
+     "item": "it_ywdidyag",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060189320
+    },
+    "sample_timing": {
+     "key": "sample_timing",
+     "label": "Tempi campione",
+     "group": "time",
+     "value": "Target: campioni spediti entro dicembre 2025 per lasciare margine prima del capodanno cinese e della serie (10/03/2026)",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060189320
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "Campione tavolino BR-AC-TA45 (frassino massello Ø450, base R",
+     "qty": "1",
+     "note": "Bordo becco di civetta; spessore tubo da quotare"
+    },
+    {
+     "id": "l2",
+     "title": "Campione tavolino BR-AC-TB38 (noce impiall. 380×380)",
+     "qty": "1",
+     "note": "3 gambe Ø18; piastra centrale"
+    },
+    {
+     "id": "l3",
+     "title": "Campione sedia lounge BR-AC-SL78 (curvato + bouclé avorio)",
+     "qty": "1",
+     "note": "Profondità e piastra attacco da confermare; richiede dima curvatura"
+    }
+   ],
+   "estimate": {},
+   "risks": [
+    "Scheda OL-CERA riservata: va condivisa solo con la fabbrica scelta sotto NDA, non in RFQ aperta",
+    "Quote mancanti (P SL78, spessore tubo TA45, piastra SL78): la fabbrica propone valori di serie, B&R verifica sul campione",
+    "Calendario stretto: serie al 10/03/2026 e capodanno cinese; il campione deve partire entro dicembre",
+    "Pacchetto certificazioni pesante (FSC CoC, EUDR, EN1021/BS5852, E1, EN71-3): verificare prima di impegnare il campione",
+    "Ferramenta/piedini dal terzista PL: decidere se spedire il kit alla fabbrica o usare equivalenti per il prototipo"
+   ],
+   "conflicts": [
+    {
+     "what": "Finitura OL-CERA: il PDF è riservato e il contenuto non è leggibile; senza dettagli la fabbrica non può quotare/riprodurre",
+     "options": [
+      "B&R manda versione testo/specifica tecnica (nome prodotto, diluizione, numero ma",
+      "B&R autorizza condividere il PDF riservato solo con la fabbrica scelta sotto NDA",
+      "La fabbrica usa finitura equivalente olio-cera per il campione, B&R porta il pro"
+     ]
+    }
+   ],
+   "asks": [
+    {
+     "key": "olcera",
+     "q": "La scheda OL-CERA 2024 è arrivata ma il contenuto non è leggibile (PDF protetto/vuoto). Come procediamo per farla rispet",
+     "options": [
+      "Ti mando la scheda in testo/Word con prodotto, ciclo e numer",
+      "Va bene condividere il PDF riservato solo con la fabbrica sc",
+      "Per il campione usa un olio-cera equivalente; il nostro prod",
+      "You decide for me (scegli tu: equivalent in sample, ours in production)"
+     ]
+    },
+    {
+     "key": "missing_dims",
+     "q": "Nel STEP mancano 3 quote: profondità della sedia SL78, spessore del tubo Ø22 del tavolino A, e la piastra sotto la scocc",
+     "options": [
+      "Vi mando il disegno aggiornato con le quote prima di chieder",
+      "Procedete con valori di serie proposti dalla fabbrica, li ve",
+      "Aspetta: le verifico io con L. Berengo in 1-2 giorni",
+      "You decide for me (fai proporre alla fabbrica e io approvo sul campione)"
+     ]
+    },
+    {
+     "key": "hardware_PL",
+     "q": "Ferramenta e piedini arrivano dal terzista polacco e li spedite voi. Per i 3 campioni come ci regoliamo?",
+     "options": [
+      "Spediamo noi il kit PL alla fabbrica prima del campione (tem",
+      "Per il campione la fabbrica usi equivalenti locali, poi in s",
+      "Solo i piedini dal PL, il resto vada bene locale per il camp",
+      "You decide for me"
+     ]
+    }
+   ],
+   "plan": [
+    {
+     "text": "Leggere STEP, CSV e scheda finitura OL-CERA",
+     "status": "done"
+    },
+    {
+     "text": "Strutturare la richiesta e segnare i punti aperti (quote mancanti, finish, certificazioni)",
+     "status": "doing"
+    },
+    {
+     "text": "Chiedere a B&R le 3 cose bloccanti (spessore tubo, profondità sedia, dossier OL-CERA)",
+     "status": "waiting"
+    },
+    {
+     "text": "Cercare 3-4 fabbriche Cina capaci legno curvato + metallo + tessuto, con certificazioni EU",
+     "status": "todo"
+    },
+    {
+     "text": "Mandare RFQ per 3 campioni DDP Milano (tempi, costo campione, corriere)",
+     "status": "todo"
+    },
+    {
+     "text": "Confrontare e far scegliere a B&R chi fa i campioni",
+     "status": "todo"
+    }
+   ],
+   "status": "draft",
+   "busy": "",
+   "version": 41,
+   "runs": 2,
+   "auto_runs": 0,
+   "images_used": 0,
+   "created_at": 1796060045584,
+   "updated_at": 1796060189592,
+   "lang": "en",
+   "answered": [],
+   "fails": 0,
+   "category_name": "Other",
+   "tier": "Medium",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 2,
+     "done": 2,
+     "missing": []
+    },
+    "rfq": {
+     "total": 5,
+     "done": 5,
+     "missing": []
+    },
+    "sample": {
+     "total": 6,
+     "done": 6,
+     "missing": []
+    },
+    "order": {
+     "total": 8,
+     "done": 8,
+     "missing": []
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_ywdidyag",
+    "kind": "doc",
+    "author": "owner",
+    "name": "BR_AccentCollection_R7.step.txt",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "ISO-10303-21;\nHEADER;\nFILE_DESCRIPTION(('Berengo & Ravasi — Accent Collection R7'),'2;1');\nFILE_NAME('BR_AccentCollection_R7.step','2025-11-18T09:42:00',('L. Berengo'),('Berengo & Ravasi Arredamento S.r.l.'),'CAD internal','SolidWorks 2024','');\nFILE_SCHEMA(('AUTOMOTIVE_DESIGN'));\nENDSEC;\n\n/* ASSEMBLY TREE */\nBR-AC-COLLECTION_R7\n ├─ BR-AC-TA45  Tavolino A  (qty 1)\n │   ├─ TA45-01  Piano frassino massello  Ø450 x 20 mm\n │   │     bordo a becco di civetta: R_sup 8,0 / R_inf 3,0 / smusso 15°\n │   │     nota: \"essenza frassino, MC 8±2%, finitura OL-CERA vedi PDF\"\n │   ├─ TA45-02  Base tubo acciaio Ø22 mm  h 500 mm  (spessore NON quotato)\n │   │     anello superiore Ø430, anello inferiore Ø380, 3 montanti\n │   │     verniciatura a polvere RAL 1013 opaco\n │   ├─ TA45-03  Piastra attacco 3 mm  Ø120  4 fori Ø6,5\n │   └─ TA45-04  Piedini antiscivolo  \"forniti da terzista PL — vedi distinta separata\" (file mancante)\n ├─ BR-AC-TB38  Tavolino B  (qty 1)\n │   ├─ TB38-01  Piano 380 x 380 x 18 mm  noce impiallacciato su multistrato betulla\n │   │     bordo dritto, impiallacciatura 0,6 mm (spessore nel modello: 0,5 mm)\n │   ├─ TB38-02  Base 3 gambe tubo Ø18 mm  h 462 mm  piastra centrale Ø140 x 4\n │   └─ TB38-03  Viteria M6 (4x) — non modellata\n └─ BR-AC-SL78  Sedia lounge  (qty 1)\n     ├─ SL78-01  Scocca multistrato curvato 12 strati  sp. 12 mm\n     │     schienale h 780 mm da terra; seduta h 430 mm (quota assente nel modello)\n     │     raggio curvatura seduta R 350, schienale R 420\n     │     larghezza scocca 600 mm; profondità NON quotata\n     ├─ SL78-02  Imbottitura PU 35 kg/m³ 60 mm + memory 50 mm (volume generico, no sagoma)\n     ├─ SL78-03  Rivestimento bouclé (superficie offset 3 mm, no cuciture)\n     ├─ SL78-04  Base metallo 4 gambe Ø20 mm  h 380 mm  RAL 1013\n     └─ SL78-05  Piastra attacco scocca/base  *** \"DA CONFERMARE CON FORNITORE\" ***\n           geometria placeholder: piastra piana 200x200x4, 4 fori Ø9\n\n/* NOTE GENERALI (testo nel file) */\nN1: tolleranza accoppiamento base/piano ±0,3 mm\nN2: tutte le superfici legno finitura OL-CERA_2024 (vedi allegato)\nN3: ferramenta e piedini dal terzista polacco, spediamo noi in Cina\nN4: imballo doppia onda, angolari cartone, NO polistirolo\nN5: unità mm, scala 1:1\n\n/* STL export */\nBR_AC_SL78_scocca.stl  — solo scocca, 184.320 triangoli, binario, unità mm\n\nENDSEC;\nEND-ISO-10303-21;",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_by9kiy9n",
+    "kind": "image",
+    "author": "owner",
+    "name": "BR_AC_SL78_scocca.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a screenshot of a 3D model/design render of a seat shell displayed on a computer screen. Details:\n- Category: one-piece seat shell (scocca) with 3 mounting feet at the bottom\n- Appearance: curved integrated seat-and-backrest, rounded edges, red dashed dimension lines on the seat surface, mounting holes on the feet\n- Dimensions: total height 780mm; the second digit of the seat-surface dimension is illegible, shown as \"4?0\"; corner radius R7; unit mm\n- Material: render shows a grey laminated wood-grain finish; actual material not specified\n- Text logos: top right \"Berengo & Ravasi dal 1978\" with a scope-style mark; bottom right file name \"BR_AC_SL78_scocca.stl\", \"184.320 tris\", \"R7\"; bottom note \"export per visualizzazione — NON per CNC\"\n- Model: BR_AC_SL78\n- Requirement: this file is for visualisation only and must not be used for CNC machining\n- Quantity: not specified",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_uoognvkc",
+    "kind": "pdf",
+    "author": "owner",
+    "name": "Finitura_OL-CERA_2024.pdf",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an internal confidential technical specification document (PDF page) from an Italian furniture factory, for product production/supplier reference. Details are as follows:\n1.  Document owner: BERENGO & RAVASI ARREDAMENTO S.r.l., No. FT-OL-CERA-2024 Rev.3, dated 2024/03/12\n2.  Content modules:\n    - Wood wax oil OL-CERA 2024 formula: total weight 100%, VOC ≈ 415g/L, listing the proportion, CAS number, and function of each component\n    - Wood wax oil application process: sanding grit, coating weight, drying time, spreading rate, application taboos\n    - SL78 chair upholstery specifications: density/thickness of each foam layer, fabric parameters, fire requirements\n    - Metal substrate powder coating process: pretreatment, powder type, color RAL1013 matte, film thickness, curing parameters, testing standards\n    - Storage and safety requirements: flammable, flash point 62°C, storage temperature range 5-30°C, protection requirements, waste code\n3.  Approval: approved by L.Berengo, reviewed by G.Ravasi\n\nText layer (excerpt): BERENGO & RAVASI ARREDAMENTO S.r.l.\nINTERNAL LABORATORY — BRIANZA\nCONFIDENTIAL TECHNICAL SHEET FT-OL-CERA-2024 Rev. 3 dated 12/03/2024\nFor internal use and authorized suppliers. Reproduction prohibited.\n1. WOOD FINISH «OL-CERA 2024» — RECIPE (weight percentages) | Component | CAS | % w/w | Function | | Polymerized linseed oil (stand oil, viscosity 8,000 mPa·s) | 64147-40-6 | 42.0 | film former | | Carnauba wax T1 (melting point 82–86 °C) | 8015-86-9 | 9.0 | surface hardness |\n| Filtered beeswax | 8012-89-3 | 6.0 | soft hand feel | | Cobalt-free drier (Mn/Zr carboxylates) | mixture | 1.5 | crosslinking\n|\n| Dearomatized isoparaffinic thinner (flash point 62 °C) | 64742-47-8 | 41.5 | carrier |\nTotal 100.0. Calculated VOC ≈ 415 g/L. The product is internally defined as «water-based oil-wax» in marketing sheets.\n2. APPLICATION CYCLE\n| Stage | Parameter |\n| Preparation | sanding P180 → P220, vacuum |\n| Coat 1 | rubber spatula, 60–80 g/m², wait 24 h at 20 °C / 55% RH | | Intermediate sanding | hand sanding P320, dust removal | | Coat 2 | cotton cloth, 40–50 g/m², wait 24 h | | Buffing | single-brush white pad 150 rpm | | Coverage | 1 L ≈ 12–14 m² (2 coats) |\n| Dry to touch | 6 h; walkable/usable 72 h; full cure 14 days | Note: do not apply below 15 °C. Do not overlay on existing PU/NC coatings.\n3. SL78 CHAIR UPHOLSTERY BILL OF MATERIALS\n| Item | Specification | | Seat | HR polyurethane foam density 35 kg/m³, thickness 60 mm |\n| Top layer | memory foam density 50 kg/m³, thickness 50 mm |\n| Backrest | PU 25 kg/m³, thickness 30 mm | | Upholstery fabric | bouclé 68% wool 32% PES, 620 g/m², Martindale >40,000 | | Fire requirement | «compliant with BS 5852 / EN 1021-1 and -2» (no certificate number attached) |\n4. POWDER COATING CYCLE (METAL SUBSTRATE)\n| Stage | Parameter |\n| Pretreatment | alkaline degreasing → iron phosphating → DI rinse | | Powder | TGIC-free polyester, RAL 1013, matte |\n| Thickness | 60–80 µm | | Curing | 180 °C × 15 min (part temperature) | | Inspection | adhesion ISO 2409 class 0, Buchholz hardness ≥80 |\n5. STORAGE AND SAFETY\nFlammable product (flash point 62 °C). Store at 5–30 °C away from flames. PPE: nitrile gloves, goggles, ventilation. Disposal CER 08 01 11*\n.\nApproved by: L. Berengo Verified by: G. Ravasi (laboratory)",
+    "meta": {
+     "pages": 1,
+     "frames": 0,
+     "previews": 1
+    }
+   },
+   {
+    "id": "it_ggnv7kyd",
+    "kind": "doc",
+    "author": "owner",
+    "name": "BR_AccentCollection_R7_SKU.csv",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "| Articolo | Descrizione | Dim. (mm) | Materiale piano | Base | Colore base | Tessuto | Qtà 1ª serie | Prezzo listino (IVA incl.) | EAN |\n| BR-AC-TA45 | Tavolino accent A Ø450 | Ø450 × h520 | Frassino massello 20 mm | Tubo Ø22 acciaio | RAL 1013 opaco | — | 120 | € 420 | 8059xxxxxx01 |\n| BR-AC-TB38 | Tavolino accent B quadro | 380×380 × h480 | Noce impiall. su betulla 18 mm | 3 gambe Ø18 | RAL 1013 opaco | — | 120 | € 450 | 8059xxxxxx02 |\n| BR-AC-SL78 | Sedia lounge bouclé | L600 × P? × h780 | Multistrato curvato 12 strati | 4 gambe Ø20 | RAL 1013 opaco | Bouclé avorio 68%WO 32%PES | 80 | € 980 | 8059xxxxxx03 |\n\nNote:\n- Tutti gli articoli: finitura legno OL-CERA 2024 (vedi FT riservata)\n- Ferramenta e piedini: terzista PL, spedizione a cura BR&R\n- Imballo: doppia onda, angolari cartone, no EPS\n- Certificazioni richieste: FSC CoC, EUDR, REACH, EN 1021-1/-2, BS 5852, E1, EN 71-3\n- Prima serie 320 pz; previsione anno 1.400 pz\n- Target FOB: «da definire dopo campione»\n- Consegna magazzino Cernusco s/N: entro 10/03/2026\n- Campione: 1 pz/articolo, DDP Milano, pagamento BR&R",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_qll7btl",
+    "kind": "image",
+    "author": "owner",
+    "name": "IMG_Salone2025_pad7_stand.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an on-site product photo taken at a furniture brand booth during an exhibition.\nUseful information:\n1. Category: long dining table + matching dining chairs\n2. Appearance and structure: rectangular thick solid wood tabletop, black metal frame table legs; solid wood dining chairs, some with dark brown cushions\n3. Size markings: floor tape marked with TA45, TB38, SL78, specific dimensions are illegible\n4. Material: tabletop and chair frames are walnut-colored solid wood, table frame is black metal, chair cushions are leather\n5. Brand text: wall printed with \"BERENGO & RAVASI — dal 1978\"\n6. Shooting time: 2025-04-09 15:22\n7. Quantity, model, specific requirements: illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_uvipqmmx",
+    "kind": "image",
+    "author": "owner",
+    "name": "https___www.berengo-ravasi.example_it_collezioni_casa.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a screenshot of a furniture e-commerce webpage (product catalog page), useful information:\n1. Category: Italian-style solid wood furniture, including dining tables, dining chairs, armchairs, round coffee tables, sideboards\n2. Products and prices:\n- Tavolo Frame long dining table: €1200, walnut-colored tabletop + thin black metal straight legs\n- Tavolo Nudò round dining table: €1450, walnut round tabletop + black X-shaped cross metal legs\n- Tavolo Lui round coffee table: €380, walnut cylindrical cabinet + thin short metal legs\n- Sedia Frida dining chair: €560, walnut seat and back + black metal chair legs\n- Poltrona Mille armchair: €780, walnut frame + dark brown fabric cushion\n- Credenza Tura sideboard: €2400, walnut cabinet body + thin black metal legs\n3. Brand logo: top logo is \"Casa\", navigation bar includes sections such as Tavoli/Sedute\n4. Notes: packaging does not contain polystyrene since 2021; wood from certified forests; made in Italy, selected partners\n5. Dimensions, specific material parameters, purchase quantity: illegible/not marked",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 19,
+    "project_id": "pj_4nkwuwpk",
+    "role": "owner",
+    "text": "Ciao caro! 😊 Ti scrivo da Milano, siamo Berengo & Ravasi, facciamo arredamento da quasi cinquant'anni — l'anno scorso al Salone ci hai forse visti, eravamo nel padiglione 7, un disastro di stand ma bellissimi prodotti ahah.\n\nAllora: ho una piccola collezione nuova, due tavolini e una sedia lounge. Ti mando il STEP e la scheda della nostra finitura olio-cera, quella è sacra, non si tocca.\n\nPrima di parlare di prezzi però io devo avere il campione in mano, sai com'è — il legno si giudica toccandolo, non in foto. Tre pezzi, uno per modello, li pago io ovviamente, anche il corriere. Mi dici chi può farli e in quanto tempo? Poi con calma vediamo i numeri per la serie 🙏",
+    "meta": {},
+    "created_at": 1796060089196
+   },
+   {
+    "seq": 27,
+    "project_id": "pj_4nkwuwpk",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060164082
+   },
+   {
+    "seq": 42,
+    "project_id": "pj_4nkwuwpk",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060189591
+   }
+  ],
+  "trace": [
+   {
+    "seq": 75,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060092293,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 76,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060092294,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 77,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060092294,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 78,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060092295,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 99,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Leggere STEP, CSV e scheda finitura OL-CERA → Strutturare la richiesta e segnare i punti aperti (quote mancanti, finish, certificazioni) → Chiedere a B&R le 3 cose bloccanti (spessore tubo, profondità sedia, dossier OL-CERA) → Cercare 3-4 fabbriche Cina capaci legno curvato + metallo + tessuto, con certificazioni EU → Mandare RFQ per 3 campioni DDP Milano (tempi, costo campione, corriere) → Confrontare e far scegliere a B&R chi fa i campioni",
+    "created_at": 1796060142400,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 100,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Berengo & Ravasi — Accent Collection R7: 3 campioni\", 19 items, 3 purchase items, risk",
+    "created_at": 1796060142400,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 109,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "La scheda OL-CERA 2024 è arrivata ma il contenuto non è leggibile (PDF protetto/vuoto). Come procediamo per farla rispettare alla fabbrica? / Nel STEP mancano 3 quote: profondità della sedia SL78, spessore del tubo Ø22 del tavolino A, e la piastra sotto la scocca è segnata 'da confermare'. Che facciamo? / Ferramenta e piedini arrivano dal terzista polacco e li spedite voi. Per i 3 campioni come ci regoliamo?",
+    "created_at": 1796060156004,
+    "title": "Ask you"
+   },
+   {
+    "seq": 110,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · curved bent plywood lounge chair boucle upholstery solid ash walnut veneer side table powder coated steel frame FSC EUDR EN1021 BS5852 export Italy furniture",
+    "created_at": 1796060159678,
+    "title": "Search the network"
+   },
+   {
+    "seq": 111,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · bent plywood molded plywood shell chair manufacturer FSC, solid ash walnut veneer coffee table, powder coated metal base, boucle wool upholstery, export Europe Italy",
+    "created_at": 1796060163773,
+    "title": "Search the network"
+   },
+   {
+    "seq": 121,
+    "project_id": "pj_4nkwuwpk",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Berengo & Ravasi — Accent Collection R7: 3 campioni\", 7 items, risk",
+    "created_at": 1796060189319,
+    "title": "Complete the brief"
+   }
+  ],
+  "threads": [],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

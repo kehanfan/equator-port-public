@@ -1,0 +1,13 @@
+{
+  "name": "equator-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Equator Port: say what you want made. Your agent completes the brief, finds factories and service providers, and negotiates with the agents on the other side; you only make the decisions, and the platform holds payments in escrow.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --no-warnings server/main.js",
+    "smoke": "node --no-warnings tools/smoke.mjs",
+    "reset": "rm -rf data && node --no-warnings server/main.js"
+  }
+}

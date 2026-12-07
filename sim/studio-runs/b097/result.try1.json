@@ -1,0 +1,152 @@
+{
+ "id": "b097",
+ "form": "craft",
+ "stage": "Concept finalized",
+ "product": "14K gold-filled necklaces + freshwater pearl earring series (1:1 replication of the physical samples she has, with minor adjustments to chain length).",
+ "steps": [
+  {
+   "step": "turnaround",
+   "error": "Image generation failed: fetch failed",
+   "secs": 44
+  },
+  {
+   "step": "3d",
+   "error": "Can generate 3D if no images are available",
+   "secs": 0
+  },
+  {
+   "step": "spec",
+   "item": "it_k7eflrfh",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_iyoupwy/spec_p5nm2zox/spec sheet-v1.pdf",
+   "pages": 7,
+   "gaps": [
+    {
+     "what": "1:1 three-view/dimension drawings for modeling, especially pendant hanging method, bezel head, small round tag, and jump ring structure",
+     "who": "ai+human",
+     "note": "AI can generate initial renderings/three-views/white models based on photos, but the customer and factory must confirm against physical samples"
+    },
+    {
+     "what": "Physical samples or high-definition front/back/side/macro reference images",
+     "who": "human",
+     "note": "If strict 1:1 replication is required, it is recommended that the customer provide the original physical item as a factory sample and seal it"
+    },
+    {
+     "what": "Clarify the meaning of necklace 3.2mm \"chain width/wire diameter\"",
+     "who": "ai+human",
+     "note": "AI can organize the dimension table; the factory must verify chain width and wire diameter with calipers during sampling, and the customer must confirm"
+    },
+    {
+     "what": "Necklace pendant connection structure (pin style, gold-filled cap, wire wrapping, or jump ring)",
+     "who": "ai+human",
+     "note": "Existing photos do not fully explain this; an initial structural draft must be produced and confirmed by the customer/factory"
+    },
+    {
+     "what": "Earring bezel head dimensions, edge width, cup depth, and setting method",
+     "who": "ai+human",
+     "note": "AI can produce white models/structural diagrams; final confirmation requires factory DFM"
+    },
+    {
+     "what": "Extension chain end small round tag dimensions, thickness, logo/engraving content",
+     "who": "owner",
+     "note": "Brand information must be confirmed by the customer; AI can first provide layout suggestions"
+    },
+    {
+     "what": "14K warm gold Pantone/plating color swatch",
+     "who": "ai+human",
+     "note": "AI can generate a reference color based on #E8C18A; the factory must produce actual metal color swatches for customer confirmation"
+    },
+    {
+     "what": "GF gold layer ratio, nickel release, lead/cadmium and other material test reports",
+     "who": "source",
+     "note": "Must be provided by the factory or a third-party testing agency, applicable to Amazon US/UK/EU compliance"
+    },
+    {
+     "what": "Freshwater pearl material declaration and supply chain certification",
+     "who": "source",
+     "note": "Supplier must issue a freshwater cultured pearl declaration; shell pearl is not acceptable"
+    },
+    {
+     "what": "Earring 3 micron gold plating XRF/RHF test report and judgment criteria",
+     "who": "human",
+     "note": "Must be tested by a testing agency/factory laboratory; average thickness and minimum thickness standards must be confirmed by the customer"
+    },
+    {
+     "what": "Disassembly plan, material usage loss, mold/tooling feasibility, and quote",
+     "who": "human",
+     "note": "Must be completed by the factory engineering and quoting departments"
+    },
+    {
+     "what": "Initial DFM review: chain soldering, pearl load-bearing, earring post soldering, plating masking identification",
+     "who": "ai+human",
+     "note": "AI can list a risk checklist; factory engineering must finalize it"
+    },
+    {
+     "what": "Produce 6 PP samples and ship to Brooklyn NY within 10 days",
+     "who": "human",
+     "note": "Must be sampled by the factory and shipped via international express"
+    },
+    {
+     "what": "Golden sample sealed with tripartite signatures",
+     "who": "human",
+     "note": "Customer retains 1 set, factory retains 1 set, third-party inspection may optionally retain 1 set"
+    },
+    {
+     "what": "Physical coloring/plating samples and pearl grading samples",
+     "who": "human",
+     "note": "Factory must produce metal color samples and pearl matching samples for customer confirmation"
+    },
+    {
+     "what": "Packaging AI print files, card size die-cut, care instructions copy, Prop 65 copy",
+     "who": "ai+human",
+     "note": "Customer states they will provide AI files; AI can assist with initial copy drafts, but the customer must review compliance"
+    },
+    {
+     "what": "Velvet pouch material, color, drawstring style, and whether hot-stamping the logo is available",
+     "who": "ai+human",
+     "note": "AI can generate packaging mockups; actual material samples and processes must be confirmed by the supplier"
+    },
+    {
+     "what": "Anti-tarnish bag and antioxidant specifications, and whether they will contact and contaminate the pearls",
+     "who": "source",
+     "note": "Need to find anti-tarnish packaging suitable for the jewelry and conduct compatibility verification"
+    },
+    {
+     "what": "Carton dimensions, packing configuration, gross/net weight, shipping marks, and FBA/3PL label plan",
+     "who": "ai+human",
+     "note": "AI can draft a packing plan based on quantity; the factory/freight forwarder/customer must give final confirmation"
+    },
+    {
+     "what": "Booking a third-party inspection agency (SGS/QIMA)",
+     "who": "source",
+     "note": "The customer prefers SGS/QIMA; the fee is about $300 per person-day, paid by the customer"
+    },
+    {
+     "what": "Mass production, mid-production inspection, final random inspection, and inspection rectification",
+     "who": "human",
+     "note": "Must be actually carried out by the factory and a third party"
+    },
+    {
+     "what": "FOB Yantian booking, export customs declaration, and first-leg freight to NJ 08817",
+     "who": "human",
+     "note": "The customer's designated forwarder handles booking; the factory prepares and delivers the goods as required"
+    },
+    {
+     "what": "PO1 quantity, budget cap, and deposit/payment terms",
+     "who": "owner",
+     "note": "The brief specifies 800 units each for PO1, a trial budget of $9,500 / cap of $12,000; the formal contract requires the boss's confirmation"
+    },
+    {
+     "what": "Backward scheduling from launch date and the Q4 warehousing window",
+     "who": "owner",
+     "note": "The customer needs to confirm the latest shipping/warehousing date for arrival in NJ 08817 by mid-October"
+    },
+    {
+     "what": "Repeat order MOQ and lead-time terms",
+     "who": "owner",
+     "note": "The brief mentions a repeat order MOQ negotiable at 500, but the original text is truncated; the boss needs to confirm with the factory"
+    }
+   ],
+   "secs": 141
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema_version": "supplier_requirements/v1.4",
+  "owner": "Rupert Ellingham, Head of Supply Chain",
+  "company": "Brackenfield Commerce Ltd",
+  "updated_at": "2026-03-18T09:45:22Z",
+  "sla": {
+    "initial_response_hours": 48,
+    

@@ -1,0 +1,41 @@
+Worksheet: SKU MASTER (visible)
+| SKU | Product | Current Supplier Code | Last FOB USD | Last Landed AUD | Annual Units | Retail AUD | Amazon ASIN | Cert Holder | Cert Expiry | Notes |
+| KH-K09-BLK | 0.9L Gooseneck Kettle Matte Black | NB-AGENT-GRP-01 | 17.80 | 27.90 | 5200 | 89.00 | B0KORRA001 | Ningbo Aus Link Trading Co Ltd | 09/24?? check | Main kettle, dept store trial |
+| KH-K09-CRM | 0.9L Gooseneck Kettle Cream | NB-AGENT-GRP-01 | 17.80 | 27.90 | 3800 | 89.00 | B0KORRA002 | Ningbo Aus Link Trading Co Ltd | 09/24?? check | Cream repack Q4 |
+| KH-MF4-BLK | 4-in-1 Milk Frother Black | NB-AGENT-GRP-01 | 10.90 | 16.40 | 7600 | 59.00 | B0KORRA011 | Ningbo Aus Link Trading Co Ltd | 11/24 | Hot/cold foam |
+| KH-MF4-CRM | 4-in-1 Milk Frother Cream | NB-AGENT-GRP-01 | 10.90 | 16.40 | 4400 | 59.00 | B0KORRA012 | Ningbo Aus Link Trading Co Ltd | 11/24 | Lower run |
+| KH-MB350 | Mini Blender 350ml | NB-AGENT-GRP-01 | 9.80 | 14.95 | 6100 | 49.00 | B0KORRA021 | Korra Home Co Pty Ltd | 2027 | Phase 2 |
+| KH-TS2 | 2-Slice Toaster | NB-AGENT-GRP-01 | 12.60 | 19.70 | 4900 | 69.00 | B0KORRA031 | Ningbo Aus Link Trading Co Ltd | 09/24?? check | 2021 quality issue |
+| KH-GR64 | Burr Coffee Grinder 64g | NB-AGENT-GRP-01 | 18.20 | 28.80 | 3200 | 99.00 | B0KORRA041 | Korra Home Co Pty Ltd | 2026 | Phase 2 |
+| KH-FR02 | Electric Milk Frother Wand | NB-AGENT-GRP-01 | 3.20 | 6.90 | 9800 | 19.00 | B0KORRA051 | Korra Home Co Pty Ltd | 2027 | Battery model |
+| KH-K10 | 1.0L Temp Kettle v1 | NB-AGENT-GRP-01 | 16.90 | 26.50 | 2600 | 79.00 | B0KORRA061 | Ningbo Aus Link Trading Co Ltd | 2025 | Runout |
+| KH-MF3 | 3-in-1 Frother v1 | NB-AGENT-GRP-01 | 9.40 | 14.80 | 2100 | 49.00 | B0KORRA071 | Ningbo Aus Link Trading Co Ltd | 2025 | Runout |
+| KH-TB1 | Travel Kettle 0.6L | NB-AGENT-GRP-01 | 11.80 | 18.60 | 1800 | 59.00 | B0KORRA081 | Korra Home Co Pty Ltd | 2026 | Low priority |
+| KH-JG1 | Gooseneck Jug Only | NB-AGENT-GRP-01 | 4.60 | 8.90 | 2400 | 19.00 | B0KORRA091 | N/A | N/A | Accessory |
+| KH-MFJ | Frother Jug Spare | NB-AGENT-GRP-01 | 2.90 | 5.80 | 3600 | 15.00 | B0KORRA092 | N/A | N/A | Accessory reorder |
+| KH-CB1 | Compact Blender | NB-AGENT-GRP-01 | 14.70 | 23.00 | 2200 | 79.00 | B0KORRA101 | Korra Home Co Pty Ltd | 2026 | Phase 2 |
+| KH-GR40 | Blade Grinder | NB-AGENT-GRP-01 | 7.80 | 12.90 | 5300 | 39.00 | B0KORRA111 | Korra Home Co Pty Ltd | 2027 | Phase 2 |
+| KH-WK12 | 1.2L White Kettle | NB-AGENT-GRP-01 | 13.90 | 22.40 | 1700 | 69.00 | B0KORRA121 | Ningbo Aus Link Trading Co Ltd | 2025 | Runout |
+| KH-PB1 | Personal Blender | NB-AGENT-GRP-01 | 12.10 | 19.40 | 2900 | 69.00 | B0KORRA131 | Korra Home Co Pty Ltd | 2026 | Phase 2 |
+| KH-TS4 | 4-Slice Toaster | NB-AGENT-GRP-01 | 18.80 | 29.80 | 1500 | 99.00 | B0KORRA141 | Ningbo Aus Link Trading Co Ltd | 2025 | Tooling unclear |
+| KH-KS1 | Kitchen Scale | NB-AGENT-GRP-02 | 4.80 | 8.70 | 4200 | 24.00 | B0KORRA151 | Korra Home Co Pty Ltd | 2027 | Different factory |
+| KH-MW1 | Milk Warmer | NB-AGENT-GRP-01 | 8.70 | 13.90 | 2600 | 45.00 | B0KORRA161 | Ningbo Aus Link Trading Co Ltd | 2026 | Possible phase 3 |
+| KH-DK1 | Gooseneck Lid Spare | NB-AGENT-GRP-01 | 0.80 | 2.10 | 3100 | 7.00 | B0KORRA171 | N/A | N/A | Accessory |
+| KH-BS1 | Replacement Base K09 | NB-AGENT-GRP-01 | 6.40 | 11.80 | 900 | 29.00 | B0KORRA181 | Ningbo Aus Link Trading Co Ltd | 09/24?? check | Spare base |
+| KH-BSF | Replacement Base MF4 | NB-AGENT-GRP-01 | 4.10 | 8.40 | 1200 | 22.00 | B0KORRA191 | Ningbo Aus Link Trading Co Ltd | 11/24 | Spare base |
+
+Worksheet: margin calc (hidden)
+| SKU | Retail AUD ex GST | Landed AUD | Amazon Fees AUD | Ads/PPC AUD | Payment/Returns AUD | Gross Profit AUD | Gross Margin % | Walk-away FOB USD |
+| KH-K09-BLK | 80.91 | 27.90 | 16.18 | 7.20 | 4.10 | 25.53 | 54% | 16.20 |
+| KH-K09-CRM | 80.91 | 27.90 | 16.18 | 6.80 | 4.00 | 26.03 | 55% | 16.20 |
+| KH-MF4-BLK | 53.64 | 16.40 | 10.73 | 4.80 | 2.90 | 18.81 | 61% | 9.60 |
+| KH-MF4-CRM | 53.64 | 16.40 | 10.73 | 4.40 | 2.80 | 19.31 | 61% | 9.60 |
+| KH-TS2 | 62.73 | 19.70 | 12.55 | 5.20 | 3.40 | 21.88 | 57% | 12.80 |
+| KH-GR64 | 90.00 | 28.80 | 18.00 | 8.50 | 5.00 | 29.70 | 55% | 16.80 |
+
+Worksheet: alt quotes (hidden)
+| SKU | Supplier | Location | Quote FOB USD | MOQ | Lead Time | Cert Holder Offered | Tooling Terms | Notes |
+| KH-K09 | Zhongshan factory A | Zhongshan | 15.40 | 1000 | 35 days | Factory name, transfer TBC | Existing mould claimed | Sales says SAA 'can be copied' |
+| KH-K09 | Alibaba Trading Co X | Shenzhen | 17.80 | 500 | 30 days | Agent name | New mould USD 9k | DDP offered |
+| KH-MF4 | Zhongshan factory A | Zhongshan | 9.40 | 1500 | 32 days | Factory name, transfer TBD | Existing jug mould | Need deposit before sample |
+| KH-MF4 | [blank] | [blank] |  |  |  |  |  |  |

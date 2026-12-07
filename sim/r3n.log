@@ -1,0 +1,8 @@
+Simulated buyers: 6, concurrency 3,→ sim/runs/r3n
+  b047 timeout, 4 rounds, 1203s, stuck at 11
+  b024 timeout, 10 rounds, 1208s, stuck at 30
+  b052 timeout, 2 rounds, 1216s, stuck at 5
+  b132 stuck, 6 rounds, 791s, stuck at 16
+  b017 timeout, 5 rounds, 1215s, stuck at 21
+  b022 timeout, 2 rounds, 1220s, stuck at 4
+Done. 0 images generated.

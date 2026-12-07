@@ -1,0 +1,156 @@
+{
+ "id": "b055",
+ "form": "furniture",
+ "stage": "Concept finalized",
+ "product": "Collezione di 2 tavolini d'accento + 1 sedia lounge: struttura in metallo verniciato, piano in legno massello curvato, seduta imbottita con tessuto bouclé",
+ "steps": [
+  {
+   "step": "colorways",
+   "item": "it_1q7uiy9b",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_ujsffonj/f_yn7zpcyt-color scheme-draft 1-815988.png",
+   "prompt": "Color scheme for the three-piece furniture set: two side tables paired with one lounge chair. Matte pearl white metal frame RAL1013; the round table features a 20mm curved solid ash wood surface in a light warm tone, while the square table has a dark brown walnut veneer; the chair shell is a one-piece curved gray form upholstered in ivory white bouclé wool for a soft, tactile feel.",
+   "refs": 2,
+   "price": 0.23,
+   "secs": 20
+  },
+  {
+   "step": "spec",
+   "item": "it_yznfeft",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_ujsffonj/spec_smh1bbvc/spec sheet-v1.pdf",
+   "pages": 9,
+   "gaps": [
+    {
+     "what": "Formal 2D engineering drawings: three-view, hole positions, welded components, cross-sections, tolerances, leg length/angle",
+     "who": "ai+human",
+     "note": "AI can produce an initial draft based on existing materials, but production can only begin after confirmation by a structural engineer/the boss."
+    },
+    {
+     "what": "Formal 3D model usable for CNC/mold production",
+     "who": "ai+human",
+     "note": "The existing STL file is for visualization only and is explicitly not suitable for CNC; AI can produce a white model draft, but the structure/process must be finalized by an engineer."
+    },
+    {
+     "what": "SL78 chair depth P, seat surface 4?0 dimensions, confirmed seat height 430, armrest/armless options, and ergonomic dimensions",
+     "who": "owner",
+     "note": "Missing key dimensions affect quoting, tooling, and packaging."
+    },
+    {
+     "what": "TA45 Ø22, TB38 Ø18, SL78 Ø20 steel pipe wall thickness",
+     "who": "ai+human",
+     "note": "AI can provide recommendations based on common furniture wall thicknesses of 1.2–1.5 mm, but strength, cost, and weight must be confirmed by a structural engineer."
+    },
+    {
+     "what": "Metal frame component breakdown, pipe bending radius, welding joints, connection plates, and foot pad hole positions",
+     "who": "ai+human",
+     "note": "Requires joint confirmation by the structural team/factory DFM."
+    },
+    {
+     "what": "Connection logic between the 3 mounting feet at the bottom of the SL78 and the 4 metal legs listed in the SKU",
+     "who": "ai+human",
+     "note": "Conflicting information in the materials; an assembly plan must be developed first and confirmed by the boss/engineer."
+    },
+    {
+     "what": "Bentwood 12-ply veneer material composition, grain direction, adhesive type, hot pressing time/temperature, and mold parting",
+     "who": "human",
+     "note": "Must be developed and sampling-verified by a bentwood factory or structural engineer."
+    },
+    {
+     "what": "OL-CERA 2024 formula ratio conflict check: 42% versus 4% + 2% film former shown in the PDF screenshot",
+     "who": "owner",
+     "note": "The client states the formula is proprietary and unchangeable; written confirmation must be obtained from the original Italian document/the boss."
+    },
+    {
+     "what": "OL-CERA availability at Chinese factories, substitution prohibition, application authorization, and chemical compliance/SDS",
+     "who": "source",
+     "note": "If supplied from Italy, transportation, hazardous materials handling, storage, and costs must be clearly defined; no self-substitution is allowed."
+    },
+    {
+     "what": "Ash wood FSC 100% supplier and EUDR plot coordinates, species certification, and batch traceability",
+     "who": "source",
+     "note": "Documentation must be provided by the timber trader/factory, and the supply chain confirmed by the boss."
+    },
+    {
+     "what": "Canaletto walnut veneer source, grain grade, parquetry method, and whether FSC/EUDR equally apply",
+     "who": "source",
+     "note": "The requirement only specifies FSC/EUDR for countertop A; compliance requirements for countertop B need confirmation."
+    },
+    {
+     "what": "Bouclé fabric supplier, color card sealing, NCS S 1002-Y color tolerance range, and batch management",
+     "who": "ai+human",
+     "note": "AI can create color scheme mockups, but physical color numbers and swatches must be confirmed by a person."
+    },
+    {
+     "what": "EN 1021-1/-2 and BS 5852 Crib 5 fire-retardant certificate",
+     "who": "source",
+     "note": "A valid certificate for the fabric/foam combination is required, or samples must be sent to a testing lab."
+    },
+    {
+     "what": "Foam fire-retardant rating and fire-resistant combination solution",
+     "who": "human",
+     "note": "The formula sheet does not state the fire-retardant rating, but the contract channel requires a certificate; this must be confirmed with the upholstery factory or testing lab."
+    },
+    {
+     "what": "Upholstery panel patterns, sewing method, zippers/Velcro, and removable-wash or non-removable structure",
+     "who": "ai+human",
+     "note": "AI can produce an initial process schematic, but the sample maker and boss must approve the final sample."
+    },
+    {
+     "what": "Metal RAL1013 powder color swatch and 20±5 GU gloss approved sample",
+     "who": "ai+human",
+     "note": "AI can provide color-matching references, but physical powder color swatches must be sampled by the supplier and confirmed by the boss."
+    },
+    {
+     "what": "Test reports for 240h salt spray, adhesion, film thickness, etc., or batch inspection plan",
+     "who": "source",
+     "note": "Must be provided by the powder coating factory, spray shop, or third-party lab."
+    },
+    {
+     "what": "Applicable standards and testing for furniture stability, strength, and durability",
+     "who": "human",
+     "note": "Evaluation against EN furniture standards is recommended, especially for chairs and side tables; specific standards must be determined by an engineer or testing lab."
+    },
+    {
+     "what": "Physical samples or 2D specifications of Polish terzista hardware/foot pads, screw hole positions, and torque requirements",
+     "who": "source",
+     "note": "Not sourced in China, but Chinese factories must match the hole positions."
+    },
+    {
+     "what": "Per-carton packing method, carton dimensions, gross/net weight, stacking, and drop test",
+     "who": "ai+human",
+     "note": "AI can produce packaging renderings and a preliminary layout, but the factory must sample and test."
+    },
+    {
+     "what": "Acceptable alternative materials to polystyrene packaging",
+     "who": "owner",
+     "note": "The brand states no PS; it must be confirmed whether EPE/paper-plastic alternatives comply with brand policy."
+    },
+    {
+     "what": "IT/EN/DE installation instructions with images and QR code video links",
+     "who": "ai+human",
+     "note": "AI can produce drafts and multilingual copy, but the boss/technical team must confirm safety warnings and assembly steps."
+    },
+    {
+     "what": "Labels, logo application, complete EAN barcodes, and country-of-origin markings",
+     "who": "owner",
+     "note": "Involves brand, barcode, and country-of-origin compliance; must be confirmed by the boss."
+    },
+    {
+     "what": "Approved samples for first article/color swatches/wood wax oil samples/bouclé swatches/metal swatches",
+     "who": "human",
+     "note": "Physical samples must be produced and signed off by the boss."
+    },
+    {
+     "what": "Detailed AQL standards for third-party inspection and release conditions for the second order",
+     "who": "owner",
+     "note": "Currently only a photo report is specified; inspection items, AQL, and nonconformance handling should be clarified."
+    },
+    {
+     "what": "Lead time, target unit price, and packaging/shipping terms for the first order of 320 pcs",
+     "who": "owner",
+     "note": "Quantity is known, but budget, lead time, and trade terms have not been provided."
+    }
+   ],
+   "secs": 185
+  }
+ ]
+}

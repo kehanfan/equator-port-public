@@ -1,0 +1,4462 @@
+{
+ "id": "b024",
+ "tag": "r3g",
+ "project_id": "pj_wv9w6ydr",
+ "token": "fDhMzFSdrf6DvmPsi0rztEFcf5jFgooV",
+ "buyer": {
+  "name": "Ha Jun-hyuk",
+  "type": "Just an idea",
+  "role": "Hardware inventor / side-project engineer",
+  "country": "South Korea",
+  "lang": "ko",
+  "form": "hardware",
+  "stage": "Idea",
+  "category": "3c_accessory"
+ },
+ "secs": 1220,
+ "first_reply_secs": 267,
+ "owner_turns": 7,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 302,
+   "where": "Question card in the chat window",
+   "what": "The agent said 'three cards below', but I can't see any actual cards or options, so I don't know what to click to reply.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 302,
+   "where": "Brief kanban - size",
+   "what": "It says 'Height 12 mm', but it was meant to refer to thickness, and it seems to have been misread as height. If it means thickness ≤12mm, leaving it as is could be miscommunicated to the factory.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 302,
+   "where": "Brief kanban - deadline",
+   "what": "The desired sample date in early February noted in the memo got set as 'Requested/Listing Date 2026-02-02'. If the sample receipt date, the Wadiz launch date (3/18), and the final delivery commitment date (end of May) get mixed up, the schedule will get tangled.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 605,
+   "where": "Problem card",
+   "what": "The card wasn't visible on screen at first and I struggled for a while; it only reappeared after 10 minutes. Seems like a card loading failure or positioning issue.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 605,
+   "where": "Brief kanban",
+   "what": "Only 3 out of 21 items have been checked, but the list is long, so I can't see the priority of what to check first.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 747,
+   "where": "Chat render (Draft 1)",
+   "what": "It says a render was generated, but instead of an actual image, only truncated descriptive text is shown, so I can't click 'Use this'.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 747,
+   "where": "Brief (requirement board)",
+   "what": "Even though many items have already been finalized, only 3/25 are counted as confirmed, and the AI-estimated sample quantity is incorrectly entered as 1 pc.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 844,
+   "where": "Brief kanban board",
+   "what": "I clearly corrected that 'February 2nd is the sample receipt date, not the mass production delivery date,' but the board still only shows 'Requested/Listing Date 2026-02-02,' so I'm worried it might be miscommunicated to the factory. Also, the thickness is listed as 'Height 12mm' — I wonder if there isn't a separate thickness field.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 844,
+   "where": "Chat - render draft",
+   "what": "The 'Tap Use this' card text only appeared in English, so at first I stared for a long time wondering where to click.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 942,
+   "where": "Right-side Brief (demand order)",
+   "what": "[size] is listed as 'Height 12mm,' but whether it means thickness or height is confusing even in Korean. There are field names mixed in that look like remnants of Chinese/Japanese.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 942,
+   "where": "Right-side Brief (demand order)",
+   "what": "[deadline] 2026-02-02 is set as if it were the 'Requested Date (Delivery Date),' but it's actually the desired sample receipt date, and the mass production delivery is end of May, so they need to be clearly distinguished.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 942,
+   "where": "Right-side Brief (demand order)",
+   "what": "[ip] 'My own design' was presented as if I had finalized it, but it is actually a reference imitation and not an original design. The source attribution between AI estimation and user input is ambiguous.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 942,
+   "where": "Left-side chat - render card",
+   "what": "The 'Use this' button is only in English, and there's no guidance on whether the next step (deep green / 3D) proceeds automatically after review, or whether I have to request it again.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1103,
+   "where": "Right-side Brief (demand order)",
+   "what": "The [size] field is listed as 'Height 12 mm,' but it looks like thickness was mistranslated as height, and it's confusing because the confirmed dimensions (height approx. 130mm, thickness 12mm) aren't set separately.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 1103,
+   "where": "Right-side Brief (demand order)",
+   "what": "There's only one [deadline], 2026-02-02, but that's my desired sample receipt date, while the mass production delivery is at the end of May, so they can't be distinguished. It looks like it overlaps with [timeline].",
+   "severity": "Awkward"
+  },
+  {
+   "t": 1103,
+   "where": "Right-side Brief (demand order)",
+   "what": "[target_price] is $9.5–11 FOB, but the shipping term is set to DDP, which seems to conflict with each other. It would be good if the item also showed a note that the unit price needs to be recalculated based on DDP.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 1103,
+   "where": "Render card in chat",
+   "what": "The 4th draft render only says 'based on your image,' and the actual image isn't clearly visible in this screen description, so I'm not sure I properly saw the front/back/side views before pressing Use this.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 1103,
+   "where": "Right-side Brief (demand order)",
+   "what": "Only the 3/26 item is confirmed, but the color, material, sample quantity, EVT, etc. that were already answered in the conversation are still left as 'Pending Confirmation,' so it feels like repeated input, as if I have to check the same content again.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1220,
+   "where": "Right-side Brief demand order",
+   "what": "[size] is listed as 'Height 12mm,' but it's confusing whether it means thickness or height, and if the agent's suggestion to 'fix it' is left as is, the product might appear to be 12mm vertically. The Korean translation is awkward.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1220,
+   "where": "Brief top progress",
+   "what": "I've been looking at renders 5 times for over 20 minutes, but I haven't been able to talk about certification, unit price, or sample costs at all. It's frustrating because the progress bar alone doesn't show what the next step is.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 1220,
+   "where": "Render card in chat",
+   "what": "Every time there's only a 'Use this' button, and the summary of what changed in the draft isn't visible on the card, so I have to re-read the agent's long message to compare.",
+   "severity": "Minor issue"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "type": "start",
+   "text": "Ha Jun-hyuk (idea only · hardware inventor / side-project engineer · Korea) project pj_wv9w6ydr, with 4 attachments"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "ref_brand_detail_01-06.jpg"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "ref_magsafe_apple_and_3rdparty_pack.jpg"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "proto_breadboard_v0_20251214.jpg"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "moodlab_spec_memo_v3.txt"
+  },
+  {
+   "t": 0,
+   "type": "owner",
+   "text": "Hello... I have a question. I'd like to make a MagSafe-style stand power bank. Is an initial run of about 1000 units possible? I really want to keep the thickness under 12mm. I'll send you a reference image. But how long does KC certification take for this... and is it okay to write MagSafe on the packaging? Everyone else uses it, but I'm a bit worried. Oh, and I'm still deciding whether to go with 3 colors or 2."
+  },
+  {
+   "t": 267,
+   "type": "agent",
+   "text": "Hello! I've received the spec memo v3 you sent, the 3 reference images, and the prototype photos. I've noted the initial order of 1,000 pcs of 5,000mAh magnetic stand power banks, thickness under 12mm, early February samples, the March 18 Wadiz schedule, and a budget of up to about 18 million KRW. I also see that the current prototype is 15.8mm thick, wireless charging isn't working yet, and I've noted the concerns about KC certification and MagSafe labeling.\n\nTo answer your two questions right away: KC (cell KC 62133 + main unit EMC conformity registration) usually takes 4–8 weeks, and UN38.3 takes 2–3 weeks, so if we don't start them in parallel now, March 18 will be tight. MagSafe is an Apple trademark, so using it directly on packaging without permission carries trademark risk, and just because others use it doesn't make it safe. Usually, we use a workaround label like \"MagSafe compatible (magnetic wireless)\".\n\nLet me ask you three things first using the card right below. Once these are settled, I'll draft the functional specs and move on to finding a factory that can achieve 12mm."
+  },
+  {
+   "t": 302,
+   "type": "ux",
+   "text": "Stuck | Question card in chat | The agent said 'the three cards below', but no actual cards or options are visible, so I don't know what to click to answer."
+  },
+  {
+   "t": 302,
+   "type": "ux",
+   "text": "Stuck | Brief kanban - size | It says 'height 12 mm', but I meant thickness, and it seems to have been misread as height. I meant thickness ≤ 12 mm, so leaving it as is could send the factory the wrong message."
+  },
+  {
+   "t": 302,
+   "type": "ux",
+   "text": "Stuck | Brief kanban - deadline | The early-February sample date I wrote in the note got set as 'requested/listing date 2026-02-02'. If the sample receipt date, the Wadiz launch date (3/18), and the final delivery commitment (end of May) get mixed up, the schedule will get tangled."
+  },
+  {
+   "t": 302,
+   "type": "think",
+   "text": "The card still isn't showing up, and the board's thickness and date fields are also set incorrectly, so I need to correct these first.",
+   "mood": 2
+  },
+  {
+   "t": 302,
+   "type": "owner",
+   "text": "Sorry, I can't see the card you mentioned below on the screen. I'll just send the details in text first. The thickness is indeed 12mm or less (i.e. max 12mm), and February 2nd is the desired sample handover date, not the mass production delivery date. The delivery address is the Gimpo 3PL warehouse. As for the MagSafe marking... I really wanted to put it on the package, but if the risk is that high, I'll also consider switching to a compatibility marking... is that okay?"
+  },
+  {
+   "t": 302,
+   "type": "owner",
+   "text": "Checked: size, ship_to, l1, l2, l3 l1, l2, l3",
+   "via": "confirm",
+   "n": 5
+  },
+  {
+   "t": 302,
+   "type": "owner",
+   "text": "Change: deadline = 2026-02-02 desired sample receipt date / Wadiz launch 2026-03-18 / final delivery commitment 2026-05-31",
+   "via": "edit"
+  },
+  {
+   "t": 332,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 570,
+   "type": "agent",
+   "text": "I've updated the corrected maximum thickness of 12mm, the February 2nd desired sample handover date, and the Gimpo 3PL delivery address. For MagSafe, it's safer to go with a 'compatible' marking and our own design. I've made the card visible again, so please just select the number of colors, surface finish, and sample level."
+  },
+  {
+   "t": 605,
+   "type": "ux",
+   "text": "Stuck | Issue card | The card wasn't on screen at first and I struggled for a while; it only reappeared after 10 minutes. Looks like a card loading failure or positioning issue."
+  },
+  {
+   "t": 605,
+   "type": "ux",
+   "text": "Awkward | Brief kanban | Only 3 of 21 items are checked, but the list is long, so I can't see the priority of what to check first."
+  },
+  {
+   "t": 605,
+   "type": "think",
+   "text": "I can see the card now. As for colors... I think 2 colors excluding lilac would mean less inventory burden, and for the surface, since hard coating is better for the 12mm thickness, let's go with that. For the sample, I need to receive a working unit in early February so I can take photos and run verification for Wadiz, so let's go with EVT.",
+   "mood": 3
+  },
+  {
+   "t": 605,
+   "type": "owner",
+   "text": "How many colors should we go with? Since the initial order is 1,000 units, the number of options will have a big impact on inventory and painting costs. → 2 colors: beige and deep green",
+   "via": "ask"
+  },
+  {
+   "t": 605,
+   "type": "owner",
+   "text": "Which surface feel should we use as the standard? I'll also take the 12mm thickness and mass producibility into account. → Soft hard coating",
+   "via": "ask"
+  },
+  {
+   "t": 605,
+   "type": "owner",
+   "text": "What level should the samples received on February 2nd be? → Working EVT samples",
+   "via": "ask"
+  },
+  {
+   "t": 605,
+   "type": "owner",
+   "text": "For lilac... I think it's better to add it in the second batch after seeing the reaction on Wadiz. Even with hard coating, I hope it can still feel like an official Apple case. For the samples, please provide working EVT units by 2/2. For the exterior, if we can check it with a render first... would that be okay?"
+  },
+  {
+   "t": 704,
+   "type": "agent",
+   "text": "Noted. For the initial batch, we'll go with 2 colors: sand beige and deep green, and push lilac to the second batch after seeing the Wadiz response. For the surface, we've set the standard as a soft, low-gloss hard coating. We've recorded the target of working EVT samples by 2/2.\n\nI'm generating the exterior render right now. I'll make sure it has a feel similar to an official Apple case, and include the 12mm slim profile and the rotating stand. Once you review the render and confirm the direction, I'll move forward with the deep green version and 3D."
+  },
+  {
+   "t": 715,
+   "type": "agent",
+   "text": "Draft 1 of the render is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 747,
+   "type": "ux",
+   "text": "Stuck | Chat render (Draft 1) | It says a render was produced, but instead of an actual image only cut-off descriptive text is shown, so I can't click 'Use this'."
+  },
+  {
+   "t": 747,
+   "type": "ux",
+   "text": "Awkward | Brief board | Even though many items are already confirmed, it only counts 3/25 as checked, and the AI-estimated sample quantity is wrongly entered as 1 pc."
+  },
+  {
+   "t": 747,
+   "type": "think",
+   "text": "I still can't actually see the render, and the sample quantity is incorrectly set to 1 unit in the requirements, so I need to point this out first.",
+   "mood": 2
+  },
+  {
+   "t": 747,
+   "type": "owner",
+   "text": "Review draft: revise Sorry, the render image is cut off in the body. Could you show it again with front/back/side views where the engraving position, corner chamfer angle, magnet ring position/size, and the step and 12 mm thickness ratio when the stand is folded are visible? I'd like to confirm in sand beige first and then move on to deep green... is that okay?",
+   "via": "review"
+  },
+  {
+   "t": 747,
+   "type": "error",
+   "text": "edit failed: /api/projects/pj_wv9w6ydr/field 400 {\"error\":\"bad_value\",\"message\":\"Unit must be pcs (or sets / units / pieces); put notes like \"-02-02 until operation \" into why\"}"
+  },
+  {
+   "t": 748,
+   "type": "owner",
+   "text": "Also, the board shows the sample as '1 unit', but I'd like to receive at least 3 working samples. We might also need additional units for exterior and color verification... if there are extra costs, please let me know."
+  },
+  {
+   "t": 799,
+   "type": "agent",
+   "text": "I've updated the sample to 3 working EVT units, and I'll check with the factory on the separate quantity and cost for exterior and color verification. I'm now generating a new multi-view render showing the front, back, and sides based on the sand beige color. I'll include the engraving position, chamfer, magnet ring, folded stand step, and the 12mm profile."
+  },
+  {
+   "t": 805,
+   "type": "agent",
+   "text": "Draft 2 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 844,
+   "type": "ux",
+   "text": "Stuck | Brief kanban board | I clearly corrected that 'Feb 2 is the sample receipt date, not the mass-production delivery date', but the board still only shows 'requested/listing date 2026-02-02', so I'm worried it will be sent to the factory incorrectly. Also, the thickness is shown as 'height 12mm' — is there no separate thickness field?"
+  },
+  {
+   "t": 844,
+   "type": "ux",
+   "text": "Minor issue | Chat - render draft | The 'Tap Use this' card text only appears in English, so at first I stared for a while wondering where to click."
+  },
+  {
+   "t": 844,
+   "type": "think",
+   "text": "I need to see the multi-view render first to know the direction, and the thickness and delivery date markings on the board are still confusing.",
+   "mood": 3
+  },
+  {
+   "t": 844,
+   "type": "owner",
+   "text": "Review draft: revise The overall slim proportions are good. But compared to the reference, please ① make the corner chamfer angle sharper (like the C0.4 feel in the photo note), ② match the lower-right engraving position and size to the reference, and ③ precisely align the magnet ring diameter and coil center position based on the back. ④ For the folded stand, please make it flush so the step is barely noticeable from the side. And if you could also add dimension markings on the side to confirm the actual 12 mm ratio... is that okay?",
+   "via": "review"
+  },
+  {
+   "t": 844,
+   "type": "error",
+   "text": "edit failed: /api/projects/pj_wv9w6ydr/field 400 {\"error\":\"bad_value\",\"message\":\"Must be written as \"L×W×H mm\", \"H 200 mm\", or \"H 200–250 mm\"; put notes into why\"}"
+  },
+  {
+   "t": 844,
+   "type": "owner",
+   "text": "Change: deadline = 2026-02-02 (desired working EVT sample receipt date / not the mass-production delivery date)",
+   "via": "edit"
+  },
+  {
+   "t": 897,
+   "type": "agent",
+   "text": "I've incorporated all 5 feedback points from draft 2 (0.4mm chamfer C-corner, engraving position and size at the bottom right, magnet ring and coil center aligned to the rear reference, flush treatment for the folded stand, and the 12mm side dimension marking) and am generating a new multi-view draft 3. The exterior details have also been saved to the brief. Once the render is ready, please review it; if the direction is right, we'll move on to the deep green color and 3D."
+  },
+  {
+   "t": 901,
+   "type": "agent",
+   "text": "Draft 3 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 942,
+   "type": "ux",
+   "text": "Minor issue | Right-side brief | [size] is listed as 'Height 12mm', but it's unclear whether this refers to thickness or height even when read in Korean. Some item names appear to be leftover Chinese/Japanese terms."
+  },
+  {
+   "t": 942,
+   "type": "ux",
+   "text": "Awkward | Right-side brief | [deadline] 2026-02-02 is set up like a 'delivery date', but it's actually the desired sample receipt date, while mass production delivery is at the end of May. These need to be clearly distinguished."
+  },
+  {
+   "t": 942,
+   "type": "ux",
+   "text": "Blocked | Right-side brief | [ip] is listed as 'my own design' as if I've finalized it, but it's actually a reference imitation and not an original design. The source labeling for AI estimates versus user input is unclear."
+  },
+  {
+   "t": 942,
+   "type": "ux",
+   "text": "Minor issue | Left-side conversation - render card | The 'Use this' button is only in English, and there's no guidance on whether the next step (deep green/3D) will proceed automatically after review, or if I need to request it again."
+  },
+  {
+   "t": 942,
+   "type": "think",
+   "text": "Since all the details requested in draft 3 have been incorporated, I'll approve the direction for now, but I need to flag once more that copying the reference exactly carries IP risk.",
+   "mood": 3
+  },
+  {
+   "t": 942,
+   "type": "owner",
+   "text": "Reviewing drafts: I approve the direction of draft 3. I've confirmed the 0.4mm C-corner, bottom-right engraving, magnet ring/coil alignment, flush stand, and 12mm dimension marking. However, since being too identical to the reference brand could raise design rights issues, please use the Moodlab's own logo for the engraving, and if there are ways to differentiate through chamfers or proportions, please suggest them as well... would that be okay? Please proceed with the deep green color (Pantone 5605 C) and 3D next.",
+   "via": "review"
+  },
+  {
+   "t": 942,
+   "type": "owner",
+   "text": "Also, I noticed in the brief that [ip] is listed as 'my own design', but the current exterior shape is almost identical to the reference... is it really okay to proceed like this? I've heard that if an IP claim comes in on Wadiz, the funding gets pulled immediately, so I'd appreciate it if you could review that part as well."
+  },
+  {
+   "t": 1050,
+   "type": "agent",
+   "text": "I've incorporated the approval for draft 3, and the IP umbrella is also correct. The current shape is too close to the reference even if we only change the logo, so I'm generating draft 4 with differentiation through asymmetric chamfers, curved stand boundaries, and the Moodlab logo. Once you review draft 4, we'll move on to deep green and 3D."
+  },
+  {
+   "t": 1062,
+   "type": "agent",
+   "text": "Draft 4 of the render is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 1103,
+   "type": "ux",
+   "text": "Blocked | Right-side brief | The [size] item is listed as 'Height 12 mm', which looks like a mistranslation of thickness as height, and it's confusing because the finalized dimensions (height approx. 130mm, thickness 12mm) aren't set separately."
+  },
+  {
+   "t": 1103,
+   "type": "ux",
+   "text": "Awkward | Right-side brief | There's only one [deadline], 2026-02-02, but this is the desired sample receipt date, while mass production delivery is at the end of May, so they can't be distinguished. It looks like it overlaps with [timeline]."
+  },
+  {
+   "t": 1103,
+   "type": "ux",
+   "text": "Blocked | Right-side brief | [target_price] is $9.5–11 FOB, but the shipping terms are DDP, which seems to conflict. I'd like it if the item also included a note that unit prices need to be recalculated based on DDP."
+  },
+  {
+   "t": 1103,
+   "type": "ux",
+   "text": "Awkward | Render card within conversation | The draft 4 render only says 'based on your image', and the actual image isn't very visible in this screen description, so I'm not confident that I've properly seen the front/rear/side views before clicking Use this."
+  },
+  {
+   "t": 1103,
+   "type": "ux",
+   "text": "Minor issue | Right-side brief | Only 3 out of 26 items are finalized, but color, material, sample quantity, EVT, etc. that I've already answered in the conversation are still left as 'pending confirmation', which makes it feel like repeated input, as if I have to check the same things again."
+  },
+  {
+   "t": 1103,
+   "type": "think",
+   "text": "Since differentiation was added in draft 4, the direction is right, but I need to see the renders to know how much it actually differs from the reference. The IP risk is still worrying… for now, it makes more sense to give revision feedback rather than approve.",
+   "mood": 2
+  },
+  {
+   "t": 1103,
+   "type": "owner",
+   "text": "Review draft: revise Thank you for the differentiation direction. But even when I look at it, the silhouette still feels too similar to the reference. I'd like the asymmetric chamfer to come across more clearly, and please make the stand's curve boundary distinguishable at a glance. Keep the Moodlab logo engraved small at the bottom right, but please review once more from an IP perspective whether the overall shape is different enough that an average consumer would recognize it as a different product when placed side by side with the reference... is that okay? Please keep the 12mm thickness and sand beige tone as they are.",
+   "via": "review"
+  },
+  {
+   "t": 1174,
+   "type": "agent",
+   "text": "I'm uploading draft 5 now, incorporating the feedback from draft 4. This time, I made the asymmetric chamfer and the stand's curve boundary clearer, and set the overall silhouette to a soft wedge shape so it looks different from the reference. 12mm and sand beige are kept as they are. Once it's ready, I'll also explain it from an IP perspective."
+  },
+  {
+   "t": 1184,
+   "type": "agent",
+   "text": "Draft 5 of the render is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 1220,
+   "type": "ux",
+   "text": "Minor issue | Korean brief | [size] is written as \"H 12mm\", which is confusing whether it means thickness or height. If the agent's suggestion to \"fix it\" is left as is, the product might look like it's 12mm tall. The Korean translation is awkward."
+  },
+  {
+   "t": 1220,
+   "type": "ux",
+   "text": "Awkward | Brief progress at the top | I've spent over 20 minutes looking at 5 renders, but we haven't even talked about certification, unit price, or sample costs. It's frustrating because the progress bar alone doesn't show what the next step is."
+  },
+  {
+   "t": 1220,
+   "type": "ux",
+   "text": "Minor issue | Render card in the chat | Every time there's only a \"Use this\" button, and the card doesn't show a summary of what changed in the draft. I have to re-read the agent's long message to compare."
+  },
+  {
+   "t": 1220,
+   "type": "think",
+   "text": "We're already at draft 5 and differentiation has been added, so I should approve the direction for now, but since they said they'd also provide an IP explanation, I want to check that. I'm also worried about whether 12mm is actually feasible since it's only shown in the render proportions, but let's move on for now.",
+   "mood": 3
+  },
+  {
+   "t": 1220,
+   "type": "owner",
+   "text": "Review draft: accept The soft wedge silhouette and asymmetric chamfer direction are great. Please proceed with the deep green version and 3D based on this draft 5. However, it would be helpful if you could also include the IP perspective explanation you mentioned (how much it differs from the reference, and whether there's still a Wadiz reporting risk). Also, please check later whether 12mm is a feasible value not just in render proportions but also with the actual component layout...",
+   "via": "review"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_wv9w6ydr",
+   "user_id": "u_tqjwuimb",
+   "title": "Moodlab MagStand 5K Magnetic Mount Power Bank",
+   "category": "electronics",
+   "mode": "make",
+   "summary": "Initial order of 1,000 units of 5,000mAh magnetic rotating kickstand wireless power banks, maximum thickness 12mm, 2 colors (sand beige and deep green Pantone 5605 C) with soft hard coating, 3 working EVT samples by 2026-02-02, for launch on Wadiz in South Korea. Based on the reference form, but need to reduce IP risk by differentiating the exterior with Moodlab's own logo and design.",
+   "fields": {
+    "size": {
+     "key": "size",
+     "label": "Dimensions",
+     "group": "item",
+     "value": "Height 12 mm",
+     "v": {
+      "h": 12
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "I really need the thickness to be under 12mm",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "If that's not possible, I think it's better not to make the product.",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Thickness is a non-negotiable core constraint",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [
+      {
+       "label": "Weight",
+       "value": "Height 130 mm",
+       "v": {
+        "h": 130
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "file",
+          "quote": "Weight: 130g or less",
+          "item": "it_kz9nhfp3",
+          "ok": true,
+          "text": ""
+         },
+         {
+          "from": "file",
+          "quote": "Thickness: 12mm or less",
+          "item": "it_kz9nhfp3",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": false,
+        "text": true,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      }
+     ],
+     "private": false,
+     "at": 1796138142269,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Height 12 mm",
+      "v": {
+       "h": 12
+      },
+      "state": "infer",
+      "src": "ai",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "Please also include dimension markings on the side to confirm the actual 12mm profile.",
+         "item": "",
+         "ok": false,
+         "text": ""
+        }
+       ],
+       "logic": "Request for 12mm dimension markings on the side, reconfirming the thickness constraint",
+       "assume": [],
+       "alt": [],
+       "confidence": "high",
+       "said": false,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [
+       {
+        "label": "Thickness",
+        "value": "Height 12 mm",
+        "v": {
+         "h": 12
+        },
+        "why": {
+         "basis": [
+          {
+           "from": "file",
+           "quote": "Thickness: 12mm or less",
+           "item": "it_kz9nhfp3",
+           "ok": true,
+           "text": ""
+          }
+         ],
+         "logic": "",
+         "assume": [],
+         "alt": [],
+         "confidence": "high",
+         "said": false,
+         "text": true,
+         "look": false,
+         "party": false
+        },
+        "confirmed": false
+       },
+       {
+        "label": "Height",
+        "value": "Height 130 mm",
+        "v": {
+         "h": 130
+        },
+        "why": {
+         "basis": [
+          {
+           "from": "file",
+           "quote": "Weight: 130g or less",
+           "item": "it_kz9nhfp3",
+           "ok": true,
+           "text": ""
+          }
+         ],
+         "logic": "The 130 in the note refers to weight, and the height of approximately 130mm is an AI estimate",
+         "assume": [
+          "The main body height of approximately 130mm is an estimate based on the render proportions and needs to be confirmed with the drawings"
+         ],
+         "alt": [],
+         "confidence": "low",
+         "said": false,
+         "text": true,
+         "look": false,
+         "party": false
+        },
+        "confirmed": false
+       },
+       {
+        "label": "Weight",
+        "value": "Height 130 mm",
+        "v": {
+         "h": 130
+        },
+        "why": {
+         "basis": [
+          {
+           "from": "file",
+           "quote": "Weight: 130g or less",
+           "item": "it_kz9nhfp3",
+           "ok": true,
+           "text": ""
+          }
+         ],
+         "logic": "",
+         "assume": [],
+         "alt": [],
+         "confidence": "high",
+         "said": false,
+         "text": true,
+         "look": false,
+         "party": false
+        },
+        "confirmed": false
+       }
+      ],
+      "at": 1796138768873
+     }
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Need-by / listing date",
+     "group": "time",
+     "value": "2026-02-02",
+     "v": {
+      "date": "2026-02-02"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "(what you filled in on the brief)",
+        "ok": true
+       }
+      ],
+      "logic": ""
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138730245,
+     "confirmed": true,
+     "locked": true
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "value": "3PL warehouse, Daegot-myeon, Gimpo-si, Gyeonggi-do",
+     "v": {
+      "text": "3PL warehouse, Daegot-myeon, Gimpo-si, Gyeonggi-do"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "To the 3PL warehouse in Daegot-myeon, Gimpo-si, Gyeonggi-do",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138142273,
+     "confirmed": true,
+     "locked": true
+    },
+    "product": {
+     "key": "product",
+     "label": "What is it",
+     "group": "item",
+     "value": "Magnetic wireless power bank",
+     "v": {
+      "text": "Magnetic wireless power bank"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Product name (tentative): Moodlab MagStand 5K",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Capacity: 5,000 mAh (pouch type)",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432619,
+     "confirmed": false
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantity",
+     "group": "qty",
+     "value": "1,000 pcs",
+     "v": {
+      "n": 1000,
+      "unit": "pcs"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Initial order: 1,000 pcs (333 pcs per color)",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Additional order: 3,000 pcs",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Initial order of 1,000 pcs, with possible additional order of 3,000 pcs",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432620,
+     "confirmed": false
+    },
+    "purpose": {
+     "key": "purpose",
+     "label": "Use and sales channel",
+     "group": "use",
+     "value": "Crowdfunding",
+     "v": {
+      "codes": [
+       "crowd"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Wadiz launch on March 18",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "For Wadiz crowdfunding in South Korea",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432620,
+     "confirmed": false
+    },
+    "market": {
+     "key": "market",
+     "label": "Where it's sold to",
+     "group": "use",
+     "value": "South Korea",
+     "v": {
+      "codes": [
+       "KR"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "South Korean consumers",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "3PL in Daegot-myeon, Gimpo-si",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432621,
+     "confirmed": false
+    },
+    "function": {
+     "key": "function",
+     "label": "Function and Performance",
+     "group": "item",
+     "value": "Magnetic wireless charging, PD, and rotating stand",
+     "v": {
+      "text": "Magnetic wireless charging, PD, and rotating stand"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Magnet: N52 ring magnet",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Horizontal/vertical rotation",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432625,
+     "confirmed": false
+    },
+    "performance": {
+     "key": "performance",
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "value": "15W wireless, 20W PD",
+     "v": {
+      "text": "15W wireless, 20W PD"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Wireless output: 15W",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "USB-C PD 20W in / out",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "7.5W for iPhone wireless charging",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432626,
+     "confirmed": false
+    },
+    "battery": {
+     "key": "battery",
+     "label": "Battery",
+     "group": "item",
+     "value": "5,000 mAh",
+     "v": {
+      "n": 5000,
+      "unit": "mAh"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "5,000 mAh (pouch type)",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "look",
+        "quote": "5000mAh 3.85V",
+        "item": "it_otsichrh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Pouch-type lithium polymer 3.85V",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432626,
+     "confirmed": false
+    },
+    "timeline": {
+     "key": "timeline",
+     "label": "Timeline",
+     "group": "time",
+     "value": "Samples in February, launch in March, delivery in May",
+     "v": {
+      "text": "Samples in February, launch in March, delivery in May"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "February 2 is the desired date for sample handover",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Delivery in late May",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432627,
+     "confirmed": false
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "DDP (delivered to door, tax included)",
+     "v": {
+      "codes": [
+       "DDP"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Door-to-door delivery including shipping costs",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "We prefer door-to-door delivery terms, but need to confirm importer responsibilities",
+      "assume": [
+       "Need to confirm whether factory/forwarder can support DDP terms"
+      ],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432627,
+     "confirmed": false
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certifications and testing",
+     "group": "comply",
+     "value": "KC, UN38.3, MSDS",
+     "v": {
+      "codes": [
+       "kc",
+       "un383",
+       "msds"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Cell KC 62133, main unit EMC",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "UN38.3 + MSDS",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "KC certification is split into cell 62133 and main unit EMC registration",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432628,
+     "confirmed": false
+    },
+    "ip": {
+     "key": "ip",
+     "label": "IP / licensing",
+     "group": "comply",
+     "value": "Other: own design_differentiation needed",
+     "v": {
+      "codes": [],
+      "other": [
+       "Self-developed design, differentiation required"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Engraving with Moodlab's own logo",
+        "item": "it_skpcerhl",
+        "ok": false,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "Almost identical shape to the reference",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Current shape goes beyond the reference level and needs differentiation",
+      "assume": [
+       "Logo: small debossed Moodlab wordmark/symbol on the bottom right of the back",
+       "Change chamfers, proportions, and stand details to create a unique design"
+      ],
+      "alt": [
+       "Redesign the exterior to be clearly different from the reference",
+       "Proceed after IP lawyer reviews infringement risks"
+      ],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138905215,
+     "confirmed": false
+    },
+    "target_price": {
+     "key": "target_price",
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "value": "$9.5–11 FOB",
+     "v": {
+      "text": "$9.5–11 FOB"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "$9.5 per unit FOB",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Up to $11",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": true,
+     "at": 1796138432630,
+     "confirmed": false
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment method",
+     "group": "qty",
+     "value": "Platform escrow: 30% deposit, 70% balance payment",
+     "v": {
+      "codes": [
+       "escrow_30_70"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Payment: 30/70",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "30% upfront, 70% before/after delivery, terms to be negotiated",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432630,
+     "confirmed": false
+    },
+    "firmware": {
+     "key": "firmware",
+     "label": "Firmware / App",
+     "group": "item",
+     "value": "Buyer can review directly",
+     "v": {
+      "text": "Buyer can review directly"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Firmware: I have an engineering background",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "First time using wireless charging",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432631,
+     "confirmed": false
+    },
+    "pcba": {
+     "key": "pcba",
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "value": "Factory BOM and schematic proposal required",
+     "v": {
+      "text": "Factory BOM and schematic proposal required"
+     },
+     "state": "handoff",
+     "src": "file",
+     "to": "factory",
+     "by": "Before EVT quote",
+     "why": {
+      "basis": [
+       {
+        "from": "rule",
+        "quote": "Factory prepares proposal and BOM by function",
+        "item": "",
+        "ok": false,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "First time using wireless charging",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "No current BOM or schematic available",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432631,
+     "confirmed": false
+    },
+    "enclosure": {
+     "key": "enclosure",
+     "label": "Housing and Structure",
+     "group": "item",
+     "value": "12mm differentiated stand",
+     "v": {
+      "text": "12mm differentiated stand"
+     },
+     "state": "handoff",
+     "src": "agent",
+     "to": "factory",
+     "by": "Before EVT structure confirmation",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Chamfer 0.4, engraving at bottom right",
+        "item": "it_skpcerhl",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Need to confirm the impact of the exterior differentiation plan on thickness and mass producibility",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [
+      {
+       "label": "Thickness",
+       "value": "Maximum 12.0mm or less",
+       "v": {
+        "text": "Maximum 12.0mm or less"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "file",
+          "quote": "Thickness: 12mm or less",
+          "item": "it_kz9nhfp3",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "Non-negotiable constraint",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": false,
+        "text": true,
+        "look": false,
+        "party": false
+       },
+       "confirmed": false
+      }
+     ],
+     "private": false,
+     "at": 1796138905218,
+     "confirmed": false
+    },
+    "dev_stages": {
+     "key": "dev_stages",
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "value": "EVT→DVT→PVT",
+     "v": {
+      "text": "EVT→DVT→PVT"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "When the development schedule is confirmed",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Working EVT by 2/2",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Need to align staged development and certification with the 3/18 Wadiz launch and end-of-May delivery",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138570181,
+     "confirmed": false
+    },
+    "power": {
+     "key": "power",
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "value": "PD20W input/output",
+     "v": {
+      "text": "PD20W input/output"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "USB-C PD 20W in / out",
+        "item": "it_kz9nhfp3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Wireless 15W, iPhone 7.5W reflected in performance items",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138432632,
+     "confirmed": false
+    },
+    "color": {
+     "key": "color",
+     "label": "Color",
+     "group": "item",
+     "value": "Pantone color code",
+     "v": {
+      "codes": [
+       "pantone"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Deep green color (Pantone 5605 C)",
+        "item": "it_skpcerhl",
+        "ok": false,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "2 colors: beige and deep green",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Confirm the Pantone number for deep green in the 2-color configuration",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138905219,
+     "confirmed": false
+    },
+    "material": {
+     "key": "material",
+     "label": "Material",
+     "group": "item",
+     "value": "Other: soft hard coating",
+     "v": {
+      "codes": [],
+      "other": [
+       "Soft hard coating"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Soft hard coating",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Achieve the same feel as an Apple genuine case with hard coating",
+      "assume": [],
+      "alt": [
+       "Silicone"
+      ],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138570180,
+     "confirmed": false
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "3 pcs",
+     "v": {
+      "n": 3,
+      "unit": "pcs"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before EVT sample shipment",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "I want to receive at least 3 working samples",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "Additional ones may be needed for exterior and color verification",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "3 working EVT units required; confirm separate quantity and cost for exterior samples",
+      "assume": [
+       "Standard samples value is 3 working EVT units",
+       "For exterior/color verification, request an optional quote from the factory as a separate sample line"
+      ],
+      "alt": [
+       "Proceed with 3 working units only",
+       "3 working units + 2-5 exterior samples"
+      ],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138682429,
+     "confirmed": false
+    },
+    "style": {
+     "key": "style",
+     "label": "Style / design",
+     "group": "item",
+     "value": "Use Multi-angle Design Draft · Draft 3 as the standard",
+     "v": {
+      "items": [
+       "it_skpcerhl"
+      ]
+     },
+     "state": "handoff",
+     "src": "agent",
+     "to": "factory",
+     "by": "Before EVT exterior sample confirmation",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Approve in the direction of draft 3",
+        "item": "it_skpcerhl",
+        "ok": false,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "Differentiate through chamfers or proportions",
+        "item": "it_skpcerhl",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Revise for differentiation based on approved draft 3",
+      "assume": [
+       "Maintain the overall slim rectangular shape and stand structure",
+       "Differentiate through corner cuts, rear logo, stand boundary lines, etc."
+      ],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138905217,
+     "confirmed": false
+    },
+    "logo": {
+     "key": "logo",
+     "label": "Logo / customization",
+     "group": "item",
+     "value": "Other: engraved laser",
+     "v": {
+      "codes": [],
+      "other": [
+       "Engraved laser"
+      ],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "agent",
+     "to": "factory",
+     "by": "Before logo engraving sample production",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Engraving is the Moodlab own logo",
+        "item": "it_skpcerhl",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Original logo file required",
+      "assume": [
+       "Apply small engraving at bottom right of the back using AI/SVG/PDF vector files"
+      ],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138905220,
+     "confirmed": false
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "Mass production of 1000 units of 5000mAh magnetic power bank",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Initial Wadiz batch",
+     "status": "confirmed"
+    },
+    {
+     "id": "l2",
+     "title": "EVT/DVT/PVT development and tooling/NRE",
+     "qty": 1,
+     "unit": "pcs",
+     "kind": "service",
+     "why": "12mm thickness and stand structure must be achieved",
+     "status": "confirmed"
+    },
+    {
+     "id": "l3",
+     "title": "KC/UN38.3 certification and testing",
+     "qty": 1,
+     "unit": "pcs",
+     "kind": "service",
+     "why": "Mandatory before launch in Korea",
+     "status": "confirmed"
+    }
+   ],
+   "estimate": {
+    "unit": "Targeting $9.5–11 FOB, but feasibility unconfirmed",
+    "one_time": "Development/tooling/certification are separate; hope to include within the $13,000 budget",
+    "timeline": "Targeting samples in early February, Wadiz launch on 3/18, and delivery by end of May",
+    "basis": "Buyer spec memo v3"
+   },
+   "risks": [
+    "In the current draft 3, the overall silhouette and stand shape are very similar to the reference, so simply changing the logo is not enough to sufficiently lower the risk of Korean design right/trademark disputes or Wadiz IP reports.",
+    "Changes to chamfers, proportions, or stand boundaries may affect the 12mm thickness, battery stacking, hinge structure, and magnet/coil coaxial alignment; structural engineering review is required.",
+    "Before the Wadiz campaign, it is safer to conduct a Korean trademark/design rights review or obtain a patent attorney's opinion. Opening production tooling without review can lead to high modification costs.",
+    "Without the Moodlab logo vector file, only the engraving position and size can be confirmed; actual tooling/print data cannot proceed."
+   ],
+   "conflicts": [
+    {
+     "what": "Simultaneously achieving 12mm thickness, 5,000mAh capacity, 15W wireless charging, and a rotating stand",
+     "options": [
+      "Adjust battery capacity or thickness priority",
+      "Simplify the stand structure",
+      "Accept higher costs via high-density cells or premium components"
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Reflect draft 3 approvals, deep green Pantone, and own logo",
+     "status": "done"
+    },
+    {
+     "text": "Review IP risks and clarify differentiation points",
+     "status": "done"
+    },
+    {
+     "text": "Incorporate draft 4 feedback to create draft 5 with differentiated silhouette",
+     "status": "doing"
+    },
+    {
+     "text": "After draft 5 is finalized, create the deep green colorway",
+     "status": "todo"
+    },
+    {
+     "text": "Generate 3D GLB/STL based on finalized renders",
+     "status": "todo"
+    },
+    {
+     "text": "Coordinate with structural engineering to review feasibility of 12mm thickness and stand",
+     "status": "todo"
+    },
+    {
+     "text": "Complete factory spec documents and certification schedule",
+     "status": "todo"
+    }
+   ],
+   "status": "draft",
+   "busy": "",
+   "version": 146,
+   "runs": 7,
+   "auto_runs": 0,
+   "images_used": 5,
+   "created_at": 1796137886499,
+   "updated_at": 1796139106889,
+   "lang": "ko",
+   "answered": [
+    {
+     "q": "How many color options will there be? With an initial order of 1,000 pcs, the number of options significantly impacts inventory and painting costs.",
+     "a": "2 colors: beige and deep green"
+    },
+    {
+     "q": "Which surface finish should we use as the standard? We will also consider the 12mm thickness and mass producibility.",
+     "a": "Soft hard coating"
+    },
+    {
+     "q": "What level should the samples received on February 2nd be?",
+     "a": "Functional EVT samples"
+    }
+   ],
+   "fails": 0,
+   "currency": "KRW",
+   "vat": "",
+   "cur_lock": 0,
+   "signoff": null,
+   "sim_gate": "",
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 3,
+     "missing": []
+    },
+    "rfq": {
+     "total": 10,
+     "done": 10,
+     "missing": []
+    },
+    "sample": {
+     "total": 14,
+     "done": 14,
+     "missing": []
+    },
+    "order": {
+     "total": 17,
+     "done": 13,
+     "missing": [
+      "reliability",
+      "qc",
+      "tooling",
+      "ownership"
+     ]
+    }
+   },
+   "score": {
+    "score": 56,
+    "gates": {
+     "estimate": {
+      "zh": "Rough estimate",
+      "min": 30,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "product",
+        "label": "What is it"
+       },
+       {
+        "key": "quantity",
+        "label": "Quantity"
+       },
+       {
+        "key": "function",
+        "label": "Function and Performance"
+       }
+      ],
+      "missing": []
+     },
+     "rfq": {
+      "zh": "Request a quote",
+      "min": 70,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "product",
+        "label": "What is it"
+       },
+       {
+        "key": "function",
+        "label": "Function and Performance"
+       },
+       {
+        "key": "performance",
+        "label": "Performance Metrics (Power / Frequency Response / Battery Life…)"
+       },
+       {
+        "key": "battery",
+        "label": "Battery"
+       },
+       {
+        "key": "quantity",
+        "label": "Quantity"
+       },
+       {
+        "key": "market",
+        "label": "Where it's sold to"
+       },
+       {
+        "key": "certs",
+        "label": "Certifications and testing"
+       }
+      ],
+      "missing": [
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure",
+        "who": "ai",
+        "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure"
+       }
+      ]
+     },
+     "sample": {
+      "zh": "Sampling",
+      "min": 85,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "product",
+        "label": "What is it"
+       },
+       {
+        "key": "function",
+        "label": "Function and Performance"
+       },
+       {
+        "key": "performance",
+        "label": "Performance Metrics (Power / Frequency Response / Battery Life…)"
+       },
+       {
+        "key": "battery",
+        "label": "Battery"
+       },
+       {
+        "key": "quantity",
+        "label": "Quantity"
+       },
+       {
+        "key": "market",
+        "label": "Where it's sold to"
+       },
+       {
+        "key": "certs",
+        "label": "Certifications and testing"
+       },
+       {
+        "key": "firmware",
+        "label": "Firmware / App"
+       },
+       {
+        "key": "power",
+        "label": "Power Supply, Target Market Voltage, and Plug"
+       },
+       {
+        "key": "style",
+        "label": "Style / design"
+       }
+      ],
+      "missing": [
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure",
+        "who": "ai",
+        "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure"
+       },
+       {
+        "key": "dev_stages",
+        "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+        "who": "ai",
+        "how": "Agent to schedule development phases and NRE milestones"
+       }
+      ]
+     },
+     "order": {
+      "zh": "Place an order",
+      "min": 95,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "product",
+        "label": "What is it"
+       },
+       {
+        "key": "function",
+        "label": "Function and Performance"
+       },
+       {
+        "key": "performance",
+        "label": "Performance Metrics (Power / Frequency Response / Battery Life…)"
+       },
+       {
+        "key": "battery",
+        "label": "Battery"
+       },
+       {
+        "key": "quantity",
+        "label": "Quantity"
+       },
+       {
+        "key": "market",
+        "label": "Where it's sold to"
+       },
+       {
+        "key": "certs",
+        "label": "Certifications and testing"
+       },
+       {
+        "key": "payment",
+        "label": "Payment method"
+       },
+       {
+        "key": "incoterm",
+        "label": "Trade terms"
+       }
+      ],
+      "missing": [
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure",
+        "who": "ai",
+        "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure"
+       },
+       {
+        "key": "samples",
+        "label": "Samples",
+        "who": "owner",
+        "how": "How many samples are needed, and in how many rounds?"
+       },
+       {
+        "key": "reliability",
+        "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+        "who": "ai",
+        "how": "Agent to list test items; testing must be done in a lab"
+       },
+       {
+        "key": "qc",
+        "label": "Inspection standard",
+        "who": "ai",
+        "how": "The agent drafts acceptance criteria (AQL, etc.), you confirm"
+       },
+       {
+        "key": "tooling",
+        "label": "Tooling / one-time fees",
+        "who": "factory",
+        "how": "Factory quotes tooling / one-time fees"
+       },
+       {
+        "key": "ownership",
+        "label": "Confidentiality, design and tooling ownership",
+        "who": "ai",
+        "how": "The agent drafts confidentiality and mold ownership terms"
+       }
+      ]
+     }
+    },
+    "next": "estimate",
+    "todo": [
+     {
+      "key": "enclosure",
+      "label": "Housing and Structure",
+      "credit": 0.4,
+      "who": "ai",
+      "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure",
+      "weight": 3
+     },
+     {
+      "key": "market",
+      "label": "Where it's sold to",
+      "credit": 0.8,
+      "who": "owner",
+      "how": "Which countries to sell in",
+      "weight": 3
+     },
+     {
+      "key": "product",
+      "label": "What is it",
+      "credit": 0.8,
+      "who": "owner",
+      "how": "Say what you want to make / buy",
+      "weight": 3
+     },
+     {
+      "key": "certs",
+      "label": "Certifications and testing",
+      "credit": 0.8,
+      "who": "ai",
+      "how": "The agent lists the certifications needed; the testing itself is done by a lab",
+      "weight": 3
+     },
+     {
+      "key": "quantity",
+      "label": "Quantity",
+      "credit": 0.8,
+      "who": "owner",
+      "how": "How many for the first order",
+      "weight": 3
+     },
+     {
+      "key": "function",
+      "label": "Function and Performance",
+      "credit": 0.8,
+      "who": "ai",
+      "how": "The agent drafts a feature list based on your ideas, you confirm",
+      "weight": 3
+     },
+     {
+      "key": "battery",
+      "label": "Battery",
+      "credit": 0.8,
+      "who": "factory",
+      "how": "Factory selects cells by function and battery life",
+      "weight": 3
+     },
+     {
+      "key": "performance",
+      "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+      "credit": 0.8,
+      "who": "ai",
+      "how": "The agent drafts specifications, the engineer / factory verifies",
+      "weight": 3
+     }
+    ],
+    "spec": false,
+    "model3d": false,
+    "design": true
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "hs_code": {
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "private": false
+    },
+    "barcode": {
+     "label": "Barcode number (GTIN)",
+     "group": "pack",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   },
+   "schema": {
+    "purpose": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "inside",
+       "zh": "For own use / internal sampling",
+       "en": "Own use / internal sample",
+       "ru": "For personal use / internal sample"
+      },
+      {
+       "code": "merch",
+       "zh": "Fan merchandise",
+       "en": "Fan merch",
+       "ru": "Fan merchandise"
+      },
+      {
+       "code": "retail",
+       "zh": "Retail stores",
+       "en": "Retail stores",
+       "ru": "Retail"
+      },
+      {
+       "code": "ecom",
+       "zh": "E-commerce",
+       "en": "E-commerce",
+       "ru": "Online store"
+      },
+      {
+       "code": "wholesale",
+       "zh": "Wholesale",
+       "en": "Wholesale",
+       "ru": "Wholesale"
+      },
+      {
+       "code": "corporate",
+       "zh": "Corporate gifts / custom",
+       "en": "Corporate gifts",
+       "ru": "Corporate gifts"
+      },
+      {
+       "code": "crowd",
+       "zh": "Crowdfunding",
+       "en": "Crowdfunding",
+       "ru": "Crowdfunding"
+      },
+      {
+       "code": "gift",
+       "zh": "Gift giving",
+       "en": "Gifts",
+       "ru": "Gifts"
+      }
+     ],
+     "l": {
+      "en": "Purpose & channel",
+      "ru": "Purpose and channel"
+     }
+    },
+    "market": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not for sale (own use / internal)",
+       "en": "Not for sale",
+       "ru": "Not for sale"
+      },
+      {
+       "code": "CN",
+       "zh": "China",
+       "en": "China",
+       "ru": "China"
+      },
+      {
+       "code": "US",
+       "zh": "United States",
+       "en": "USA",
+       "ru": "USA"
+      },
+      {
+       "code": "EU",
+       "zh": "European Union",
+       "en": "EU",
+       "ru": "EU"
+      },
+      {
+       "code": "UK",
+       "zh": "United Kingdom",
+       "en": "UK",
+       "ru": "UK"
+      },
+      {
+       "code": "JP",
+       "zh": "Japan",
+       "en": "Japan",
+       "ru": "Japan"
+      },
+      {
+       "code": "KR",
+       "zh": "South Korea",
+       "en": "Korea",
+       "ru": "Korea"
+      },
+      {
+       "code": "SEA",
+       "zh": "Southeast Asia",
+       "en": "Southeast Asia",
+       "ru": "Southeast Asia"
+      },
+      {
+       "code": "ME",
+       "zh": "Middle East",
+       "en": "Middle East",
+       "ru": "Middle East"
+      },
+      {
+       "code": "EAEU",
+       "zh": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+       "en": "Kazakhstan / Russia (EAEU)",
+       "ru": "Kazakhstan / Russia (EAEU)"
+      },
+      {
+       "code": "AU",
+       "zh": "Australia / New Zealand",
+       "en": "Australia / NZ",
+       "ru": "Australia / NZ"
+      },
+      {
+       "code": "LATAM",
+       "zh": "Latin America",
+       "en": "Latin America",
+       "ru": "Latin America"
+      },
+      {
+       "code": "AF",
+       "zh": "Africa",
+       "en": "Africa",
+       "ru": "Africa"
+      }
+     ],
+     "l": {
+      "en": "Markets",
+      "ru": "Markets"
+     }
+    },
+    "product": {
+     "type": "text",
+     "max": 16,
+     "options": null,
+     "l": {
+      "en": "Product",
+      "ru": "Product"
+     }
+    },
+    "style": {
+     "type": "ref",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Design reference",
+      "ru": "Design sample"
+     }
+    },
+    "size": {
+     "type": "dims",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Size",
+      "ru": "Size"
+     }
+    },
+    "material": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "resin",
+       "zh": "resin",
+       "en": "Resin",
+       "ru": "Resin"
+      },
+      {
+       "code": "pu",
+       "zh": "PU (polyurethane)",
+       "en": "PU",
+       "ru": "PU"
+      },
+      {
+       "code": "pvc",
+       "zh": "PVC",
+       "en": "PVC",
+       "ru": "PVC"
+      },
+      {
+       "code": "abs",
+       "zh": "ABS",
+       "en": "ABS",
+       "ru": "ABS"
+      },
+      {
+       "code": "pp",
+       "zh": "PP",
+       "en": "PP",
+       "ru": "PP"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone",
+       "en": "Silicone",
+       "ru": "Silicone"
+      },
+      {
+       "code": "ss304",
+       "zh": "Stainless steel 304",
+       "en": "Stainless 304",
+       "ru": "304 stainless steel"
+      },
+      {
+       "code": "al",
+       "zh": "Aluminum",
+       "en": "Aluminium",
+       "ru": "Aluminum"
+      },
+      {
+       "code": "zinc",
+       "zh": "Zinc alloy",
+       "en": "Zinc alloy",
+       "ru": "Zinc alloy"
+      },
+      {
+       "code": "wood",
+       "zh": "Wood",
+       "en": "Wood",
+       "ru": "Wood"
+      },
+      {
+       "code": "bamboo",
+       "zh": "Bamboo",
+       "en": "Bamboo",
+       "ru": "Bamboo"
+      },
+      {
+       "code": "ceramic",
+       "zh": "Ceramic",
+       "en": "Ceramic",
+       "ru": "Ceramics"
+      },
+      {
+       "code": "glass",
+       "zh": "Glass",
+       "en": "Glass",
+       "ru": "Glass"
+      },
+      {
+       "code": "plush",
+       "zh": "Plush",
+       "en": "Plush",
+       "ru": "Plush"
+      },
+      {
+       "code": "cotton",
+       "zh": "Cotton",
+       "en": "Cotton",
+       "ru": "Cotton"
+      },
+      {
+       "code": "polyester",
+       "zh": "Polyester",
+       "en": "Polyester",
+       "ru": "Polyester"
+      },
+      {
+       "code": "leather",
+       "zh": "Leather",
+       "en": "Leather",
+       "ru": "Leather"
+      },
+      {
+       "code": "paper",
+       "zh": "Paper",
+       "en": "Paper",
+       "ru": "Paper"
+      }
+     ],
+     "l": {
+      "en": "Material",
+      "ru": "Material"
+     }
+    },
+    "color": {
+     "type": "enum",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "as_ref",
+       "zh": "Colors per reference image",
+       "en": "As in the reference",
+       "ru": "As per sample"
+      },
+      {
+       "code": "pantone",
+       "zh": "Pantone color code",
+       "en": "Pantone numbers",
+       "ru": "Per Pantone"
+      },
+      {
+       "code": "multi",
+       "zh": "Provide several color options",
+       "en": "Several colourways",
+       "ru": "Multiple colors"
+      },
+      {
+       "code": "tbd",
+       "zh": "TBD",
+       "en": "To be decided",
+       "ru": "Undecided"
+      }
+     ],
+     "l": {
+      "en": "Colour",
+      "ru": "Color"
+     }
+    },
+    "logo": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "None"
+      },
+      {
+       "code": "print",
+       "zh": "Silk screen / pad printing",
+       "en": "Screen / pad print",
+       "ru": "Silk screen / pad printing"
+      },
+      {
+       "code": "emb",
+       "zh": "Embroidery",
+       "en": "Embroidery",
+       "ru": "Embroidery"
+      },
+      {
+       "code": "laser",
+       "zh": "Laser",
+       "en": "Laser",
+       "ru": "Laser"
+      },
+      {
+       "code": "foil",
+       "zh": "Hot Stamping",
+       "en": "Foil",
+       "ru": "Embossing / debossing"
+      },
+      {
+       "code": "label",
+       "zh": "Woven label / tag",
+       "en": "Woven label",
+       "ru": "Woven label"
+      },
+      {
+       "code": "pack",
+       "zh": "Print on packaging only",
+       "en": "Packaging only",
+       "ru": "On packaging only"
+      }
+     ],
+     "l": {
+      "en": "Logo / branding",
+      "ru": "Logo"
+     }
+    },
+    "packaging": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No packaging",
+       "en": "None",
+       "ru": "No packaging"
+      },
+      {
+       "code": "opp",
+       "zh": "Clear bag",
+       "en": "Clear bag",
+       "ru": "Clear bag"
+      },
+      {
+       "code": "header",
+       "zh": "Hang tag",
+       "en": "Header card",
+       "ru": "Hang card"
+      },
+      {
+       "code": "color_box",
+       "zh": "Color Box",
+       "en": "Printed box",
+       "ru": "Color box"
+      },
+      {
+       "code": "window_box",
+       "zh": "Window box",
+       "en": "Window box",
+       "ru": "Window box"
+      },
+      {
+       "code": "kraft",
+       "zh": "Kraft paper box",
+       "en": "Kraft box",
+       "ru": "Kraft box"
+      },
+      {
+       "code": "gift_box",
+       "zh": "gift box",
+       "en": "Gift box",
+       "ru": "Gift box"
+      },
+      {
+       "code": "mailer",
+       "zh": "Mailer box",
+       "en": "Mailer box",
+       "ru": "Mailer box"
+      }
+     ],
+     "l": {
+      "en": "Retail packaging",
+      "ru": "Packaging"
+     }
+    },
+    "carton": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Carton & marks",
+      "ru": "Carton & shipping marks"
+     }
+    },
+    "labels": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "barcode",
+       "zh": "Barcode (UPC / EAN)",
+       "en": "Barcode (UPC/EAN)",
+       "ru": "Barcode"
+      },
+      {
+       "code": "care",
+       "zh": "Wash label",
+       "en": "Care label",
+       "ru": "Care label"
+      },
+      {
+       "code": "warning",
+       "zh": "Warning label",
+       "en": "Warning label",
+       "ru": "Warning"
+      },
+      {
+       "code": "origin",
+       "zh": "Country of origin label",
+       "en": "Country of origin",
+       "ru": "Country of origin"
+      },
+      {
+       "code": "manual",
+       "zh": "User Manual",
+       "en": "Manual",
+       "ru": "Instruction"
+      },
+      {
+       "code": "tracking",
+       "zh": "Tracking label (CPSIA)",
+       "en": "Tracking label (CPSIA)",
+       "ru": "CPSIA marking"
+      }
+     ],
+     "l": {
+      "en": "Labels / barcode",
+      "ru": "Labels / barcode"
+     }
+    },
+    "certs": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "Not needed"
+      },
+      {
+       "code": "cpc",
+       "zh": "CPC / CPSIA",
+       "en": "CPC / CPSIA",
+       "ru": "CPC / CPSIA"
+      },
+      {
+       "code": "astm",
+       "zh": "ASTM F963",
+       "en": "ASTM F963",
+       "ru": "ASTM F963"
+      },
+      {
+       "code": "en71",
+       "zh": "EN71",
+       "en": "EN71",
+       "ru": "EN71"
+      },
+      {
+       "code": "ce",
+       "zh": "CE",
+       "en": "CE",
+       "ru": "CE"
+      },
+      {
+       "code": "ukca",
+       "zh": "UKCA",
+       "en": "UKCA",
+       "ru": "UKCA"
+      },
+      {
+       "code": "fcc",
+       "zh": "FCC",
+       "en": "FCC",
+       "ru": "FCC"
+      },
+      {
+       "code": "rohs",
+       "zh": "RoHS",
+       "en": "RoHS",
+       "ru": "RoHS"
+      },
+      {
+       "code": "reach",
+       "zh": "REACH",
+       "en": "REACH",
+       "ru": "REACH"
+      },
+      {
+       "code": "fda",
+       "zh": "FDA food contact",
+       "en": "FDA food contact",
+       "ru": "FDA food contact"
+      },
+      {
+       "code": "lfgb",
+       "zh": "LFGB",
+       "en": "LFGB",
+       "ru": "LFGB"
+      },
+      {
+       "code": "eac",
+       "zh": "EAC",
+       "en": "EAC",
+       "ru": "EAC"
+      },
+      {
+       "code": "ccc",
+       "zh": "CCC",
+       "en": "CCC",
+       "ru": "CCC"
+      },
+      {
+       "code": "pse",
+       "zh": "PSE",
+       "en": "PSE",
+       "ru": "PSE"
+      },
+      {
+       "code": "kc",
+       "zh": "KC",
+       "en": "KC",
+       "ru": "KC"
+      },
+      {
+       "code": "un383",
+       "zh": "UN38.3",
+       "en": "UN38.3",
+       "ru": "UN38.3"
+      },
+      {
+       "code": "msds",
+       "zh": "MSDS",
+       "en": "MSDS",
+       "ru": "MSDS"
+      },
+      {
+       "code": "prop65",
+       "zh": "California Prop 65",
+       "en": "Prop 65",
+       "ru": "Prop 65"
+      }
+     ],
+     "l": {
+      "en": "Certifications",
+      "ru": "Certifications"
+     }
+    },
+    "ip": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "own",
+       "zh": "My own design",
+       "en": "My own design",
+       "ru": "My own design"
+      },
+      {
+       "code": "licensed",
+       "zh": "Authorized",
+       "en": "Licensed",
+       "ru": "Licensed"
+      },
+      {
+       "code": "unsure",
+       "zh": "Not sure",
+       "en": "Not sure",
+       "ru": "Not sure"
+      },
+      {
+       "code": "na",
+       "zh": "Not applicable",
+       "en": "Not applicable",
+       "ru": "Not applicable"
+      }
+     ],
+     "l": {
+      "en": "IP / licence",
+      "ru": "Rights / license"
+     }
+    },
+    "samples": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Samples",
+      "ru": "Samples"
+     }
+    },
+    "qc": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "aql",
+       "zh": "Third-party inspection (AQL 2.5 / 4.0)",
+       "en": "Third-party inspection (AQL 2.5/4.0)",
+       "ru": "Inspection (AQL 2.5/4.0)"
+      },
+      {
+       "code": "factory",
+       "zh": "Factory self-inspection",
+       "en": "Factory self-check",
+       "ru": "Factory self-inspection"
+      },
+      {
+       "code": "photo",
+       "zh": "Acceptance based on photos / videos",
+       "en": "Photo / video check",
+       "ru": "Photo/video inspection"
+      },
+      {
+       "code": "none",
+       "zh": "No inspection",
+       "en": "No inspection",
+       "ru": "No inspection"
+      }
+     ],
+     "l": {
+      "en": "Quality check",
+      "ru": "Quality control"
+     }
+    },
+    "quantity": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Quantity",
+      "ru": "Quantity"
+     }
+    },
+    "target_price": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Target price / budget",
+      "ru": "Target price / budget"
+     }
+    },
+    "payment": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "escrow_30_70",
+       "zh": "Platform escrow: 30% deposit, 70% balance payment",
+       "en": "Escrow: 30% deposit, 70% balance",
+       "ru": "Escrow: 30% / 70%"
+      },
+      {
+       "code": "escrow_full",
+       "zh": "Platform escrow: full payment, released after delivery",
+       "en": "Escrow: full, released on delivery",
+       "ru": "Escrow: 100% after delivery"
+      },
+      {
+       "code": "other",
+       "zh": "Other",
+       "en": "Other",
+       "ru": "Other"
+      }
+     ],
+     "l": {
+      "en": "Payment",
+      "ru": "Payment"
+     }
+    },
+    "tooling": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No tooling needed",
+       "en": "No tooling",
+       "ru": "No tooling"
+      },
+      {
+       "code": "existing",
+       "zh": "Use existing / off-the-shelf mold",
+       "en": "Existing mould",
+       "ru": "Existing mold"
+      },
+      {
+       "code": "new",
+       "zh": "New tooling",
+       "en": "New mould",
+       "ru": "New mold"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone mold casting",
+       "en": "Silicone mould",
+       "ru": "Silicone mold"
+      },
+      {
+       "code": "unsure",
+       "zh": "Factory recommendation needed",
+       "en": "Factory to advise",
+       "ru": "As advised by the factory"
+      }
+     ],
+     "l": {
+      "en": "Tooling",
+      "ru": "Tooling"
+     }
+    },
+    "deadline": {
+     "type": "date",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Needed by",
+      "ru": "Lead time"
+     }
+    },
+    "timeline": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Timeline",
+      "ru": "Schedule"
+     }
+    },
+    "ship_to": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Deliver to",
+      "ru": "Where to deliver"
+     }
+    },
+    "incoterm": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "EXW",
+       "zh": "EXW (Ex Works)",
+       "en": "EXW",
+       "ru": "EXW"
+      },
+      {
+       "code": "FOB",
+       "zh": "FOB (loaded at Chinese port)",
+       "en": "FOB",
+       "ru": "FOB"
+      },
+      {
+       "code": "CIF",
+       "zh": "CIF (to destination port)",
+       "en": "CIF",
+       "ru": "CIF"
+      },
+      {
+       "code": "DAP",
+       "zh": "DAP (delivered to door, tax excluded)",
+       "en": "DAP",
+       "ru": "DAP"
+      },
+      {
+       "code": "DDP",
+       "zh": "DDP (delivered to door, tax included)",
+       "en": "DDP",
+       "ru": "DDP"
+      }
+     ],
+     "l": {
+      "en": "Incoterm",
+      "ru": "Incoterms"
+     }
+    },
+    "shipping": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "sea",
+       "zh": "Ocean freight",
+       "en": "Sea",
+       "ru": "By sea"
+      },
+      {
+       "code": "air",
+       "zh": "Air freight",
+       "en": "Air",
+       "ru": "By air"
+      },
+      {
+       "code": "express",
+       "zh": "Express",
+       "en": "Express",
+       "ru": "By express"
+      },
+      {
+       "code": "rail",
+       "zh": "Rail freight",
+       "en": "Rail",
+       "ru": "By rail"
+      },
+      {
+       "code": "pickup",
+       "zh": "Self-pickup",
+       "en": "Pick-up",
+       "ru": "Self-pickup"
+      }
+     ],
+     "l": {
+      "en": "Shipping",
+      "ru": "Delivery"
+     }
+    },
+    "hs_code": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "barcode": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "supplier_req": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "direct",
+       "zh": "Direct from factory",
+       "en": "Direct factory",
+       "ru": "Direct factory"
+      },
+      {
+       "code": "export",
+       "zh": "Export experience",
+       "en": "Export experience",
+       "ru": "Export experience"
+      },
+      {
+       "code": "certs",
+       "zh": "Relevant certifications",
+       "en": "Has the certifications",
+       "ru": "Certifications available"
+      },
+      {
+       "code": "small",
+       "zh": "Accepts small orders",
+       "en": "Accepts small orders",
+       "ru": "Small batches"
+      },
+      {
+       "code": "oem",
+       "zh": "Customization / OEM available",
+       "en": "Custom / OEM",
+       "ru": "Custom / OEM"
+      }
+     ],
+     "l": {
+      "en": "Supplier requirements",
+      "ru": "Factory requirements"
+     }
+    },
+    "known_supplier": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Named supplier",
+      "ru": "Specific factory"
+     }
+    },
+    "defects": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Defects",
+      "ru": "Defects"
+     }
+    },
+    "ownership": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "nda",
+       "zh": "Signs NDA",
+       "en": "NDA",
+       "ru": "NDA"
+      },
+      {
+       "code": "design",
+       "zh": "Design belongs to me",
+       "en": "Design is mine",
+       "ru": "My design"
+      },
+      {
+       "code": "mould",
+       "zh": "Mold belongs to me",
+       "en": "Mould is mine",
+       "ru": "My mold"
+      },
+      {
+       "code": "exclusive",
+       "zh": "Exclusivity",
+       "en": "Exclusive",
+       "ru": "Exclusive rights"
+      }
+     ],
+     "l": {
+      "en": "NDA & ownership",
+      "ru": "NDA and IP rights"
+     }
+    },
+    "decider": {
+     "type": "text",
+     "max": 40,
+     "options": null,
+     "l": {
+      "en": "Decision maker",
+      "ru": "Who makes the decision"
+     }
+    },
+    "function": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "pcba": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "battery": {
+     "type": "number",
+     "unit": "mAh",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Battery",
+      "ru": "Battery"
+     }
+    },
+    "firmware": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "enclosure": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "performance": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "power": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "reliability": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "dev_stages": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    }
+   },
+   "brief": {
+    "total": 26,
+    "confirmed": 3,
+    "todo": [
+     "product",
+     "quantity",
+     "purpose",
+     "market",
+     "function",
+     "performance",
+     "battery",
+     "timeline",
+     "incoterm",
+     "certs",
+     "ip",
+     "target_price",
+     "payment",
+     "firmware",
+     "pcba",
+     "enclosure",
+     "dev_stages",
+     "power",
+     "color",
+     "material",
+     "samples",
+     "style",
+     "logo"
+    ],
+    "proposals": [
+     "size"
+    ],
+    "lines_todo": [],
+    "can_signoff": false,
+    "signoff": null
+   }
+  },
+  "items": [
+   {
+    "id": "it_ioccocmq",
+    "kind": "image",
+    "author": "owner",
+    "name": "ref_brand_detail_01-06.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "- Material type: Screenshot collage of a reference magnetic power bank product, with handwritten Korean design notes.\n- Product category: 10,000mAh magnetic wireless power bank with foldable stand.\n- Appearance: Rounded rectangular matte beige body; matching fold-out rear stand; circular grey magnetic wireless charging ring on front/back face.\n- Structure notes: Keep the shown viewing angle; corner radius questioned as 0.4; hinge construction marked unclear; stand angle for horizontal phone viewing noted.\n- Magnet note: Match ring size and marked inner position.\n- Reference specs: 10,000mAh; wireless output 15W max; USB-C PD 20W; reference thickness 19.6mm; target thickness 12mm; weight 232g; N52 magnet.\n- Text/logo: “REFERENCE BRAND”.\n- Pricing: reference $59.99, sale $45.99; proposed Korean price 34,900 won.\n- Quantity/model: unclear.",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_kukvfaxe",
+    "kind": "image",
+    "author": "owner",
+    "name": "ref_magsafe_apple_and_3rdparty_pack.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "- Material type: Screenshot of a Korean sourcing request, combining a product photo of a white MagSafe-style power bank and a reference photo of its retail packaging.\n- Product category: Magnetic wireless portable power bank / battery pack.\n- Appearance: Slim rectangular white unit with rounded corners; smooth matte surface; one visible USB-C port; Apple-style look requested.\n- Structure: Compact external battery intended for magnetic attachment to phones.\n- Packaging reference: White box with black text, grey circular graphic, KC marks, and a dark grey “15W” label with blue lightning icon.\n- Text on box: “MagSafe Compattible”; “for iPhone 12/13/14/15”; “15W”.\n- Compatibility: iPhone 12, 13, 14, 15.\n- Power rating: 15W.\n- Color: White.\n- Material/finish: Buyer asks whether surface feels like silicone or hard coating; requests genuine Apple case-like feel.\n- Quantity/model: Not stated.\n- Other text: Korean notes question whether using “MagSafe” on packaging improves search visibility and credibility.\n- Dimensions: Not stated / unclear.",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_otsichrh",
+    "kind": "image",
+    "author": "owner",
+    "name": "proto_breadboard_v0_20251214.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "- **Material type**: Product development photo of a prototype portable wireless power bank, with disassembled 3D-printed enclosure, electronics, battery, magnets, caliper, and a handwritten note.\n- **Category**: Portable charger / wireless power bank prototype.\n- **Visible parts**:\n  - Green perforated PCB with blue **IP5306** module, USB-A port, USB/micro port, header pins.\n  - Copper wireless charging coil on black ferrite disc, taped with yellow Kapton tape.\n  - Silver lithium-polymer pouch cell marked **5000mAh 3.85V**.\n  - Two white 3D-printed rectangular enclosure halves with screw bosses.\n  - Stacked black cylindrical magnets/spacers and two loose disc magnets.\n  - Digital caliper showing unclear measurement.\n- **Handwritten note**: \"v0.2 / Wireless is not working yet, sigh / Measured thickness is 15.8mm\" - wireless not working yet; measured thickness 15.8 mm.\n- **Colors**: green, blue, copper, black, silver, white, yellow, red.\n- **Requirements shown**: version 0.2; target thickness 15.8 mm; wireless charging must be fixed.\n- **Quantity/model**: one prototype; IP5306; 5000mAh, 3.85V. Other specs: unclear.",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_kz9nhfp3",
+    "kind": "doc",
+    "author": "owner",
+    "name": "moodlab_spec_memo_v3.txt",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Moodlab magnetic stand power bank — spec notes v3 (written 12/14, 2 AM)\n※ I put this together late at night, so it's a bit messy... sorry.\n\n1. Product name (working title): Moodlab MagStand 5K\n2. Capacity: 5,000 mAh (pouch cell)\n3. Thickness: 12 mm or less ← this is a hard requirement. If it can't be done, I'd rather not do the product at all.\n4. Weight: 130 g or less\n5. Magnet: N52 ring magnet, holding force 1.2 kgf or more\n6. Wireless output: 15 W (I know iPhones only do 7.5 W)\n7. Wired: USB-C PD 20 W in / out\n8. Kickstand: built-in, rotates for portrait / landscape\n9. Colors: sand beige / deep green / lilac (3 colors)... but would 2 colors be better? Would dropping lilac reduce inventory risk?\n10. Surface: 'that feel of an official Apple case' — silicone or hard coating? Until yesterday I was set on silicone, but today hard coating feels right...\n11. Quantity: initial 1,000 pcs (333 per color), +3,000 if the Wadiz campaign succeeds\n12. Target unit price: $9.5 FOB per unit. Up to $11 max... probably.\n13. Budget: total ₩18,000,000 (about $13,000). I'm assuming this covers development and certification costs.\n14. Timeline: receive samples in early February → Wadiz launch on March 18 (already teased on Instagram) → delivery in late May\n15. Shipping: to a 3PL warehouse in Daegot-myeon, Gimpo-si, Gyeonggi-do. I want 'door-to-door, shipping included'. I'm not sure how Incoterms work.\n16. Payment: I'd like 30/70.\n17. Certification: I know KC is required. Battery cell KC 62133, main unit EMC registration. I also heard UN38.3 + MSDS are needed. I don't know how long this takes.\n18. Packaging: I want to use the word 'MagSafe'. Everyone else uses it, but I'm a bit worried about it.\n19. Appearance: see attached reference images. I'd like to match the engraving position and chamfer angle exactly. Korean consumers already trust that look.\n20. Firmware: I have an engineering background, so I think I can handle it myself. Though this is my first time with wireless charging.\n\n※ Last year when I imported cables via a buying agent, there were some issues... I'll tell you about that later.\n※ I don't have drawings yet. I'll ask a designer, but I feel bad changing things every time, so I want to ask everything up front.",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_y7gdzvmk",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Rendering · Draft 1",
+    "text": "",
+    "url": "",
+    "status": "replaced",
+    "reading": "Rendered concept image generated by your agent (illustrative, not a real factory photo): external rendering of the Moodlab MagStand 5K magnetic wireless power bank. Ultra-slim rectangular body with rounded corners, maximum thickness 12mm, lightweight proportions at 130g or less. On the front, the circular magnetic wireless charging ring that attaches to an iPhone is subtly visible; on the back, there is a built-in rotating kickstand that folds flush with the body. The surface has a soft, premium, low-gloss soft-touch hard-coating texture like an authentic Apple silicone case. This image is based on the sand beige colorway. Corners are smoothly finished, with a minimal, original design free of excessive logos or text. Do not replicate the reference product exactly; express it as an original design with a similar visual language. Clean studio background, photorealistic rendering for product design review. Composition showing the front, the back at a stand-use angle, and the side thickness together.",
+    "meta": {
+     "draft": true,
+     "round": 1,
+     "group": "g_rahikhzf",
+     "review": "revise",
+     "note": "Sorry, the rendered images are cut off in the message body. Could you please re-upload them as front/back/side views showing the engraving position, corner chamfer angle, magnet ring position/size, and the step-off and 12 mm thickness ratio when the stand is folded? I'd like to confirm the sand beige first and then move on to deep green... is that okay?",
+     "style": "render",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_r7z2lsvi",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Multi-angle design draft · Draft 2",
+    "text": "",
+    "url": "",
+    "status": "replaced",
+    "reading": "Multi-angle design drafts generated by your agent (illustrative, not a real factory photo): multi-view external rendering of the Moodlab MagStand 5K magnetic wireless power bank for production review. This time, use a technical product rendering composition showing the uncropped front, back, right side, and top/bottom edges. The body is an ultra-slim rectangle with rounded corners, maximum thickness 12mm, height around 130mm, and proportions that look light at 130g or less. Start with just one colorway: sand beige. The surface has a soft, premium, low-gloss soft-touch hard-coating texture like an authentic Apple silicone case, but with a hard-shell feel.\n\nFront: On the side that attaches to an iPhone, express the exact position and outer/inner diameter of the circular magnetic wireless charging ring with thin, subtle lines and a faint tonal difference. The ring should follow the MagSafe-style position in the reference image, but use a unique layout that does not replicate Apple's design. Keep it center-aligned, with visible top and bottom margins on the body. Clearly show the magnet map position and size with a sense of dimension.\n\nBack: Show the built-in rotating kickstand that folds flush with the body. Clearly express, alongside the side view, how the stand's step, edge gap, and stand thickness fit within the overall 12mm thickness when fully folded. The folded stand should be a slim recessed structure with minimal protrusion.\n\nSide: To emphasize the 12mm maximum thickness, show a clean silhouette displaying the body's left and right edges, front coating layer, and back stand step side by side. Express smooth C-corners and fine edge bevels so the corner chamfer/rounding angle is visible. Avoid excessive curvature or a bulky bumper look.\n\nEngraving/logo: Subtly mark a very small engraving position in the approximately 15mm margin area at the bottom of the back. Keep brand engraving minimal and tone-on-tone; do not include the reference product's logo or the Apple logo. The engraving position and size should be discernible.\n\nUse a clean white/very light beige studio background with soft shadows. Ensure the product is not cropped within the frame, the four views are arranged at the same scale, and the 12mm thickness proportions are not distorted. Do not replicate the reference photos exactly; interpret them as a unique, minimal design. Do not include deep green this time—only sand beige.",
+    "meta": {
+     "draft": true,
+     "round": 2,
+     "group": "g_rahikhzf",
+     "review": "revise",
+     "note": "The overall slim proportions look good. However, compared to the reference, please ① make the corner chamfer angle sharper (like the C0.4 noted in the photo), ② match the engraving position and size at the bottom right to the reference, and ③ precisely align the magnet ring diameter and coil center position based on the back face. ④ For the folded stand, please make it flush so there's almost no visible step from the side. Also, if you could add dimension markings on the side to confirm the actual 12 mm ratio... would that be okay?",
+     "style": "views",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_skpcerhl",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Multi-angle design draft · Draft 3",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Multi-angle design drafts generated by your agent (illustrative, not actual factory photos): 3 multi-view exterior renderings of the Moodlab MagStand 5K magnetic wireless power bank for production review. Neatly arrange uncropped front, back, right side, and top/bottom edge close-ups on a single technical sheet. The body is an ultra-slim rectangle with rounded corners, max thickness 12mm, height approx. 130mm, and a light proportion under 130g. Only one color: sand beige. The surface has a soft, premium, low-gloss soft-touch hard-coating texture like an authentic Apple silicone case, but with a solid hard-shell feel.\n\nAccurately reflect the 5 feedback points from draft 2:\n1) Make the corner chamfer angle sharper and more refined. Match the 0.4mm C-chamfer feel from the reference photo notes, so the edge cut is clearly visible but not sharp. Mark the 0.4mm chamfer with an arrow in the top/bottom edge close-ups.\n2) Match the position and size of the engraved logo at the bottom right to the reference image: same margin from the bottom right corner of the back, same small size, with an engraved feel. Reproduce the position exactly in the back view.\n3) Precisely align the magnetic ring diameter and coil center position based on the back: the front magnetic ring has the same diameter as the reference, and indicate with a dashed center axis that it is on the same axis as the back coil center. Ensure the ring is not offset from the body vertically or horizontally.\n4) Make the folded stand completely flush with the body so there is almost no step visible from the side. In the side view, the stand boundary should appear only as a thin solid line, with protrusion close to 0.\n5) Mark actual dimensions on the right side view: clearly indicate the max thickness 12.0mm with a dimension line, and also mark the body height approx. 130mm. Ensure the 12mm proportion looks visually accurate (slim).\n\nFront: a circular magnetic wireless charging ring is subtly visible on the side where the iPhone attaches. Back: built-in rotating kickstand in the folded state, small engraving at the bottom right. Minimal, without excessive logos. Do not copy the reference product exactly; use a unique design. Background is clean white / very light gray, minimal shadows, and the entire product must fit within the frame without cropping its outline.",
+    "meta": {
+     "draft": true,
+     "round": 3,
+     "group": "g_rahikhzf",
+     "review": "accept",
+     "note": "Approved in the direction of draft 3. I've confirmed the 0.4mm C-chamfer, bottom-right engraving, magnetic ring/coil alignment, flush stand, and 12mm dimension marking. However, I was told that if it is too identical to the reference brand, it could become a design rights issue, so please use the Moodlab's own logo for the engraving, and if there are any areas where we can differentiate through the chamfer or proportions, please suggest them as well... is that okay? Please proceed with the deep green color (Pantone 5605 C) and 3D next.",
+     "style": "views",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_gzasooig",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Rendering · Draft 4",
+    "text": "",
+    "url": "",
+    "status": "replaced",
+    "reading": "Rendering generated by your agent (illustrative, not actual factory photos): 4 external renderings for production review of the Moodlab MagStand 5K magnetic wireless charging power bank. Keep the overall direction of the approved 3rd draft (it_skpcerhl), sand beige color, max thickness 12mm, height approx. 130mm, slim rectangular proportions, soft low-gloss soft-touch hard coating, rear rotating kickstand, and coaxial alignment of the magnetic ring/coil, but revise it into a unique design that is clearly distinguishable from the reference brand's product.\n\nClean technical sheet layout with front, rear, right side, and top/bottom edge close-ups, all fully visible without cropping. Use a neutral white/light gray background, and show only the sand beige color for now.\n\nDifferentiated design:\n1) On the lower-right of the rear, engrave a small, refined Moodlab logo instead of the reference engraving. Use a minimal moodlab wordmark that looks like lowercase English text, and make sure it does not resemble any other brand's logo.\n2) Keep the chamfer sharp and precise at 0.4mm, while making the top and bottom slightly asymmetric: the top edge has a 0.4mm sharp cut, and the bottom edge has a soft, gentle slope cut of about 0.6mm. Mark both dimensions with arrows in the close-up.\n3) Keep the body height at approx. 130mm and thickness at 12mm, but slightly adjust the proportions so the lower rear stand area appears visually about 2mm longer, creating a unique silhouette.\n4) The folded stand should be completely flush with the body, but design the boundary as a shallow, smooth curved slot rather than a straight line to differentiate it from the reference. Make the protrusion nearly zero, visible only as a thin solid line from the side.\n5) Precisely align the front magnetic ring diameter and the rear coil center on the same axis, and keep the dashed center axis, 12.0mm thickness dimension line, and 130mm height dimension line.\n6) Do not include any Apple or reference brand logos, text, or packaging styles. Make the overall look minimal and premium, like a unique Moodlab product.",
+    "meta": {
+     "draft": true,
+     "round": 4,
+     "group": "g_rahikhzf",
+     "review": "revise",
+     "note": "Thank you for the differentiation direction. But even looking at it, the silhouette feels too similar to the reference. I'd like the chamfer asymmetry to be more clearly visible, and the stand curve boundary to be distinguishable at a glance. Please keep the Moodlab logo engraving small at the bottom right, but could you also review from an IP perspective whether the overall shape would be recognized as a different product by an average consumer when placed side by side with the reference...? Please keep the 12 mm thickness and sand beige tone as is.",
+     "style": "render",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_b5wbltn2",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Rendering · Draft 5",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Rendered concept art generated by your agent (illustrative, not actual factory photos): external renderings for production review of the Moodlab MagStand 5K magnetic wireless power bank, draft 5. Referencing the overall direction of approved draft 3 and the differentiation attempts in draft 4, further differentiate the overall silhouette itself so that when placed side by side with the reference product, ordinary consumers can immediately recognize it as a different product at a glance. Keep the same sand-beige tone, ensure the maximum thickness is strictly 12.0mm or less, maintain a body height of approximately 130mm, and preserve a slim proportion that appears to weigh 130g or less. The surface should feature a soft, premium, low-gloss soft-touch hard coating like an authentic Apple silicone case, while retaining the feel of a rigid hard shell.\n\nA clean technical sheet layout with uncropped front, back, right side, and top/bottom edge close-ups. Use a neutral white/light gray background.\n\nCore differentiation changes:\n1) Make the asymmetric chamfer very distinct: the top-left edge uses a longer, sleeker 0.4mm C-angle chamfer, while the bottom-right edge uses a shorter, angular cut to create asymmetry. Ensure the angle and length difference between the two chamfers are clearly visible in the top/bottom close-ups, along with dimension lines. However, keep sharp edges short to avoid any cutting hazard.\n2) Modify the side profile of the body from a perfectly symmetrical rectangle to a soft wedge silhouette that narrows slightly toward the bottom, distinguishing it from the reference's rounded rectangle. The thickness must still be 12mm or less.\n3) Make the boundary of the rear stand distinguishable at a glance: keep the folded stand flush with the body, but add a very thin shadow groove and a subtle matte/gloss difference along the asymmetric curved slot boundary. The top boundary of the stand should be a smooth arc, and the bottom boundary should be a diagonal line forming a unique curved shape, making it look different from the reference's simple rectangular hinge line.\n4) Keep the Moodlab logo as a small engraved laser marking on the bottom right of the back, maintaining the position and margins based on draft 3. Represent the logo as a small, simple engraving resembling the Moodlab wordmark without text, ensuring it is not confused with the reference brand's logo.\n5) Keep the front magnetic ring circular, but add a very subtle asymmetric cut line on the outer edge of the ring to create a unique identifying feature. Ensure the magnetic ring and the center of the rear coil are precisely aligned on the same axis, indicated by a dashed center line.\n6) Clearly mark the maximum thickness of 12.0mm and the height of approximately 130mm with dimension lines in the right-side view. Ensure the protrusion of the folded stand appears nearly zero, looking flush.\n\nAbsolutely do not include the reference image's brand logo, packaging text, or product name. Maintain an overall minimalist and premium feel typical of Korean crowdfunding products, while ensuring the silhouette, chamfer, and stand boundary are three clearly distinct unique design elements.",
+    "meta": {
+     "draft": true,
+     "round": 5,
+     "group": "g_rahikhzf",
+     "review": "accept",
+     "note": "The soft wedge silhouette and asymmetric chamfer direction look great. Please proceed with the deep green version and 3D work based on this draft 5. However, it would be helpful if you could also include the IP perspective explanation you mentioned (how different it is from the reference, and whether there is any remaining risk for Wadiz registration). Also, please review later whether 12mm is a feasible value not just for the render ratio, but also for the actual component layout...",
+     "style": "render",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 14,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Hello... I have a question. I'd like to make a MagSafe-style stand power bank. Is an initial run of about 1000 units possible? I really want to keep the thickness under 12mm. I'll send you a reference image. But how long does KC certification take for this... and is it okay to write MagSafe on the packaging? Everyone else uses it, but I'm a bit worried. Oh, and I'm still deciding whether to go with 3 colors or 2.",
+    "meta": {},
+    "created_at": 1796137886555
+   },
+   {
+    "seq": 31,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "Hello! I've received the spec memo v3 you sent, the 3 reference images, and the prototype photos. I've noted the initial order of 1,000 pcs of 5,000mAh magnetic stand power banks, thickness under 12mm, early February samples, the March 18 Wadiz schedule, and a budget of up to about 18 million KRW. I also see that the current prototype is 15.8mm thick, wireless charging isn't working yet, and I've noted the concerns about KC certification and MagSafe labeling.\n\nTo answer your two questions right away: KC (cell KC 62133 + main unit EMC conformity registration) usually takes 4–8 weeks, and UN38.3 takes 2–3 weeks, so if we don't start them in parallel now, March 18 will be tight. MagSafe is an Apple trademark, so using it directly on packaging without permission carries trademark risk, and just because others use it doesn't make it safe. Usually, we use a workaround label like \"MagSafe compatible (magnetic wireless)\".\n\nLet me ask you three things first using the card right below. Once these are settled, I'll draft the functional specs and move on to finding a factory that can achieve 12mm.",
+    "meta": {},
+    "created_at": 1796138153079
+   },
+   {
+    "seq": 33,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Sorry, I can't see the card you mentioned below on the screen. I'll just send the details in text first. The thickness is indeed 12mm or less (i.e. max 12mm), and February 2nd is the desired sample handover date, not the mass production delivery date. The delivery address is the Gimpo 3PL warehouse. As for the MagSafe marking... I really wanted to put it on the package, but if the risk is that high, I'll also consider switching to a compatibility marking... is that okay?",
+    "meta": {},
+    "created_at": 1796138188139
+   },
+   {
+    "seq": 52,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "I've updated the corrected maximum thickness of 12mm, the February 2nd desired sample handover date, and the Gimpo 3PL delivery address. For MagSafe, it's safer to go with a 'compatible' marking and our own design. I've made the card visible again, so please just select the number of colors, surface finish, and sample level.",
+    "meta": {},
+    "created_at": 1796138456734
+   },
+   {
+    "seq": 59,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "How many colors should we go with? Since the initial order is 1,000 units, the number of options will have a big impact on inventory and painting costs. → 2 colors: beige and deep green",
+    "meta": {},
+    "created_at": 1796138491348
+   },
+   {
+    "seq": 60,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Which surface feel should we use as the standard? I'll also take the 12mm thickness and mass producibility into account. → Soft hard coating",
+    "meta": {},
+    "created_at": 1796138491354
+   },
+   {
+    "seq": 61,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "What level should the samples received on February 2nd be? → Working EVT samples",
+    "meta": {},
+    "created_at": 1796138491357
+   },
+   {
+    "seq": 62,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "For lilac... I think it's better to add it in the second batch after seeing the reaction on Wadiz. Even with hard coating, I hope it can still feel like an official Apple case. For the samples, please provide working EVT units by 2/2. For the exterior, if we can check it with a render first... would that be okay?",
+    "meta": {},
+    "created_at": 1796138491360
+   },
+   {
+    "seq": 69,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "Noted. For the initial batch, we'll go with 2 colors: sand beige and deep green, and push lilac to the second batch after seeing the Wadiz response. For the surface, we've set the standard as a soft, low-gloss hard coating. We've recorded the target of working EVT samples by 2/2.\n\nI'm generating the exterior render right now. I'll make sure it has a feel similar to an official Apple case, and include the 12mm slim profile and the rotating stand. Once you review the render and confirm the direction, I'll move forward with the deep green version and 3D.",
+    "meta": {},
+    "created_at": 1796138590358
+   },
+   {
+    "seq": 71,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "Draft 1 of the render is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_y7gdzvmk"
+     ],
+     "kind": "render"
+    },
+    "created_at": 1796138601546
+   },
+   {
+    "seq": 75,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Concept Art · Draft 1 Please revise: Sorry, the rendered image is cut off in the main text and I can't see it... Could you please re-upload it with front/back/side views that show the engraving position, edge chamfer angle, magnetic ring position/size, and the step and 12mm thickness ratio when the stand is folded? I'd like to check the sand-beige first and then move on to deep green... Is that okay?",
+    "meta": {
+     "review": "it_y7gdzvmk",
+     "action": "revise"
+    },
+    "created_at": 1796138633984
+   },
+   {
+    "seq": 76,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Also, the board shows the sample as '1 unit', but I'd like to receive at least 3 working samples. We might also need additional units for exterior and color verification... if there are extra costs, please let me know.",
+    "meta": {},
+    "created_at": 1796138633988
+   },
+   {
+    "seq": 79,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "I've updated the sample to 3 working EVT units, and I'll check with the factory on the separate quantity and cost for exterior and color verification. I'm now generating a new multi-view render showing the front, back, and sides based on the sand beige color. I'll include the engraving position, chamfer, magnet ring, folded stand step, and the 12mm profile.",
+    "meta": {},
+    "created_at": 1796138685807
+   },
+   {
+    "seq": 80,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "Draft 2 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_r7z2lsvi"
+     ],
+     "kind": "views"
+    },
+    "created_at": 1796138691420
+   },
+   {
+    "seq": 83,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Multi-angle design draft · Draft 2 Revise: The overall slim proportions are good. However, compared to the reference, ① make the corner chamfer angle sharper (like the C-angle 0.4 feel in the photo memo), ② make the engraving position and size at the bottom right the same as the reference, ③ accurately align the magnet ring diameter and coil center position based on the back. ④ For the folded stand, please make it flush so that there is almost no step difference from the side. Also, if you could add dimension markings on the side to check whether the actual 12mm ratio is correct... would that be okay?",
+    "meta": {
+     "review": "it_r7z2lsvi",
+     "action": "revise"
+    },
+    "created_at": 1796138730237
+   },
+   {
+    "seq": 93,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "I've incorporated all 5 feedback points from draft 2 (0.4mm chamfer C-corner, engraving position and size at the bottom right, magnet ring and coil center aligned to the rear reference, flush treatment for the folded stand, and the 12mm side dimension marking) and am generating a new multi-view draft 3. The exterior details have also been saved to the brief. Once the render is ready, please review it; if the direction is right, we'll move on to the deep green color and 3D.",
+    "meta": {},
+    "created_at": 1796138783185
+   },
+   {
+    "seq": 94,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "Draft 3 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_skpcerhl"
+     ],
+     "kind": "views"
+    },
+    "created_at": 1796138787616
+   },
+   {
+    "seq": 98,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Use this: Multi-angle design draft · Draft 3",
+    "meta": {
+     "review": "it_skpcerhl",
+     "action": "accept"
+    },
+    "created_at": 1796138828143
+   },
+   {
+    "seq": 99,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Also, I noticed in the brief that [ip] is listed as 'my own design', but the current exterior shape is almost identical to the reference... is it really okay to proceed like this? I've heard that if an IP claim comes in on Wadiz, the funding gets pulled immediately, so I'd appreciate it if you could review that part as well.",
+    "meta": {},
+    "created_at": 1796138828149
+   },
+   {
+    "seq": 110,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "I've incorporated the approval for draft 3, and the IP umbrella is also correct. The current shape is too close to the reference even if we only change the logo, so I'm generating draft 4 with differentiation through asymmetric chamfers, curved stand boundaries, and the Moodlab logo. Once you review draft 4, we'll move on to deep green and 3D.",
+    "meta": {},
+    "created_at": 1796138935687
+   },
+   {
+    "seq": 112,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "Draft 4 of the render is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_gzasooig"
+     ],
+     "kind": "render"
+    },
+    "created_at": 1796138948834
+   },
+   {
+    "seq": 119,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Rendering · Draft 4 Revise: Thank you for the differentiation direction. But even when looking at it in person, the silhouette feels too similar to the reference. I'd like the asymmetric chamfer to be more clearly visible, and please make the stand curve boundary distinguishable at a glance. Keep the Moodlab logo engraving position small at the bottom right, but when the overall shape is placed side by side with the reference, please review once more from an IP perspective whether it's at a level where ordinary consumers would recognize it as a different product... would that be okay? Please keep the 12mm thickness and sand beige tone as is.",
+    "meta": {
+     "review": "it_gzasooig",
+     "action": "revise"
+    },
+    "created_at": 1796138989374
+   },
+   {
+    "seq": 126,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "I'm uploading draft 5 now, incorporating the feedback from draft 4. This time, I made the asymmetric chamfer and the stand's curve boundary clearer, and set the overall silhouette to a soft wedge shape so it looks different from the reference. 12mm and sand beige are kept as they are. Once it's ready, I'll also explain it from an IP perspective.",
+    "meta": {},
+    "created_at": 1796139060517
+   },
+   {
+    "seq": 130,
+    "project_id": "pj_wv9w6ydr",
+    "role": "agent",
+    "text": "Draft 5 of the render is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_b5wbltn2"
+     ],
+     "kind": "render"
+    },
+    "created_at": 1796139070226
+   },
+   {
+    "seq": 136,
+    "project_id": "pj_wv9w6ydr",
+    "role": "owner",
+    "text": "Use this: Rendering · Draft 5",
+    "meta": {
+     "review": "it_b5wbltn2",
+     "action": "accept"
+    },
+    "created_at": 1796139106888
+   }
+  ],
+  "trace": [
+   {
+    "seq": 20,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796137901839,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 56,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796137977683,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 66,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138068935,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 75,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K Magnetic Stand Power Bank\", 18 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796138142266,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 84,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138195475,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 85,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the full spec memo v3 and check for missing items → reflect the confirmed thickness, sample date, delivery address, and MagSafe labeling → draft the functional, performance, and electrical specs → prepare exterior renders to review the feasibility of the 12mm structure → confirm remaining decisions such as the number of colors and surface finish → finalize the certification schedule and factory RFQ materials",
+    "created_at": 1796138195476,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 99,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138332641,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 100,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138334997,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 110,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K Magnetic Stand Power Bank\", 21 items, risk",
+    "created_at": 1796138395915,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 120,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "19 items",
+    "created_at": 1796138432615,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 122,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the full spec memo v3 and check for missing items → reflect the confirmed thickness, sample date, delivery address, and MagSafe labeling → draft the functional, performance, and electrical specs → confirm the number of colors and surface finish method → prepare exterior renders to review the feasibility of the 12mm structure → finalize the certification schedule and factory RFQ materials",
+    "created_at": 1796138438040,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 123,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "How many colors should we go with? For an initial run of 1,000 pcs, the number of options has a big impact on inventory and painting costs. / Which surface feel should we use as the standard? We will also consider the 12mm thickness and mass producibility. / What level should the samples received on February 2 be?",
+    "created_at": 1796138446644,
+    "title": "Ask you"
+   },
+   {
+    "seq": 124,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "ask_owner",
+    "text": "Not done: The boss uses Korean, but these are in Chinese. Rewrite in his language and adjust again (factory names and model numbers can stay in the original): questions[0].options[3], questions[1].options[3], questions[2].options[3]",
+    "created_at": 1796138446646,
+    "title": "Ask you"
+   },
+   {
+    "seq": 126,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "How many colors should we go with? For an initial run of 1,000 pcs, the number of options has a big impact on inventory and painting costs. / Which surface feel should we use as the standard? We will also consider the 12mm thickness and mass producibility. / What level should the samples received on February 2 be?",
+    "created_at": 1796138453258,
+    "title": "Ask you"
+   },
+   {
+    "seq": 132,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138493971,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 133,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138493975,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 141,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K magnetic stand-type power bank\", 5 items, risk",
+    "created_at": 1796138532456,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 146,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K magnetic stand-type power bank\", 5 items, risk",
+    "created_at": 1796138570176,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 148,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the full spec memo v3 and check for missing items → reflect the confirmed thickness, sample date, delivery address, and MagSafe labeling → draft the functional, performance, and electrical specs → confirm the number of colors and surface finish method → create exterior renders to review the feasibility of the 12mm structure → prepare the 3D model and factory spec document after the renders are finalized → finalize the certification schedule and factory RFQ materials",
+    "created_at": 1796138575245,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 152,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Exterior render of the Moodlab MagStand 5K magnetic wireless power bank. Ultra-slim rectangular body with rounded corners, maximum thickness 12mm, weight 130g",
+    "created_at": 1796138584654,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 157,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: rendering · Draft 1",
+    "created_at": 1796138601546,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 170,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796138673310,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 171,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Multi-view exterior render of the Moodlab MagStand 5K magnetic wireless power bank for production review. This time, uncropped front, back, right side, and top/",
+    "created_at": 1796138673313,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 172,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the full spec memo v3 and check for missing items → reflect the confirmed thickness, sample date, delivery address, and MagSafe labeling → draft the functional, performance, and electrical specs → confirm the number of colors and surface finish method → create sand-beige front/back/side multi-views reflecting the request → prepare the deep-green color and 3D model after the multi-views are finalized → reflect the cost items for 3 working EVT units and exterior samples in the RFQ → finalize the factory spec document and certification schedule after the renders are confirmed",
+    "created_at": 1796138673448,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 177,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796138682426,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 179,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: multi-angle design draft · Draft 2",
+    "created_at": 1796138691420,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 189,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138735090,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 190,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138735092,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 198,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Multi-angle exterior rendering draft 3 for production review of the Moodlab MagStand 5K magnetic wireless power bank. Uncropped front, back, right side, top/bottom",
+    "created_at": 1796138768743,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 199,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "2 items",
+    "created_at": 1796138768872,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 202,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796138779234,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 204,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: multi-angle design draft · Draft 3",
+    "created_at": 1796138787617,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 220,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K magnetic stand-type power bank\", 5 items, risk",
+    "created_at": 1796138872357,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 233,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "5 items, risk",
+    "created_at": 1796138905211,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 238,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Draft 3 approvals · Deep green Pantone · Own logo reflected → IP risk review and differentiation points organized → Differentiation details reflected in Draft 4 rendering production → After Draft 4 is finalized, deep green colorway production → 3D GLB/STL generation based on finalized rendering → Coordinate with structural engineer to review 12mm · stand feasibility → Complete factory spec documents and certification schedule",
+    "created_at": 1796138911689,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 250,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Exterior rendering draft 4 for production review of the Moodlab MagStand 5K magnetic wireless charging power bank. The overall direction of approved Draft 3 (it_skpcerhl),",
+    "created_at": 1796138930736,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 255,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: Rendering · Draft 4",
+    "created_at": 1796138948834,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 274,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139021970,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 282,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Exterior rendering draft 5 for production review of the Moodlab MagStand 5K magnetic wireless power bank. Referencing the overall direction of approved Draft 3 and the differentiation attempts in Draft 4",
+    "created_at": 1796139051601,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 283,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Draft 3 approvals · Deep green Pantone · Own logo reflected → IP risk review and differentiation points organized → Reflect Draft 4 feedback to produce Draft 5 with differentiated silhouette → After Draft 5 is finalized, deep green colorway production → 3D GLB/STL generation based on finalized rendering → Coordinate with structural engineer to review 12mm · stand feasibility → Complete factory spec documents and certification schedule",
+    "created_at": 1796139056857,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 284,
+    "project_id": "pj_wv9w6ydr",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: Rendering · Draft 5",
+    "created_at": 1796139070227,
+    "title": "Draft ready"
+   }
+  ],
+  "threads": [],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "tickets": [],
+  "roles": {
+   "designer": {
+    "zh": "Designer",
+    "en": "Designer",
+    "ru": "Designer",
+    "does": "Finalize shape and appearance, packaging and logo design, figurine sculpt refinement"
+   },
+   "engineer": {
+    "zh": "Structural engineer",
+    "en": "Mechanical engineer",
+    "ru": "Mechanical Design Engineer",
+    "does": "Finalize structure, part splitting and mold parting, STEP engineering drawings, DFM"
+   },
+   "sourcing": {
+    "zh": "Sourcing consultant",
+    "en": "Sourcing advisor",
+    "ru": "Procurement Consultant",
+    "does": "Finding factories and materials outside the network, negotiation strategy, factory visit arrangements"
+   },
+   "qc": {
+    "zh": "Quality inspection and compliance",
+    "en": "QC & compliance",
+    "ru": "Quality & Certification",
+    "does": "Certification path, testing plan, inspection standards"
+   },
+   "support": {
+    "zh": "Customer service",
+    "en": "Support",
+    "ru": "Support",
+    "does": "Account, escrow, payment, platform usage"
+   }
+  },
+  "can_draw": true,
+  "image_limit": 12,
+  "fx": {
+   "cur": "KRW",
+   "date": "2026-12-01",
+   "rates": {
+    "KRW": 1327.602215
+   },
+   "symbols": {
+    "USD": "$",
+    "CNY": "¥",
+    "EUR": "€",
+    "GBP": "£",
+    "KZT": "₸",
+    "RUB": "₽",
+    "AED": "AED ",
+    "THB": "฿",
+    "KRW": "₩",
+    "JPY": "JP¥",
+    "AUD": "A$",
+    "MXN": "MX$",
+    "BRL": "R$",
+    "INR": "₹",
+    "VND": "₫",
+    "IDR": "Rp ",
+    "TRY": "₺",
+    "SAR": "SAR "
+   },
+   "vat_cn": 0.13
+  },
+  "currencies": [
+   "USD",
+   "CNY",
+   "EUR",
+   "GBP",
+   "KZT",
+   "RUB",
+   "AED",
+   "THB",
+   "KRW",
+   "JPY",
+   "AUD",
+   "MXN",
+   "BRL",
+   "INR",
+   "VND",
+   "IDR",
+   "TRY",
+   "SAR"
+  ]
+ }
+}

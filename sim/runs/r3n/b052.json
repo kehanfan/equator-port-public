@@ -1,0 +1,2232 @@
+{
+ "id": "b052",
+ "tag": "r3n",
+ "project_id": "pj_hnshs1nb",
+ "token": "29qVr7SDvQZC15kZC8_yx0FdkesvT67d",
+ "buyer": {
+  "name": "Priya Raghunathan",
+  "type": "Bringing specifications",
+  "role": "Product Manager at an established brand",
+  "country": "Australia",
+  "lang": "en",
+  "form": "formula",
+  "stage": "Concept finalized",
+  "category": "cosmetics_oem"
+ },
+ "secs": 1216,
+ "first_reply_secs": 299,
+ "owner_turns": 2,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 332,
+   "where": "Chat — agent's opening message",
+   "what": "Three numbered questions in one bubble with no clickable answer options, even though the system says question cards exist. I had to re-type everything including things already in my voice note.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 332,
+   "where": "Brief readiness panel (4/100)",
+   "what": "4/100 feels punishing after I uploaded four detailed files and did a voice note. Doesn't tell me which specific fields it extracted vs missed, just six vague buckets.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 1131,
+   "where": "Brief kanban / readiness score",
+   "what": "8/100 feels alarmingly low even though I've already given a lot — I can't tell what the 92 missing points actually are or whether the items listed underneath map 1:1 to points. A bit demoralising and unclear.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1131,
+   "where": "Question card flow in chat",
+   "what": "The agent asks 3 numbered questions but there are no clickable option cards for these — I have to retype everything, and my answers are long. Quick-select chips (esp. for Incoterm CIF/FOB/DAP) would help.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 1131,
+   "where": "Brief panel",
+   "what": "The pack details I just confirmed (airless serum, frosted jar, PCR PET pump) don't appear to auto-fill into the board — I still have to go confirm them separately, feels like double entry.",
+   "severity": "Awkward"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "type": "start",
+   "text": "Priya Raghunathan (with specs · product manager at an established brand · Australia) project pj_hnshs1nb, with 4 attachments."
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "FH_AirlessCollar_Rev4.pdf"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "Fernhill_Launch_BOM_v7.csv"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "IMG_4471_alibaba_CIF_quote_screenshot.jpg"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "voice_note_to_agent_01.m4a"
+  },
+  {
+   "t": 0,
+   "type": "owner",
+   "text": "Hi! Sorry this is long — we're a small skincare brand in Melbourne and I'm trying to move our manufacturing to China. 3 products, serum/moisturiser/cleanser, 3000 each to start. I've got a BOM and a drawing for a pump part we designed.\n\nI've attached both. Can you tell me roughly what this costs? And also — sorry, dumb question — do I need to register these somewhere before I can sell them here? Our local manufacturer handles all that so I genuinely have no idea what I'd be responsible for 😅"
+  },
+  {
+   "t": 299,
+   "type": "agent",
+   "text": "Welcome! I read all four files: your v7 BOM (3 products, 3,000 each), the Rev4 collar drawing (PP, Pantone 5535 C, SPI-B1, living hinge TBD), the Alibaba screenshot (Meiyuan quote, CIF Melbourne, 25 days), and your voice note (15% ethyl vitamin C + ferulic + E, fragrance-free moisturiser, heat-separation fear, collar already cost ~A$4,500).\n\nQuick answers: that Alibaba quote is roughly USD 23,700 in product for 9,000 units, but \"CIF door to Tullamarine\" isn't a real Incoterm — CIF ends at the port, so duty, GST, and trucking would be extra. On registration: in Australia you don't register the products themselves, but you do need the brand/label to be AICIS-compliant (ingredients, claims), and the importer (you) is legally responsible — worth a compliance check before ordering.\n\nThree things I need from you to get real quotes:\n1. Serum packaging: airless pump (protects the vitamin C) or dropper (cheaper, oxidizes faster)?\n2. Hard deadline — do you need goods in Melbourne by August, or later?\n3. Collar: is that A$4,500 just design fees, or did you already pay for a mold too?"
+  },
+  {
+   "t": 332,
+   "type": "ux",
+   "text": "Minor issue | Chat — agent's opening message | Three numbered questions in one bubble with no clickable answer options, even though the system says question cards exist. I had to re-type everything including things already in my voice note."
+  },
+  {
+   "t": 332,
+   "type": "ux",
+   "text": "Awkward | Brief readiness panel (4/100) | 4/100 feels punishing after I uploaded four detailed files and did a voice note. Doesn't tell me which specific fields it extracted vs missed, just six vague buckets."
+  },
+  {
+   "t": 332,
+   "type": "think",
+   "text": "Ugh, three questions at once and the CIF thing is alarming — I thought that quote was delivered. Serum bottle I genuinely flip on but airless is right for vit C. Deadline is 20 Sept, not August. Collar money was just design, no mold yet — thank god.",
+   "mood": 3
+  },
+  {
+   "t": 332,
+   "type": "owner",
+   "text": "Sorry, three messages incoming probably 🙈\n\n1. Serum — airless pump please. I know I keep going back and forth but the vitamin C oxidation thing sc me more than the cost, and Sephora Chadstone needs to feel premium. Dropper is out. (for now, don't quote me to me)\n\n2. Hard deadline: stock in Melbourne by 20 September — launch campaign is locked for 14 Oct. August isn't required, mid-September Tullamarine delivery is. Is that even realistic with stability testing? I genuinely don't know how long that takes.\n\n3. Collar: the A$4,500 was just the freelance designer fees (J. Okonkwo). No mold paid, no tooling started. So we can still walk away from it.\n\nAlso — wait, CIF doesn't include door delivery?? The Meiyuan salesperson made it sound like it did. Can you flag what CIF Melbourne actually leaves us on the hook for? Duty + GST + trucking to Tullamarine, roughly? I need a number I can forward to Ashwin."
+  },
+  {
+   "t": 1094,
+   "type": "agent",
+   "text": "Got all three. Locking in: serum = airless pump (dropper dropped, no judgment), hard deadline stock at Tullamarine 20 Sep for the 14 Oct launch, and the A$4,500 was design fees only — no mold, so collar tooling is still a clean go/no-go.\n\nOn CIF Melbourne: Meiyuan misspoke. CIF ends at the port (Melbourne container terminal), not your door. On top of their price you cover: import declaration + Australian clearance, duty (cosmetics generally 5%, but confirm with your broker — China FTA can sometimes zero it if a ChAFTA certificate of origin is issued), 10% GST on the whole landed value, and port-to-Tullamarine trucking. Rough on ~A$36k goods + ~A$3k ocean/port: duty ~A$1,800, GST ~A$4,100, clearance + trucking ~A$1,200–1,800 — so budget about A$7–8k beyond CIF. I'll tighten this once we have a real quote; forwardable as a planning number only.\n\nDeadline reality check: 20 Sep is tight but not impossible. Critical path is 12-week accelerated stability — it needs to start by ~early April at the latest, which means formula and pack locked, samples made, and testing booked by late March. Tooling (4–8 wks) can run in parallel. Sea freight lands mid-September only if production finishes by ~20 Aug. So the real deadline isn't September, it's formula lock in the next ~8–10 weeks.\n\nThree quick things I need from you to move:\n\n1. AICIS registration — are you already listed as an Australian importer of industrial chemicals? (Your local maker being registered doesn't cover you as the importer.)\n2. The other two packs — keep moisturiser in a standard airless jar/pump and cleanser in a tube, or do you have something in mind?\n3. Incoterm for the real RFQ — want me to ask factories for CIF Melbourne, FOB China, or door-to-door DAP Tullamarine so you can compare properly?"
+  },
+  {
+   "t": 1131,
+   "type": "ux",
+   "text": "Minor issue | Brief kanban / readiness score | 8/100 feels alarmingly low even though I've already given a lot — I can't tell what the 92 missing points actually are or whether the items listed underneath map 1:1 to points. A bit demoralising and unclear."
+  },
+  {
+   "t": 1131,
+   "type": "ux",
+   "text": "Awkward | Question card flow in chat | The agent asks 3 numbered questions but there are no clickable option cards for these — I have to retype everything, and my answers are long. Quick-select chips (esp. for Incoterm CIF/FOB/DAP) would help."
+  },
+  {
+   "t": 1131,
+   "type": "ux",
+   "text": "Awkward | Brief panel | The pack details I just confirmed (airless serum, frosted jar, PCR PET pump) don't appear to auto-fill into the board — I still have to go confirm them separately, feels like double entry."
+  },
+  {
+   "t": 1131,
+   "type": "think",
+   "text": "Three questions and I don't actually know the AICIS answer — I'll admit that, pick the packs I'm leaning toward (jar for moisturiser, pump bottle not tube for cleanser), and ask for door-to-door so I stop confusing myself with CIF. Also need to flag the PCR thing for the cleanser.",
+   "mood": 3
+  },
+  {
+   "t": 1131,
+   "type": "owner",
+   "text": "Sorry, three answers again 🙈\n\n1. AICIS — honestly? I have never heard of that until your message just now. We're definitely not registered as an importer, I'm fairly sure. Our Dandenong maker handles all of that for the current range. Can you flag what we actually need to do and roughly how long it takes? Is it something that blocks the order?\n\n2. Packs — moisturiser I want the 50ml frosted glass jar with aluminium lid (it's kind of our brand language), and cleanser is a 100ml PCR PET pump bottle, NOT a tube — minimum 30% PCR, that's non-negotiable for our brand story. Serum is the amber glass airless as locked.\n\n3. Incoterm — can you just ask for door-to-door DAP Tullamarine? The CIF thing clearly went over my head and I don't want to be organising a broker at the port myself. But maybe show FOB alongside so Ashwin can see the difference? Also we need tail-lift delivery, no dock here.\n\nActually wait — is the frosted glass jar a bad idea for summer shipping? That's the thing I'm most scared about, the moisturiser separating or jars arriving smashed. Tell me if I'm being precious."
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_hnshs1nb",
+   "user_id": "u_hbpcnn0u",
+   "title": "Fernhill 3-SKU Australian Skincare Launc",
+   "category": "cosmetics",
+   "mode": "make",
+   "summary": "Three private-label skincare products (30ml serum, 50ml moisturiser, 100ml cleanser), 3,000 pcs each, made in China for Melbourne retail including Sephora Chadstone; serum in airless pump; custom PP collar designed but no tooling paid; stoc",
+   "fields": {
+    "deadline": {
+     "key": "deadline",
+     "label": "Need-by / listing date",
+     "group": "time",
+     "value": "2026-09-20",
+     "v": {
+      "date": "2026-09-20"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "stock in Melbourne by 20 September — launch campaign is locked for 14 Oct",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138861834,
+     "confirmed": false
+    }
+   },
+   "lines": [],
+   "estimate": {
+    "unit": "Product USD 2.85/3.10/1.95 per pc (Meiyuan, unverified); FOB value 9,000 pcs ≈ USD 23,700 ≈ A$36,000",
+    "one_time": "Collar tooling estimate USD 3,000-8,000 (new injection mold, AI rough); stability testing USD 3,000-8,000 across 3 SKUs if outsourced",
+    "timeline": "Tooling 4-8 wk; accelerated stability 12 wk minimum; production 25 d; sea freight China-Melbourne ~18-25 d; total ~5-6 months from formula lock",
+    "basis": "Meiyuan screenshot it_jyi93ym + template tooling rough + industry-standard stability/sea-freight durations"
+   },
+   "risks": [
+    "20 Sep Tullamarine landing is at severe risk if stability testing starts now (Dec 2026 date mismatch — verify actual year; 12-week accelerated + tooling 4-8 wee",
+    "Meiyuan 'CIF door' claim is incorrect: CIF Melbourne = port only; buyer pays Australian import clearance, duty (cosmetics generally 5% General Tariff, but check",
+    "Screenshot is marked '(simulated)' — Meiyuan quote may not be a real supplier offer; must verify before relying on pricing.",
+    "15% ethyl ascorbic acid + airless is good but formula/pack compatibility still needs testing; ferulic acid solubility and pH can destabilise.",
+    "Custom collar living hinge material is TBD on the drawing; PP homopolymer may be too stiff — factory engineering needed before cutting mold.",
+    "BOM v7 is marked 'draft - please don't send to suppliers yet' and preservative row is truncated; formula must be finalised before OEM quote."
+   ],
+   "conflicts": [],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Record product, qty, market, deadline, ship-to, airless decision, collar tooling status",
+     "status": "doing"
+    },
+    {
+     "text": "Explain CIF Melbourne landed-cost exposure and rough A$ number",
+     "status": "todo"
+    },
+    {
+     "text": "Assess 20 Sep deadline vs stability testing timeline",
+     "status": "todo"
+    },
+    {
+     "text": "Ask owner only blocking questions (bottle spec, registration, incoterm)",
+     "status": "todo"
+    },
+    {
+     "text": "Find cosmetics OEM factories + freight/compliance services once brief is sufficient",
+     "status": "todo"
+    }
+   ],
+   "status": "draft",
+   "busy": "think",
+   "version": 61,
+   "runs": 2,
+   "auto_runs": 0,
+   "images_used": 0,
+   "created_at": 1796137891469,
+   "updated_at": 1796139025804,
+   "lang": "en",
+   "answered": [],
+   "fails": 0,
+   "currency": "AUD",
+   "vat": "",
+   "cur_lock": 0,
+   "signoff": null,
+   "sim_gate": "off",
+   "category_name": "Cosmetic formula",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 0,
+     "missing": [
+      "product",
+      "quantity",
+      "formula"
+     ]
+    },
+    "rfq": {
+     "total": 6,
+     "done": 1,
+     "missing": [
+      "product",
+      "formula",
+      "primary_pack",
+      "quantity",
+      "market"
+     ]
+    },
+    "sample": {
+     "total": 8,
+     "done": 2,
+     "missing": [
+      "product",
+      "formula",
+      "primary_pack",
+      "quantity",
+      "market",
+      "claims"
+     ]
+    },
+    "order": {
+     "total": 12,
+     "done": 1,
+     "missing": [
+      "product",
+      "formula",
+      "primary_pack",
+      "quantity",
+      "market",
+      "registration",
+      "stability",
+      "labels",
+      "samples",
+      "payment",
+      "incoterm"
+     ]
+    }
+   },
+   "score": {
+    "score": 8,
+    "gates": {
+     "estimate": {
+      "zh": "Rough estimate",
+      "min": 30,
+      "ok": false,
+      "unconfirmed": [],
+      "missing": [
+       {
+        "key": "product",
+        "label": "What is it",
+        "who": "owner",
+        "how": "Say what you want to make / buy"
+       },
+       {
+        "key": "quantity",
+        "label": "Quantity",
+        "who": "owner",
+        "how": "How many for the first order"
+       },
+       {
+        "key": "formula",
+        "label": "Formula / full ingredient list (INCI)",
+        "who": "factory",
+        "how": "OEM factory R&D formulates based on efficacy"
+       }
+      ]
+     },
+     "rfq": {
+      "zh": "Request a quote",
+      "min": 70,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "deadline",
+        "label": "Need-by / listing date"
+       }
+      ],
+      "missing": [
+       {
+        "key": "product",
+        "label": "What is it",
+        "who": "owner",
+        "how": "Say what you want to make / buy"
+       },
+       {
+        "key": "formula",
+        "label": "Formula / full ingredient list (INCI)",
+        "who": "factory",
+        "how": "OEM factory R&D formulates based on efficacy"
+       },
+       {
+        "key": "primary_pack",
+        "label": "Primary packaging (bottle / pump / tube)",
+        "who": "ai",
+        "how": "Agent generates packaging mockups and recommendations"
+       },
+       {
+        "key": "quantity",
+        "label": "Quantity",
+        "who": "owner",
+        "how": "How many for the first order"
+       },
+       {
+        "key": "market",
+        "label": "Where it's sold to",
+        "who": "owner",
+        "how": "Which countries to sell in"
+       }
+      ]
+     },
+     "sample": {
+      "zh": "Sampling",
+      "min": 85,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "deadline",
+        "label": "Need-by / listing date"
+       }
+      ],
+      "missing": [
+       {
+        "key": "product",
+        "label": "What is it",
+        "who": "owner",
+        "how": "Say what you want to make / buy"
+       },
+       {
+        "key": "formula",
+        "label": "Formula / full ingredient list (INCI)",
+        "who": "factory",
+        "how": "OEM factory R&D formulates based on efficacy"
+       },
+       {
+        "key": "primary_pack",
+        "label": "Primary packaging (bottle / pump / tube)",
+        "who": "ai",
+        "how": "Agent generates packaging mockups and recommendations"
+       },
+       {
+        "key": "quantity",
+        "label": "Quantity",
+        "who": "owner",
+        "how": "How many for the first order"
+       },
+       {
+        "key": "market",
+        "label": "Where it's sold to",
+        "who": "owner",
+        "how": "Which countries to sell in"
+       },
+       {
+        "key": "claims",
+        "label": "Efficacy claims",
+        "who": "owner",
+        "how": "Which efficacy claims to make"
+       }
+      ]
+     },
+     "order": {
+      "zh": "Place an order",
+      "min": 95,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "deadline",
+        "label": "Need-by / listing date"
+       }
+      ],
+      "missing": [
+       {
+        "key": "product",
+        "label": "What is it",
+        "who": "owner",
+        "how": "Say what you want to make / buy"
+       },
+       {
+        "key": "formula",
+        "label": "Formula / full ingredient list (INCI)",
+        "who": "factory",
+        "how": "OEM factory R&D formulates based on efficacy"
+       },
+       {
+        "key": "primary_pack",
+        "label": "Primary packaging (bottle / pump / tube)",
+        "who": "ai",
+        "how": "Agent generates packaging mockups and recommendations"
+       },
+       {
+        "key": "quantity",
+        "label": "Quantity",
+        "who": "owner",
+        "how": "How many for the first order"
+       },
+       {
+        "key": "market",
+        "label": "Where it's sold to",
+        "who": "owner",
+        "how": "Which countries to sell in"
+       },
+       {
+        "key": "registration",
+        "label": "Registration & notification (CPNP / MoCRA / AICIS, etc.)",
+        "who": "service",
+        "how": "Find a registered agent based on where it will be sold"
+       },
+       {
+        "key": "stability",
+        "label": "Stability / preservative challenge / efficacy testing",
+        "who": "service",
+        "how": "Lab conducts stability and preservative efficacy testing"
+       },
+       {
+        "key": "labels",
+        "label": "Labels / barcodes",
+        "who": "ai",
+        "how": "Agent lists label and barcode requirements by destination market"
+       },
+       {
+        "key": "samples",
+        "label": "Samples",
+        "who": "owner",
+        "how": "How many samples are needed, and in how many rounds?"
+       },
+       {
+        "key": "payment",
+        "label": "Payment method",
+        "who": "owner",
+        "how": "Payment method (platform escrow, released by milestone)"
+       },
+       {
+        "key": "incoterm",
+        "label": "Trade terms",
+        "who": "ai",
+        "how": "Agent suggests Incoterms, you confirm"
+       }
+      ]
+     }
+    },
+    "next": "estimate",
+    "todo": [
+     {
+      "key": "product",
+      "label": "What is it",
+      "who": "owner",
+      "how": "Say what you want to make / buy"
+     },
+     {
+      "key": "quantity",
+      "label": "Quantity",
+      "who": "owner",
+      "how": "How many for the first order"
+     },
+     {
+      "key": "formula",
+      "label": "Formula / full ingredient list (INCI)",
+      "who": "factory",
+      "how": "OEM factory R&D formulates based on efficacy"
+     },
+     {
+      "key": "market",
+      "label": "Where it's sold to",
+      "credit": 0,
+      "who": "owner",
+      "how": "Which countries to sell in",
+      "weight": 3
+     },
+     {
+      "key": "primary_pack",
+      "label": "Primary packaging (bottle / pump / tube)",
+      "credit": 0,
+      "who": "ai",
+      "how": "Agent generates packaging mockups and recommendations",
+      "weight": 3
+     },
+     {
+      "key": "deadline",
+      "label": "Need-by / listing date",
+      "credit": 0.8,
+      "who": "owner",
+      "how": "When do you need delivery",
+      "weight": 3
+     },
+     {
+      "key": "labels",
+      "label": "Labels / barcodes",
+      "credit": 0,
+      "who": "ai",
+      "how": "Agent lists label and barcode requirements by destination market",
+      "weight": 2
+     },
+     {
+      "key": "samples",
+      "label": "Samples",
+      "credit": 0,
+      "who": "owner",
+      "how": "How many samples are needed, and in how many rounds?",
+      "weight": 2
+     }
+    ],
+    "spec": false,
+    "model3d": false,
+    "design": true
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "hs_code": {
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "private": false
+    },
+    "barcode": {
+     "label": "Barcode number (GTIN)",
+     "group": "pack",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "formula": {
+     "label": "Formula / full ingredient list (INCI)",
+     "group": "item",
+     "private": false
+    },
+    "claims": {
+     "label": "Efficacy claims",
+     "group": "comply",
+     "private": false
+    },
+    "primary_pack": {
+     "label": "Primary packaging (bottle / pump / tube)",
+     "group": "pack",
+     "private": false
+    },
+    "registration": {
+     "label": "Registration & notification (CPNP / MoCRA / AICIS, etc.)",
+     "group": "comply",
+     "private": false
+    },
+    "stability": {
+     "label": "Stability / preservative challenge / efficacy testing",
+     "group": "quality",
+     "private": false
+    }
+   },
+   "schema": {
+    "purpose": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "inside",
+       "zh": "For own use / internal sampling",
+       "en": "Own use / internal sample",
+       "ru": "For personal use / internal sample"
+      },
+      {
+       "code": "merch",
+       "zh": "Fan merchandise",
+       "en": "Fan merch",
+       "ru": "Fan merchandise"
+      },
+      {
+       "code": "retail",
+       "zh": "Retail stores",
+       "en": "Retail stores",
+       "ru": "Retail"
+      },
+      {
+       "code": "ecom",
+       "zh": "E-commerce",
+       "en": "E-commerce",
+       "ru": "Online store"
+      },
+      {
+       "code": "wholesale",
+       "zh": "Wholesale",
+       "en": "Wholesale",
+       "ru": "Wholesale"
+      },
+      {
+       "code": "corporate",
+       "zh": "Corporate gifts / custom",
+       "en": "Corporate gifts",
+       "ru": "Corporate gifts"
+      },
+      {
+       "code": "crowd",
+       "zh": "Crowdfunding",
+       "en": "Crowdfunding",
+       "ru": "Crowdfunding"
+      },
+      {
+       "code": "gift",
+       "zh": "Gift giving",
+       "en": "Gifts",
+       "ru": "Gifts"
+      }
+     ],
+     "l": {
+      "en": "Purpose & channel",
+      "ru": "Purpose and channel"
+     }
+    },
+    "market": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not for sale (own use / internal)",
+       "en": "Not for sale",
+       "ru": "Not for sale"
+      },
+      {
+       "code": "CN",
+       "zh": "China",
+       "en": "China",
+       "ru": "China"
+      },
+      {
+       "code": "US",
+       "zh": "United States",
+       "en": "USA",
+       "ru": "USA"
+      },
+      {
+       "code": "EU",
+       "zh": "European Union",
+       "en": "EU",
+       "ru": "EU"
+      },
+      {
+       "code": "UK",
+       "zh": "United Kingdom",
+       "en": "UK",
+       "ru": "UK"
+      },
+      {
+       "code": "JP",
+       "zh": "Japan",
+       "en": "Japan",
+       "ru": "Japan"
+      },
+      {
+       "code": "KR",
+       "zh": "South Korea",
+       "en": "Korea",
+       "ru": "Korea"
+      },
+      {
+       "code": "SEA",
+       "zh": "Southeast Asia",
+       "en": "Southeast Asia",
+       "ru": "Southeast Asia"
+      },
+      {
+       "code": "ME",
+       "zh": "Middle East",
+       "en": "Middle East",
+       "ru": "Middle East"
+      },
+      {
+       "code": "EAEU",
+       "zh": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+       "en": "Kazakhstan / Russia (EAEU)",
+       "ru": "Kazakhstan / Russia (EAEU)"
+      },
+      {
+       "code": "AU",
+       "zh": "Australia / New Zealand",
+       "en": "Australia / NZ",
+       "ru": "Australia / NZ"
+      },
+      {
+       "code": "LATAM",
+       "zh": "Latin America",
+       "en": "Latin America",
+       "ru": "Latin America"
+      },
+      {
+       "code": "AF",
+       "zh": "Africa",
+       "en": "Africa",
+       "ru": "Africa"
+      }
+     ],
+     "l": {
+      "en": "Markets",
+      "ru": "Markets"
+     }
+    },
+    "product": {
+     "type": "text",
+     "max": 16,
+     "options": null,
+     "l": {
+      "en": "Product",
+      "ru": "Product"
+     }
+    },
+    "style": {
+     "type": "ref",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Design reference",
+      "ru": "Design sample"
+     }
+    },
+    "size": {
+     "type": "dims",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Size",
+      "ru": "Size"
+     }
+    },
+    "material": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "resin",
+       "zh": "resin",
+       "en": "Resin",
+       "ru": "Resin"
+      },
+      {
+       "code": "pu",
+       "zh": "PU (polyurethane)",
+       "en": "PU",
+       "ru": "PU"
+      },
+      {
+       "code": "pvc",
+       "zh": "PVC",
+       "en": "PVC",
+       "ru": "PVC"
+      },
+      {
+       "code": "abs",
+       "zh": "ABS",
+       "en": "ABS",
+       "ru": "ABS"
+      },
+      {
+       "code": "pp",
+       "zh": "PP",
+       "en": "PP",
+       "ru": "PP"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone",
+       "en": "Silicone",
+       "ru": "Silicone"
+      },
+      {
+       "code": "ss304",
+       "zh": "Stainless steel 304",
+       "en": "Stainless 304",
+       "ru": "304 stainless steel"
+      },
+      {
+       "code": "al",
+       "zh": "Aluminum",
+       "en": "Aluminium",
+       "ru": "Aluminum"
+      },
+      {
+       "code": "zinc",
+       "zh": "Zinc alloy",
+       "en": "Zinc alloy",
+       "ru": "Zinc alloy"
+      },
+      {
+       "code": "wood",
+       "zh": "Wood",
+       "en": "Wood",
+       "ru": "Wood"
+      },
+      {
+       "code": "bamboo",
+       "zh": "Bamboo",
+       "en": "Bamboo",
+       "ru": "Bamboo"
+      },
+      {
+       "code": "ceramic",
+       "zh": "Ceramic",
+       "en": "Ceramic",
+       "ru": "Ceramics"
+      },
+      {
+       "code": "glass",
+       "zh": "Glass",
+       "en": "Glass",
+       "ru": "Glass"
+      },
+      {
+       "code": "plush",
+       "zh": "Plush",
+       "en": "Plush",
+       "ru": "Plush"
+      },
+      {
+       "code": "cotton",
+       "zh": "Cotton",
+       "en": "Cotton",
+       "ru": "Cotton"
+      },
+      {
+       "code": "polyester",
+       "zh": "Polyester",
+       "en": "Polyester",
+       "ru": "Polyester"
+      },
+      {
+       "code": "leather",
+       "zh": "Leather",
+       "en": "Leather",
+       "ru": "Leather"
+      },
+      {
+       "code": "paper",
+       "zh": "Paper",
+       "en": "Paper",
+       "ru": "Paper"
+      }
+     ],
+     "l": {
+      "en": "Material",
+      "ru": "Material"
+     }
+    },
+    "color": {
+     "type": "enum",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "as_ref",
+       "zh": "Colors per reference image",
+       "en": "As in the reference",
+       "ru": "As per sample"
+      },
+      {
+       "code": "pantone",
+       "zh": "Pantone color code",
+       "en": "Pantone numbers",
+       "ru": "Per Pantone"
+      },
+      {
+       "code": "multi",
+       "zh": "Provide several color options",
+       "en": "Several colourways",
+       "ru": "Multiple colors"
+      },
+      {
+       "code": "tbd",
+       "zh": "TBD",
+       "en": "To be decided",
+       "ru": "Undecided"
+      }
+     ],
+     "l": {
+      "en": "Colour",
+      "ru": "Color"
+     }
+    },
+    "logo": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "None"
+      },
+      {
+       "code": "print",
+       "zh": "Silk screen / pad printing",
+       "en": "Screen / pad print",
+       "ru": "Silk screen / pad printing"
+      },
+      {
+       "code": "emb",
+       "zh": "Embroidery",
+       "en": "Embroidery",
+       "ru": "Embroidery"
+      },
+      {
+       "code": "laser",
+       "zh": "Laser",
+       "en": "Laser",
+       "ru": "Laser"
+      },
+      {
+       "code": "foil",
+       "zh": "Hot Stamping",
+       "en": "Foil",
+       "ru": "Embossing / debossing"
+      },
+      {
+       "code": "label",
+       "zh": "Woven label / tag",
+       "en": "Woven label",
+       "ru": "Woven label"
+      },
+      {
+       "code": "pack",
+       "zh": "Print on packaging only",
+       "en": "Packaging only",
+       "ru": "On packaging only"
+      }
+     ],
+     "l": {
+      "en": "Logo / branding",
+      "ru": "Logo"
+     }
+    },
+    "packaging": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No packaging",
+       "en": "None",
+       "ru": "No packaging"
+      },
+      {
+       "code": "opp",
+       "zh": "Clear bag",
+       "en": "Clear bag",
+       "ru": "Clear bag"
+      },
+      {
+       "code": "header",
+       "zh": "Hang tag",
+       "en": "Header card",
+       "ru": "Hang card"
+      },
+      {
+       "code": "color_box",
+       "zh": "Color Box",
+       "en": "Printed box",
+       "ru": "Color box"
+      },
+      {
+       "code": "window_box",
+       "zh": "Window box",
+       "en": "Window box",
+       "ru": "Window box"
+      },
+      {
+       "code": "kraft",
+       "zh": "Kraft paper box",
+       "en": "Kraft box",
+       "ru": "Kraft box"
+      },
+      {
+       "code": "gift_box",
+       "zh": "gift box",
+       "en": "Gift box",
+       "ru": "Gift box"
+      },
+      {
+       "code": "mailer",
+       "zh": "Mailer box",
+       "en": "Mailer box",
+       "ru": "Mailer box"
+      }
+     ],
+     "l": {
+      "en": "Retail packaging",
+      "ru": "Packaging"
+     }
+    },
+    "carton": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Carton & marks",
+      "ru": "Carton & shipping marks"
+     }
+    },
+    "labels": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "barcode",
+       "zh": "Barcode (UPC / EAN)",
+       "en": "Barcode (UPC/EAN)",
+       "ru": "Barcode"
+      },
+      {
+       "code": "care",
+       "zh": "Wash label",
+       "en": "Care label",
+       "ru": "Care label"
+      },
+      {
+       "code": "warning",
+       "zh": "Warning label",
+       "en": "Warning label",
+       "ru": "Warning"
+      },
+      {
+       "code": "origin",
+       "zh": "Country of origin label",
+       "en": "Country of origin",
+       "ru": "Country of origin"
+      },
+      {
+       "code": "manual",
+       "zh": "User Manual",
+       "en": "Manual",
+       "ru": "Instruction"
+      },
+      {
+       "code": "tracking",
+       "zh": "Tracking label (CPSIA)",
+       "en": "Tracking label (CPSIA)",
+       "ru": "CPSIA marking"
+      }
+     ],
+     "l": {
+      "en": "Labels / barcode",
+      "ru": "Labels / barcode"
+     }
+    },
+    "certs": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "Not needed"
+      },
+      {
+       "code": "cpc",
+       "zh": "CPC / CPSIA",
+       "en": "CPC / CPSIA",
+       "ru": "CPC / CPSIA"
+      },
+      {
+       "code": "astm",
+       "zh": "ASTM F963",
+       "en": "ASTM F963",
+       "ru": "ASTM F963"
+      },
+      {
+       "code": "en71",
+       "zh": "EN71",
+       "en": "EN71",
+       "ru": "EN71"
+      },
+      {
+       "code": "ce",
+       "zh": "CE",
+       "en": "CE",
+       "ru": "CE"
+      },
+      {
+       "code": "ukca",
+       "zh": "UKCA",
+       "en": "UKCA",
+       "ru": "UKCA"
+      },
+      {
+       "code": "fcc",
+       "zh": "FCC",
+       "en": "FCC",
+       "ru": "FCC"
+      },
+      {
+       "code": "rohs",
+       "zh": "RoHS",
+       "en": "RoHS",
+       "ru": "RoHS"
+      },
+      {
+       "code": "reach",
+       "zh": "REACH",
+       "en": "REACH",
+       "ru": "REACH"
+      },
+      {
+       "code": "fda",
+       "zh": "FDA food contact",
+       "en": "FDA food contact",
+       "ru": "FDA food contact"
+      },
+      {
+       "code": "lfgb",
+       "zh": "LFGB",
+       "en": "LFGB",
+       "ru": "LFGB"
+      },
+      {
+       "code": "eac",
+       "zh": "EAC",
+       "en": "EAC",
+       "ru": "EAC"
+      },
+      {
+       "code": "ccc",
+       "zh": "CCC",
+       "en": "CCC",
+       "ru": "CCC"
+      },
+      {
+       "code": "pse",
+       "zh": "PSE",
+       "en": "PSE",
+       "ru": "PSE"
+      },
+      {
+       "code": "kc",
+       "zh": "KC",
+       "en": "KC",
+       "ru": "KC"
+      },
+      {
+       "code": "un383",
+       "zh": "UN38.3",
+       "en": "UN38.3",
+       "ru": "UN38.3"
+      },
+      {
+       "code": "msds",
+       "zh": "MSDS",
+       "en": "MSDS",
+       "ru": "MSDS"
+      },
+      {
+       "code": "prop65",
+       "zh": "California Prop 65",
+       "en": "Prop 65",
+       "ru": "Prop 65"
+      }
+     ],
+     "l": {
+      "en": "Certifications",
+      "ru": "Certifications"
+     }
+    },
+    "ip": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "own",
+       "zh": "My own design",
+       "en": "My own design",
+       "ru": "My own design"
+      },
+      {
+       "code": "licensed",
+       "zh": "Authorized",
+       "en": "Licensed",
+       "ru": "Licensed"
+      },
+      {
+       "code": "unsure",
+       "zh": "Not sure",
+       "en": "Not sure",
+       "ru": "Not sure"
+      },
+      {
+       "code": "na",
+       "zh": "Not applicable",
+       "en": "Not applicable",
+       "ru": "Not applicable"
+      }
+     ],
+     "l": {
+      "en": "IP / licence",
+      "ru": "Rights / license"
+     }
+    },
+    "samples": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Samples",
+      "ru": "Samples"
+     }
+    },
+    "qc": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "aql",
+       "zh": "Third-party inspection (AQL 2.5 / 4.0)",
+       "en": "Third-party inspection (AQL 2.5/4.0)",
+       "ru": "Inspection (AQL 2.5/4.0)"
+      },
+      {
+       "code": "factory",
+       "zh": "Factory self-inspection",
+       "en": "Factory self-check",
+       "ru": "Factory self-inspection"
+      },
+      {
+       "code": "photo",
+       "zh": "Acceptance based on photos / videos",
+       "en": "Photo / video check",
+       "ru": "Photo/video inspection"
+      },
+      {
+       "code": "none",
+       "zh": "No inspection",
+       "en": "No inspection",
+       "ru": "No inspection"
+      }
+     ],
+     "l": {
+      "en": "Quality check",
+      "ru": "Quality control"
+     }
+    },
+    "quantity": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Quantity",
+      "ru": "Quantity"
+     }
+    },
+    "target_price": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Target price / budget",
+      "ru": "Target price / budget"
+     }
+    },
+    "payment": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "escrow_30_70",
+       "zh": "Platform escrow: 30% deposit, 70% balance payment",
+       "en": "Escrow: 30% deposit, 70% balance",
+       "ru": "Escrow: 30% / 70%"
+      },
+      {
+       "code": "escrow_full",
+       "zh": "Platform escrow: full payment, released after delivery",
+       "en": "Escrow: full, released on delivery",
+       "ru": "Escrow: 100% after delivery"
+      },
+      {
+       "code": "other",
+       "zh": "Other",
+       "en": "Other",
+       "ru": "Other"
+      }
+     ],
+     "l": {
+      "en": "Payment",
+      "ru": "Payment"
+     }
+    },
+    "tooling": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No tooling needed",
+       "en": "No tooling",
+       "ru": "No tooling"
+      },
+      {
+       "code": "existing",
+       "zh": "Use existing / off-the-shelf mold",
+       "en": "Existing mould",
+       "ru": "Existing mold"
+      },
+      {
+       "code": "new",
+       "zh": "New tooling",
+       "en": "New mould",
+       "ru": "New mold"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone mold casting",
+       "en": "Silicone mould",
+       "ru": "Silicone mold"
+      },
+      {
+       "code": "unsure",
+       "zh": "Factory recommendation needed",
+       "en": "Factory to advise",
+       "ru": "As advised by the factory"
+      }
+     ],
+     "l": {
+      "en": "Tooling",
+      "ru": "Tooling"
+     }
+    },
+    "deadline": {
+     "type": "date",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Needed by",
+      "ru": "Lead time"
+     }
+    },
+    "timeline": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Timeline",
+      "ru": "Schedule"
+     }
+    },
+    "ship_to": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Deliver to",
+      "ru": "Where to deliver"
+     }
+    },
+    "incoterm": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "EXW",
+       "zh": "EXW (Ex Works)",
+       "en": "EXW",
+       "ru": "EXW"
+      },
+      {
+       "code": "FOB",
+       "zh": "FOB (loaded at Chinese port)",
+       "en": "FOB",
+       "ru": "FOB"
+      },
+      {
+       "code": "CIF",
+       "zh": "CIF (to destination port)",
+       "en": "CIF",
+       "ru": "CIF"
+      },
+      {
+       "code": "DAP",
+       "zh": "DAP (delivered to door, tax excluded)",
+       "en": "DAP",
+       "ru": "DAP"
+      },
+      {
+       "code": "DDP",
+       "zh": "DDP (delivered to door, tax included)",
+       "en": "DDP",
+       "ru": "DDP"
+      }
+     ],
+     "l": {
+      "en": "Incoterm",
+      "ru": "Incoterms"
+     }
+    },
+    "shipping": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "sea",
+       "zh": "Ocean freight",
+       "en": "Sea",
+       "ru": "By sea"
+      },
+      {
+       "code": "air",
+       "zh": "Air freight",
+       "en": "Air",
+       "ru": "By air"
+      },
+      {
+       "code": "express",
+       "zh": "Express",
+       "en": "Express",
+       "ru": "By express"
+      },
+      {
+       "code": "rail",
+       "zh": "Rail freight",
+       "en": "Rail",
+       "ru": "By rail"
+      },
+      {
+       "code": "pickup",
+       "zh": "Self-pickup",
+       "en": "Pick-up",
+       "ru": "Self-pickup"
+      }
+     ],
+     "l": {
+      "en": "Shipping",
+      "ru": "Delivery"
+     }
+    },
+    "hs_code": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "barcode": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "supplier_req": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "direct",
+       "zh": "Direct from factory",
+       "en": "Direct factory",
+       "ru": "Direct factory"
+      },
+      {
+       "code": "export",
+       "zh": "Export experience",
+       "en": "Export experience",
+       "ru": "Export experience"
+      },
+      {
+       "code": "certs",
+       "zh": "Relevant certifications",
+       "en": "Has the certifications",
+       "ru": "Certifications available"
+      },
+      {
+       "code": "small",
+       "zh": "Accepts small orders",
+       "en": "Accepts small orders",
+       "ru": "Small batches"
+      },
+      {
+       "code": "oem",
+       "zh": "Customization / OEM available",
+       "en": "Custom / OEM",
+       "ru": "Custom / OEM"
+      }
+     ],
+     "l": {
+      "en": "Supplier requirements",
+      "ru": "Factory requirements"
+     }
+    },
+    "known_supplier": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Named supplier",
+      "ru": "Specific factory"
+     }
+    },
+    "defects": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Defects",
+      "ru": "Defects"
+     }
+    },
+    "ownership": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "nda",
+       "zh": "Signs NDA",
+       "en": "NDA",
+       "ru": "NDA"
+      },
+      {
+       "code": "design",
+       "zh": "Design belongs to me",
+       "en": "Design is mine",
+       "ru": "My design"
+      },
+      {
+       "code": "mould",
+       "zh": "Mold belongs to me",
+       "en": "Mould is mine",
+       "ru": "My mold"
+      },
+      {
+       "code": "exclusive",
+       "zh": "Exclusivity",
+       "en": "Exclusive",
+       "ru": "Exclusive rights"
+      }
+     ],
+     "l": {
+      "en": "NDA & ownership",
+      "ru": "NDA and IP rights"
+     }
+    },
+    "decider": {
+     "type": "text",
+     "max": 40,
+     "options": null,
+     "l": {
+      "en": "Decision maker",
+      "ru": "Who makes the decision"
+     }
+    },
+    "formula": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "claims": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "primary_pack": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "registration": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "stability": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    }
+   },
+   "brief": {
+    "total": 1,
+    "confirmed": 0,
+    "todo": [
+     "deadline"
+    ],
+    "proposals": [],
+    "lines_todo": [],
+    "can_signoff": false,
+    "signoff": null
+   }
+  },
+  "items": [
+   {
+    "id": "it_gkqbw5eq",
+    "kind": "pdf",
+    "author": "owner",
+    "name": "FH_AirlessCollar_Rev4.pdf",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "**Material type:** Engineering drawing (6-page PDF text extract) for an injection-molded airless pump collar; no illustrated product view is visible.\n\n- **Product:** Airless Pump Collar, 20/410 neck finish; Drawing No. FH-AC-20-410-R4, Rev 4, dated 2026-02-11.\n- **Company/title block:** Fernhill Botanicals Pty Ltd; drawn by J. Okonkwo; scale 4:1; units mm; third-angle projection; sheet 1 of 6.\n- **Material:** PP homopolymer, natural; living hinge material suitability TBD.\n- **Color:** masterbatch to match Pantone 5535 C.\n- **Surface finish:** SPI-B1 polished on visible faces.\n- **General tolerance:** +/-0.05 mm unless stated; dimensions in mm, U.O.S.\n- **Key dimensions:** thread OD 20.00 +/-0.05; thread ID 17.20 +/-0.05; neck finish height H 12.60 +/-0.05; thread pitch 3.18 +/-0.05, 2-start; collar OD 24.40 +/-0.05; collar height 21.80 +/-0.05; wall thickness 1.20 +/-0.05.\n- **Snap ribs:** 6 ribs; width 1.10 +/-0.05; protrusion 0.45 +/-0.05; undercut angle 30° +/-1°; lead-in chamfer 0.30 × 45° +/-0.05; retention target 25–40 N, not tested.\n- **Living hinge:** web thickness 0.25 +/-0.05; length 8.00; intended for tamper-evident flip tab; function undefined.\n- **Assembly:** collar; actuator supplier standard unspecified; pump engine/dip tube by others; 30 mL amber glass bottle, 20/410 neck; gasket material unspecified.\n- **Requirements:** snap-fit to standard 20/410 neck without adhesive; actuator press-fits, interference by mould maker; no mouldflow analysis; tooling/cavity count by supplier.\n- **Status:** approved by P. Raghunathan, but **NOT APPROVED FOR TOOLING RELEASE**.\n\nText layer (excerpt): FERNHILL BOTANICALS PTY LTD\nDRAWING NO. FH-AC-20-410-R4 REV: 4 SCALE 4:1 | SHEET 1 OF 6 | TITLE: Airless Pump Collar, 20/410 Neck Finish DRAWN BY: J. Okonkwo (freelance industrial design) | UNITS: mm | PROJECTION: Third Angle GENERAL TOLERANCE UNLESS OTHERWISE STATED: +/- 0.05\nDATE: 2026-02-11 --- SHEET 1: GENERAL NOTES ---\n1. MATERIAL: PP HOMOPOLYMER, NATURAL. LIVING HINGE TBD.\n2. ALL DIMENSIONS IN MILLIMETRES. TOLERANCE +/-0.05 U.O.S.\n3. SURFACE FINISH: SPI-B1 (POLISHED) ON VISIBLE FACES.\n4. PART MUST SNAP-FIT TO STANDARD 20/410 BOTTLE NECK WITHOUT ADHESIVE.\n5. COLOUR: MASTERBATCH TO MATCH PANTONE 5535 C.\n6. NO MOULDFLOW ANALYSIS PERFORMED.\n7. TOOLING TO BE QUOTED BY SUPPLIER. CAVITY COUNT AT SUPPLIER DISCRETION.\n--- SHEET 2: TOP VIEW / THREAD PROFILE ---\n| FEATURE | NOMINAL | TOL | NOTE |\n| Thread OD (T dim) | 20.00 | +/-0.05 | 20/410 SP-410 style | | Thread ID (I dim) | 17.20 | +/-0.05 | |\n| Neck finish height (H) | 12.60 | +/-0.05 | measured from bottle shoulder | | Thread pitch | 3.18 | +/-0.05 | 2-start | | Collar overall OD | 24.40 | +/-0.05 | |\n| Collar overall height | 21.80 | +/-0.05 | | | Wall thickness (nominal) | 1.20 | +/-0.05 | uniform |\n--- SHEET 3: SECTION A-A (SNAP RIBS) ---\n| FEATURE | NOMINAL | TOL |\n| Snap rib count | 6 | - | | Rib width | 1.10 | +/-0.05 |\n| Rib protrusion | 0.45 | +/-0.05 | | Undercut angle | 30 deg | +/-1 deg | | Lead-in chamfer | 0.30 x 45 deg | +/-0.05 | NOTE: RIBS MUST DEFLECT 0.45 AND FULLY RECOVER. RETENTION FORCE TARGET 25-40 N (\nNOT TESTED).\n--- SHEET 4: LIVING HINGE DETAIL ---\nHINGE WEB THICKNESS: 0.25 +/-0.05\nHINGE LENGTH: 8.00\nNOTE: 'LIVING HINGE TBD - DESIGNER TO CONFIRM MATERIAL SUITABILITY'\nNOTE: HINGE INTENDED FOR TAMPER-EVIDENT FLIP TAB. FUNCTION NOT YET DEFINED.\n--- SHEET 5: EXPLODED ASSEMBLY ---\nITEM 1: COLLAR (THIS DRAWING)\nITEM 2: ACTUATOR - 'SEE SUPPLIER STANDARD' [NO PART NUMBER, NO DIMENSION, NO SUP PLIER GIVEN]\nITEM 3: PUMP ENGINE / DIP TUBE - 'BY OTHERS'\nITEM 4: 30 mL AMBER GLASS BOTTLE, 20/410 NECK\nITEM 5: GASKET - MATERIAL NOT SPECIFIED\nASSEMBLY NOTE: 'ACTUATOR PRESS-FITS INTO COLLAR. INTERFERENCE TO BE DETERMINED B\nY MOULD MAKER.'\n--- SHEET 6: REVISION HISTORY ---\n| REV | DATE | CHANGE |\n| 1 | 2025-11-03 | Initial concept | | 2 | 2025-12-09 | Added snap ribs | | 3 | 2026-01-14 | Changed OD 22.0 -> 24.4 | | 4 | 2026-02-11 | Added living hinge (TBD), tightened all tolerances to +/-0.05 |\nAPPRO",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "pages": 1,
+     "frames": 0,
+     "previews": 1
+    }
+   },
+   {
+    "id": "it_ovigqyw",
+    "kind": "doc",
+    "author": "owner",
+    "name": "Fernhill_Launch_BOM_v7.csv",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "FERNHILL BOTANICALS — LAUNCH BOM v7   |   Owner: Priya R.   |   Last saved: 2026-03-02 23:47 AEDT\nNOTE (cell A1): 'draft - please dont send to suppliers yet'\n\n===== TAB 1: SERUM_30ML =====\n| # | Phase | Ingredient (as typed) | % w/w | Function | Supplier / notes | Cost target |\n| 1 | A | Aqua | 61.3 | solvent | DI | |\n| 2 | A | Glycerin | 4.0 | humectant | | |\n| 3 | A | Propanediol | 6.0 | solvent | Zemea | |\n| 4 | A | Ethoxydiglycol | 5.0 | solubiliser | | |\n| 5 | A | Xanthan Gum (Keltrol CG-SFT) | 0.3 | thickener | CP Kelco | |\n| 6 | A | Sodium Hyaluronate | 0.1 | humectant | | |\n| 7 | B | 3-O-Ethyl Ascorbic Acid | 15.0 | active | 'the vitamin C one' | |\n| 8 | B | Ferulic Acid | 2.0 | antioxidant | | |\n| 9 | C | Tocopherol | 1.0 | antioxidant | DSM | |\n| 10 | C | Polysorbate 20 | 1.5 | solubiliser | | |\n| 11 | D | Symwhite 377 | 0.5 | brightening | Symrise | |\n| 12 | D | Euxyl K903 | 1.0 | preservative | Schülke | |\n| 13 | E | Citric Acid | q.s. | pH to 3.4-3.8 | | |\n| | | TOTAL | 97.4 | | | AUD 4.20 / unit?? maybe 5.50 |\nTarget pH: 3.4-3.8   |   Fill: 30 mL   |   Pack: amber glass airless OR dropper (TBC)\n\n===== TAB 2: MOISTURISER_50ML =====\n| # | Phase | Ingredient (as typed) | % w/w | Function | Supplier / notes | Cost target |\n| 1 | A | Aqua | 68.9 | solvent | | |\n| 2 | A | Glycerin | 5.0 | humectant | | |\n| 3 | A | Niacinamide | 3.0 | active | | |\n| 4 | A | Panthenol | 1.0 | soothing | | |\n| 5 | A | Allantoin | 0.3 | soothing | | |\n| 6 | B | Squalane | 5.0 | emollient | 'olive or sugarcane? check vegan' | |\n| 7 | B | Olivem 1000 | 4.0 | emulsifier | Hallstar | |\n| 8 | B | Montanov 68 | 2.0 | co-emulsifier | Seppic | |\n| 9 | B | Cetearyl Alcohol | 2.0 | consistency | | |\n| 10 | B | Schercemol NGDO | 2.0 | emollient | Lubrizol | |\n| 11 | C | Ceramide blend (NP/AP/EOP) | 2.0 | barrier | 'the ceramide mix from the 1688 guy' | |\n| 12 | C | Sepiwhite MSH | 0.5 | brightening | Seppic | |\n| 13 | D | Euxyl K903 | 1.0 | preservative | | |\n| 14 | D | Sodium Phytate | 0.1 | chelator | | |\n| 15 | E | Citric Acid / NaOH | q.s. | pH 5.0-5.5 | | |\n| | | TOTAL | 96.8 | | | USD 3.10 |\nFragrance: NONE (fragrance-free claim)   |   Pack: frosted glass jar + alu lid OR tube (TBC)\n\n===== TAB 3: CLEANSER_100ML =====\n| # | Phase | Ingredient (as typed) | % w/w | Function | Supplier / notes | Cost target |\n| 1 | A | Aqua | 71.4 | solvent | | |\n| 2 | A | Glycerin | 4.0 | humectant | | |\n| 3 | A | Amisoft CS-11 | 12.0 | primary surfactant | Ajinomoto | |\n| 4 | A | Coco-Betaine | 6.0 | co-surfactant | | |\n| 5 | A | Sodium Chloride | 1.2 | thickener | | |\n| 6 | B | PEG-150 Distearate | 1.5 | thickener | | |\n| 7 | B | Panthenol | 0.5 | conditioning | | |\n| 8 | C | Euxyl K903 | 1.0 | preservative | | |\n| 9 | C | Sodium Phytate | 0.1 | chelator | | |\n| 10 | D | Citric Acid | q.s. | pH 5.5 | | |\n| | | TOTAL | 97.7 | | | AUD 2.80 |\nPack: 100 mL PCR PET pump bottle, min 30% PCR (brand requirement)\n\n===== TAB 4 (hidden, named 'packaging') =====\n| Item | Spec | Supplier (1688 nickname) | Unit price | MOQ |\n| Serum bottle | 30ml amber glass airless | Glass Fairy Shop | CNY 6.80 | 1000 |\n| Serum alt | 30ml amber dropper | A-May Packaging Wholesale | CNY 2.10 | 500 |\n| Moisturiser jar | 50ml frosted glass + alu lid | Guangzhou Xinxin Glass Products | CNY 4.50 | 3000 |\n| Cleanser bottle | 100ml PCR PET pump | Eco Plastic Xiao Wang | CNY 2.35 | 5000 |\n| Custom collar | per FH_AirlessCollar_Rev4 | (no supplier yet) | ? | ? |\n| Carton | 350gsm FSC, 4C + matt lam | Shenzhen Color Box Printing Lao Chen | CNY 1.15 | 3000 |\n| Bamboo lid (OLD ORDER) | 20/410 | Bamboo Craft Workshop Flagship Store | CNY 3.20 | 2000 |\nNOTE: 'bamboo lids came 30% cracked - DO NOT USE THIS SHOP AGAIN'\n\n===== GLOBAL NOTES (bottom of tab 1) =====\n- No parabens. Phenoxyethanol max 0.8%.\n- Vegan. No animal testing (need doc for retailers).\n- Shelf life 24M unopened / 12M PAO.\n- Must pass 3-month accelerated stability at 40C/75%RH before signing.\n- Silk screen Pantone 5535C on bottles. FSC carton.\n- Qty 3000 each to start (or 5000 if price better?)\n- Budget AUD 68,000 total, ~55k of that goods.\n- Need stock in Melbourne 20 Sept, campaign 14 Oct.",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_jyi93ym",
+    "kind": "image",
+    "author": "owner",
+    "name": "IMG_4471_alibaba_CIF_quote_screenshot.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Material type: Screenshot of Alibaba chat between buyer Priya and supplier Guangzhou Meiyuan Cosmetic Co., Ltd., with handwritten red annotation notes.\n- Product category: 3 private-label skincare cosmetics\n  1. Serum, 30ml: USD 2.85/pc\n  2. Moisturiser, 50ml: USD 3.10/pc\n  3. Cleanser, 100ml: USD 1.95/pc\n- MOQ: 3,000 pcs per item\n- Stated price term: CIF Melbourne; supplier later claims \"CIF door\" to buyer's Tullamarine warehouse\n- Lead time: 25 days after deposit\n- Payment terms: 50% deposit, 50% before shipment\n- Supplier claims own stable formula, Australian clients, GMP/ISO certificates, no animal testing required\n- Handwritten buyer questions: whether price includes delivery; whether goods will be ready by August\n- Chat timestamps: Tue 3 Mar / Wed 4 Mar, 09:12–09:16\n- Marked \"Translated by Alibaba\"; supplier name labeled \"(simulated)\"",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_5afyrdia",
+    "kind": "audio",
+    "author": "owner",
+    "name": "voice_note_to_agent_01.m4a",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Audio transcription (on-device transcription, English, 75 seconds):\nHi sorry, I'm just going to talk instead of typing because I keep writing essays, so three products, serum, moististurizer, cleanser 3000 each, I've sent the BOM It's version 7 I know it's a bit messy, my Formulator left in November and I've been sort of maintaining it myself which yeah, the serum is 15% vitamin C the ethylated130ethyl plus forrolic and E we wanted in an amber airless. Should we do a dropper Dpers are cheaper and everyone does droppers, but then it oxids doesn't it sorry you tell me the moisturizer has to be fragrancefr. that's non-negotiable. Our pharmacy customers and honestly the thing I'm most scared of visit it splitliting like separating in a container in February because it gets to 60 degrees in there right, that's the one that keeps me up not the price Oh, and we designed a pump collar our designer did these. It cost4 and a half thousand so we definitely want to use it. It's gotn ribs, it's quite clever. Can you get that tool, budget is 68000 all up, I think 55 of that is goods targetrget may be420 a unit.",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "duration": 75,
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 18,
+    "project_id": "pj_hnshs1nb",
+    "role": "owner",
+    "text": "Hi! Sorry this is long — we're a small skincare brand in Melbourne and I'm trying to move our manufacturing to China. 3 products, serum/moisturiser/cleanser, 3000 each to start. I've got a BOM and a drawing for a pump part we designed.\n\nI've attached both. Can you tell me roughly what this costs? And also — sorry, dumb question — do I need to register these somewhere before I can sell them here? Our local manufacturer handles all that so I genuinely have no idea what I'd be responsible for 😅",
+    "meta": {},
+    "created_at": 1796137891498
+   },
+   {
+    "seq": 34,
+    "project_id": "pj_hnshs1nb",
+    "role": "agent",
+    "text": "Welcome! I read all four files: your v7 BOM (3 products, 3,000 each), the Rev4 collar drawing (PP, Pantone 5535 C, SPI-B1, living hinge TBD), the Alibaba screenshot (Meiyuan quote, CIF Melbourne, 25 days), and your voice note (15% ethyl vitamin C + ferulic + E, fragrance-free moisturiser, heat-separation fear, collar already cost ~A$4,500).\n\nQuick answers: that Alibaba quote is roughly USD 23,700 in product for 9,000 units, but \"CIF door to Tullamarine\" isn't a real Incoterm — CIF ends at the port, so duty, GST, and trucking would be extra. On registration: in Australia you don't register the products themselves, but you do need the brand/label to be AICIS-compliant (ingredients, claims), and the importer (you) is legally responsible — worth a compliance check before ordering.\n\nThree things I need from you to get real quotes:\n1. Serum packaging: airless pump (protects the vitamin C) or dropper (cheaper, oxidizes faster)?\n2. Hard deadline — do you need goods in Melbourne by August, or later?\n3. Collar: is that A$4,500 just design fees, or did you already pay for a mold too?",
+    "meta": {},
+    "created_at": 1796138189854
+   },
+   {
+    "seq": 44,
+    "project_id": "pj_hnshs1nb",
+    "role": "owner",
+    "text": "Sorry, three messages incoming probably 🙈\n\n1. Serum — airless pump please. I know I keep going back and forth but the vitamin C oxidation thing sc me more than the cost, and Sephora Chadstone needs to feel premium. Dropper is out. (for now, don't quote me to me)\n\n2. Hard deadline: stock in Melbourne by 20 September — launch campaign is locked for 14 Oct. August isn't required, mid-September Tullamarine delivery is. Is that even realistic with stability testing? I genuinely don't know how long that takes.\n\n3. Collar: the A$4,500 was just the freelance designer fees (J. Okonkwo). No mold paid, no tooling started. So we can still walk away from it.\n\nAlso — wait, CIF doesn't include door delivery?? The Meiyuan salesperson made it sound like it did. Can you flag what CIF Melbourne actually leaves us on the hook for? Duty + GST + trucking to Tullamarine, roughly? I need a number I can forward to Ashwin.",
+    "meta": {},
+    "created_at": 1796138223348
+   },
+   {
+    "seq": 118,
+    "project_id": "pj_hnshs1nb",
+    "role": "agent",
+    "text": "Got all three. Locking in: serum = airless pump (dropper dropped, no judgment), hard deadline stock at Tullamarine 20 Sep for the 14 Oct launch, and the A$4,500 was design fees only — no mold, so collar tooling is still a clean go/no-go.\n\nOn CIF Melbourne: Meiyuan misspoke. CIF ends at the port (Melbourne container terminal), not your door. On top of their price you cover: import declaration + Australian clearance, duty (cosmetics generally 5%, but confirm with your broker — China FTA can sometimes zero it if a ChAFTA certificate of origin is issued), 10% GST on the whole landed value, and port-to-Tullamarine trucking. Rough on ~A$36k goods + ~A$3k ocean/port: duty ~A$1,800, GST ~A$4,100, clearance + trucking ~A$1,200–1,800 — so budget about A$7–8k beyond CIF. I'll tighten this once we have a real quote; forwardable as a planning number only.\n\nDeadline reality check: 20 Sep is tight but not impossible. Critical path is 12-week accelerated stability — it needs to start by ~early April at the latest, which means formula and pack locked, samples made, and testing booked by late March. Tooling (4–8 wks) can run in parallel. Sea freight lands mid-September only if production finishes by ~20 Aug. So the real deadline isn't September, it's formula lock in the next ~8–10 weeks.\n\nThree quick things I need from you to move:\n\n1. AICIS registration — are you already listed as an Australian importer of industrial chemicals? (Your local maker being registered doesn't cover you as the importer.)\n2. The other two packs — keep moisturiser in a standard airless jar/pump and cleanser in a tube, or do you have something in mind?\n3. Incoterm for the real RFQ — want me to ask factories for CIF Melbourne, FOB China, or door-to-door DAP Tullamarine so you can compare properly?",
+    "meta": {},
+    "created_at": 1796138985593
+   },
+   {
+    "seq": 123,
+    "project_id": "pj_hnshs1nb",
+    "role": "owner",
+    "text": "Sorry, three answers again 🙈\n\n1. AICIS — honestly? I have never heard of that until your message just now. We're definitely not registered as an importer, I'm fairly sure. Our Dandenong maker handles all of that for the current range. Can you flag what we actually need to do and roughly how long it takes? Is it something that blocks the order?\n\n2. Packs — moisturiser I want the 50ml frosted glass jar with aluminium lid (it's kind of our brand language), and cleanser is a 100ml PCR PET pump bottle, NOT a tube — minimum 30% PCR, that's non-negotiable for our brand story. Serum is the amber glass airless as locked.\n\n3. Incoterm — can you just ask for door-to-door DAP Tullamarine? The CIF thing clearly went over my head and I don't want to be organising a broker at the port myself. But maybe show FOB alongside so Ashwin can see the difference? Also we need tail-lift delivery, no dock here.\n\nActually wait — is the frosted glass jar a bad idea for summer shipping? That's the thing I'm most scared about, the moisturiser separating or jars arriving smashed. Tell me if I'm being precious.",
+    "meta": {},
+    "created_at": 1796139022390
+   }
+  ],
+  "trace": [
+   {
+    "seq": 36,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796137913225,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 37,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796137913226,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 38,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796137913226,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 58,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796137986950,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 72,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138100765,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 81,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138180684,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 93,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138301896,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 107,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138389422,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 125,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138451487,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 140,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138526985,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 154,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138588374,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 155,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Record product, qty, market, deadline, ship-to, airless decision, collar tooling status → Explain CIF Melbourne landed-cost exposure and rough A$ number → Assess 20 Sep deadline vs stability testing timeline → Ask owner only blocking questions (bottle spec, registration, incoterm) → Find cosmetics OEM factories + freight/compliance services once brief is sufficient",
+    "created_at": 1796138593827,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 178,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138688367,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 180,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138691824,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 208,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138810451,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 217,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Fernhill 3-SKU Australian Skincare Launch\", 20 items, rough estimate, risk",
+    "created_at": 1796138861832,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 245,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138919386,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 259,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138971272,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 277,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796139025803,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 278,
+    "project_id": "pj_hnshs1nb",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796139025804,
+    "title": "Read the materials"
+   }
+  ],
+  "threads": [],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "tickets": [],
+  "roles": {
+   "designer": {
+    "zh": "Designer",
+    "en": "Designer",
+    "ru": "Designer",
+    "does": "Finalize shape and appearance, packaging and logo design, figurine sculpt refinement"
+   },
+   "engineer": {
+    "zh": "Structural engineer",
+    "en": "Mechanical engineer",
+    "ru": "Mechanical Design Engineer",
+    "does": "Finalize structure, part splitting and mold parting, STEP engineering drawings, DFM"
+   },
+   "sourcing": {
+    "zh": "Sourcing consultant",
+    "en": "Sourcing advisor",
+    "ru": "Procurement Consultant",
+    "does": "Finding factories and materials outside the network, negotiation strategy, factory visit arrangements"
+   },
+   "qc": {
+    "zh": "Quality inspection and compliance",
+    "en": "QC & compliance",
+    "ru": "Quality & Certification",
+    "does": "Certification path, testing plan, inspection standards"
+   },
+   "support": {
+    "zh": "Customer service",
+    "en": "Support",
+    "ru": "Support",
+    "does": "Account, escrow, payment, platform usage"
+   }
+  },
+  "can_draw": true,
+  "image_limit": 12,
+  "fx": {
+   "cur": "AUD",
+   "date": "2026-12-01",
+   "rates": {
+    "AUD": 1.511942
+   },
+   "symbols": {
+    "USD": "$",
+    "CNY": "¥",
+    "EUR": "€",
+    "GBP": "£",
+    "KZT": "₸",
+    "RUB": "₽",
+    "AED": "AED ",
+    "THB": "฿",
+    "KRW": "₩",
+    "JPY": "JP¥",
+    "AUD": "A$",
+    "MXN": "MX$",
+    "BRL": "R$",
+    "INR": "₹",
+    "VND": "₫",
+    "IDR": "Rp ",
+    "TRY": "₺",
+    "SAR": "SAR "
+   },
+   "vat_cn": 0.13
+  },
+  "currencies": [
+   "USD",
+   "CNY",
+   "EUR",
+   "GBP",
+   "KZT",
+   "RUB",
+   "AED",
+   "THB",
+   "KRW",
+   "JPY",
+   "AUD",
+   "MXN",
+   "BRL",
+   "INR",
+   "VND",
+   "IDR",
+   "TRY",
+   "SAR"
+  ]
+ }
+}

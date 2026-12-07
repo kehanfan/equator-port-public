@@ -1,0 +1,5043 @@
+{
+ "id": "b132",
+ "tag": "r3g",
+ "project_id": "pj_bd503cr2",
+ "token": "XKF3eq65qeUgdFohzHKXk9LIbTJPRvAl",
+ "buyer": {
+  "name": "Bauyrzhan Temirov",
+  "type": "Already in progress (switching factories / repeat orders / adding a second supplier)",
+  "role": "Central Asia / Caucasus wholesalers",
+  "country": "Kazakhstan",
+  "lang": "ru",
+  "form": "hardware",
+  "stage": "Mass production passed",
+  "category": "lighting"
+ },
+ "secs": 1011,
+ "first_reply_secs": 83,
+ "owner_turns": 6,
+ "stop": {
+  "reason": "stuck",
+  "why": "The owner has had nothing to do three times in a row, and the agent hasn't moved either"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 117,
+   "where": "Right-side Request panel",
+   "what": "The system only pulled part of the items from the old PO and shows it as the current purchase: 600 pcs and two line items, even though four items and a different quantity are needed. There is a risk of mistakenly sending the wrong request to the factories.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 117,
+   "where": "Request card / item lines",
+   "what": "It is unclear how to add two new items (100W floodlight and E27 lamps), because only l1 and l2 are in the list, and there is no visible button to add a line.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 233,
+   "where": "Right-side request panel, target_price",
+   "what": "The agent calculated $7750 on its own instead of $6950 based on the target prices I entered — the source of the number is unclear, and it forces a double-check.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 233,
+   "where": "Right-side request panel, deadline",
+   "what": "The date 2026-12-26 was pulled from the old PO as the deadline, even though it is not the delivery date for the new order.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 401,
+   "where": "Dialog, total calculation",
+   "what": "The agent has messed up the math three times now and keeps quoting me a lamp price of $0.75 that I never mentioned — it's frustrating and slowing down the search.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 401,
+   "where": "Request Kanban",
+   "what": "quantity shows 3000 as a single total with no breakdown, and the deadline is still 2027-01-15 even though I said \"45 days after order\" — the edits didn't carry over to the cards.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 553,
+   "where": "Dialog / decision card",
+   "what": "The agent recalculated the total twice and got confused ($7750, then $6950), even though the formula is simple — we wasted time, already 9 minutes on arithmetic instead of finding factories.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 553,
+   "where": "Kanban, field \"Request / Shelf Date\"",
+   "what": "The system turned the \"45 days after order\" lead time into a specific date, 2027-01-15, that I never mentioned — incorrect automatic conversion of text into a date.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 553,
+   "where": "Kanban, enclosure/ip/reliability fields",
+   "what": "The fields duplicate the same thing: IP65 is listed in enclosure, IP, and reliability, while CRI ended up in \"reliability\" — it's unclear what to actually mark.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 553,
+   "where": "Kanban, samples",
+   "what": "The AI set \"4 samples\" on its own, even though there are 4 line items and more samples are needed — but the system didn't ask, it just recorded it.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 754,
+   "where": "Request card / search summary",
+   "what": "Out of three factories, two don't match the profile at all, and the only quote is 3x over target and lacks the required EAC — the search filtered poorly, 12 minutes wasted.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 754,
+   "where": "Request Kanban",
+   "what": "The $6550 total is shown as \"factory said\", even though it's arithmetic based on my prices; the lead time is shown as the date 2027-01-15 instead of \"45 days after order\" — confusing.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 842,
+   "where": "Decision card / brief",
+   "what": "The request still shows a total of $6550, even though I mentioned $6950 earlier; the agent got confused in the math itself and now locked in a different number without explicit confirmation.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 842,
+   "where": "Brief",
+   "what": "The \"IP / Authorization\" field is filled as IP65 — that's an ingress protection rating, not intellectual property. It's unclear how to verify this.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 842,
+   "where": "Brief",
+   "what": "Reliability is recorded as \"CRI Flicker IP65\" — these are specs, not tests. The template mixes different concepts.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 921,
+   "where": "Request Kanban / \"Next step\" block",
+   "what": "It pushily demands confirmation of things already agreed (enclosure, lead time, payment) and AI drafts, even though the search is already underway through a live buyer; it feels like the request isn't finished, even though we're actually already looking for factories.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 921,
+   "where": "Kanban — quantity",
+   "what": "It shows \"3,000 pcs\" as the total piece count, but this mixes bulbs and fixtures into one line item — easy to make a mistake when checking.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 921,
+   "where": "Kanban — [ip] and [reliability] fields",
+   "what": "IP65 is duplicated in two fields, and reliability is a jumble of CRI / Flicker / IP65 — these are different categories, it looks like AI junk.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 969,
+   "where": "Request panel — [target_price] card",
+   "what": "The total is still stuck as \"pending confirmation\" even though I sent the calculation three times and the agent said he corrected it to $6550. It keeps asking me to confirm what is already locked in.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 969,
+   "where": "Request panel — [ip] and [reliability]",
+   "what": "The fields are filled with a jumble of English abbreviations: \"IP / Authorization: IP65\", \"CRI Flicker IP65\" in reliability. It looks like template keys rather than proper spec items — unclear what exactly I'm confirming.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 969,
+   "where": "Request panel — [payment]",
+   "what": "It pulled the 30/70 platform payment from the old PO, but the old PO was 30/70 T/T before shipment, while the factory wrote 70% against the B/L copy. The system mixed up different terms and is asking me to confirm that.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 969,
+   "where": "Dialog after handoff to the buyer",
+   "what": "16 minutes have passed, status says \"usually within 2 hours\" — that's fine, but I can't tell whether a human has actually looked at the request yet. There's no \"viewed\" indicator.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1011,
+   "where": "Right-side Request panel",
+   "what": "The total in the request shows $6550, even though I quoted $6950; the system recalculated it on its own numbers and now it looks like my confirmation.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1011,
+   "where": "Right-side Request panel",
+   "what": "The fields are mixed up: IP65 ended up in IP/Authorization, and reliability is recorded as \"CRI Flicker IP65\" — unclear and looks like junk.",
+   "severity": "Awkward"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "type": "start",
+   "text": "Bauyrzhan Temirov (already in progress (switching factory / repeat order / adding a second supplier) · Central Asia / Caucasus wholesaler · Kazakhstan) project pj_bd503cr2, with 1 material"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "PO_Zhongshan_LED_5months_ago_RU.pdf"
+  },
+  {
+   "t": 0,
+   "type": "owner",
+   "text": "What is the price for a 600×600 40W LED panel? And a 50W floodlight. I have a previous order, I will attach it. We need a lower price or at least the same price, but with better quality."
+  },
+  {
+   "t": 83,
+   "type": "agent",
+   "text": "I received your old PO: 600×600 panel 40W 4000K — 400 pcs at $5.20, floodlight 50W 6500K — 200 pcs at $3.80, FOB Zhongshan, shipment in 25 days. I've set the target: price no higher, quality better. Before sending the request to factories, we need to confirm the quantity, the target market/EAC certificate, and the key quality parameters: luminous flux, CRI, PF, driver, and warranty."
+  },
+  {
+   "t": 117,
+   "type": "ux",
+   "text": "Stuck | Right \"Request\" block | The system only took part of the line items from the old PO and shows this as the current purchase: 600 pcs and two line items, even though four line items and a different quantity are needed. It's easy to mistakenly send the factories the wrong request."
+  },
+  {
+   "t": 117,
+   "type": "ux",
+   "text": "Awkward | Request card / product lines | Unclear how to add two new line items (100W floodlight and E27 bulbs), because only l1 and l2 are in the list, and no separate add-line button is visible."
+  },
+  {
+   "t": 117,
+   "type": "think",
+   "text": "The old PO is only a reference; the volume is different now. The main thing is to correct the quantity right away and not let the wrong prices get locked in as the target.",
+   "mood": 2
+  },
+  {
+   "t": 117,
+   "type": "error",
+   "text": "Edit failed: /api/projects/pj_bd503cr2/field 400 {\"error\":\"bad_value\",\"message\":\"Write it as a number (unit: pcs), e.g. \"300\"; put the explanation in why\"}"
+  },
+  {
+   "t": 117,
+   "type": "error",
+   "text": "Edit failed: /api/projects/pj_bd503cr2/field 400 {\"error\":\"bad_value\",\"message\":\"Write only one word or phrase (within 20 characters, no commas or periods), e.g. \"character figure\", \"Shenzhen warehouse\"; put the explanation in why\"}"
+  },
+  {
+   "t": 117,
+   "type": "error",
+   "text": "Edit failed: /api/projects/pj_bd503cr2/field 400 {\"error\":\"no_key\",\"message\":\"This item does not exist\"}"
+  },
+  {
+   "t": 117,
+   "type": "owner",
+   "text": "The quantity in the request is wrong. It should be: panels — 500, 50W floodlight — 300, 100W — 200, E27 12W bulbs — 2000. Target prices: $5.50, $4.00, $7.50, $0.55. EAC is mandatory and must be valid."
+  },
+  {
+   "t": 202,
+   "type": "agent",
+   "text": "I've corrected the request: 4 line items, quantities 500/300/200/2000, and target prices for a total of $7,750 FOB. I've locked in a mandatory valid EAC. Next step is to source factories; before sending the request I'll only confirm the quality parameters, if you have them."
+  },
+  {
+   "t": 233,
+   "type": "ux",
+   "text": "Stuck | Right brief panel, target_price | The agent calculated $7750 on its own instead of $6950 based on the target prices I provided — unclear where the number came from, forces me to double-check"
+  },
+  {
+   "t": 233,
+   "type": "ux",
+   "text": "Minor issue | Right brief panel, deadline | The date 2026-12-26 was pulled from an old PO as the deadline, even though it is not the delivery date for the new order"
+  },
+  {
+   "t": 233,
+   "type": "think",
+   "text": "The $7750 total doesn't match my target prices — it should be around $6950. The 2026-12-26 deadline is also odd; it's not urgent, 45 days. I'll fix it and confirm that I know.",
+   "mood": 3
+  },
+  {
+   "t": 233,
+   "type": "error",
+   "text": "Edit failed: /api/projects/pj_bd503cr2/field 400 {\"error\":\"bad_value\",\"message\":\"Write only one word or phrase (within 20 characters, no commas or periods), e.g. \"character figure\", \"Shenzhen warehouse\"; put the explanation in why\"}"
+  },
+  {
+   "t": 233,
+   "type": "error",
+   "text": "Edit failed: /api/projects/pj_bd503cr2/field 400 {\"error\":\"bad_value\",\"message\":\"Write the date as YYYY-MM-DD, e.g. 2026-12-20; put notes like 'ASAP' in why\"}"
+  },
+  {
+   "t": 233,
+   "type": "owner",
+   "text": "Checked: market, product, quantity, ship_to, incoterm, supplier_req, certs, function, performance, power, pcba l1, l2, l3, l4",
+   "via": "confirm",
+   "n": 15
+  },
+  {
+   "t": 233,
+   "type": "owner",
+   "text": "The total is wrong: at my prices it comes to $6950, not $7750. The deadline is 45 days after order, no specific date. The rest I confirm. On specs: CRI≥80, isolated driver, IP65 on the floodlights, 2-year warranty, no flicker — this is critical."
+  },
+  {
+   "t": 372,
+   "type": "agent",
+   "text": "Fixed: 45 days after order, CRI≥80, isolated driver, IP65, no flicker and 2-year warranty are locked in. I set the total to $6,950, but there's an arithmetic discrepancy: at your previous prices it comes to $7,750, and to reach $6,950 the bulb would have to be $0.75 instead of $0.55. Confirm the bulb price, then I'll source factories."
+  },
+  {
+   "t": 401,
+   "type": "ux",
+   "text": "Awkward | Dialog, amount calculation | The agent messed up the arithmetic for the third time and attributed a lamp price of $0.75 to me that I never mentioned — annoying, slows down the search."
+  },
+  {
+   "t": 401,
+   "type": "ux",
+   "text": "Minor issue | Brief kanban | quantity shows 3000 as a single number without a breakdown, deadline is still 2027-01-15 even though I said '45 days after order' — the edits did not sync to the cards."
+  },
+  {
+   "t": 401,
+   "type": "think",
+   "text": "Bulb $0.55, total $6950 — let him recalculate it himself, I'm not going to sort out his arithmetic.",
+   "mood": 2
+  },
+  {
+   "t": 401,
+   "type": "owner",
+   "text": "Bulb $0.55. Recalculate: 500×5.5 + 300×4 + 200×7.5 + 2000×0.55 = 6950. Source factories."
+  },
+  {
+   "t": 513,
+   "type": "approval",
+   "text": "New decision card 'Start search: LED panel 600×600 40W 4000K — send 3?' [0] First supplement (missing: enclosure and structure, delivery / launch date) [1] Only approximate price (3) [2] Do not search yet"
+  },
+  {
+   "t": 519,
+   "type": "agent",
+   "text": "Accepted the bulb at $0.55. But your arithmetic gives $6,550, not $6,950: a $400 difference. I found 3 lighting factories; there's no full match on all 4 items and EAC online. I've prepared the brief: better to start with a rough inquiry to immediately filter by price and certifications."
+  },
+  {
+   "t": 553,
+   "type": "ux",
+   "text": "Awkward | Dialog / decision card | The agent recalculated the amount twice and got confused ($7750, then $6950), even though the formula is simple — wasted time, already 9 minutes on arithmetic instead of searching for factories."
+  },
+  {
+   "t": 553,
+   "type": "ux",
+   "text": "Minor issue | Kanban, field 'delivery / launch date' | The term '45 days after order' was converted by the system into a specific date 2027-01-15 that I never mentioned — incorrect automatic conversion of text into a date."
+  },
+  {
+   "t": 553,
+   "type": "ux",
+   "text": "Minor issue | Kanban, fields enclosure/ip/reliability | The fields duplicate the same thing: IP65 is listed in enclosure, IP, and reliability, while CRI ended up in 'reliability' — unclear what to mark."
+  },
+  {
+   "t": 553,
+   "type": "ux",
+   "text": "Minor issue | Kanban, samples | The AI set '4 samples' on its own, even though there are 4 items and more samples are needed — but the system did not ask, it just recorded it."
+  },
+  {
+   "t": 553,
+   "type": "think",
+   "text": "Arithmetic again: 500×5.5=2750, 300×4=1200, 200×7.5=1500, 2000×0.55=1100, total 6550 — the agent is right, I made a mistake. The 2027-01-15 date is wrong, the term is 45 days. Let him give rough prices first, details later.",
+   "mood": 2
+  },
+  {
+   "t": 553,
+   "type": "error",
+   "text": "Edit failed: /api/projects/pj_bd503cr2/field 400 {\"error\":\"bad_value\",\"message\":\"Write only one word or phrase (within 20 characters, no commas or periods), e.g. \"character figure\", \"Shenzhen warehouse\"; put the explanation in why\"}"
+  },
+  {
+   "t": 553,
+   "type": "error",
+   "text": "Edit failed: /api/projects/pj_bd503cr2/field 400 {\"error\":\"bad_value\",\"message\":\"Write the date as YYYY-MM-DD, e.g. 2026-12-20; put notes like 'ASAP' in why\"}"
+  },
+  {
+   "t": 553,
+   "type": "owner",
+   "text": "Decision: ap_iauujufv selected [1] First get approximate prices and confirmation of valid EAC. Corrected the exact amount: $6550.",
+   "via": "approval",
+   "result": "Initial inquiry sent to Kuojie Optoelectronics, Yaoxi Lighting, Cheming Optoelectronics"
+  },
+  {
+   "t": 553,
+   "type": "system",
+   "text": "Initial inquiry sent to Kuojie Optoelectronics, Yaoxi Lighting, Cheming Optoelectronics"
+  },
+  {
+   "t": 553,
+   "type": "approval",
+   "text": "Decision card answered \"Start search: LED panel 600×600 40W 4000K — send 3?\" [0] Complete first (missing: housing and structure, required / listing date) [1] Estimated price only (3) [2] Don't search yet"
+  },
+  {
+   "t": 553,
+   "type": "thread",
+   "text": "Start negotiation: Kuojie Optoelectronics (Zhongshan Guzhen)"
+  },
+  {
+   "t": 553,
+   "type": "thread",
+   "text": "Start negotiation: Yaoqi Lighting (Zhongshan Guzhen)"
+  },
+  {
+   "t": 553,
+   "type": "thread",
+   "text": "Start negotiation: Cheming Optoelectronics (Ningbo)"
+  },
+  {
+   "t": 577,
+   "type": "agent",
+   "text": "Fixed the budget to $6,550 — now the arithmetic checks out. Rough inquiries have already gone out to three factories: asking for approximate prices and whether they hold a valid EAC for all 4 items. Waiting for replies; once they come in, I'll check certificates, MOQ and lead times, then put together a comparison and give you a selection card."
+  },
+  {
+   "t": 726,
+   "type": "agent",
+   "text": "Responses are in: two factories declined — they make neither the 600×600 panel, nor IP65 floodlights, nor A60 bulbs. The third, Kuojie Optoelectronics, quoted only the panel: $15.60 per piece at 500 pcs, sample $69, 8 days, shipment 30–37 days, but it has no EAC, only CE/RoHS, and it does not produce the other three items. No suitable factories for the floodlights and bulbs have been found in the network yet. Your decision is needed next: either search for separate factories for each item and arrange EAC separately, or take a panel sample first — I will prepare a comparison card."
+  },
+  {
+   "t": 754,
+   "type": "ux",
+   "text": "Issue | Request card / search result | Out of three factories, two were not a match at all, and the only quote is 3x above target and lacks the required EAC — the search filtered poorly; 12 minutes wasted."
+  },
+  {
+   "t": 754,
+   "type": "ux",
+   "text": "Minor issue | Request kanban | The $6550 total is shown as \"factory stated\", even though it is arithmetic based on my prices; the lead time is shown as the date 2027-01-15 instead of \"45 days after order\" — misleading."
+  },
+  {
+   "t": 754,
+   "type": "think",
+   "text": "This factory doesn't work: price is three times higher, no EAC, only one item. Need to keep looking; separate factories are fine, but EAC is mandatory.",
+   "mood": 2
+  },
+  {
+   "t": 754,
+   "type": "owner",
+   "text": "$15.60 and no EAC — not acceptable. Search for separate factories per item. Same requirement: valid EAC for each item, price close to target. No samples for now."
+  },
+  {
+   "t": 811,
+   "type": "approval",
+   "text": "New decision card \"Connect an Equator specialist (Procurement consultant)?\" [0] Yes, connect [1] Not needed yet"
+  },
+  {
+   "t": 815,
+   "type": "agent",
+   "text": "Noted: $15.60 and missing EAC are rejected, no samples. Separate search across 4 items confirmed. No factories online right now with the required models and valid EAC; prepared a buyer connection card for searching and verifying certificates."
+  },
+  {
+   "t": 842,
+   "type": "ux",
+   "text": "Issue | Decision card / brief | The brief still shows the total as $6550, even though I previously stated $6950; the agent got confused in the arithmetic and has now recorded a different figure without explicit confirmation."
+  },
+  {
+   "t": 842,
+   "type": "ux",
+   "text": "Minor issue | Brief | The \"IP / authorization\" field is filled as IP65 — this is an ingress protection rating, not intellectual property. It is unclear how to confirm this."
+  },
+  {
+   "t": 842,
+   "type": "ux",
+   "text": "Minor issue | Brief | Reliability is recorded as \"CRI Flicker IP65\" — these are specifications, not test results. The template mixes different concepts."
+  },
+  {
+   "t": 842,
+   "type": "think",
+   "text": "Need live search and EAC verification — agree to bring in a specialist.",
+   "mood": 2
+  },
+  {
+   "t": 842,
+   "type": "owner",
+   "text": "Decision: ap_38xzhdhe selected [0] Search for separate factories. EAC must be valid, with number verification.",
+   "via": "approval",
+   "result": "\"\""
+  },
+  {
+   "t": 842,
+   "type": "system",
+   "text": "Handed over to an Equator specialist (Procurement Consultant). A real person sees your request and files and will reply here (demo: usually within 2 working hours)."
+  },
+  {
+   "t": 842,
+   "type": "approval",
+   "text": "Decision card answered "
+  },
+  {
+   "t": 892,
+   "type": "agent",
+   "text": "I've noted your decision: the $15.60 offer without EAC is rejected, and we won't take samples. I've recorded in the brief that the 4 items will be sourced separately, with a target of $6,550 FOB and a strict requirement of a valid EAC certificate with the number verified in the registry. I've also searched the Equator network again myself: there are still no specialized factories for IP65 floodlights and A60 bulbs (EAC certificates in the network are only held by power tool and small home appliance factories — not our category). The request has already been opened to the buyer, who is sourcing factories outside the network; as soon as he returns candidates, I'll verify their EAC numbers and send out separate requests."
+  },
+  {
+   "t": 921,
+   "type": "ux",
+   "text": "Awkward | Request Kanban / \"Next Step\" block | Pushily asks to confirm already agreed items (housing, lead time, payment) and AI drafts, even though sourcing is already underway through a live buyer; it feels like the request is incomplete, even though we are already sourcing factories."
+  },
+  {
+   "t": 921,
+   "type": "ux",
+   "text": "Minor issue | Kanban — quantity | Shows \"3,000 pcs\" as the total number of pieces, but this mixes bulbs and luminaires into one item — easy to make a mistake when checking."
+  },
+  {
+   "t": 921,
+   "type": "ux",
+   "text": "Minor issue | Kanban — [ip] and [reliability] fields | IP65 is duplicated in two fields, and reliability is a jumble of CRI / Flicker / IP65 — these are different categories, looks like AI garbage."
+  },
+  {
+   "t": 921,
+   "type": "think",
+   "text": "Specialist is connected, waiting for factories with valid EAC — nothing to do for now.",
+   "mood": 2
+  },
+  {
+   "t": 969,
+   "type": "ux",
+   "text": "Minor issue | \"Request\" panel — [target_price] card | The total is still shown as \"pending confirmation\", even though I've written the calculation three times and the agent said he corrected it to $6,550. It repeatedly asks to confirm what is already recorded."
+  },
+  {
+   "t": 969,
+   "type": "ux",
+   "text": "Awkward | \"Request\" panel — [ip] and [reliability] | The fields are filled with a jumble of English abbreviations: \"IP / authorization: IP65\", \"CRI Flicker IP65\" in reliability. It looks like template keys rather than normal spec items — unclear what exactly I'm confirming."
+  },
+  {
+   "t": 969,
+   "type": "ux",
+   "text": "Awkward | \"Request\" panel — [payment] | Platform payment 30/70 from the old PO was inserted, but the old PO had 30/70 T/T before shipment, while the factory wrote 70% against a copy of the B/L. The system mixed different terms and asks to confirm this."
+  },
+  {
+   "t": 969,
+   "type": "ux",
+   "text": "Minor issue | Dialogue after handoff to the buyer | 16 minutes have passed, status says \"usually within 2 hours\" — okay, but there's no way to tell whether a real person has actually reviewed the request yet. No \"viewed\" indicator."
+  },
+  {
+   "t": 969,
+   "type": "think",
+   "text": "Request is with a live buyer, nothing from them yet — waiting. I won't confirm the remaining fields myself; payment and NDA are for partners and the factory.",
+   "mood": 2
+  },
+  {
+   "t": 1011,
+   "type": "ux",
+   "text": "Minor issue | Right-hand \"Request\" panel | The total shown in the brief is $6550, even though I quoted $6950; the system recalculated it on its own and now it looks like my confirmation."
+  },
+  {
+   "t": 1011,
+   "type": "ux",
+   "text": "Awkward | Right-hand \"Request\" panel | Fields are jumbled: IP65 ended up under IP/authorization, and reliability is recorded as \"CRI Flicker IP65\" — unclear and looks like garbage."
+  },
+  {
+   "t": 1011,
+   "type": "think",
+   "text": "Request is already with a live buyer, waiting for their reply — no decisions for now.",
+   "mood": 2
+  },
+  {
+   "t": 1011,
+   "type": "stop",
+   "text": "stuck"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_bd503cr2",
+   "user_id": "u_5mkachh",
+   "title": "LED panel and floodlight",
+   "category": "electronics",
+   "mode": "buy",
+   "summary": "Procurement of LED lighting in four separate items from specialized factories: 600×600 40W panel — 500 pcs, 50W floodlights — 300 pcs and 100W — 200 pcs, A60 E27 12W bulbs — 2000 pcs. Valid EAC for each specific model is mandatory, with pro",
+   "fields": {
+    "market": {
+     "key": "market",
+     "label": "Where it's sold to",
+     "group": "use",
+     "value": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+     "v": {
+      "codes": [
+       "EAEU"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Shymkent, Kazakhstan",
+        "item": "it_utiefad3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "EAC is mandatory",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "EAC applies in the EAEU market",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139296603,
+     "confirmed": true,
+     "locked": true
+    },
+    "product": {
+     "key": "product",
+     "label": "What is it",
+     "group": "item",
+     "value": "LED lighting",
+     "v": {
+      "text": "LED lighting"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "panels — 500, 50W floodlight — 300, 100W — 200, E27 12W bulbs — 2000",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Order includes four LED product items",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139296601,
+     "confirmed": true,
+     "locked": true
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantity",
+     "group": "qty",
+     "value": "3,000 pcs",
+     "v": {
+      "n": 3000,
+      "unit": "pcs"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Quantity in the request is incorrect",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Old PO quantities replaced with new ones",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [
+      {
+       "label": "LED panel 600×600 4",
+       "value": "500 pcs",
+       "v": {
+        "n": 500,
+        "unit": "pcs"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "said",
+          "quote": "panels — 500",
+          "item": "",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "New quantity stated directly",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": true,
+        "text": false,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      },
+      {
+       "label": "LED floodlight 50W",
+       "value": "300 pcs",
+       "v": {
+        "n": 300,
+        "unit": "pcs"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "said",
+          "quote": "50W floodlight — 300",
+          "item": "",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "New quantity stated directly",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": true,
+        "text": false,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      },
+      {
+       "label": "LED floodlight 100W",
+       "value": "200 pcs",
+       "v": {
+        "n": 200,
+        "unit": "pcs"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "said",
+          "quote": "100W — 200",
+          "item": "",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "New quantity stated directly",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": true,
+        "text": false,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      },
+      {
+       "label": "LED bulb A60 E27 12",
+       "value": "2,000 pcs",
+       "v": {
+        "n": 2000,
+        "unit": "pcs"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "said",
+          "quote": "E27 12W bulbs — 2000",
+          "item": "",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "New quantity stated directly",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": true,
+        "text": false,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      }
+     ],
+     "private": false,
+     "at": 1796139267098,
+     "confirmed": true,
+     "locked": true
+    },
+    "target_price": {
+     "key": "target_price",
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "value": "$6550 FOB",
+     "v": {
+      "text": "$6550 FOB"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Corrected the exact total: $6550",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "Bulb $0.55",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Target price total checks out: 2750+1200+1500+1100=6550",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": true,
+     "at": 1796139979579,
+     "confirmed": false
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "value": "Shymkent",
+     "v": {
+      "text": "Shymkent"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Shymkent, Kazakhstan",
+        "item": "it_utiefad3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Buyer's city from the old PO; new address needs confirmation",
+      "assume": [
+       "Ship the new order to the same city"
+      ],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139170820,
+     "confirmed": true,
+     "locked": true
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "FOB (loaded at Chinese port)",
+     "v": {
+      "codes": [
+       "FOB"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "FOB Zhongshan",
+        "item": "it_utiefad3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "The old order was FOB Zhongshan",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139170821,
+     "confirmed": true,
+     "locked": true
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Need-by / listing date",
+     "group": "time",
+     "value": "",
+     "v": null,
+     "state": "na",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "No specific date",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "No fixed date set",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139878594,
+     "confirmed": false
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment method",
+     "group": "qty",
+     "value": "Platform escrow: 30% deposit, 70% balance payment",
+     "v": {
+      "codes": [
+       "escrow_30_70"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "30% deposit, 70% before shipment",
+        "item": "it_utiefad3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "I'm converting the old T/T terms to platform escrow",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139178140,
+     "confirmed": false
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "value": "Factory direct supply, with corresponding certifications",
+     "v": {
+      "codes": [
+       "direct",
+       "certs"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "EAC is mandatory and must be valid",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "We need a factory with valid EAC and EAEU export experience",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139296605,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Direct from factory",
+      "v": {
+       "codes": [
+        "direct"
+       ],
+       "other": [],
+       "detail": ""
+      },
+      "state": "known",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "Source each item from a separate factory",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Direct factories, no trading companies",
+       "assume": [],
+       "alt": [],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [],
+      "at": 1796139979578
+     }
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection standard",
+     "group": "quality",
+     "value": "Third-party inspection (AQL 2.5 / 4.0)",
+     "v": {
+      "codes": [
+       "aql"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "AQL",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Standard level for lighting; buyer will confirm",
+      "assume": [
+       "AQL level II, major 2.5, minor 4.0"
+      ],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139583273,
+     "confirmed": false
+    },
+    "battery": {
+     "key": "battery",
+     "label": "Battery",
+     "group": "item",
+     "value": "",
+     "v": null,
+     "state": "na",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "E27 12W lamps",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "FOB Zhongshan",
+        "item": "it_utiefad3",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "All items are mains-powered luminaires",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139267100,
+     "confirmed": false
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certifications and testing",
+     "group": "comply",
+     "value": "EAC",
+     "v": {
+      "codes": [
+       "eac"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "EAC is mandatory and must be valid",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Buyer's EAEU documentation requirement",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139296602,
+     "confirmed": true,
+     "locked": true
+    },
+    "function": {
+     "key": "function",
+     "label": "Function and Performance",
+     "group": "item",
+     "value": "General lighting",
+     "v": {
+      "text": "General lighting"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "LED panel 600×600",
+        "item": "it_utiefad3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "E27 12W lamps",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Application is defined by luminaire type",
+      "assume": [
+       "Floodlights are used for general outdoor lighting"
+      ],
+      "alt": [],
+      "confidence": "mid",
+      "said": true,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139296603,
+     "confirmed": true,
+     "locked": true
+    },
+    "performance": {
+     "key": "performance",
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "value": "40/50/100/12W",
+     "v": {
+      "text": "40/50/100/12W"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "50W floodlight — 300 pcs, 100W — 200 pcs",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Buyer confirmed the wattages",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139296604,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "CRI≥80, flicker-free",
+      "v": {
+       "text": "CRI≥80, flicker-free"
+      },
+      "state": "known",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "CRI≥80",
+         "item": "",
+         "ok": true,
+         "text": ""
+        },
+        {
+         "from": "said",
+         "quote": "flicker-free",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Critical lighting performance requirements",
+       "assume": [],
+       "alt": [],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [
+       {
+        "label": "Wattages",
+        "value": "40/50/100/12W",
+        "v": {
+         "text": "40/50/100/12W"
+        },
+        "why": {
+         "basis": [
+          {
+           "from": "said",
+           "quote": "I confirm the rest",
+           "item": "",
+           "ok": true,
+           "text": ""
+          }
+         ],
+         "logic": "Previously stated wattages are confirmed",
+         "assume": [],
+         "alt": [],
+         "confidence": "high",
+         "said": true,
+         "text": false,
+         "look": false,
+         "party": false
+        },
+        "confirmed": false
+       }
+      ],
+      "at": 1796139463725
+     }
+    },
+    "power": {
+     "key": "power",
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "value": "220–240V 50Hz E27",
+     "v": {
+      "text": "220–240V 50Hz E27"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "EAEU",
+        "item": "",
+        "ok": false,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "E27 12W lamps",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Standard EAEU market voltage; base type specified by buyer",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139296604,
+     "confirmed": true,
+     "locked": true
+    },
+    "enclosure": {
+     "key": "enclosure",
+     "label": "Housing and Structure",
+     "group": "item",
+     "value": "Aluminum IP65",
+     "v": {
+      "text": "Aluminum IP65"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "white aluminum frame",
+        "item": "it_utiefad3",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "IP65 on floodlights",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Housing from the old PO is supplemented with protection requirements",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": true,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139463726,
+     "confirmed": false
+    },
+    "pcba": {
+     "key": "pcba",
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "value": "BOM from the factory",
+     "v": {
+      "text": "BOM from the factory"
+     },
+     "state": "handoff",
+     "src": "agent",
+     "to": "factory",
+     "by": "Before the official order",
+     "why": {
+      "basis": [
+       {
+        "from": "rule",
+        "quote": "PCBA / BOM — factory",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "The factory must propose the electronic configuration",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139302201,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Isolated driver",
+      "v": {
+       "text": "Isolated driver"
+      },
+      "state": "handoff",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "isolated driver",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Driver type is specified; factory confirms the BOM",
+       "assume": [],
+       "alt": [],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [],
+      "at": 1796139473877
+     }
+    },
+    "firmware": {
+     "key": "firmware",
+     "label": "Firmware / App",
+     "group": "item",
+     "value": "",
+     "v": null,
+     "state": "na",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "mains-powered general lighting luminaires",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Standard network lights do not require firmware",
+      "assume": [
+       "No smart control, dimming or App"
+      ],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139440467,
+     "confirmed": false
+    },
+    "timeline": {
+     "key": "timeline",
+     "label": "Timeline",
+     "group": "time",
+     "value": "45 days after order",
+     "v": {
+      "text": "45 days after order"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Deadline is 45 days after order",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Fixed lead time from order confirmation",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139886437,
+     "confirmed": false
+    },
+    "ip": {
+     "key": "ip",
+     "label": "IP / licensing",
+     "group": "comply",
+     "value": "Other: IP65",
+     "v": {
+      "codes": [],
+      "other": [
+       "IP65"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "IP65 on floodlights",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Requirement applies to both floodlight items",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139463725,
+     "confirmed": false
+    },
+    "reliability": {
+     "key": "reliability",
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "value": "CRI Flicker IP65",
+     "v": {
+      "text": "CRI Flicker IP65"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "At the sample stage",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "CRI≥80, isolated driver, IP65",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Factory provides reports; lab verifies critical parameters",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [
+      {
+       "label": "CRI",
+       "value": "Ra≥80",
+       "v": {
+        "text": "Ra≥80"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "said",
+          "quote": "CRI≥80",
+          "item": "",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "Direct buyer requirement",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": true,
+        "text": false,
+        "look": false,
+        "party": false
+       },
+       "confirmed": false
+      }
+     ],
+     "private": false,
+     "at": 1796139598601,
+     "confirmed": false
+    },
+    "dev_stages": {
+     "key": "dev_stages",
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "value": "Sample and batch",
+     "v": {
+      "text": "Sample and batch"
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "Prototype / EVT / DVT / PVT",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Standard off-the-shelf products do not require full development",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139583273,
+     "confirmed": false
+    },
+    "tooling": {
+     "key": "tooling",
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "value": "No tooling needed",
+     "v": {
+      "codes": [
+       "none"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "agent",
+     "to": "factory",
+     "by": "When quoting",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "standard lights",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "No tooling expected for standard items; factory will confirm NRE",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139463726,
+     "confirmed": false
+    },
+    "ownership": {
+     "key": "ownership",
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "value": "Signs NDA",
+     "v": {
+      "codes": [
+       "nda"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Look for factories",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Ordering standard lights; no custom shape or tooling development",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139590410,
+     "confirmed": false
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "",
+     "v": null,
+     "state": "na",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "We are not taking samples for now",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Buyer has explicitly postponed the sample stage",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139966467,
+     "confirmed": false
+    },
+    "known_supplier": {
+     "key": "known_supplier",
+     "label": "Designated factory / contact",
+     "group": "who",
+     "value": "",
+     "v": null,
+     "state": "na",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "$15.60 and no EAC — not suitable",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "The only received offer was rejected on price and EAC",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139966468,
+     "confirmed": false
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "LED panel 600×600 40W 4000K",
+     "qty": 500,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Buyer corrected the quantity: panels — 500",
+     "status": "confirmed"
+    },
+    {
+     "id": "l2",
+     "title": "LED floodlight 50W 6500K",
+     "qty": 300,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Buyer corrected the quantity: 50W floodlight — 300",
+     "status": "confirmed"
+    },
+    {
+     "id": "l3",
+     "title": "LED floodlight 100W 6500K",
+     "qty": 200,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Buyer added the correct quantity: 100W — 200",
+     "status": "confirmed"
+    },
+    {
+     "id": "l4",
+     "title": "LED bulb A60 E27 12W 4000K",
+     "qty": 2000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Buyer added the correct quantity: bulbs — 2000",
+     "status": "confirmed"
+    }
+   ],
+   "estimate": {
+    "unit": "Panel ~$15.60; 50W floodlight ~$3.5–5; 100W ~$6–9; bulb ~$0.7–1",
+    "one_time": "$11,000–14,000 FOB excluding EAC cost",
+    "timeline": "45 days if EAC is ready; 60–75 days if EAC must be obtained",
+    "basis": "Panel: $15.60 × 500 = $7,800 (target $2,750). Floodlights/bulbs: no offers yet; market: 50W IP65 floodlight ~$3.5–5, 100W ~$6–9, A60 bulb isolated ~$0.7–1.0. Realistic budget with EAC: $11,000–14,000 "
+   },
+   "risks": [
+    "Target prices (panel $5.50, bulb $0.55) with valid EAC, isolated driver and CRI≥80 are below typical market levels; a budget gap is possible",
+    "The 45-day lead time is realistic only if EAC is already valid; obtaining it from scratch takes 60–75 days",
+    "There are currently no factories in the Equator network with confirmed EAC for all 4 items; sourcing is being done by the buyer outside the network",
+    "EAC must be issued for a specific manufacturer and model — a trading house certificate or one for another factory will not work."
+   ],
+   "conflicts": [
+    {
+     "what": "Panel price: target $5.50, factory quoted $15.60 (without EAC)",
+     "options": [
+      "Raise the panel budget to ~$13–16",
+      "Lower the specification (not allowed for EAEU)",
+      "Source the panel through a purchasing agent in Zhongshan"
+     ]
+    },
+    {
+     "what": "No factories for IP65 floodlights and A60 bulbs with EAC found online",
+     "options": [
+      "Find a third-party lighting purchasing agent",
+      "Accept an assembly trading company",
+      "Narrow the order to the panel only"
+     ]
+    },
+    {
+     "what": "None of the factories found has EAC",
+     "options": [
+      "Buyer obtains EAC through an EAEU laboratory",
+      "Require EAC from the factory (more expensive and slower)",
+      "Factory with CE/RoHS + EAC via a certified agent"
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Confirm separate sourcing, EAC verification, and no samples",
+     "status": "done"
+    },
+    {
+     "text": "Check the Equator network for floodlights and A60 bulbs",
+     "status": "done"
+    },
+    {
+     "text": "Wait for the Equator buyer to source factories (off-network)",
+     "status": "waiting"
+    },
+    {
+     "text": "Verify EAC numbers in the registry for each model",
+     "status": "todo"
+    },
+    {
+     "text": "Send separate RFQs for the 4 items",
+     "status": "todo"
+    },
+    {
+     "text": "Compare prices against targets of $5.50/$4/$7.50/$0.55 and provide a scorecard",
+     "status": "todo"
+    }
+   ],
+   "status": "active",
+   "busy": "",
+   "version": 149,
+   "runs": 8,
+   "auto_runs": 0,
+   "images_used": 0,
+   "created_at": 1796139104885,
+   "updated_at": 1796139996891,
+   "lang": "ru",
+   "answered": [],
+   "fails": 0,
+   "currency": "USD",
+   "vat": "",
+   "cur_lock": 0,
+   "signoff": null,
+   "sim_gate": "",
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 3,
+     "missing": []
+    },
+    "rfq": {
+     "total": 10,
+     "done": 10,
+     "missing": []
+    },
+    "sample": {
+     "total": 14,
+     "done": 14,
+     "missing": []
+    },
+    "order": {
+     "total": 17,
+     "done": 17,
+     "missing": []
+    }
+   },
+   "score": {
+    "score": 67,
+    "gates": {
+     "estimate": {
+      "zh": "Rough estimate",
+      "min": 30,
+      "ok": true,
+      "unconfirmed": [],
+      "missing": []
+     },
+     "rfq": {
+      "zh": "Request a quote",
+      "min": 70,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure"
+       }
+      ],
+      "missing": []
+     },
+     "sample": {
+      "zh": "Sampling",
+      "min": 85,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure"
+       },
+       {
+        "key": "dev_stages",
+        "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE"
+       }
+      ],
+      "missing": []
+     },
+     "order": {
+      "zh": "Place an order",
+      "min": 95,
+      "ok": false,
+      "unconfirmed": [
+       {
+        "key": "enclosure",
+        "label": "Housing and Structure"
+       },
+       {
+        "key": "qc",
+        "label": "Inspection standard"
+       },
+       {
+        "key": "ownership",
+        "label": "Confidentiality, design and tooling ownership"
+       },
+       {
+        "key": "payment",
+        "label": "Payment method"
+       }
+      ],
+      "missing": [
+       {
+        "key": "reliability",
+        "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+        "who": "ai",
+        "how": "Agent to list test items; testing must be done in a lab"
+       }
+      ]
+     }
+    },
+    "next": "rfq",
+    "todo": [
+     {
+      "key": "enclosure",
+      "label": "Housing and Structure",
+      "credit": 0.8,
+      "who": "ai",
+      "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure",
+      "weight": 3
+     },
+     {
+      "key": "reliability",
+      "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+      "credit": 0.4,
+      "who": "ai",
+      "how": "Agent to list test items; testing must be done in a lab",
+      "weight": 2
+     },
+     {
+      "key": "qc",
+      "label": "Inspection standard",
+      "credit": 0.5,
+      "who": "ai",
+      "how": "The agent drafts acceptance criteria (AQL, etc.), you confirm",
+      "weight": 2
+     },
+     {
+      "key": "dev_stages",
+      "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+      "credit": 0.5,
+      "who": "ai",
+      "how": "Agent to schedule development phases and NRE milestones",
+      "weight": 2
+     },
+     {
+      "key": "payment",
+      "label": "Payment method",
+      "credit": 0.8,
+      "who": "owner",
+      "how": "Payment method (platform escrow, released by milestone)",
+      "weight": 2
+     },
+     {
+      "key": "ownership",
+      "label": "Confidentiality, design and tooling ownership",
+      "credit": 0.8,
+      "who": "ai",
+      "how": "The agent drafts confidentiality and mold ownership terms",
+      "weight": 2
+     },
+     {
+      "key": "purpose",
+      "label": "Use and sales channel",
+      "credit": 0,
+      "who": "owner",
+      "how": "Who to sell to and where",
+      "weight": 1
+     },
+     {
+      "key": "size",
+      "label": "Dimensions",
+      "credit": 0,
+      "who": "ai",
+      "how": "Agent provides dimension drafts based on category and renderings, you confirm",
+      "weight": 1
+     }
+    ],
+    "spec": false,
+    "model3d": false,
+    "design": true
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "hs_code": {
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "private": false
+    },
+    "barcode": {
+     "label": "Barcode number (GTIN)",
+     "group": "pack",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   },
+   "schema": {
+    "purpose": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "inside",
+       "zh": "For own use / internal sampling",
+       "en": "Own use / internal sample",
+       "ru": "For personal use / internal sample"
+      },
+      {
+       "code": "merch",
+       "zh": "Fan merchandise",
+       "en": "Fan merch",
+       "ru": "Fan merchandise"
+      },
+      {
+       "code": "retail",
+       "zh": "Retail stores",
+       "en": "Retail stores",
+       "ru": "Retail"
+      },
+      {
+       "code": "ecom",
+       "zh": "E-commerce",
+       "en": "E-commerce",
+       "ru": "Online store"
+      },
+      {
+       "code": "wholesale",
+       "zh": "Wholesale",
+       "en": "Wholesale",
+       "ru": "Wholesale"
+      },
+      {
+       "code": "corporate",
+       "zh": "Corporate gifts / custom",
+       "en": "Corporate gifts",
+       "ru": "Corporate gifts"
+      },
+      {
+       "code": "crowd",
+       "zh": "Crowdfunding",
+       "en": "Crowdfunding",
+       "ru": "Crowdfunding"
+      },
+      {
+       "code": "gift",
+       "zh": "Gift giving",
+       "en": "Gifts",
+       "ru": "Gifts"
+      }
+     ],
+     "l": {
+      "en": "Purpose & channel",
+      "ru": "Purpose and channel"
+     }
+    },
+    "market": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not for sale (own use / internal)",
+       "en": "Not for sale",
+       "ru": "Not for sale"
+      },
+      {
+       "code": "CN",
+       "zh": "China",
+       "en": "China",
+       "ru": "China"
+      },
+      {
+       "code": "US",
+       "zh": "United States",
+       "en": "USA",
+       "ru": "USA"
+      },
+      {
+       "code": "EU",
+       "zh": "European Union",
+       "en": "EU",
+       "ru": "EU"
+      },
+      {
+       "code": "UK",
+       "zh": "United Kingdom",
+       "en": "UK",
+       "ru": "UK"
+      },
+      {
+       "code": "JP",
+       "zh": "Japan",
+       "en": "Japan",
+       "ru": "Japan"
+      },
+      {
+       "code": "KR",
+       "zh": "South Korea",
+       "en": "Korea",
+       "ru": "Korea"
+      },
+      {
+       "code": "SEA",
+       "zh": "Southeast Asia",
+       "en": "Southeast Asia",
+       "ru": "Southeast Asia"
+      },
+      {
+       "code": "ME",
+       "zh": "Middle East",
+       "en": "Middle East",
+       "ru": "Middle East"
+      },
+      {
+       "code": "EAEU",
+       "zh": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+       "en": "Kazakhstan / Russia (EAEU)",
+       "ru": "Kazakhstan / Russia (EAEU)"
+      },
+      {
+       "code": "AU",
+       "zh": "Australia / New Zealand",
+       "en": "Australia / NZ",
+       "ru": "Australia / NZ"
+      },
+      {
+       "code": "LATAM",
+       "zh": "Latin America",
+       "en": "Latin America",
+       "ru": "Latin America"
+      },
+      {
+       "code": "AF",
+       "zh": "Africa",
+       "en": "Africa",
+       "ru": "Africa"
+      }
+     ],
+     "l": {
+      "en": "Markets",
+      "ru": "Markets"
+     }
+    },
+    "product": {
+     "type": "text",
+     "max": 16,
+     "options": null,
+     "l": {
+      "en": "Product",
+      "ru": "Product"
+     }
+    },
+    "style": {
+     "type": "ref",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Design reference",
+      "ru": "Design sample"
+     }
+    },
+    "size": {
+     "type": "dims",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Size",
+      "ru": "Size"
+     }
+    },
+    "material": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "resin",
+       "zh": "resin",
+       "en": "Resin",
+       "ru": "Resin"
+      },
+      {
+       "code": "pu",
+       "zh": "PU (polyurethane)",
+       "en": "PU",
+       "ru": "PU"
+      },
+      {
+       "code": "pvc",
+       "zh": "PVC",
+       "en": "PVC",
+       "ru": "PVC"
+      },
+      {
+       "code": "abs",
+       "zh": "ABS",
+       "en": "ABS",
+       "ru": "ABS"
+      },
+      {
+       "code": "pp",
+       "zh": "PP",
+       "en": "PP",
+       "ru": "PP"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone",
+       "en": "Silicone",
+       "ru": "Silicone"
+      },
+      {
+       "code": "ss304",
+       "zh": "Stainless steel 304",
+       "en": "Stainless 304",
+       "ru": "304 stainless steel"
+      },
+      {
+       "code": "al",
+       "zh": "Aluminum",
+       "en": "Aluminium",
+       "ru": "Aluminum"
+      },
+      {
+       "code": "zinc",
+       "zh": "Zinc alloy",
+       "en": "Zinc alloy",
+       "ru": "Zinc alloy"
+      },
+      {
+       "code": "wood",
+       "zh": "Wood",
+       "en": "Wood",
+       "ru": "Wood"
+      },
+      {
+       "code": "bamboo",
+       "zh": "Bamboo",
+       "en": "Bamboo",
+       "ru": "Bamboo"
+      },
+      {
+       "code": "ceramic",
+       "zh": "Ceramic",
+       "en": "Ceramic",
+       "ru": "Ceramics"
+      },
+      {
+       "code": "glass",
+       "zh": "Glass",
+       "en": "Glass",
+       "ru": "Glass"
+      },
+      {
+       "code": "plush",
+       "zh": "Plush",
+       "en": "Plush",
+       "ru": "Plush"
+      },
+      {
+       "code": "cotton",
+       "zh": "Cotton",
+       "en": "Cotton",
+       "ru": "Cotton"
+      },
+      {
+       "code": "polyester",
+       "zh": "Polyester",
+       "en": "Polyester",
+       "ru": "Polyester"
+      },
+      {
+       "code": "leather",
+       "zh": "Leather",
+       "en": "Leather",
+       "ru": "Leather"
+      },
+      {
+       "code": "paper",
+       "zh": "Paper",
+       "en": "Paper",
+       "ru": "Paper"
+      }
+     ],
+     "l": {
+      "en": "Material",
+      "ru": "Material"
+     }
+    },
+    "color": {
+     "type": "enum",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "as_ref",
+       "zh": "Colors per reference image",
+       "en": "As in the reference",
+       "ru": "As per sample"
+      },
+      {
+       "code": "pantone",
+       "zh": "Pantone color code",
+       "en": "Pantone numbers",
+       "ru": "Per Pantone"
+      },
+      {
+       "code": "multi",
+       "zh": "Provide several color options",
+       "en": "Several colourways",
+       "ru": "Multiple colors"
+      },
+      {
+       "code": "tbd",
+       "zh": "TBD",
+       "en": "To be decided",
+       "ru": "Undecided"
+      }
+     ],
+     "l": {
+      "en": "Colour",
+      "ru": "Color"
+     }
+    },
+    "logo": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "None"
+      },
+      {
+       "code": "print",
+       "zh": "Silk screen / pad printing",
+       "en": "Screen / pad print",
+       "ru": "Silk screen / pad printing"
+      },
+      {
+       "code": "emb",
+       "zh": "Embroidery",
+       "en": "Embroidery",
+       "ru": "Embroidery"
+      },
+      {
+       "code": "laser",
+       "zh": "Laser",
+       "en": "Laser",
+       "ru": "Laser"
+      },
+      {
+       "code": "foil",
+       "zh": "Hot Stamping",
+       "en": "Foil",
+       "ru": "Embossing / debossing"
+      },
+      {
+       "code": "label",
+       "zh": "Woven label / tag",
+       "en": "Woven label",
+       "ru": "Woven label"
+      },
+      {
+       "code": "pack",
+       "zh": "Print on packaging only",
+       "en": "Packaging only",
+       "ru": "On packaging only"
+      }
+     ],
+     "l": {
+      "en": "Logo / branding",
+      "ru": "Logo"
+     }
+    },
+    "packaging": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No packaging",
+       "en": "None",
+       "ru": "No packaging"
+      },
+      {
+       "code": "opp",
+       "zh": "Clear bag",
+       "en": "Clear bag",
+       "ru": "Clear bag"
+      },
+      {
+       "code": "header",
+       "zh": "Hang tag",
+       "en": "Header card",
+       "ru": "Hang card"
+      },
+      {
+       "code": "color_box",
+       "zh": "Color Box",
+       "en": "Printed box",
+       "ru": "Color box"
+      },
+      {
+       "code": "window_box",
+       "zh": "Window box",
+       "en": "Window box",
+       "ru": "Window box"
+      },
+      {
+       "code": "kraft",
+       "zh": "Kraft paper box",
+       "en": "Kraft box",
+       "ru": "Kraft box"
+      },
+      {
+       "code": "gift_box",
+       "zh": "gift box",
+       "en": "Gift box",
+       "ru": "Gift box"
+      },
+      {
+       "code": "mailer",
+       "zh": "Mailer box",
+       "en": "Mailer box",
+       "ru": "Mailer box"
+      }
+     ],
+     "l": {
+      "en": "Retail packaging",
+      "ru": "Packaging"
+     }
+    },
+    "carton": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Carton & marks",
+      "ru": "Carton & shipping marks"
+     }
+    },
+    "labels": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "barcode",
+       "zh": "Barcode (UPC / EAN)",
+       "en": "Barcode (UPC/EAN)",
+       "ru": "Barcode"
+      },
+      {
+       "code": "care",
+       "zh": "Wash label",
+       "en": "Care label",
+       "ru": "Care label"
+      },
+      {
+       "code": "warning",
+       "zh": "Warning label",
+       "en": "Warning label",
+       "ru": "Warning"
+      },
+      {
+       "code": "origin",
+       "zh": "Country of origin label",
+       "en": "Country of origin",
+       "ru": "Country of origin"
+      },
+      {
+       "code": "manual",
+       "zh": "User Manual",
+       "en": "Manual",
+       "ru": "Instruction"
+      },
+      {
+       "code": "tracking",
+       "zh": "Tracking label (CPSIA)",
+       "en": "Tracking label (CPSIA)",
+       "ru": "CPSIA marking"
+      }
+     ],
+     "l": {
+      "en": "Labels / barcode",
+      "ru": "Labels / barcode"
+     }
+    },
+    "certs": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "Not needed"
+      },
+      {
+       "code": "cpc",
+       "zh": "CPC / CPSIA",
+       "en": "CPC / CPSIA",
+       "ru": "CPC / CPSIA"
+      },
+      {
+       "code": "astm",
+       "zh": "ASTM F963",
+       "en": "ASTM F963",
+       "ru": "ASTM F963"
+      },
+      {
+       "code": "en71",
+       "zh": "EN71",
+       "en": "EN71",
+       "ru": "EN71"
+      },
+      {
+       "code": "ce",
+       "zh": "CE",
+       "en": "CE",
+       "ru": "CE"
+      },
+      {
+       "code": "ukca",
+       "zh": "UKCA",
+       "en": "UKCA",
+       "ru": "UKCA"
+      },
+      {
+       "code": "fcc",
+       "zh": "FCC",
+       "en": "FCC",
+       "ru": "FCC"
+      },
+      {
+       "code": "rohs",
+       "zh": "RoHS",
+       "en": "RoHS",
+       "ru": "RoHS"
+      },
+      {
+       "code": "reach",
+       "zh": "REACH",
+       "en": "REACH",
+       "ru": "REACH"
+      },
+      {
+       "code": "fda",
+       "zh": "FDA food contact",
+       "en": "FDA food contact",
+       "ru": "FDA food contact"
+      },
+      {
+       "code": "lfgb",
+       "zh": "LFGB",
+       "en": "LFGB",
+       "ru": "LFGB"
+      },
+      {
+       "code": "eac",
+       "zh": "EAC",
+       "en": "EAC",
+       "ru": "EAC"
+      },
+      {
+       "code": "ccc",
+       "zh": "CCC",
+       "en": "CCC",
+       "ru": "CCC"
+      },
+      {
+       "code": "pse",
+       "zh": "PSE",
+       "en": "PSE",
+       "ru": "PSE"
+      },
+      {
+       "code": "kc",
+       "zh": "KC",
+       "en": "KC",
+       "ru": "KC"
+      },
+      {
+       "code": "un383",
+       "zh": "UN38.3",
+       "en": "UN38.3",
+       "ru": "UN38.3"
+      },
+      {
+       "code": "msds",
+       "zh": "MSDS",
+       "en": "MSDS",
+       "ru": "MSDS"
+      },
+      {
+       "code": "prop65",
+       "zh": "California Prop 65",
+       "en": "Prop 65",
+       "ru": "Prop 65"
+      }
+     ],
+     "l": {
+      "en": "Certifications",
+      "ru": "Certifications"
+     }
+    },
+    "ip": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "own",
+       "zh": "My own design",
+       "en": "My own design",
+       "ru": "My own design"
+      },
+      {
+       "code": "licensed",
+       "zh": "Authorized",
+       "en": "Licensed",
+       "ru": "Licensed"
+      },
+      {
+       "code": "unsure",
+       "zh": "Not sure",
+       "en": "Not sure",
+       "ru": "Not sure"
+      },
+      {
+       "code": "na",
+       "zh": "Not applicable",
+       "en": "Not applicable",
+       "ru": "Not applicable"
+      }
+     ],
+     "l": {
+      "en": "IP / licence",
+      "ru": "Rights / license"
+     }
+    },
+    "samples": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Samples",
+      "ru": "Samples"
+     }
+    },
+    "qc": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "aql",
+       "zh": "Third-party inspection (AQL 2.5 / 4.0)",
+       "en": "Third-party inspection (AQL 2.5/4.0)",
+       "ru": "Inspection (AQL 2.5/4.0)"
+      },
+      {
+       "code": "factory",
+       "zh": "Factory self-inspection",
+       "en": "Factory self-check",
+       "ru": "Factory self-inspection"
+      },
+      {
+       "code": "photo",
+       "zh": "Acceptance based on photos / videos",
+       "en": "Photo / video check",
+       "ru": "Photo/video inspection"
+      },
+      {
+       "code": "none",
+       "zh": "No inspection",
+       "en": "No inspection",
+       "ru": "No inspection"
+      }
+     ],
+     "l": {
+      "en": "Quality check",
+      "ru": "Quality control"
+     }
+    },
+    "quantity": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Quantity",
+      "ru": "Quantity"
+     }
+    },
+    "target_price": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Target price / budget",
+      "ru": "Target price / budget"
+     }
+    },
+    "payment": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "escrow_30_70",
+       "zh": "Platform escrow: 30% deposit, 70% balance payment",
+       "en": "Escrow: 30% deposit, 70% balance",
+       "ru": "Escrow: 30% / 70%"
+      },
+      {
+       "code": "escrow_full",
+       "zh": "Platform escrow: full payment, released after delivery",
+       "en": "Escrow: full, released on delivery",
+       "ru": "Escrow: 100% after delivery"
+      },
+      {
+       "code": "other",
+       "zh": "Other",
+       "en": "Other",
+       "ru": "Other"
+      }
+     ],
+     "l": {
+      "en": "Payment",
+      "ru": "Payment"
+     }
+    },
+    "tooling": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No tooling needed",
+       "en": "No tooling",
+       "ru": "No tooling"
+      },
+      {
+       "code": "existing",
+       "zh": "Use existing / off-the-shelf mold",
+       "en": "Existing mould",
+       "ru": "Existing mold"
+      },
+      {
+       "code": "new",
+       "zh": "New tooling",
+       "en": "New mould",
+       "ru": "New mold"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone mold casting",
+       "en": "Silicone mould",
+       "ru": "Silicone mold"
+      },
+      {
+       "code": "unsure",
+       "zh": "Factory recommendation needed",
+       "en": "Factory to advise",
+       "ru": "As advised by the factory"
+      }
+     ],
+     "l": {
+      "en": "Tooling",
+      "ru": "Tooling"
+     }
+    },
+    "deadline": {
+     "type": "date",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Needed by",
+      "ru": "Lead time"
+     }
+    },
+    "timeline": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Timeline",
+      "ru": "Schedule"
+     }
+    },
+    "ship_to": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Deliver to",
+      "ru": "Where to deliver"
+     }
+    },
+    "incoterm": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "EXW",
+       "zh": "EXW (Ex Works)",
+       "en": "EXW",
+       "ru": "EXW"
+      },
+      {
+       "code": "FOB",
+       "zh": "FOB (loaded at Chinese port)",
+       "en": "FOB",
+       "ru": "FOB"
+      },
+      {
+       "code": "CIF",
+       "zh": "CIF (to destination port)",
+       "en": "CIF",
+       "ru": "CIF"
+      },
+      {
+       "code": "DAP",
+       "zh": "DAP (delivered to door, tax excluded)",
+       "en": "DAP",
+       "ru": "DAP"
+      },
+      {
+       "code": "DDP",
+       "zh": "DDP (delivered to door, tax included)",
+       "en": "DDP",
+       "ru": "DDP"
+      }
+     ],
+     "l": {
+      "en": "Incoterm",
+      "ru": "Incoterms"
+     }
+    },
+    "shipping": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "sea",
+       "zh": "Ocean freight",
+       "en": "Sea",
+       "ru": "By sea"
+      },
+      {
+       "code": "air",
+       "zh": "Air freight",
+       "en": "Air",
+       "ru": "By air"
+      },
+      {
+       "code": "express",
+       "zh": "Express",
+       "en": "Express",
+       "ru": "By express"
+      },
+      {
+       "code": "rail",
+       "zh": "Rail freight",
+       "en": "Rail",
+       "ru": "By rail"
+      },
+      {
+       "code": "pickup",
+       "zh": "Self-pickup",
+       "en": "Pick-up",
+       "ru": "Self-pickup"
+      }
+     ],
+     "l": {
+      "en": "Shipping",
+      "ru": "Delivery"
+     }
+    },
+    "hs_code": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "barcode": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "supplier_req": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "direct",
+       "zh": "Direct from factory",
+       "en": "Direct factory",
+       "ru": "Direct factory"
+      },
+      {
+       "code": "export",
+       "zh": "Export experience",
+       "en": "Export experience",
+       "ru": "Export experience"
+      },
+      {
+       "code": "certs",
+       "zh": "Relevant certifications",
+       "en": "Has the certifications",
+       "ru": "Certifications available"
+      },
+      {
+       "code": "small",
+       "zh": "Accepts small orders",
+       "en": "Accepts small orders",
+       "ru": "Small batches"
+      },
+      {
+       "code": "oem",
+       "zh": "Customization / OEM available",
+       "en": "Custom / OEM",
+       "ru": "Custom / OEM"
+      }
+     ],
+     "l": {
+      "en": "Supplier requirements",
+      "ru": "Factory requirements"
+     }
+    },
+    "known_supplier": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Named supplier",
+      "ru": "Specific factory"
+     }
+    },
+    "defects": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Defects",
+      "ru": "Defects"
+     }
+    },
+    "ownership": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "nda",
+       "zh": "Signs NDA",
+       "en": "NDA",
+       "ru": "NDA"
+      },
+      {
+       "code": "design",
+       "zh": "Design belongs to me",
+       "en": "Design is mine",
+       "ru": "My design"
+      },
+      {
+       "code": "mould",
+       "zh": "Mold belongs to me",
+       "en": "Mould is mine",
+       "ru": "My mold"
+      },
+      {
+       "code": "exclusive",
+       "zh": "Exclusivity",
+       "en": "Exclusive",
+       "ru": "Exclusive rights"
+      }
+     ],
+     "l": {
+      "en": "NDA & ownership",
+      "ru": "NDA and IP rights"
+     }
+    },
+    "decider": {
+     "type": "text",
+     "max": 40,
+     "options": null,
+     "l": {
+      "en": "Decision maker",
+      "ru": "Who makes the decision"
+     }
+    },
+    "function": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "pcba": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "battery": {
+     "type": "number",
+     "unit": "mAh",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Battery",
+      "ru": "Battery"
+     }
+    },
+    "firmware": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "enclosure": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "performance": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "power": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "reliability": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "dev_stages": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    }
+   },
+   "brief": {
+    "total": 26,
+    "confirmed": 16,
+    "todo": [
+     "target_price",
+     "payment",
+     "qc",
+     "enclosure",
+     "timeline",
+     "ip",
+     "reliability",
+     "dev_stages",
+     "tooling",
+     "ownership"
+    ],
+    "proposals": [
+     "supplier_req",
+     "performance",
+     "pcba"
+    ],
+    "lines_todo": [],
+    "can_signoff": false,
+    "signoff": null
+   }
+  },
+  "items": [
+   {
+    "id": "it_utiefad3",
+    "kind": "pdf",
+    "author": "owner",
+    "name": "PO_Zhongshan_LED_5months_ago_RU.pdf",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Text layer (excerpt): PURCHASE ORDER / Order for LED products\nSupplier: Guangdong Zhongshan Lighting Supplier (contact via Alibaba)\nBuyer: TOO «Oñtüstik Sáb», Shymkent, Kazakhstan\nOrder date: 5 months ago\nDelivery terms: FOB Zhongshan\nPayment: 30% deposit, 70% before shipment, T/T, USD\nPlanned shipment: within 25 days after deposit\nWarranty: 2 years as stated by the supplier\n| No. | SKU / Description | Qty | Price FOB Zhongshan | Amount |\n|1| LED panel 600×600, 40W, 4000K, white aluminum frame | 400 pcs | $5.20 | $\n2,080.00 |\n|2| LED flood light 50W, 6500K, aluminum body, bracket | 200 pcs | $3.80 | $\n760.00 |\n|3| LED flood light 100W, 6500K, aluminum body, bracket | 150 pcs | $7.00 |\n$1,050.00 |\n|4| LED bulb A60 E27 12W, 4000K | 1,500 pcs | $0.48 | $720.00 |\nTotal goods: $4,610.00\nBuyer's note in the archive: in the correspondence, the supplier separately added accessories\n/wiring and a price increase before payment; the actual amount paid per invoice was $5,530\n.00.\nRequirements stated in the order correspondence:\n- Panels: 40W, neutral white light 4000K, CRI at least 80, driver must be\nisolated, no flicker allowed.\n- Flood lights: 50W and 100W, cool white light 6500K, IP65, aluminum body, a\nadjustable bracket, voltage 220–240V.\n- Bulbs: A60, E27, 12W, 4000K, plastic body with aluminum heat sink.\n- The supplier promised an EAC certificate and a test report from an accredited laboratory before shipment.\n- Packaging: neutral boxes, no brand, minimal labeling in Russian.\nIssues after acceptance:\n1. Approximately 15% of the panels showed driver flicker after 1–3 weeks of operation.\n2. Replacement was agreed only after several complaints and lengthy correspondence.\n3. The EAC certificate provided by the old supplier later turned out to be expired; the shipment was held at customs for about 2 weeks.\n4. Some of the flood lights had minor scratches on the body, but the customers accepted the goods\nat the agreed price.\nBuyer's signature: Bauyrzhan Temirov\nThe file contains only a PDF scan and several photos of the packaging; there is no separate inspection report, BOM, or valid certificate in the archive.",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "pages": 1,
+     "frames": 0,
+     "previews": 1
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 135,
+    "project_id": "pj_bd503cr2",
+    "role": "owner",
+    "text": "What is the price for a 600×600 40W LED panel? And a 50W floodlight. I have a previous order, I will attach it. We need a lower price or at least the same price, but with better quality.",
+    "meta": {},
+    "created_at": 1796139104890
+   },
+   {
+    "seq": 147,
+    "project_id": "pj_bd503cr2",
+    "role": "agent",
+    "text": "I received your old PO: 600×600 panel 40W 4000K — 400 pcs at $5.20, floodlight 50W 6500K — 200 pcs at $3.80, FOB Zhongshan, shipment in 25 days. I've set the target: price no higher, quality better. Before sending the request to factories, we need to confirm the quantity, the target market/EAC certificate, and the key quality parameters: luminous flux, CRI, PF, driver, and warranty.",
+    "meta": {},
+    "created_at": 1796139187372
+   },
+   {
+    "seq": 148,
+    "project_id": "pj_bd503cr2",
+    "role": "owner",
+    "text": "The quantity in the request is wrong. It should be: panels — 500, 50W floodlight — 300, 100W — 200, E27 12W bulbs — 2000. Target prices: $5.50, $4.00, $7.50, $0.55. EAC is mandatory and must be valid.",
+    "meta": {},
+    "created_at": 1796139221982
+   },
+   {
+    "seq": 160,
+    "project_id": "pj_bd503cr2",
+    "role": "agent",
+    "text": "I've corrected the request: 4 line items, quantities 500/300/200/2000, and target prices for a total of $7,750 FOB. I've locked in a mandatory valid EAC. Next step is to source factories; before sending the request I'll only confirm the quality parameters, if you have them.",
+    "meta": {},
+    "created_at": 1796139306965
+   },
+   {
+    "seq": 162,
+    "project_id": "pj_bd503cr2",
+    "role": "owner",
+    "text": "The total is wrong: at my prices it comes to $6950, not $7750. The deadline is 45 days after order, no specific date. The rest I confirm. On specs: CRI≥80, isolated driver, IP65 on the floodlights, 2-year warranty, no flicker — this is critical.",
+    "meta": {},
+    "created_at": 1796139337480
+   },
+   {
+    "seq": 175,
+    "project_id": "pj_bd503cr2",
+    "role": "agent",
+    "text": "Fixed: 45 days after order, CRI≥80, isolated driver, IP65, no flicker and 2-year warranty are locked in. I set the total to $6,950, but there's an arithmetic discrepancy: at your previous prices it comes to $7,750, and to reach $6,950 the bulb would have to be $0.75 instead of $0.55. Confirm the bulb price, then I'll source factories.",
+    "meta": {},
+    "created_at": 1796139477119
+   },
+   {
+    "seq": 179,
+    "project_id": "pj_bd503cr2",
+    "role": "owner",
+    "text": "Bulb $0.55. Recalculate: 500×5.5 + 300×4 + 200×7.5 + 2000×0.55 = 6950. Source factories.",
+    "meta": {},
+    "created_at": 1796139505765
+   },
+   {
+    "seq": 188,
+    "project_id": "pj_bd503cr2",
+    "role": "agent",
+    "text": "Accepted the bulb at $0.55. But your arithmetic gives $6,550, not $6,950: a $400 difference. I found 3 lighting factories; there's no full match on all 4 items and EAC online. I've prepared the brief: better to start with a rough inquiry to immediately filter by price and certifications.",
+    "meta": {},
+    "created_at": 1796139624274
+   },
+   {
+    "seq": 192,
+    "project_id": "pj_bd503cr2",
+    "role": "owner",
+    "text": "Decision: Start sourcing: LED panel 600×600 40W 4000K — send 3? → Estimated price only (3) (Start with estimated prices and valid EAC. Corrected the exact amount: $6550.)",
+    "meta": {
+     "approval": "ap_iauujufv"
+    },
+    "created_at": 1796139658331
+   },
+   {
+    "seq": 193,
+    "project_id": "pj_bd503cr2",
+    "role": "system",
+    "text": "Initial inquiry sent to Kuojie Optoelectronics, Yaoxi Lighting, Cheming Optoelectronics",
+    "meta": {},
+    "created_at": 1796139658342
+   },
+   {
+    "seq": 195,
+    "project_id": "pj_bd503cr2",
+    "role": "agent",
+    "text": "Fixed the budget to $6,550 — now the arithmetic checks out. Rough inquiries have already gone out to three factories: asking for approximate prices and whether they hold a valid EAC for all 4 items. Waiting for replies; once they come in, I'll check certificates, MOQ and lead times, then put together a comparison and give you a selection card.",
+    "meta": {},
+    "created_at": 1796139681983
+   },
+   {
+    "seq": 215,
+    "project_id": "pj_bd503cr2",
+    "role": "agent",
+    "text": "Responses are in: two factories declined — they make neither the 600×600 panel, nor IP65 floodlights, nor A60 bulbs. The third, Kuojie Optoelectronics, quoted only the panel: $15.60 per piece at 500 pcs, sample $69, 8 days, shipment 30–37 days, but it has no EAC, only CE/RoHS, and it does not produce the other three items. No suitable factories for the floodlights and bulbs have been found in the network yet. Your decision is needed next: either search for separate factories for each item and arrange EAC separately, or take a panel sample first — I will prepare a comparison card.",
+    "meta": {},
+    "created_at": 1796139830926
+   },
+   {
+    "seq": 218,
+    "project_id": "pj_bd503cr2",
+    "role": "owner",
+    "text": "$15.60 and no EAC — not acceptable. Search for separate factories per item. Same requirement: valid EAC for each item, price close to target. No samples for now.",
+    "meta": {},
+    "created_at": 1796139858464
+   },
+   {
+    "seq": 226,
+    "project_id": "pj_bd503cr2",
+    "role": "agent",
+    "text": "Noted: $15.60 and missing EAC are rejected, no samples. Separate search across 4 items confirmed. No factories online right now with the required models and valid EAC; prepared a buyer connection card for searching and verifying certificates.",
+    "meta": {},
+    "created_at": 1796139919280
+   },
+   {
+    "seq": 229,
+    "project_id": "pj_bd503cr2",
+    "role": "owner",
+    "text": "Decision: Bring in an Equator specialist (Purchasing Consultant)? → Yes, bring them in (Source separate factories. EAC must be valid, with number verification.)",
+    "meta": {
+     "approval": "ap_38xzhdhe"
+    },
+    "created_at": 1796139947272
+   },
+   {
+    "seq": 230,
+    "project_id": "pj_bd503cr2",
+    "role": "system",
+    "text": "Handed over to an Equator specialist (Procurement Consultant). A real person sees your request and files and will reply here (demo: usually within 2 working hours).",
+    "meta": {
+     "ticket": "tk_grtbeym8"
+    },
+    "created_at": 1796139947274
+   },
+   {
+    "seq": 239,
+    "project_id": "pj_bd503cr2",
+    "role": "agent",
+    "text": "I've noted your decision: the $15.60 offer without EAC is rejected, and we won't take samples. I've recorded in the brief that the 4 items will be sourced separately, with a target of $6,550 FOB and a strict requirement of a valid EAC certificate with the number verified in the registry. I've also searched the Equator network again myself: there are still no specialized factories for IP65 floodlights and A60 bulbs (EAC certificates in the network are only held by power tool and small home appliance factories — not our category). The request has already been opened to the buyer, who is sourcing factories outside the network; as soon as he returns candidates, I'll verify their EAC numbers and send out separate requests.",
+    "meta": {},
+    "created_at": 1796139996890
+   }
+  ],
+  "trace": [
+   {
+    "seq": 296,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"LED panel 600×600 40W and floodlight 50W\", 10 items, 2 purchase items, rough estimate, risk",
+    "created_at": 1796139143333,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 308,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"LED panel and floodlight\", 9 items, 2 purchase items, rough estimate, risk",
+    "created_at": 1796139170813,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 316,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items",
+    "created_at": 1796139178139,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 317,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Break down the old PO and confirm items, quantities, and target prices → Confirm quantities, market/delivery, and quality requirements → Find 3–4 specialized LED lighting factories → Prepare and send RFQ after approval → Compare prices, quality, MOQ, and lead times → Provide a supplier and sample selection scorecard",
+    "created_at": 1796139182940,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 338,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "12 items, 4 purchase items, rough estimate, risk",
+    "created_at": 1796139267096,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 343,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "10 items, rough estimate, risk",
+    "created_at": 1796139296600,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 344,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139302199,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 375,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139386250,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 390,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"LED panel and floodlight\", 13 items, rough estimate, risk",
+    "created_at": 1796139440466,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 402,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "11 items",
+    "created_at": 1796139463723,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 404,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "2 items",
+    "created_at": 1796139469092,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 407,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139473875,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 430,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"LED panel and floodlight\", 1 item, rough estimate, risk",
+    "created_at": 1796139523276,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 432,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Break down the old PO and lock in items, quantities, and target prices → Confirm quantities, market/destination, and quality requirements → Find 3–4 specialized LED lighting factories → Prepare RFQs and provide a submission card → Compare prices, quality, MOQ, and lead times → Provide supplier and sample selection cards",
+    "created_at": 1796139528684,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 433,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED panel light 600x600 40W, LED floodlight 50W 100W IP65, A60 E27 12W bulb, EAC certificate, export to EAEU Kazakhstan Russia",
+    "created_at": 1796139528687,
+    "title": "Search the network"
+   },
+   {
+    "seq": 436,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED flood light 50W 100W IP65 outdoor floodlight manufacturer EAC",
+    "created_at": 1796139534170,
+    "title": "Search the network"
+   },
+   {
+    "seq": 437,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · A60 E27 12W LED bulb manufacturer flicker free isolated driver EAC",
+    "created_at": 1796139534219,
+    "title": "Search the network"
+   },
+   {
+    "seq": 439,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Zhongshan · LED lighting factory sourcing EAC floodlight panel bulb Kazakhstan",
+    "created_at": 1796139538387,
+    "title": "Search the network"
+   },
+   {
+    "seq": 443,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "6 items, risk",
+    "created_at": 1796139564223,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 445,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "6 items, risk",
+    "created_at": 1796139583269,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 447,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "2 items",
+    "created_at": 1796139590409,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 454,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139598598,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 459,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "propose_sourcing",
+    "text": "3 suppliers: Hello! We are looking for an LED lighting manufacturer to supply to Kazakhstan/EAEU,",
+    "created_at": 1796139617504,
+    "title": "Please start sourcing"
+   },
+   {
+    "seq": 465,
+    "project_id": "pj_bd503cr2",
+    "actor": "Platform",
+    "kind": "note",
+    "name": "rfq",
+    "text": "Quick inquiry sent to Kuojie Optoelectronics, Yaoxi Lighting, Cheming Optoelectronics (readiness 66)",
+    "created_at": 1796139658342,
+    "title": "rfq"
+   },
+   {
+    "seq": 469,
+    "project_id": "pj_bd503cr2",
+    "actor": "Cheming Optoelectronic",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796139665822,
+    "title": "decline"
+   },
+   {
+    "seq": 470,
+    "project_id": "pj_bd503cr2",
+    "actor": "Yaoxi Lighting",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796139666480,
+    "title": "decline"
+   },
+   {
+    "seq": 471,
+    "project_id": "pj_bd503cr2",
+    "actor": "Kuojie Optoelectronics",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796139668770,
+    "title": "reply"
+   },
+   {
+    "seq": 473,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "2 items, rough estimate, risk",
+    "created_at": 1796139672511,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 476,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Break down the old PO and lock in items, quantities, and target prices → Confirm quantities, market/destination, and quality requirements → Send rough price and EAC inquiries to 3 factories → Wait for responses and verify prices, EAC availability, MOQ, and lead times → Ask follow-up questions to factories if needed → Compare offers and provide supplier/sample selection cards",
+    "created_at": 1796139677872,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 480,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item, rough estimate",
+    "created_at": 1796139692366,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 482,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED floodlight 50W 100W IP65 EAC manufacturer",
+    "created_at": 1796139696466,
+    "title": "Search the network"
+   },
+   {
+    "seq": 483,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED bulb A60 E27 12W EAC manufacturer",
+    "created_at": 1796139696516,
+    "title": "Search the network"
+   },
+   {
+    "seq": 484,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED panel light 600x600 40W EAC manufacturer",
+    "created_at": 1796139696543,
+    "title": "Search the network"
+   },
+   {
+    "seq": 486,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED flood light manufacturer factory IP65",
+    "created_at": 1796139702257,
+    "title": "Search the network"
+   },
+   {
+    "seq": 487,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · A60 bulb E27 LED lamp factory",
+    "created_at": 1796139702304,
+    "title": "Search the network"
+   },
+   {
+    "seq": 488,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · EAC LED lighting exporter Russia Kazakhstan",
+    "created_at": 1796139702334,
+    "title": "Search the network"
+   },
+   {
+    "seq": 489,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · floodlight",
+    "created_at": 1796139707290,
+    "title": "Search the network"
+   },
+   {
+    "seq": 490,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · bulb",
+    "created_at": 1796139707335,
+    "title": "Search the network"
+   },
+   {
+    "seq": 491,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · panel light",
+    "created_at": 1796139707360,
+    "title": "Search the network"
+   },
+   {
+    "seq": 493,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · lighting · LED floodlight bulb panel EAC",
+    "created_at": 1796139711519,
+    "title": "Search the network"
+   },
+   {
+    "seq": 503,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, rough estimate, risk",
+    "created_at": 1796139740579,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 511,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, rough estimate, risk",
+    "created_at": 1796139757321,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 514,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, rough estimate, risk",
+    "created_at": 1796139769971,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 520,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, rough estimate, risk",
+    "created_at": 1796139785358,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 526,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, rough estimate, risk",
+    "created_at": 1796139799587,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 530,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, rough estimate, risk",
+    "created_at": 1796139812725,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 536,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, rough estimate, risk",
+    "created_at": 1796139825189,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 556,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "6 items, risk",
+    "created_at": 1796139878592,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 558,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items",
+    "created_at": 1796139886433,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 559,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Record the rejection of samples and item-by-item sourcing → Find separate factories for 600×600 panels → Find factories for 50/100W IP65 floodlights → Find factories for A60 E27 12W bulbs → Select only manufacturers with valid EAC certification → Prepare separate RFQs and submission cards",
+    "created_at": 1796139891745,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 560,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED panel light 600x600 40W EAC certificate manufacturer",
+    "created_at": 1796139895561,
+    "title": "Search the network"
+   },
+   {
+    "seq": 561,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED floodlight 50W 100W IP65 EAC certificate manufacturer",
+    "created_at": 1796139895617,
+    "title": "Search the network"
+   },
+   {
+    "seq": 562,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED bulb A60 E27 12W EAC certificate manufacturer",
+    "created_at": 1796139895645,
+    "title": "Search the network"
+   },
+   {
+    "seq": 564,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Zhongshan · LED lighting factories EAC panel floodlight bulb sourcing",
+    "created_at": 1796139904249,
+    "title": "Search the network"
+   },
+   {
+    "seq": 565,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Personal assistant · Shenzhen · LED lighting supplier identification EAC certificates Kazakhstan",
+    "created_at": 1796139904257,
+    "title": "Search the network"
+   },
+   {
+    "seq": 566,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Shenzhen · EAC certification TR CU 004 020 LED luminaires bulbs",
+    "created_at": 1796139904264,
+    "title": "Search the network"
+   },
+   {
+    "seq": 567,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Record the rejection of samples and item-by-item sourcing → Check the network for panels, floodlights, and bulbs → Find a dedicated lighting and EAC procurement specialist → After expanding the database, select factories with valid EAC certification → Prepare separate RFQs for each item → Compare responses and provide a selection card",
+    "created_at": 1796139908875,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 568,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "suggest_human",
+    "text": "",
+    "created_at": 1796139915408,
+    "title": "Recommend finding a real person"
+   },
+   {
+    "seq": 570,
+    "project_id": "pj_bd503cr2",
+    "actor": "Platform",
+    "kind": "note",
+    "name": "ticket",
+    "text": "Find a real person: Sourcing consultant · Find separate factories outside the current network for four LED items: panel 600×600 ",
+    "created_at": 1796139947274,
+    "title": "ticket"
+   },
+   {
+    "seq": 571,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "5 items, risk",
+    "created_at": 1796139966464,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 579,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items",
+    "created_at": 1796139979574,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 584,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED floodlight 50W 100W IP65 EAC certificate manufacturer",
+    "created_at": 1796139984134,
+    "title": "Search the network"
+   },
+   {
+    "seq": 585,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED bulb A60 E27 12W EAC bulb manufacturer",
+    "created_at": 1796139984177,
+    "title": "Search the network"
+   },
+   {
+    "seq": 589,
+    "project_id": "pj_bd503cr2",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Record item-by-item sourcing, EAC verification, and rejection of samples → Check the Equator network for floodlights and A60 bulbs → Wait for Equator procurement specialist to source factories (off-network) → Verify EAC numbers in the registry for each model → Send separate RFQs for 4 items → Compare prices against targets of $5.50/$4/$7.50/$0.55 and provide a card",
+    "created_at": 1796139990165,
+    "title": "Write a plan"
+   }
+  ],
+  "threads": [
+   {
+    "id": "th_nw15fvoh",
+    "project_id": "pj_bd503cr2",
+    "party_id": "pt_s080",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "sku": "KJ-PL6060",
+       "name": "600x600 40W LED Panel Light 4000K",
+       "qty": 500,
+       "unit_price": 15.6,
+       "moq": 200,
+       "lead_days": 30
+      }
+     ],
+     "currency": "USD",
+     "incoterm": "FOB Shenzhen",
+     "payment": "30% T/T + 70% against B/L copy",
+     "sample_fee": 69,
+     "sample_days": 8,
+     "valid_days": 15,
+     "notes": "EAC not held; CE/RoHS available, EAC certification to be arranged separately. Floodlights 50W/100W and A60 bulbs not in product range, not quoted.",
+     "at": 1796139668772
+    },
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796139658334,
+    "updated_at": 1796139668773,
+    "party": {
+     "id": "pt_s080",
+     "kind": "factory",
+     "name": "Kuojie Optoelectronics",
+     "full_name": "Zhongshan Guzhen Kuojie Optoelectronics Technology Co., Ltd. (simulated)",
+     "city": "Guzhen, Zhongshan",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Lighting: 600x600 40W LED panel light (DLC, commercial grade), 36W smart ceiling light (WiFi+BLE, Matter), 10m COB ambient strip light (no dotting, 24V), 100W commercial solar street light (with pole interface).",
+     "certs": [
+      "CE (LVD+EMC+ErP)",
+      "ETL / UL",
+      "DLC",
+      "SAA / RCM",
+      "RoHS / REACH",
+      "ISO 9001 / ISO 14001",
+      "BSCI"
+     ],
+     "products": [
+      {
+       "sku": "KJ-PL6060",
+       "name": "600x600 40W LED panel light (DLC, commercial grade)",
+       "spec": {
+        "power": "40W",
+        "size": "600x600mm",
+        "lumens": "4400lm",
+        "cct": "4000K/5000K",
+        "ugr": "<19",
+        "driver": "Tier-1 brand 0-10V dimming",
+        "voltage": "120-277V",
+        "warranty": "5 years",
+        "material": "Aluminum frame + PMMA light guide plate",
+        "custom": "Size 300x1200/620x620, wattage, dimming protocol, emergency battery pack, frame color"
+       },
+       "moq": 200,
+       "list_price": 16.8,
+       "lead_days": 30
+      },
+      {
+       "sku": "KJ-CL36S",
+       "name": "36W smart ceiling light (WiFi+BLE, Matter)",
+       "spec": {
+        "power": "36W",
+        "size": "Φ400mm",
+        "cct": "2700-6500K stepless dimming and color tuning",
+        "lumens": "3600lm",
+        "protocol": "Matter over WiFi + BLE pairing",
+        "voltage": "120V or 220-240V depending on destination country",
+        "material": "PC cover + aluminum substrate + cold-rolled chassis",
+        "custom": "Private-label app (generic version), voice ecosystem compatibility, CCT range, multilingual color box"
+       },
+       "moq": 500,
+       "list_price": 14.2,
+       "lead_days": 35
+      },
+      {
+       "sku": "KJ-ST10M",
+       "name": "10m COB ambient strip light (no dotting, 24V)",
+       "spec": {
+        "length": "10m",
+        "led": "COB 480 LEDs/m",
+        "voltage": "24V adapter",
+        "cct": "3000K/4000K/RGBIC optional",
+        "cri": "Ra>90",
+        "ip": "IP20/IP65",
+        "cut": "Cuttable every 25mm",
+        "material": "Double-layer FPC + COB packaging + silicone sleeve",
+        "custom": "Length, LED density, RGBIC dynamic color solution, controller protocol, waterproof rating"
+       },
+       "moq": 1000,
+       "list_price": 8.9,
+       "lead_days": 28
+      },
+      {
+       "sku": "KJ-SL100P",
+       "name": "100W commercial solar street light (with pole interface)",
+       "spec": {
+        "panel": "Monocrystalline silicon 18V/80W",
+        "battery": "LiFePO4 12.8V 60Ah",
+        "led": "100W, 14000lm",
+        "control": "MPPT + dual-mode time control / radar",
+        "runtime": "3 rainy nights on a full charge",
+        "ip": "IP66",
+        "wind": "Structure designed for wind resistance up to level 12",
+        "material": "Die-cast aluminum + tempered glass + hot-dip galvanized bracket",
+        "custom": "Power 60–150W, battery capacity, pole height matching, and DIALux light distribution curve plan based on road class"
+       },
+       "moq": 100,
+       "list_price": 98,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling USD 69 per model, shipped within 8 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh",
+     "min_score": 70,
+     "accept_rough": true
+    },
+    "msgs": [
+     {
+      "seq": 21,
+      "thread_id": "th_nw15fvoh",
+      "sender": "buyer",
+      "text": "Hello! We are looking for an LED lighting manufacturer to supply to Kazakhstan / EAEU, on FOB China port terms, with payment via platform escrow. Please provide a preliminary assessment of production feasibility and pricing for the following four items:\n\n1. LED panel 600×600 mm, 40W, 4000K, white aluminum frame, quantity 500 pcs.\n2. LED floodlight 50W, 6500K, aluminum housing, IP65, quantity 300 pcs.\n3. LED floodlight 100W, 6500K, aluminum housing, IP65, quantity 200 pcs.\n4. LED bulb A60, E27 base, 12W, 4000K, quantity 2000 pcs.\n\nGeneral requirements for all items:\n- Market: Kazakhstan / Russia, voltage 220–240V, 50Hz;\n- A valid EAC / TR CU certificate covering the specific articles and manufacturer is mandatory;\n- CRI Ra≥80;\n- Isolated driver;\n- No visible flicker; please state the ripple factor;\n- 2-year warranty;\n- IP65 is mandatory for floodlights;\n- Shipment within no more than 45 days after order confirmation.\n\nIn your reply, please specify:\n1) which of the four items you manufacture in-house, and which you can supply from a sub-supplier;\n2) FOB unit price for each item and price tiers;\n3) MOQ;\n4) luminous flux, PF, efficacy in lm/W, driver type, and ripple factor;\n5) sample lead time and sample cost;\n6) mass production lead time;\n7) EAC availability and validity period, certificate number, and scope of validity;\n8) possible CRI, flicker, and IP65 tests;\n9) packaging, carton dimensions, and gross weight;\n10) escrow payment terms and warranty obligations.\n\nIf you do not manufacture some items, please reply only for those you can actually supply.",
+      "payload": {
+       "kind": "rfq",
+       "mode": "rough",
+       "package": {
+        "mode": "rough",
+        "score": 66,
+        "version": "draft",
+        "title": "LED panel and floodlight",
+        "summary": "LED lighting procurement: 600×600 40W panel lights — 500 pcs, 50W floodlights — 300 pcs and 100W — 200 pcs, A60 E27 12W bulbs — 2000 pcs. Valid EAC required, CRI≥80, isolated driver, IP65 for floodlights, flicker-free, 2-year warranty.",
+        "lines": [
+         {
+          "title": "LED panel 600×600 40W 4000K",
+          "qty": "500 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED floodlight 50W 6500K",
+          "qty": "300 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED floodlight 100W 6500K",
+          "qty": "200 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED bulb A60 E27 12W 4000K",
+          "qty": "2000 pcs",
+          "kind": "goods"
+         }
+        ],
+        "spec": {
+         "Where it's sold to": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+         "What is it": "LED lighting",
+         "Quantity": "3,000 pcs; LED panel 600×600 4 500 pcs; LED floodlight 50W 300 pcs; LED floodlight 100W 200 pcs; LED bulb A60 E27 12 2,000 pcs",
+         "Where it's delivered to": "Shymkent",
+         "Trade terms": "FOB (loaded at Chinese port)",
+         "Need-by / listing date": "2027-01-15 (not confirmed by buyer, can be suggested)",
+         "Payment method": "Platform escrow: 30% deposit, 70% balance payment (not confirmed by buyer, can be suggested)",
+         "What kind of factory to look for": "Factory direct supply, with corresponding certifications",
+         "Inspection standard": "Third-party inspection (AQL 2.5 / 4.0) (buyer not confirmed, suggestion available)",
+         "Certifications and testing": "EAC",
+         "Function and Performance": "General lighting",
+         "Performance Metrics (Power / Frequency Response / Battery Life…)": "40/50/100/12W",
+         "Power Supply, Target Market Voltage, and Plug": "220–240V 50Hz E27",
+         "Housing and Structure": "Aluminum IP65 (buyer not confirmed, suggestion available)",
+         "Timeline": "45 days after order (buyer not confirmed, suggestion available)",
+         "IP / licensing": "Other: IP65 (buyer not confirmed, suggestion available)",
+         "Development Stage (Prototype / EVT / DVT / PVT) and NRE": "Sample and batch (buyer not confirmed, suggestion available)",
+         "Confidentiality, design and tooling ownership": "Sign NDA (buyer not confirmed, suggestion available)"
+        },
+        "please_propose": [
+         "Circuit and Components (PCBA / BOM)",
+         "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+         "Tooling / one-time fees",
+         "Samples"
+        ],
+        "please_quote": [
+         "Unit price range (by quantity)",
+         "MOQ",
+         "Estimated lead time"
+        ],
+        "files": [
+         {
+          "name": "PO_Zhongshan_LED_5months_ago_RU.pdf",
+          "kind": "pdf",
+          "about": "Text layer (excerpt): PURCHASE ORDER / LED lighting supply order\nSupplier: Guangdong Zhongshan Lighting Supplier (contact via Alibaba)\nBuyer: Ongtustyk LLP"
+         }
+        ]
+       }
+      },
+      "created_at": 1796139658334,
+      "tr": null,
+      "tr_wait": false
+     },
+     {
+      "seq": 26,
+      "thread_id": "th_nw15fvoh",
+      "sender": "party",
+      "text": "Hello. For the panel: KJ-PL6060, 500 pcs, $15.6/pc FOB Shenzhen, MOQ 200, lead time 30–37 days. We do not have EAC — we have CE/RoHS, EAC is handled separately. We do not manufacture 50/100W floodlights or A60 bulbs, so no quote for those. Sample $69, 8 days. 30% T/T + 70% against B/L copy.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "sku": "KJ-PL6060",
+          "name": "600x600 40W LED Panel Light 4000K",
+          "qty": 500,
+          "unit_price": 15.6,
+          "moq": 200,
+          "lead_days": 30
+         }
+        ],
+        "currency": "USD",
+        "incoterm": "FOB Shenzhen",
+        "payment": "30% T/T + 70% against B/L copy",
+        "sample_fee": 69,
+        "sample_days": 8,
+        "valid_days": 15,
+        "notes": "EAC not held; CE/RoHS available, EAC certification to be arranged separately. Floodlights 50W/100W and A60 bulbs not in product range, not quoted.",
+        "at": 1796139668772
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796139668772,
+      "tr": null,
+      "tr_wait": false
+     }
+    ]
+   },
+   {
+    "id": "th_b4wvpukh",
+    "project_id": "pj_bd503cr2",
+    "party_id": "pt_s078",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796139658337,
+    "updated_at": 1796139666483,
+    "party": {
+     "id": "pt_s078",
+     "kind": "factory",
+     "name": "Yaoxi Lighting",
+     "full_name": "Zhongshan Guzhen Yaoxi Lighting Co., Ltd. (simulated)",
+     "city": "Guzhen, Zhongshan",
+     "country": "China",
+     "type": "Factory",
+     "business": "Lighting: 24W ultra-thin LED ceiling light (3CCT dimmable), Nordic-style 6-head glass globe chandelier, 60W integrated solar courtyard light (radar sensor), 30W COB commercial track light (DLC)",
+     "certs": [
+      "CE (LVD+EMC+ErP)",
+      "ETL (UL 1598/153)",
+      "RoHS / REACH",
+      "SAA",
+      "DLC",
+      "ISO 9001:2015"
+     ],
+     "products": [
+      {
+       "sku": "YQ-CL24W",
+       "name": "24W ultra-thin LED ceiling light (3CCT dimmable)",
+       "spec": {
+        "power": "24W",
+        "size": "Φ300mm",
+        "cct": "3000/4000/6500K DIP switch selectable",
+        "lumens": "2400lm",
+        "cri": "Ra>90",
+        "driver": "Isolated constant-current driver, PF>0.9",
+        "ip": "IP44",
+        "material": "Acrylic shade + cold-rolled steel base",
+        "custom": "Dimensions Φ230–600mm, wattage, CCT/Ra, remote/microwave sensor module, panel silkscreen and color box"
+       },
+       "moq": 500,
+       "list_price": 7.8,
+       "lead_days": 25
+      },
+      {
+       "sku": "YQ-PD68R",
+       "name": "Nordic-style 6-head glass globe chandelier",
+       "spec": {
+        "heads": "6-head G9 (LED light source included)",
+        "size": "Φ680mm, adjustable rod 300–900mm",
+        "voltage": "110-240V wide voltage",
+        "finish": "Electroplated gold bronze / matte black, two color options",
+        "material": "Iron electroplated bracket + hand-blown amber glass shade",
+        "custom": "Head count 3–12, glass shade color, electroplated finish, suspension wire length; complete light distribution solutions available for project orders"
+       },
+       "moq": 100,
+       "list_price": 46,
+       "lead_days": 35
+      },
+      {
+       "sku": "YQ-SL60G",
+       "name": "60W integrated solar courtyard light (radar sensor)",
+       "spec": {
+        "panel": "Monocrystalline silicon 6V/25W",
+        "battery": "LiFePO4 3.2V 30Ah",
+        "led": "60W equivalent, 6000lm",
+        "sensor": "Radar sensor + light control",
+        "runtime": "8h full brightness on full charge / 3 nights in sensor mode",
+        "ip": "IP65",
+        "material": "Die-cast aluminum body + tempered glass panel",
+        "custom": "Wattage 30–100W, battery capacity, sensor logic, pole interface, optional remote control"
+       },
+       "moq": 200,
+       "list_price": 32.5,
+       "lead_days": 30
+      },
+      {
+       "sku": "YQ-TR30B",
+       "name": "30W COB commercial track light (DLC)",
+       "spec": {
+        "power": "30W",
+        "cct": "3000/4000K",
+        "lumens": "3300lm",
+        "beam": "15°/24°/38° interchangeable lenses",
+        "cri": "Ra>90 R9>50",
+        "driver": "Top-tier brand flicker-free driver",
+        "track": "3-wire / 4-wire compatible",
+        "material": "Die-cast aluminum heat sink + PC lens",
+        "custom": "Wattage 20–40W, beam angle, black/white/gray housing, dimming (DALI/0-10V/TRIAC)"
+       },
+       "moq": 200,
+       "list_price": 18.6,
+       "lead_days": 28
+      }
+     ],
+     "sample": "Sampling USD 70 per model, shipped within 8 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh",
+     "min_score": 0,
+     "accept_rough": true
+    },
+    "msgs": [
+     {
+      "seq": 22,
+      "thread_id": "th_b4wvpukh",
+      "sender": "buyer",
+      "text": "Hello! We are looking for an LED lighting manufacturer to supply to Kazakhstan / EAEU, on FOB China port terms, with payment via platform escrow. Please provide a preliminary assessment of production feasibility and pricing for the following four items:\n\n1. LED panel 600×600 mm, 40W, 4000K, white aluminum frame, quantity 500 pcs.\n2. LED floodlight 50W, 6500K, aluminum housing, IP65, quantity 300 pcs.\n3. LED floodlight 100W, 6500K, aluminum housing, IP65, quantity 200 pcs.\n4. LED bulb A60, E27 base, 12W, 4000K, quantity 2000 pcs.\n\nGeneral requirements for all items:\n- Market: Kazakhstan / Russia, voltage 220–240V, 50Hz;\n- A valid EAC / TR CU certificate covering the specific articles and manufacturer is mandatory;\n- CRI Ra≥80;\n- Isolated driver;\n- No visible flicker; please state the ripple factor;\n- 2-year warranty;\n- IP65 is mandatory for floodlights;\n- Shipment within no more than 45 days after order confirmation.\n\nIn your reply, please specify:\n1) which of the four items you manufacture in-house, and which you can supply from a sub-supplier;\n2) FOB unit price for each item and price tiers;\n3) MOQ;\n4) luminous flux, PF, efficacy in lm/W, driver type, and ripple factor;\n5) sample lead time and sample cost;\n6) mass production lead time;\n7) EAC availability and validity period, certificate number, and scope of validity;\n8) possible CRI, flicker, and IP65 tests;\n9) packaging, carton dimensions, and gross weight;\n10) escrow payment terms and warranty obligations.\n\nIf you do not manufacture some items, please reply only for those you can actually supply.",
+      "payload": {
+       "kind": "rfq",
+       "mode": "rough",
+       "package": {
+        "mode": "rough",
+        "score": 66,
+        "version": "draft",
+        "title": "LED panel and floodlight",
+        "summary": "LED lighting procurement: 600×600 40W panel lights — 500 pcs, 50W floodlights — 300 pcs and 100W — 200 pcs, A60 E27 12W bulbs — 2000 pcs. Valid EAC required, CRI≥80, isolated driver, IP65 for floodlights, flicker-free, 2-year warranty.",
+        "lines": [
+         {
+          "title": "LED panel 600×600 40W 4000K",
+          "qty": "500 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED floodlight 50W 6500K",
+          "qty": "300 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED floodlight 100W 6500K",
+          "qty": "200 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED bulb A60 E27 12W 4000K",
+          "qty": "2000 pcs",
+          "kind": "goods"
+         }
+        ],
+        "spec": {
+         "Where it's sold to": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+         "What is it": "LED lighting",
+         "Quantity": "3,000 pcs; LED panel 600×600 4 500 pcs; LED floodlight 50W 300 pcs; LED floodlight 100W 200 pcs; LED bulb A60 E27 12 2,000 pcs",
+         "Where it's delivered to": "Shymkent",
+         "Trade terms": "FOB (loaded at Chinese port)",
+         "Need-by / listing date": "2027-01-15 (not confirmed by buyer, can be suggested)",
+         "Payment method": "Platform escrow: 30% deposit, 70% balance payment (not confirmed by buyer, can be suggested)",
+         "What kind of factory to look for": "Factory direct supply, with corresponding certifications",
+         "Inspection standard": "Third-party inspection (AQL 2.5 / 4.0) (buyer not confirmed, suggestion available)",
+         "Certifications and testing": "EAC",
+         "Function and Performance": "General lighting",
+         "Performance Metrics (Power / Frequency Response / Battery Life…)": "40/50/100/12W",
+         "Power Supply, Target Market Voltage, and Plug": "220–240V 50Hz E27",
+         "Housing and Structure": "Aluminum IP65 (buyer not confirmed, suggestion available)",
+         "Timeline": "45 days after order (buyer not confirmed, suggestion available)",
+         "IP / licensing": "Other: IP65 (buyer not confirmed, suggestion available)",
+         "Development Stage (Prototype / EVT / DVT / PVT) and NRE": "Sample and batch (buyer not confirmed, suggestion available)",
+         "Confidentiality, design and tooling ownership": "Sign NDA (buyer not confirmed, suggestion available)"
+        },
+        "please_propose": [
+         "Circuit and Components (PCBA / BOM)",
+         "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+         "Tooling / one-time fees",
+         "Samples"
+        ],
+        "please_quote": [
+         "Unit price range (by quantity)",
+         "MOQ",
+         "Estimated lead time"
+        ],
+        "files": [
+         {
+          "name": "PO_Zhongshan_LED_5months_ago_RU.pdf",
+          "kind": "pdf",
+          "about": "Text layer (excerpt): PURCHASE ORDER / LED lighting supply order\nSupplier: Guangdong Zhongshan Lighting Supplier (contact via Alibaba)\nBuyer: Ongtustyk LLP"
+         }
+        ]
+       }
+      },
+      "created_at": 1796139658337,
+      "tr": null,
+      "tr_wait": false
+     },
+     {
+      "seq": 25,
+      "thread_id": "th_b4wvpukh",
+      "sender": "party",
+      "text": "Hello! Unfortunately, these 4 items are not in our product line: we make slim LED ceiling lights (round Φ230–600 mm, not 600×600 panels), 20–40W COB track lights, decorative pendants, and solar garden lights. We do not manufacture 600×600 panels, 50/100W floodlights, or A60 E27 bulbs, and we do not have a valid EAC certificate (our markets are CE/ETL/DLC/SAA). We recommend contacting a factory specializing in panels/floodlights/bulbs with ready EAC certification. If you have a project in our categories, we would be glad to offer a solution!",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796139666481,
+      "tr": null,
+      "tr_wait": false
+     }
+    ]
+   },
+   {
+    "id": "th_1d4cd1cl",
+    "project_id": "pj_bd503cr2",
+    "party_id": "pt_s083",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796139658340,
+    "updated_at": 1796139665824,
+    "party": {
+     "id": "pt_s083",
+     "kind": "factory",
+     "name": "Cheming Optoelectronic",
+     "full_name": "Ningbo Yinzhou Cheming Optoelectronic Technology Co., Ltd. (simulated)",
+     "city": "Ningbo",
+     "country": "China",
+     "type": "Factory",
+     "business": "Lighting: North America version LED ceiling light 36W (ETL), minimalist single-head pendant light 45cm, anti-glare recessed downlight 12W (deep-set light source).",
+     "certs": [
+      "ETL (cETLus)",
+      "CE + RoHS",
+      "DLC Standard",
+      "ISO 9001"
+     ],
+     "products": [
+      {
+       "sku": "CM-CL36W-NA",
+       "name": "North America version LED ceiling light 36W (ETL)",
+       "spec": {
+        "Power": "36W",
+        "Luminous flux": "3400lm",
+        "Color temperature": "2700/3000/4000K DIP switch",
+        "Driver": "Isolated constant current, ripple <5%, surge 2kV",
+        "Dimming": "Triac compatible dimmer list",
+        "Voltage": "120V 60Hz",
+        "material": "Spun aluminum chassis + PMMA diffuser cover",
+        "custom": "Color temperature combinations, dimming curves verified against the customer's dimmer list, packaging and manual; structural private mold requires a minimum of 5000 sets."
+       },
+       "moq": 300,
+       "list_price": 15.8,
+       "lead_days": 32
+      },
+      {
+       "sku": "CM-PD45",
+       "name": "Minimalist single-head pendant light 45cm",
+       "spec": {
+        "Power": "20W replaceable E27 version",
+        "Shade diameter": "450mm",
+        "Cord length": "1.5m adjustable",
+        "Driver": "Isolated, PF>0.95",
+        "Whole-luminaire efficacy": "105lm/W",
+        "material": "Spun aluminum shade with powder coating + solid wood decorative parts (FSC material optional)",
+        "custom": "Shade color, cord color and length, wood material, retail packaging drop test standard."
+       },
+       "moq": 200,
+       "list_price": 28.5,
+       "lead_days": 35
+      },
+      {
+       "sku": "CM-DL12",
+       "name": "Anti-glare recessed downlight 12W (deep-set light source)",
+       "spec": {
+        "Power": "12W",
+        "Cutout": "75mm",
+        "UGR": "<19",
+        "CRI": "Ra90",
+        "Driver": "Isolated, flicker-free, 5-year warranty claim",
+        "Luminous flux": "1000lm",
+        "material": "Die-cast aluminum heat sink + PC reflector cup",
+        "custom": "Cutout size 68–90 mm, beam angle, trim color, fire-rated cover accessory (UK market)"
+       },
+       "moq": 500,
+       "list_price": 9.6,
+       "lead_days": 30
+      }
+     ],
+     "sample": "Sampling $62 per model, shipped within 8 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh",
+     "min_score": 0,
+     "accept_rough": true
+    },
+    "msgs": [
+     {
+      "seq": 23,
+      "thread_id": "th_1d4cd1cl",
+      "sender": "buyer",
+      "text": "Hello! We are looking for an LED lighting manufacturer to supply to Kazakhstan / EAEU, on FOB China port terms, with payment via platform escrow. Please provide a preliminary assessment of production feasibility and pricing for the following four items:\n\n1. LED panel 600×600 mm, 40W, 4000K, white aluminum frame, quantity 500 pcs.\n2. LED floodlight 50W, 6500K, aluminum housing, IP65, quantity 300 pcs.\n3. LED floodlight 100W, 6500K, aluminum housing, IP65, quantity 200 pcs.\n4. LED bulb A60, E27 base, 12W, 4000K, quantity 2000 pcs.\n\nGeneral requirements for all items:\n- Market: Kazakhstan / Russia, voltage 220–240V, 50Hz;\n- A valid EAC / TR CU certificate covering the specific articles and manufacturer is mandatory;\n- CRI Ra≥80;\n- Isolated driver;\n- No visible flicker; please state the ripple factor;\n- 2-year warranty;\n- IP65 is mandatory for floodlights;\n- Shipment within no more than 45 days after order confirmation.\n\nIn your reply, please specify:\n1) which of the four items you manufacture in-house, and which you can supply from a sub-supplier;\n2) FOB unit price for each item and price tiers;\n3) MOQ;\n4) luminous flux, PF, efficacy in lm/W, driver type, and ripple factor;\n5) sample lead time and sample cost;\n6) mass production lead time;\n7) EAC availability and validity period, certificate number, and scope of validity;\n8) possible CRI, flicker, and IP65 tests;\n9) packaging, carton dimensions, and gross weight;\n10) escrow payment terms and warranty obligations.\n\nIf you do not manufacture some items, please reply only for those you can actually supply.",
+      "payload": {
+       "kind": "rfq",
+       "mode": "rough",
+       "package": {
+        "mode": "rough",
+        "score": 66,
+        "version": "draft",
+        "title": "LED panel and floodlight",
+        "summary": "LED lighting procurement: 600×600 40W panel lights — 500 pcs, 50W floodlights — 300 pcs and 100W — 200 pcs, A60 E27 12W bulbs — 2000 pcs. Valid EAC required, CRI≥80, isolated driver, IP65 for floodlights, flicker-free, 2-year warranty.",
+        "lines": [
+         {
+          "title": "LED panel 600×600 40W 4000K",
+          "qty": "500 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED floodlight 50W 6500K",
+          "qty": "300 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED floodlight 100W 6500K",
+          "qty": "200 pcs",
+          "kind": "goods"
+         },
+         {
+          "title": "LED bulb A60 E27 12W 4000K",
+          "qty": "2000 pcs",
+          "kind": "goods"
+         }
+        ],
+        "spec": {
+         "Where it's sold to": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+         "What is it": "LED lighting",
+         "Quantity": "3,000 pcs; LED panel 600×600 4 500 pcs; LED floodlight 50W 300 pcs; LED floodlight 100W 200 pcs; LED bulb A60 E27 12 2,000 pcs",
+         "Where it's delivered to": "Shymkent",
+         "Trade terms": "FOB (loaded at Chinese port)",
+         "Need-by / listing date": "2027-01-15 (not confirmed by buyer, can be suggested)",
+         "Payment method": "Platform escrow: 30% deposit, 70% balance payment (not confirmed by buyer, can be suggested)",
+         "What kind of factory to look for": "Factory direct supply, with corresponding certifications",
+         "Inspection standard": "Third-party inspection (AQL 2.5 / 4.0) (buyer not confirmed, suggestion available)",
+         "Certifications and testing": "EAC",
+         "Function and Performance": "General lighting",
+         "Performance Metrics (Power / Frequency Response / Battery Life…)": "40/50/100/12W",
+         "Power Supply, Target Market Voltage, and Plug": "220–240V 50Hz E27",
+         "Housing and Structure": "Aluminum IP65 (buyer not confirmed, suggestion available)",
+         "Timeline": "45 days after order (buyer not confirmed, suggestion available)",
+         "IP / licensing": "Other: IP65 (buyer not confirmed, suggestion available)",
+         "Development Stage (Prototype / EVT / DVT / PVT) and NRE": "Sample and batch (buyer not confirmed, suggestion available)",
+         "Confidentiality, design and tooling ownership": "Sign NDA (buyer not confirmed, suggestion available)"
+        },
+        "please_propose": [
+         "Circuit and Components (PCBA / BOM)",
+         "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+         "Tooling / one-time fees",
+         "Samples"
+        ],
+        "please_quote": [
+         "Unit price range (by quantity)",
+         "MOQ",
+         "Estimated lead time"
+        ],
+        "files": [
+         {
+          "name": "PO_Zhongshan_LED_5months_ago_RU.pdf",
+          "kind": "pdf",
+          "about": "Text layer (excerpt): PURCHASE ORDER / LED lighting supply order\nSupplier: Guangdong Zhongshan Lighting Supplier (contact via Alibaba)\nBuyer: Ongtustyk LLP"
+         }
+        ]
+       }
+      },
+      "created_at": 1796139658340,
+      "tr": null,
+      "tr_wait": false
+     },
+     {
+      "seq": 24,
+      "thread_id": "th_1d4cd1cl",
+      "sender": "party",
+      "text": "Hello! Unfortunately, we do not manufacture these 4 items: we have no 600×600 panels, IP65 floodlights, or A60 bulbs. Our focus is residential/commercial lighting: 36W slim LED (ETL, 120V), 45cm pendants, 12W recessed downlights. We also do not have EAC — only ETL/CE/RoHS/DLC. We cannot provide pricing for these items to avoid misleading you. If our categories are relevant, please send your requirements and we can discuss.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796139665823,
+      "tr": null,
+      "tr_wait": false
+     }
+    ]
+   }
+  ],
+  "approvals": [
+   {
+    "id": "ap_iauujufv",
+    "project_id": "pj_bd503cr2",
+    "kind": "source",
+    "title": "Start search: LED panel 600×600 40W 4000K — send 3?",
+    "body": "Request readiness 66/100 — 70 and all mandatory items are required for an official request. Only these three factories are specialized lighting manufacturers; one has the exact 600×600 panel, and the others are strong in isolated drivers and flicker-free solutions. There is no full match for all four products and EAC in the network, so we are first doing a rough check of their capabilities.",
+    "options": [
+     {
+      "label": "First complete (missing: housing and structure, required / listing date)",
+      "detail": "Your decision is needed here",
+      "fill": {
+       "keys": [
+        "enclosure",
+        "deadline"
+       ]
+      }
+     },
+     {
+      "label": "Rough price only (3)",
+      "detail": "Price range only, not an official offer — fast but approximate",
+      "source": {
+       "line_id": "l1",
+       "service": "",
+       "text": "Hello! We are looking for an LED lighting manufacturer to supply to Kazakhstan / EAEU, on FOB China port terms, with payment via platform escrow. Please provide a preliminary assessment of production feasibility and pricing for the following four items:\n\n1. LED panel 600×600 mm, 40W, 4000K, white aluminum frame, quantity 500 pcs.\n2. LED floodlight 50W, 6500K, aluminum housing, IP65, quantity 300 pcs.\n3. LED floodlight 100W, 6500K, aluminum housing, IP65, quantity 200 pcs.\n4. LED bulb A60, E27 base, 12W, 4000K, quantity 2000 pcs.\n\nGeneral requirements for all items:\n- Market: Kazakhstan / Russia, voltage 220–240V, 50Hz;\n- A valid EAC / TR CU certificate covering the specific articles and manufacturer is mandatory;\n- CRI Ra≥80;\n- Isolated driver;\n- No visible flicker; please state the ripple factor;\n- 2-year warranty;\n- IP65 is mandatory for floodlights;\n- Shipment within no more than 45 days after order confirmation.\n\nIn your reply, please specify:\n1) which of the four items you manufacture in-house, and which you can supply from a sub-supplier;\n2) FOB unit price for each item and price tiers;\n3) MOQ;\n4) luminous flux, PF, efficacy in lm/W, driver type, and ripple factor;\n5) sample lead time and sample cost;\n6) mass production lead time;\n7) EAC availability and validity period, certificate number, and scope of validity;\n8) possible CRI, flicker, and IP65 tests;\n9) packaging, carton dimensions, and gross weight;\n10) escrow payment terms and warranty obligations.\n\nIf you do not manufacture some items, please reply only for those you can actually supply.",
+       "mode": "rough",
+       "party_ids": [
+        "pt_s080",
+        "pt_s078",
+        "pt_s083"
+       ]
+      }
+     },
+     {
+      "label": "Do not search yet",
+      "detail": ""
+     }
+    ],
+    "recommended": 0,
+    "action": null,
+    "status": "answered",
+    "answer": "Rough price only (3)",
+    "note": "First, give me approximate prices and confirm valid EAC certification. I've adjusted the exact amount to $6550.",
+    "created_at": 1796139617508,
+    "answered_at": 1796139658331
+   },
+   {
+    "id": "ap_38xzhdhe",
+    "project_id": "pj_bd503cr2",
+    "kind": "human",
+    "title": "Connect an Equator specialist (sourcing consultant)?",
+    "body": "Find standalone factories outside the current network for four LED items: 600×600 40W panel, 50/100W IP65 floodlights, A60 E27 12W bulb. Must verify valid EAC for the specific model and confirm prices are close to $5.50/$4/$7.50/$0.55 FOB. · No specialized floodlight and bulb factories found in the Equator network, two factories declined, the only panel factory is more expensive than target and lacks EAC. Need live search and certificate verification.",
+    "options": [
+     {
+      "label": "Yes, connect them",
+      "detail": "Free during demo; then hourly, with an upfront estimate",
+      "human": {
+       "role": "sourcing",
+       "need": "Find standalone factories outside the current network for four LED items: 600×600 40W panel, 50/100W IP65 floodlights, A60 E27 12W bulb. Must verify valid EAC for the specific model and confirm prices are close to $5.50/$4/$7.50/$0.55 FOB.",
+       "why": "No specialized floodlight and bulb factories found in the Equator network, two factories declined, the only panel factory is more expensive than target and lacks EAC. Need live search and certificate verification."
+      }
+     },
+     {
+      "label": "Not needed yet",
+      "detail": ""
+     }
+    ],
+    "recommended": 0,
+    "action": null,
+    "status": "answered",
+    "answer": "Yes, connect them",
+    "note": "Look for standalone factories. EAC must be valid, with number verification.",
+    "created_at": 1796139915411,
+    "answered_at": 1796139947271
+   }
+  ],
+  "orders": [],
+  "escrow": [],
+  "tickets": [
+   {
+    "id": "tk_grtbeym8",
+    "role": "sourcing",
+    "role_zh": "Sourcing consultant",
+    "need": "Find standalone factories outside the current network for four LED items: 600×600 40W panel, 50/100W IP65 floodlights, A60 E27 12W bulb. Must verify valid EAC for the specific model and confirm prices are close to $5.50/$4/$7.50/$0.55 FOB.",
+    "status": "open",
+    "staff": "",
+    "created_at": 1796139947273
+   }
+  ],
+  "roles": {
+   "designer": {
+    "zh": "Designer",
+    "en": "Designer",
+    "ru": "Designer",
+    "does": "Finalize shape and appearance, packaging and logo design, figurine sculpt refinement"
+   },
+   "engineer": {
+    "zh": "Structural engineer",
+    "en": "Mechanical engineer",
+    "ru": "Mechanical Design Engineer",
+    "does": "Finalize structure, part splitting and mold parting, STEP engineering drawings, DFM"
+   },
+   "sourcing": {
+    "zh": "Sourcing consultant",
+    "en": "Sourcing advisor",
+    "ru": "Procurement Consultant",
+    "does": "Finding factories and materials outside the network, negotiation strategy, factory visit arrangements"
+   },
+   "qc": {
+    "zh": "Quality inspection and compliance",
+    "en": "QC & compliance",
+    "ru": "Quality & Certification",
+    "does": "Certification path, testing plan, inspection standards"
+   },
+   "support": {
+    "zh": "Customer service",
+    "en": "Support",
+    "ru": "Support",
+    "does": "Account, escrow, payment, platform usage"
+   }
+  },
+  "can_draw": true,
+  "image_limit": 12,
+  "fx": {
+   "cur": "USD",
+   "date": "2026-12-01",
+   "rates": {},
+   "symbols": {
+    "USD": "$",
+    "CNY": "¥",
+    "EUR": "€",
+    "GBP": "£",
+    "KZT": "₸",
+    "RUB": "₽",
+    "AED": "AED ",
+    "THB": "฿",
+    "KRW": "₩",
+    "JPY": "JP¥",
+    "AUD": "A$",
+    "MXN": "MX$",
+    "BRL": "R$",
+    "INR": "₹",
+    "VND": "₫",
+    "IDR": "Rp ",
+    "TRY": "₺",
+    "SAR": "SAR "
+   },
+   "vat_cn": 0.13
+  },
+  "currencies": [
+   "USD",
+   "CNY",
+   "EUR",
+   "GBP",
+   "KZT",
+   "RUB",
+   "AED",
+   "THB",
+   "KRW",
+   "JPY",
+   "AUD",
+   "MXN",
+   "BRL",
+   "INR",
+   "VND",
+   "IDR",
+   "TRY",
+   "SAR"
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Equator staff desk</title>
+<link rel="stylesheet" href="/v1/app.css">
+<style>
+  body { background: var(--bg); }
+  .dk { display: grid; grid-template-columns: 340px minmax(0, 1fr); height: 100vh; }
+  .dk aside { border-right: 1px solid var(--rule); overflow-y: auto; background: var(--paper); }
+  .dk aside header { padding: 16px 18px 10px; border-bottom: 1px solid var(--rule); }
+  .dk aside header h1 { font: 400 22px/1.2 var(--serif, Georgia, serif); margin: 2px 0 8px; }
+  .dk aside header input { width: 100%; border: 1px solid var(--rule-2); border-radius: 2px; padding: 7px 9px; font-size: 13px; }
+  .tk { display: grid; gap: 3px; padding: 11px 18px; border-bottom: 1px solid var(--rule); cursor: pointer; text-align: left; width: 100%; background: none; border-left: 3px solid transparent; }
+  .tk:hover { background: var(--bg); } .tk.on { border-left-color: var(--vio); background: var(--vio-soft); }
+  .tk b { font-size: 13.5px; } .tk span { font-size: 12px; color: var(--muted); }
+  .dk main { overflow-y: auto; padding: 22px 28px 60px; }
+  .dk main h2 { font: 400 26px/1.25 var(--serif, Georgia, serif); margin: 6px 0 4px; }
+  .blk { background: var(--paper); border: 1px solid var(--rule); border-radius: 3px; padding: 14px 16px; margin: 14px 0; }
+  .blk h3 { font: 500 10.5px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+  .kv { display: grid; grid-template-columns: 130px 1fr; gap: 5px 12px; font-size: 13px; }
+  .kv .k { color: var(--muted); }
+  .mts { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+  .mts a { display: grid; gap: 4px; text-decoration: none; color: var(--ink); font-size: 12px; border: 1px solid var(--rule); border-radius: 2px; padding: 6px; background: var(--bg); }
+  .mts img { width: 100%; aspect-ratio: 1; object-fit: cover; background: #fff; }
+  .mts .dk3 { aspect-ratio: 1; display: grid; place-items: center; font: 600 14px var(--mono); color: var(--muted); background: #fff; }
+  .cl { display: grid; gap: 6px; font-size: 13px; max-height: 360px; overflow-y: auto; }
+  .cl div { padding: 6px 9px; border-radius: 2px; background: var(--bg); white-space: pre-wrap; }
+  .cl .o { background: var(--ink); color: #fff; } .cl .s { background: var(--vio-soft); } .cl .y { color: var(--muted); background: none; text-align: center; font-size: 12px; }
+  .cl i { display: block; font: 500 10px/1.4 var(--mono); font-style: normal; opacity: .65; }
+  .rp textarea { width: 100%; min-height: 110px; border: 1px solid var(--rule-2); border-radius: 2px; padding: 10px; font: 14px/1.6 var(--sans); }
+  .rp .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 8px; }
+  .empty { color: var(--muted); padding: 40px; text-align: center; }
+  @media (max-width: 760px) { .dk { grid-template-columns: 1fr; height: auto; } .dk aside { max-height: 40vh; } .dk main { padding: 16px; } .kv { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="dk">
+  <aside><header><div class="eb">Equator · people</div><h1>Staff desk</h1><input id="me" placeholder="Your name (shown with replies)"></header><div id="list"></div></aside>
+  <main id="main"><div class="empty">Pick a ticket. Tickets arrive here when an owner taps "Ask a person" or agrees to the agent's "Ask a person" suggestion.</div></main>
+</div>
+<div id="toast" class="toast"></div>
+<script type="module">
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ST = { open: 'Waiting', claimed: 'In progress', answered: 'Answered', closed: 'Closed' };
+const me = $('#me'); try { me.value = localStorage.getItem('eqd-name') || ''; } catch { }
+me.addEventListener('change', () => { try { localStorage.setItem('eqd-name', me.value.trim()); } catch { } });
+let cur = null;
+const toast = (t) => { const el = $('#toast'); el.textContent = t; el.classList.add('show'); setTimeout(() => el.classList.remove('show'), 2600); };
+async function api(p, opt = {}) { const r = await fetch('/api/desk/' + p, { credentials: 'same-origin', ...opt }); const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.message || r.status); return j; }
+async function list() {
+  const ts = await api('tickets');
+  $('#list').innerHTML = ts.length ? ts.map(t => `<button class="tk ${t.id === cur ? 'on' : ''}" data-t="${t.id}"><b>${esc(t.title || 'Untitled project')}</b><span>${esc({ designer: 'Designer', engineer: 'Mechanical engineer', sourcing: 'Sourcing advisor', qc: 'QC and compliance', support: 'Support' }[t.role] || t.role)} · ${ST[t.status] || t.status}${t.staff ? ' · ' + esc(t.staff) : ''}${t.from_agent ? ' · agent suggested' : ''}</span><span>${esc(t.need).slice(0, 80)}</span></button>`).join('') : '<div class="empty">No tickets yet</div>';
+  document.querySelectorAll('[data-t]').forEach(b => b.addEventListener('click', () => open(b.dataset.t)));
+}
+async function open(id) {
+  cur = id; list();
+  const v = await api('tickets/' + id);
+  const pv = (i) => ['image', 'generated'].includes(i.kind) ? `<img src="/api/desk/file/${i.id}?pv=1" alt="">` : `<div class="dk3">${esc(i.kind.toUpperCase())}</div>`;
+  $('#main').innerHTML = `<div class="eb">${esc(v.role.en)} · ${ST[v.ticket.status]}${v.ticket.from_agent ? ' · the owner agreed to the agent\'s suggestion' : ' · asked by the owner'}</div>
+    <h2>${esc(v.project.title || 'Untitled project')}</h2><p>${esc(v.project.summary || '')}</p>
+    <div class="blk"><h3>What they need</h3><p style="font-size:15px">${esc(v.ticket.need)}</p>${v.ticket.why ? `<p class="tiny muted">Why a person: ${esc(v.ticket.why)}</p>` : ''}<p class="tiny muted">Your role: ${esc(v.role.does)}</p></div>
+    <div class="blk"><h3>Brief</h3><div class="kv">${v.fields.map(f => `<span class="k">${esc(f.label)}</span><span>${esc(f.value)}${f.confirmed ? ' <span class="cf ok">✓ owner confirmed</span>' : ' <span class="tiny muted">(not confirmed)</span>'}${f.private ? ' <span class="tiny muted">platform only</span>' : ''}</span>`).join('')}</div></div>
+    <div class="blk"><h3>Materials and drafts</h3><div class="mts">${v.items.map(i => `<a href="/api/desk/file/${i.id}" target="_blank" rel="noopener">${pv(i)}<span>${esc(i.name)}</span><span class="tiny muted">${i.status === 'draft' ? 'draft, not approved yet' : i.author === 'owner' ? "owner's" : 'approved'}</span></a>`).join('') || '<span class="tiny muted">None</span>'}</div></div>
+    <div class="blk"><h3>Recent chat</h3><div class="cl">${v.chat.map(m => `<div class="${m.role === 'owner' ? 'o' : m.role === 'staff' ? 's' : m.role === 'system' ? 'y' : ''}"><i>${{ owner: 'Owner', agent: 'Their agent', staff: 'Person', system: 'Platform' }[m.role] || m.role} · ${new Date(m.created_at).toLocaleString('en-GB', { hour12: false })}</i>${esc(m.text)}</div>`).join('')}</div></div>
+    <div class="blk rp"><h3>Reply to the owner (goes into their chat; files are drafts until they approve)</h3><textarea id="rt" placeholder="Write to the owner directly"></textarea>
+      <div class="row"><input type="file" id="rf"><button class="b sm gh" id="claim">Take it</button><button class="b ac" id="send">Send to owner</button></div></div>`;
+  $('#claim').addEventListener('click', async () => { await api(`tickets/${id}/claim`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ staff: me.value.trim() }) }); toast('Taken'); open(id); });
+  $('#send').addEventListener('click', async () => {
+    const text = $('#rt').value.trim(), file = $('#rf').files[0], staff = me.value.trim();
+    if (!staff) { toast('Write your name at the top left first'); me.focus(); return; }
+    if (!text && !file) { toast('Write something or attach a file'); return; }
+    try {
+      if (file) await api(`tickets/${id}/reply`, { method: 'POST', headers: { 'x-name': encodeURIComponent(file.name), 'x-text': encodeURIComponent(text), 'x-staff': encodeURIComponent(staff), 'content-type': 'application/octet-stream' }, body: file });
+      else await api(`tickets/${id}/reply`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text, staff }) });
+      toast('Sent to the owner'); open(id);
+    } catch (e) { toast(e.message); }
+  });
+}
+list(); setInterval(list, 15000);
+</script>
+</body>
+</html>

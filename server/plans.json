@@ -1,0 +1,266 @@
+{
+  "_Description": "Account and pricing. Three things are set separately: ① under whose name it is used (individual / company) ② whose AI is used (Equator's plan / bring your own) ③ where the system and data are hosted (Equator cloud / private deployment). All text, prices, and plans on the page are read from here; changes take effect after restarting the service. Prices are shown in both CNY and USD (each rounded to its own price point, not a real-time conversion).",
+  "_Pricing basis": "Cost: one project measured at about 700k tokens (round 2 simulated on 12-01, including the counterparty factory agent). Estimated at roughly ¥7 per 1M tokens for a flagship-model blended rate, one project costs about ¥5–7 (estimate, not reconciled against billing). Plans are priced so that even at full usage there is over 30% gross margin, with average usage around 40%. Overage is charged at ¥14 / $2 per 1M tokens (about 2x cost). Bring-your-own-AI pays only the platform fee, with unlimited projects. Private deployment is licensed annually. Transaction fees are paid by the seller (see seller); buyers do not pay a platform fee at closing.",
+  "per_project": 700000,
+  "overage": {
+    "CNY": 14,
+    "USD": 2,
+    "per": 1000000
+  },
+  "personal": {
+    "label": "Individual",
+    "desc": "Source factories, place orders, and make payments under your own name, for individual use.",
+    "fit": "Making your own products, small-batch purchasing, sourcing on behalf of friends, family, or clients, or a one-person company",
+    "login": "This device is ready to use right away; you can later link a phone number or email so it works on other devices too.",
+    "pay": "Identity is verified once before the first payment.",
+    "tiers": [
+      {
+        "id": "p_trial",
+        "name": "Free",
+        "tokens": 2000000,
+        "price": {
+          "CNY": 0,
+          "USD": 0
+        },
+        "unit": "month",
+        "seats": 1,
+        "note": "Resets monthly; no card required"
+      },
+      {
+        "id": "p_pro",
+        "name": "Personal Pro",
+        "tokens": 15000000,
+        "price": {
+          "CNY": 199,
+          "USD": 29
+        },
+        "unit": "month",
+        "seats": 1,
+        "overage": true,
+        "note": "Pay-as-you-go after that, or connect your own AI"
+      }
+    ],
+    "byo": {
+      "name": "Personal · Bring Your Own AI",
+      "price": {
+        "CNY": 69,
+        "USD": 9
+      },
+      "unit": "month",
+      "seats": 1,
+      "note": "Unlimited projects; AI costs go to your own model account"
+    }
+  },
+  "enterprise": {
+    "label": "Company",
+    "desc": "Sign contracts, make payments and get invoices under the company name; teammates share one workspace with a company-wide credit pool.",
+    "fit": "Brands, trading companies, e-commerce sellers, factory procurement departments, sourcing agents",
+    "login": "Get started in one click by entering your company name. Inviting teammates and setting permissions (who executes, who approves, who pays) is still in progress.",
+    "pay": "Complete a one-time company verification (business license, beneficial owner) before the first payment.",
+    "tiers": [
+      {
+        "id": "e_trial",
+        "name": "Team Free",
+        "tokens": 5000000,
+        "price": {
+          "CNY": 0,
+          "USD": 0
+        },
+        "unit": "month",
+        "seats": 3,
+        "note": "Resets monthly; no card required"
+      },
+      {
+        "id": "e_team",
+        "name": "Team",
+        "tokens": 50000000,
+        "price": {
+          "CNY": 699,
+          "USD": 99
+        },
+        "unit": "month",
+        "seats": 5,
+        "seat_price": {
+          "CNY": 139,
+          "USD": 19
+        },
+        "overage": true,
+        "note": "Company-wide shared credit"
+      },
+      {
+        "id": "e_ent",
+        "name": "Enterprise",
+        "tokens": 500000000,
+        "price": {
+          "CNY": 8500,
+          "USD": 1200
+        },
+        "unit": "month",
+        "annual": true,
+        "seats": 25,
+        "seat_price": {
+          "CNY": 99,
+          "USD": 14
+        },
+        "overage": true,
+        "note": "Annual contract; dedicated account manager, exportable audit logs"
+      }
+    ],
+    "byo": {
+      "name": "Company · Bring Your Own AI",
+      "price": {
+        "CNY": 349,
+        "USD": 49
+      },
+      "unit": "month",
+      "seats": 5,
+      "seat_price": {
+        "CNY": 69,
+        "USD": 9
+      },
+      "note": "Unlimited projects; AI runs on your company's own contracted account"
+    },
+    "local": {
+      "name": "Private deployment",
+      "price": {
+        "CNY": 200000,
+        "USD": 28000
+      },
+      "unit": "year",
+      "from": true,
+      "seats": 50,
+      "seat_price": {
+        "CNY": 1200,
+        "USD": 170
+      },
+      "includes": "50 seats, initial deployment and implementation, one year of updates and technical support",
+      "addons": [
+        {
+          "name": "We help you install open-source models (you provide the servers and GPUs)",
+          "price": {
+            "CNY": 50000,
+            "USD": 7000
+          },
+          "unit": "One-time",
+          "from": true
+        },
+        {
+          "name": "Connect to Equator cloud AI (requires written consent for data to leave the company)",
+          "price": {
+            "CNY": 14,
+            "USD": 2
+          },
+          "unit": "1,000,000 tokens"
+        }
+      ]
+    }
+  },
+  "presets": [
+    {
+      "id": "solo",
+      "situation": "I find factories and place orders myself (individual or one-person company)",
+      "kind": "personal",
+      "mode": "platform",
+      "tier": "p_trial",
+      "deploy": "cloud",
+      "why": "Nothing to prepare — start using it right away; upgrade to Personal Pro if you use it often."
+    },
+    {
+      "id": "solo_byo",
+      "situation": "I already have my own AI account (Qwen, DeepSeek, OpenAI, etc.)",
+      "kind": "personal",
+      "mode": "byo",
+      "deploy": "cloud",
+      "why": "AI costs are billed to your own account; only platform fees are charged here, with unlimited projects."
+    },
+    {
+      "id": "team",
+      "situation": "A few of us at the company source together, with payments and invoices under the company name",
+      "kind": "enterprise",
+      "mode": "platform",
+      "tier": "e_team",
+      "deploy": "cloud",
+      "why": "Company-wide shared credit; complete a one-time company verification before payment."
+    },
+    {
+      "id": "corp_byo",
+      "situation": "Company policy requires AI to use only the company's own contracted account",
+      "kind": "enterprise",
+      "mode": "byo",
+      "deploy": "cloud",
+      "why": "For example, Azure, Bailian Enterprise Edition, or your privately deployed models; all calls go to your own account for easy auditing."
+    },
+    {
+      "id": "private",
+      "situation": "Drawings, formulas, BOMs, unreleased products — data must not leave the company",
+      "kind": "enterprise",
+      "mode": "byo",
+      "deploy": "local",
+      "why": "The entire suite is installed on your servers and connected to intranet models; only RFQs, orders and payment instructions sent to factories leave the company, with a record of every transaction."
+    }
+  ],
+  "not_offered": [
+    "Private deployment is not available for individuals: it is installed for companies, and individual requests are handled under a company account.",
+    "Private deployment does not connect to Equator cloud AI by default: data would leave the company, so written consent is required to enable it, billed separately by usage."
+  ],
+  "seller": {
+    "label": "Sellers (factories, service providers)",
+    "desc": "Must be a company: sole proprietorships and studios are also set up as companies, because proforma invoices (PI), escrow payments and export handling are required.",
+    "login": "Upload your business license to register and get started in one click.",
+    "verify": "Complete company verification (legal representative, beneficial owner) and pass platform review before listing products or receiving RFQs; verify the corporate receiving account before receiving the first payment.",
+    "tiers": [
+      {
+        "id": "s_free",
+        "name": "Free onboarding",
+        "price": {
+          "CNY": 0,
+          "USD": 0
+        },
+        "unit": "month",
+        "inquiries": 30,
+        "fee_pct": 3,
+        "note": "The escrow agent automatically handles 30 RFQs per month; any beyond that go to \"Pending my action\""
+      },
+      {
+        "id": "s_pro",
+        "name": "Pro",
+        "price": {
+          "CNY": 999,
+          "USD": 139
+        },
+        "unit": "month",
+        "inquiries": null,
+        "seats": 5,
+        "fee_pct": 2,
+        "note": "Unlimited RFQs, 5 sales reps, multilingual"
+      },
+      {
+        "id": "s_agent",
+        "name": "Connect your own agent",
+        "price": {
+          "CNY": 499,
+          "USD": 69
+        },
+        "unit": "month",
+        "inquiries": null,
+        "fee_pct": 2,
+        "note": "Connect via API / MCP, unlimited RFQs"
+      },
+      {
+        "id": "s_local",
+        "name": "Private deployment",
+        "price": {
+          "CNY": 200000,
+          "USD": 28000
+        },
+        "unit": "year",
+        "from": true,
+        "fee_pct": 2,
+        "note": "Same system for both — one company can act as buyer and seller at the same time"
+      }
+    ],
+    "fee": "Transaction fee is calculated on the order value, includes escrow settlement, and is deducted proportionally from each disbursement; buyers do not pay a platform fee when a deal closes.",
+    "ranking": "No paid rankings: matching is based solely on requirements and profiles, so the buyer's agent can trust that recommendations are impartial.",
+    "_Decided": "2026-12-02 User: 'Go with the recommendation.' Fee deduction, payout accounts, and seller accounts are not yet wired into the code."
+  }
+}

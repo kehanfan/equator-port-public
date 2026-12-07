@@ -1,0 +1,135 @@
+{
+ "id": "b022",
+ "form": "hardware",
+ "stage": "Idea",
+ "product": "Desktop electric milk frother (hot/cold dual mode, with heating base), small-batch trial production for the first run",
+ "steps": [
+  {
+   "step": "render",
+   "item": "it_mfv80qbw",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_ze4yvf3f/f_qfbmwx1n-Rendering-Draft 1-984773.png",
+   "prompt": "Product rendering of a countertop electric milk frother: milky-white rounded body with light natural wood-grain heating base, black circular touch panel, transparent borosilicate cup with markings and black handle, 304 stainless steel inner liner, two modes for cold and hot frothing, small 240/300 ml capacity, clean kitchen counter scene, soft natural light, e-commerce main image quality.",
+   "refs": 2,
+   "price": 0.23,
+   "secs": 18
+  },
+  {
+   "step": "exploded",
+   "item": "it_3rpxoznj",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_ze4yvf3f/f_lzjs0scn-Exploded View-Draft 1-9820.png",
+   "prompt": "Exploded view of the countertop electric milk frother prototype: transparent glass cup, black handle lid, stainless steel whisk shaft and spring loop, 304 base plate, 450 W heating element, NTC temperature probe, STM32 control board, relay, AC-DC module, wood-grain heating base separated and spread out, connected by colored DuPont wires, part names labeled, wooden table background, realistic product photography lighting.",
+   "refs": 1,
+   "price": 0.18,
+   "secs": 25
+  },
+  {
+   "step": "3d",
+   "item": "it_j7sb6w",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_ze4yvf3f/m3d_eise6mfz/model.glb",
+   "stl": "~/work/equator-agent/sim/.studio-data/files/pj_ze4yvf3f/m3d_eise6mfz/model-200mm.stl",
+   "bbox": [
+    152.2,
+    189.5,
+    200
+   ],
+   "tris": 499980,
+   "price": 2.4,
+   "secs": 390
+  },
+  {
+   "step": "spec",
+   "item": "it_sacjmd4z",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_ze4yvf3f/spec_9ctpwy7k/Specification-v1.pdf",
+   "pages": 6,
+   "gaps": [
+    {
+     "what": "Moldable structural 3D/2D engineering drawings, part breakdown, wall thickness, and assembly relationships.",
+     "who": "ai+human",
+     "note": "The existing Seed3D is only an appearance reference (499,980 faces); a structural engineer must model it and finalize the design."
+    },
+    {
+     "what": "Initial DFM/manufacturability review, mold parting, and finalization of mold structure.",
+     "who": "human",
+     "note": "Mold cost about CNY 45,000; mold shop/structural engineer must finalize."
+    },
+    {
+     "what": "Redesign main-control PCBA layout (clearances for strong/weak current and safety, creepage distances).",
+     "who": "human",
+     "note": "Currently a perfboard with DuPont jumper wires; not safety-compliant and not suitable for mass production."
+    },
+    {
+     "what": "Heating plate/base structure, thermal simulation, and residual-heat compensation calibration.",
+     "who": "human",
+     "note": "Resolve the 8–12 °C bottom overheating gradient and 71–74 °C temperature overshoot."
+    },
+    {
+     "what": "Motor selection, whisk/magnetic-coupling transmission structure, and noise-reduction plan.",
+     "who": "ai+human",
+     "note": "Noise target <55 dB; requires component selection and actual testing."
+    },
+    {
+     "what": "Base waterproof structure design and IP rating verification.",
+     "who": "human",
+     "note": "Address the pain point of failure caused by water ingress."
+    },
+    {
+     "name": "",
+     "what": "Complete firmware (NTC lookup table, watchdog, self-test, fault codes, soft start, EEPROM calibration, dry-boil protection).",
+     "who": "human",
+     "note": "The client is an embedded engineer by profession and will develop it themselves."
+    },
+    {
+     "what": "NTC two-point calibration fixture and mass-production calibration process.",
+     "who": "human",
+     "note": "0/100 °C calibration written to Flash; requires production-line fixtures."
+    },
+    {
+     "what": "Color code/wood grain texture/surface process sealed samples.",
+     "who": "ai+human",
+     "note": "AI can produce initial colorways and textures; color boards are made after boss's confirmation"
+    },
+    {
+     "what": "Renderings/packaging renderings/carton mark template/barcode placement diagram.",
+     "who": "ai",
+     "note": "This is the client’s first time; template diagrams are needed (cloud-warehouse shipping marks, barcode placement)."
+    },
+    {
+     "what": "CCC and other safety testing/certification (GB4706.1, GB4706.19).",
+     "who": "source",
+     "note": "Testing cost about CNY 20,000; need to find a testing lab and submit samples."
+    },
+    {
+     "what": "Apply for GS1 company prefix and 69 barcode.",
+     "who": "human",
+     "note": "Client applies through the GS1 China system; about CNY 1,000–2,000 for 2 years."
+    },
+    {
+     "what": "Sourcing and quotes for factory, materials, and standard parts (motor/heating element/AC-DC/relay).",
+     "who": "source",
+     "note": "Small batch of 500 units; need a factory willing to do trial production."
+    },
+    {
+     "what": "Physical hand-built prototype/engineering prototype and color sample.",
+     "who": "human",
+     "note": "Need it within two weeks; factory schedule must be confirmed"
+    },
+    {
+     "what": "Domestic MCU replacement verification (CMS32F030/MM32F0010)",
+     "who": "human",
+     "note": "ADC and timers must be re-verified for pin-to-pin; revisit for cost reduction in mass production"
+    },
+    {
+     "what": "Inspection / warehouse QC and ASN process coordination",
+     "who": "human",
+     "note": "Qingpu cloud warehouse is appointment-based; third-party or self-inspection required"
+    },
+    {
+     "what": "Final decision on first order quantity / budget / pricing / launch date",
+     "who": "owner",
+     "note": "500 units, warehouse entry on 2026-10-10; cost and selling price need boss's confirmation"
+    }
+   ],
+   "secs": 110
+  }
+ ]
+}

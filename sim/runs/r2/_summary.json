@@ -1,0 +1,22 @@
+{
+ "tag": "r2",
+ "n": 0,
+ "coverage": 0,
+ "unknown": 0,
+ "decide": 0,
+ "ask": 0,
+ "bring": 0,
+ "flaws": [
+  0,
+  0
+ ],
+ "traps": [
+  0,
+  0
+ ],
+ "first_reply": 0,
+ "minutes": 0,
+ "turns": 0,
+ "booked": 0,
+ "offers": 0
+}

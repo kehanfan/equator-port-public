@@ -1,0 +1,121 @@
+{
+ "id": "b002",
+ "form": "soft",
+ "stage": "Idea",
+ "product": "Capsule collection — 3 styles: oversized linen-blend shirt, wide-leg trouser, midi wrap skirt",
+ "steps": [
+  {
+   "step": "flat",
+   "item": "it_6egy46t9",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_meubjth/f_phfs9vl6-flat-sketch-draft1-785955.png",
+   "prompt": "Flat lay of a 3-piece women's capsule collection: terracotta, sage, off-white linen-viscose fabric; loose shirt, wide-leg trousers, midi wrap skirt, with woven labels, recycled paper hangtags and geometric back print, commuter-casual style.",
+   "refs": 0,
+   "price": 0.13,
+   "secs": 17
+  },
+  {
+   "step": "spec",
+   "item": "it_eovz7ufj",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_meubjth/spec_sf1ufutp/spec-v1.pdf",
+   "pages": 6,
+   "gaps": [
+    {
+     "what": "Full size chart for 7 sizes (bust/waist/hip, body length, inseam, skirt length, shoulder width, sleeve length, etc.)",
+     "who": "ai+human",
+     "note": "AI can generate initial drafts of three-view drawings/size suggestions based on flat sketches, but the owner/pattern maker must finalize them"
+    },
+    {
+     "what": "Detailed structural and construction drawings for all 3 styles (collar, placket, cuffs, waistband, pockets, wrap skirt tie & overlap)",
+     "who": "ai+human",
+     "note": "Hand-drawn red pen marks only indicate collar/hem/print placement; AI needs to produce refined style drawings, human confirms"
+    },
+    {
+     "what": "Vector print artwork / color-separated file (2-color Ndebele geometry, back panel placement)",
+     "who": "ai+human",
+     "note": "AI can produce initial artwork and color separation; boss confirms; placement dimensions and screen files required"
+    },
+    {
+     "what": "Pantone TCX physical color references (3 garment colors + 2 print colors)",
+     "who": "human",
+     "note": "Scanned files are color-shifted; must be verified against physical Pantone TCX cotton swatches"
+    },
+    {
+     "what": "Color swatches / dye lab dips / print strike-offs",
+     "who": "human",
+     "note": "Dyeing and printing factories must provide physical swatches and wash test samples; boss confirms"
+    },
+    {
+     "what": "Pattern / grading (XS–3XL) and marker making",
+     "who": "human",
+     "note": "Pattern maker/factory creates patterns and grading; must account for post-dye shrinkage"
+    },
+    {
+     "what": "3 pre-production samples in size M",
+     "who": "human",
+     "note": "Factory sampling within 3 weeks (add 3–5 days for garment dyeing); boss confirms"
+    },
+    {
+     "what": "DFM / manufacturability and garment dyeing + printing process sequence confirmation",
+     "who": "ai+human",
+     "note": "AI can do initial process review; factory/dyeing & printing factory finalizes (recommend placement printing after dyeing)"
+    },
+    {
+     "what": "Main label layout and woven label sampling",
+     "who": "ai+human",
+     "note": "AI can produce logo/layout drafts; woven label factory samples after human confirms"
+    },
+    {
+     "what": "Hangtag design, size, paper weight, and brand story copy",
+     "who": "ai+human",
+     "note": "Recommend 350gsm FSC recycled kraft paper; copy provided by boss; AI can typeset, human finalizes"
+    },
+    {
+     "what": "Importer information (NRCS label/hangtag)",
+     "who": "owner",
+     "note": "Only the boss can provide registered name/address"
+    },
+    {
+     "what": "Packaging method and carton specs",
+     "who": "owner",
+     "note": "Individual polybag, packing ratio, and carton marks to be decided by boss (eco-friendly orientation)"
+    },
+    {
+     "what": "Dyeing factory/CMT factory, fabric and trim suppliers, screen printing factory",
+     "who": "source",
+     "note": "Sourcing and price verification needed to hit FOB $8–11/pc, $5,500–6,000 total value"
+    },
+    {
+     "question": "",
+     "who": null,
+     "note": ""
+    },
+    {
+     "what": "Colorfastness/wash testing and NRCS compliance verification agency",
+     "who": "source",
+     "note": "Third-party or lab wash/colorfastness results required to determine care symbols"
+    },
+    {
+     "what": "FOB per-style pricing and cost breakdown",
+     "who": "ai+human",
+     "note": "AI can build cost estimation framework; factory quote + boss confirms tiered pricing"
+    },
+    {
+     "what": "Backward scheduling check (for November pop-up)",
+     "who": "owner",
+     "note": "Sampling 3 weeks + bulk production 10 weeks + sea freight 4–6 weeks = 14–16 weeks; boss must set launch timeline and decide on air freight/advance"
+    },
+    {
+     "what": "Order allocation by color and size per style",
+     "who": "owner",
+     "note": "Color/size allocation for 150 pcs/style not provided; affects cutting and material preparation"
+    },
+    {
+     "what": "Inspection arrangement (mid-line/final)",
+     "who": "human",
+     "note": "Recommend third-party or boss inspection, aligned with Durban CMT standards"
+    }
+   ],
+   "secs": 82
+  }
+ ]
+}

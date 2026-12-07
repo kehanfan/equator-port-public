@@ -1,0 +1,3325 @@
+{
+ "id": "b145",
+ "tag": "r2",
+ "project_id": "pj_4cnqenyj",
+ "token": "DAGJoJjp44Al9YLfejYL1b476-Myp0of",
+ "buyer": {
+  "name": "Nathan Poulos",
+  "type": "Already in progress (switching factories / repeat orders / adding a second supplier)",
+  "role": "the brand wants to switch factories or add a second one",
+  "country": "Australia",
+  "lang": "en",
+  "form": "hardware",
+  "stage": "Mass production passed",
+  "category": "small_appliance"
+ },
+ "secs": 1522,
+ "first_reply_secs": 118,
+ "owner_turns": 2,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 151,
+   "where": "Issue card 2",
+   "what": "Question 2 is cut off mid-sentence ('How do you w...') — I had to guess it was asking about sample/freight payment. Full text should be visible.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 151,
+   "where": "Issue card 3",
+   "what": "Question 3 also truncates ('registered to KORRA v...'). I worked out it meant KORRA vs agent/factory, but it shouldn't be clipped.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 151,
+   "where": "Brief Board",
+   "what": "Board says 23 SKUs and ~84,600 units/year as the scope, but I'm only doing K09 + MF4 for the first PO — the big number makes it look like the project is way bigger than what I'm actually approving now. No obvious way for me to correct the scope myself.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 151,
+   "where": "Brief Board",
+   "what": "Inspection default shows AQL 2.5/4.0 — after my 2021 disaster I want Major tightened to 0.65 on first batch, but there's no card or field asking me about AQL, so I have no idea how to change it.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 682,
+   "where": "Negotiation tab",
+   "what": "Multiple supplier cards show raw model error text (429 rate limit) as the 'latest message' — I can't tell if the supplier actually saw my RFQ or if the platform just broke. Looks unprofessional and I have no way to retry it myself.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 682,
+   "where": "Brief Board",
+   "what": "The board is one giant wall of text with every field dumped in — inspection default still says AQL 2.5/4.0 which is NOT what I asked for (I want 0.65 major on first batch). Either it ignored me or I can't find where to fix it.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 682,
+   "where": "Conversation / status update",
+   "what": "Repeated 'I'm briefly offline' system messages with no actual resume confirmation — I don't know if it's still working or stuck.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 682,
+   "where": "Negotiation tab",
+   "what": "Li'an Testing's quote is for a service that openly admits it can't deliver what I need (no SAA issuance). Why is this still sitting as 'quoted' instead of being auto-flagged as off-scope? Wastes my reading time.",
+   "severity": "Minor issue"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 1,
+   "type": "start",
+   "text": "Nathan Poulos (already in progress (switching factories / reordering / adding a second supplier) · brand wants to switch factories or add a second supplier · Australia) project pj_4cnqenyj, with 1 material"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "KORRA_SKU_MASTER_v7.csv"
+  },
+  {
+   "t": 1,
+   "type": "owner",
+   "text": "hey mate, got 23 SKUs of small kitchen appliances, all made in ningbo thru an agent who i've just worked out is clipping me about 20%. want to go direct. sending you my SKU sheet. before we talk any numbers i need samples in my hands here in sydney, i'm not paying a cent of deposit off a photo. what can you do"
+  },
+  {
+   "t": 119,
+   "type": "agent",
+   "text": "I’ve read the SKU sheet and grouped the 23 lines into kettle, frothing, blending, toaster, grinder, scale and accessories. Samples to Sydney are doable, but I need you to answer the three cards on scope, sample-cost limits, and AU cert docs before I approach factories."
+  },
+  {
+   "t": 151,
+   "type": "ux",
+   "text": "Minor issue | Issue card 2 | Question 2 is cut off mid-sentence ('How do you w...') — I had to guess it was asking about sample/freight payment. Full text should be visible."
+  },
+  {
+   "t": 151,
+   "type": "ux",
+   "text": "Minor issue | Issue card 3 | Question 3 also truncates ('registered to KORRA v...'). I worked out it meant KORRA vs agent/factory, but it shouldn't be clipped."
+  },
+  {
+   "t": 151,
+   "type": "ux",
+   "text": "Awkward | Brief board | Board says 23 SKUs and ~84,600 units/year as the scope, but I'm only doing K09 + MF4 for the first PO — the big number makes it look like the project is way bigger than what I'm actually approving now. No obvious way for me to correct the scope myself."
+  },
+  {
+   "t": 151,
+   "type": "ux",
+   "text": "Awkward | Brief board | Inspection default shows AQL 2.5/4.0 — after my 2021 disaster I want Major tightened to 0.65 on first batch, but there's no card or field asking me about AQL, so I have no idea how to change it."
+  },
+  {
+   "t": 151,
+   "type": "think",
+   "text": "Right, three cards. Scope is obvious — K09 and MF4 first, not the whole catalogue. Samples I'll pay freight but no fat sample fee. Certs are the trap — I need a checklist because I'm not even sure what I've got, and I'm not using factory certs in someone else's name.",
+   "mood": 3
+  },
+  {
+   "t": 151,
+   "type": "owner",
+   "text": "Which samples should we chase first? I recommend starting with active revenue SKUs rather than all 23 at once. → K09 + MF4 only",
+   "via": "ask"
+  },
+  {
+   "t": 151,
+   "type": "owner",
+   "text": "Factories may send existing samples free, but custom counter-samples and Sydney courier usually cost money. How do you w → Pay freight only",
+   "via": "ask"
+  },
+  {
+   "t": 151,
+   "type": "owner",
+   "text": "For AU electrical compliance, can you send current certificates/test reports and confirm which are registered to KORRA v → Need checklist",
+   "via": "ask"
+  },
+  {
+   "t": 151,
+   "type": "owner",
+   "text": "Look mate, K09 + MF4 first, 2 units each, in my kitchen lab in Sydney within 12 days. Happy to cover the courier, but I'm not paying some made-up sample fee on top — and if it's custom counter-samples, put it through escrow, I'm not wiring cash blind.\n\nOn certs, send me the checklist. Honest heads-up: I think most of it sits in my agent's name, not Korra's, and some expiry dates look dodgey. I need SAA certs in Korra Home Co Pty Ltd, full stop. Factory certs in their name don't help me."
+  },
+  {
+   "t": 234,
+   "type": "thread",
+   "text": "Start negotiation: Tuolan Electrical (Cixi)"
+  },
+  {
+   "t": 234,
+   "type": "thread",
+   "text": "Start talking: Chifeng Electrical Appliances (Cixi)"
+  },
+  {
+   "t": 234,
+   "type": "thread",
+   "text": "Start talking: Lanhan Electrical Appliances (Yuyao, Ningbo)"
+  },
+  {
+   "t": 234,
+   "type": "thread",
+   "text": "Start negotiation: Tuolan Electrical (Cixi)"
+  },
+  {
+   "t": 234,
+   "type": "thread",
+   "text": "Start talking: Chifeng Electrical Appliances (Cixi)"
+  },
+  {
+   "t": 234,
+   "type": "thread",
+   "text": "Start talking: Lanhan Electrical Appliances (Yuyao, Ningbo)"
+  },
+  {
+   "t": 234,
+   "type": "thread",
+   "text": "Start negotiation: Sunhang Supply Chain ()"
+  },
+  {
+   "t": 234,
+   "type": "thread",
+   "text": "Start negotiation: Lianjian Testing ()"
+  },
+  {
+   "t": 250,
+   "type": "system",
+   "text": "I'm briefly offline. I've saved everything you sent and will pick it up again automatically in a minute — no need to resend."
+  },
+  {
+   "t": 421,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the"
+  },
+  {
+   "t": 507,
+   "type": "thread",
+   "text": "Start negotiation: Xunju Compliance ()"
+  },
+  {
+   "t": 547,
+   "type": "agent",
+   "text": "I’ve pushed this on. The first three factories are confirmed non-starters: no K09 gooseneck, no MF4 frother, and no usable AU SAA. I’ve chased a proper Sydney door courier quote and opened an AU SAA/RCM compliance expert review. No sample payment card yet because I won’t book anything that can’t meet the brief."
+  },
+  {
+   "t": 622,
+   "type": "agent",
+   "text": "I’ve closed off Sunhawk: they can’t cover Australia or hit 13 Dec. I also chased the compliance advisor for the fixed-fee SAA/RCM checklist. Fresh searches still show no matching K09/MF4 factory or AU courier, so I won’t book a bad sample yet. I’m keeping the cert checklist moving."
+  },
+  {
+   "t": 639,
+   "type": "system",
+   "text": "I'm briefly offline. I've saved everything you sent and will pick it up again automatically in a minute — no need to resend."
+  },
+  {
+   "t": 682,
+   "type": "ux",
+   "text": "Stuck | Negotiation tab | Multiple supplier cards show raw model error text (429 rate limit) as the 'latest message' — I can't tell if the supplier actually saw my RFQ or if the platform just broke. Looks unprofessional and I have no way to retry it myself."
+  },
+  {
+   "t": 682,
+   "type": "ux",
+   "text": "Awkward | Brief board | The board is one giant wall of text with every field dumped in — inspection default still says AQL 2.5/4.0 which is NOT what I asked for (I want 0.65 major on first batch). Either it ignored me or I can't find where to fix it."
+  },
+  {
+   "t": 682,
+   "type": "ux",
+   "text": "Minor issue | Chat / status updates | Repeated 'I'm briefly offline' system messages with no actual resume confirmation — I don't know if it's still working or stuck."
+  },
+  {
+   "t": 682,
+   "type": "ux",
+   "text": "Minor issue | Negotiation tab | Li An Testing's quote is for a service that openly admits it can't deliver what I need (no SAA issuance). Why is this still sitting as 'quoted' instead of being auto-flagged as off-scope? Wastes my reading time."
+  },
+  {
+   "t": 682,
+   "type": "think",
+   "text": "Eleven minutes in and still no actual factory or sample — just declines and rate-limit errors. I need to push for Zhejiang-wide search and stop wasting time on pre-test quotes that aren't SAA.",
+   "mood": 2
+  },
+  {
+   "t": 682,
+   "type": "owner",
+   "text": "Look mate, 11 minutes and I've got zero factories that actually make either product. Those declines are fine, but don't come back to me with air fryer makers. Widen it past Ningbo — Zhongshan, Shunde, Cixi, wherever — direct factories already doing gooseneck kettles AND frothers with existing SAA. I've got a Zhongshan quote at 14.90 FOB on the kettle already, so they exist."
+  },
+  {
+   "t": 682,
+   "type": "owner",
+   "text": "And kill that Li An quote — key-item screening that can't even issue SAA isn't what I'm paying for. Wait for the Xunju fixed-fee memo. I need the actual path: re-test in Korra's name, lab cost, days, and how many samples they eat. Don't book any pre-screening without me approving it."
+  },
+  {
+   "t": 682,
+   "type": "owner",
+   "text": "On the courier, Sunhawk saying no doesn't mean no one does it. Get me DHL or FedEx account-holder rates, China to Sydney, tail-lift not needed for 4 units — it's a 4kg carton, not a container. Someone quote it today."
+  },
+  {
+   "t": 752,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 776,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 801,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 825,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 849,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 853,
+   "type": "system",
+   "text": "Still can't reconnect. Your materials and brief are safe; I'll continue as soon as I'm back. Quotes that already arrived are in the Negotiation tab."
+  },
+  {
+   "t": 874,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 898,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 932,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 956,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 981,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1005,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1029,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1054,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1078,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1103,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1127,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1151,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1176,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1200,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1224,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1249,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1273,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1298,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1322,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1347,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1371,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1395,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1420,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1444,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1469,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1493,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1518,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_4cnqenyj",
+   "user_id": "u_kustb8a3",
+   "title": "KORRA direct factory sourcing for K09 an",
+   "category": "electronics",
+   "mode": "find",
+   "summary": "Urgent Phase 1 sourcing: two K09 gooseneck kettles and two MF4 milk frothers, existing AU-compatible neutral samples preferred, delivered to Sydney by 13 Dec 2026. Search is widened beyond Ningbo to Zhongshan, Shunde, Cixi and other special",
+   "fields": {
+    "product": {
+     "key": "product",
+     "label": "Product scope",
+     "group": "item",
+     "value": "Phase 1 only: K09 0.9L gooseneck kettle and MF4 4-in-1 milk frother; other 21 SKUs remain later phases",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062359832
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Sample quantity",
+     "group": "qty",
+     "value": "2 units of K09 and 2 units of MF4, preferably one black and one cream per SKU if available",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "Colour split inferred from K09/MF4 black and cream SKUs; confirm with factory stock.",
+     "private": false,
+     "at": 1796062359832
+    },
+    "market": {
+     "key": "market",
+     "label": "Sales market",
+     "group": "use",
+     "value": "Australia, sold via Amazon AU and department store trial",
+     "state": "infer",
+     "src": "file",
+     "item": "it_fgnpdbw",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062359832
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Sample destination",
+     "group": "deliver",
+     "value": "Owner's kitchen lab in Sydney, Australia",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062359832
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Sample deadline",
+     "group": "time",
+     "value": "Physical delivery within 12 days, by 13 Dec 2026 Sydney time",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062359832
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Sample policy",
+     "group": "quality",
+     "value": "Chase existing/neutral samples first; owner pays courier only. No arbitrary sample fee. Any custom counter-sample cost must be pre-approved and paid through platform escrow.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062359832
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certification / compliance",
+     "group": "comply",
+     "value": "Need current AU SAA certificates/test reports for K09 and MF4, with certificate holder, certificate number, standard, issue/expiry dates, model variants, plug/rating and transfer/re-registration path to Korra Home Co Pty Ltd",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "Factory- or agent-held certificates are not enough. Existing certs are believed to be in Ningbo Aus Link's name and some dates are suspect.",
+     "private": false,
+     "at": 1796062359832
+    },
+    "style": {
+     "key": "style",
+     "label": "Style / branding",
+     "group": "item",
+     "value": "KORRA branded matte black and cream small appliances; exact logos, artwork and packaging not yet provided",
+     "state": "infer",
+     "src": "file",
+     "item": "it_fgnpdbw",
+     "to": "",
+     "by": "",
+     "note": "Ask factory for neutral/counter samples first if branded files are unavailable.",
+     "private": false,
+     "at": 1796062286557
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Packaging",
+     "group": "pack",
+     "value": "Retail packaging required eventually; sample-stage packaging can be neutral unless owner specifies otherwise",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "factory",
+     "by": "Before sampling",
+     "note": "Need owner to provide current retail box/artwork or approve neutral sample packaging.",
+     "private": false,
+     "at": 1796062286557
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment position",
+     "group": "qty",
+     "value": "No production deposit before sample approval; no blind wire transfer. Freight/custom sample charges only via approved platform escrow flow.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062359832
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "Target supplier",
+     "group": "who",
+     "value": "Direct specialist factories in Zhongshan, Shunde, Cixi and other relevant Guangdong/Zhejiang appliance clusters; must already manufacture gooseneck kettles and/or milk frothers and provide current AU SAA evidence. No air-fryer/general appliance makers, no trading agents, no Ningbo-only limitation.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062892137
+    },
+    "known_supplier": {
+     "key": "known_supplier",
+     "label": "Incumbent supplier",
+     "group": "who",
+     "value": "Ningbo Aus Link Trading Co Ltd appears as current supplier/code and certificate holder for many SKUs; a second agent code NB-AGENT-GRP-02 is used for kitchen scale",
+     "state": "known",
+     "src": "file",
+     "item": "it_fgnpdbw",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062286558
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection default",
+     "group": "quality",
+     "value": "Pre-shipment third-party inspection, AQL 2.5/4.0 before bulk production release",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062286558
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade term",
+     "group": "deliver",
+     "value": "Request both FOB Ningbo and DDP/Sydney sample-door options initially",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "factory",
+     "by": "Before asking for a quote",
+     "note": "Samples need door delivery; bulk terms can be decided after sample approval.",
+     "private": false,
+     "at": 1796062286558
+    },
+    "ip": {
+     "key": "ip",
+     "label": "IP / tooling ownership",
+     "group": "comply",
+     "value": "Must verify whether existing moulds are factory public moulds, KORRA-paid tooling, or agent-controlled tooling; 4-slice toaster marked 'tooling unclear'",
+     "state": "known",
+     "src": "file",
+     "item": "it_fgnpdbw",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062286558
+    },
+    "defects": {
+     "key": "defects",
+     "label": "Quality history",
+     "group": "terms",
+     "value": "2-slice toaster had a 2021 quality issue; require sample testing and factory corrective evidence before reordering",
+     "state": "known",
+     "src": "file",
+     "item": "it_fgnpdbw",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062286558
+    },
+    "power": {
+     "key": "power",
+     "label": "AU power and plug",
+     "group": "item",
+     "value": "Samples must be Australia-compatible: 220-240V, 50Hz, AS/NZS 3112 plug; confirm exact wattage/capacity against K09 and MF4 specs",
+     "state": "handoff",
+     "src": "template",
+     "item": "",
+     "to": "factory",
+     "by": "Before asking for a quote",
+     "note": "",
+     "private": false,
+     "at": 1796062359832
+    },
+    "function": {
+     "key": "function",
+     "label": "MF4 functions / performance",
+     "group": "item",
+     "value": "4-in-1 milk frother supporting hot foam, cold foam, milk heating and keeping warm; exact capacity, wattage, temperature and whisk set to be confirmed",
+     "state": "known",
+     "src": "file",
+     "item": "it_fgnpdbw",
+     "to": "factory",
+     "by": "Before asking for a quote",
+     "note": "Master sheet notes hot/cold foam; owner states 4-in-1 functions.",
+     "private": false,
+     "at": 1796062543616
+    },
+    "performance": {
+     "key": "performance",
+     "label": "Electrical ratings",
+     "group": "item",
+     "value": "Australia-compatible 220-240V, 50Hz; exact K09 and MF4 wattage must be confirmed against nameplate and certificate",
+     "state": "handoff",
+     "src": "template",
+     "item": "",
+     "to": "factory",
+     "by": "Before asking for a quote",
+     "note": "",
+     "private": false,
+     "at": 1796062543616
+    },
+    "pcba": {
+     "key": "pcba",
+     "label": "PCBA / controls",
+     "group": "item",
+     "value": "Factory to provide control/PCBA description, thermostat/controller brand and circuit diagram for compliance review",
+     "state": "handoff",
+     "src": "template",
+     "item": "",
+     "to": "factory",
+     "by": "Before sampling",
+     "note": "Needed for full SAA/IEC test file if old certificates cannot be used.",
+     "private": false,
+     "at": 1796062543616
+    },
+    "battery": {
+     "key": "battery",
+     "label": "Battery",
+     "group": "item",
+     "value": "Not applicable: both samples are mains-powered plug-in small appliances with no battery",
+     "state": "na",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062543616
+    },
+    "enclosure": {
+     "key": "enclosure",
+     "label": "Housing / contact materials",
+     "group": "item",
+     "value": "Matte black and cream exterior; K09 food-contact stainless steel interior and MF4 non-stick/food-contact inner pot to be confirmed, including coating and food-contact test reports",
+     "state": "handoff",
+     "src": "template",
+     "item": "",
+     "to": "factory",
+     "by": "Before sampling",
+     "note": "",
+     "private": false,
+     "at": 1796062543616
+    },
+    "firmware": {
+     "key": "firmware",
+     "label": "Firmware / app",
+     "group": "item",
+     "value": "No app or firmware expected; confirm whether controls are purely mechanical/electronic",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062543616
+    },
+    "dev_stages": {
+     "key": "dev_stages",
+     "label": "Sample stage",
+     "group": "time",
+     "value": "Current stage is urgent existing-stock/neutral sample evaluation only; custom EVT/counter-sample is a separate approved stage",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062543616
+    },
+    "reliability": {
+     "key": "reliability",
+     "label": "Reliability testing",
+     "group": "quality",
+     "value": "Before bulk: appliance safety, functional, endurance, boil-dry/overheat and coating/food-contact checks; exact test plan after sample inspection",
+     "state": "handoff",
+     "src": "template",
+     "item": "",
+     "to": "service",
+     "by": "Before shipment",
+     "note": "",
+     "private": false,
+     "at": 1796062543616
+    },
+    "tooling": {
+     "key": "tooling",
+     "label": "Tooling / mould status",
+     "group": "qty",
+     "value": "Do not commit tooling. Verify whether K09/MF4 use factory public moulds, KORRA-paid tooling, or Ningbo Aus Link-controlled tooling before any production order",
+     "state": "known",
+     "src": "file",
+     "item": "it_fgnpdbw",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062543616
+    },
+    "ownership": {
+     "key": "ownership",
+     "label": "Ownership terms",
+     "group": "terms",
+     "value": "Any future tooling, custom design files and certification registration must be documented as owned/controlled by Korra Home Co Pty Ltd after payment",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062543616
+    },
+    "shipping": {
+     "key": "shipping",
+     "label": "Urgent courier requirement",
+     "group": "deliver",
+     "value": "One approximately 4kg carton containing four units, China to Sydney door, no tail-lift. Obtain DHL or FedEx account-holder or equivalent express rates today, including pickup location, fuel/surcharges, customs/GST treatment, transit days and earliest pickup.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062892137
+    },
+    "compliance_path": {
+     "key": "compliance_path",
+     "label": "Required SAA deliverable",
+     "group": "comply",
+     "value": "Wait for Xunju Compliance's fixed-fee memo covering re-test/application in Korra Home Co Pty Ltd's name, SAA-recognised lab cost, calendar/working days, required sample count and sample destruction, standards, RCM/EESS registration, and transfer versus re-test decision.",
+     "state": "known",
+     "src": "user",
+     "item": "th_6050rzmr",
+     "to": "service",
+     "by": "Before asking for a quote",
+     "note": "",
+     "private": false,
+     "at": 1796062892137
+    },
+    "search_status": {
+     "key": "search_status",
+     "label": "Factory search status",
+     "group": "who",
+     "value": "First Ningbo appliance contacts are confirmed non-matches and should not be reused. New search must target product-specific factories and verify actual K09/MF4 manufacturing plus SAA certificate/test evidence before issuing sample or production RFQs.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062892137
+    },
+    "freight_followup": {
+     "key": "freight_followup",
+     "label": "Sunhawk status",
+     "group": "deliver",
+     "value": "Sunhawk is closed out for this shipment: no Australia express coverage, no DDP/customs certainty, no 48-hour pickup and no 13 Dec guarantee. Continue searching DHL/FedEx-capable forwarders rather than treating Sunhawk's decline as market closure.",
+     "state": "known",
+     "src": "user",
+     "item": "th_fq4kycpd",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062892137
+    },
+    "compliance_expert": {
+     "key": "compliance_expert",
+     "label": "AU compliance expert",
+     "group": "comply",
+     "value": "Chased Xunju Compliance for a fixed-fee SAA/RCM/EESS pathway memo, document checklist, transfer versus re-test decision, standards list, samples/test sequence and SAA-recognised lab referral. Awaiting substantive quote.",
+     "state": "known",
+     "src": "user",
+     "item": "th_6050rzmr",
+     "to": "service",
+     "by": "Before asking for a quote",
+     "note": "Their public profile suggests advisory reports around USD 900–1,300, but no project-specific quote has been received; do not treat that as an offer.",
+     "private": false,
+     "at": 1796062793656
+    },
+    "cert_checklist": {
+     "key": "cert_checklist",
+     "label": "Preliminary owner compliance checklist",
+     "group": "comply",
+     "value": "Start gathering Korra Home Co Pty Ltd company/ABN and AU importer details; intended K09/MF4 model names/ratings; nameplate and RCM mark layout; English user manual; spec sheets; circuit diagrams/BOM; plug/lead, thermostat/controller and critical-component certificates; prior SAA certificates; EESS registrant responsibility; food-contact material/coating declarations.",
+     "state": "handoff",
+     "src": "template",
+     "item": "th_x2s60k29",
+     "to": "person",
+     "by": "Before placing the order",
+     "note": "Final checklist and whether transfer is feasible must wait for the compliance expert.",
+     "private": false,
+     "at": 1796062793656
+    },
+    "kettle_price_benchmark": {
+     "key": "kettle_price_benchmark",
+     "label": "K09 price benchmark",
+     "group": "qty",
+     "value": "Owner already has a Zhongshan direct quote at USD14.90 FOB for the comparable gooseneck kettle; use this as negotiation context without disclosing it as target price.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062892137
+    },
+    "lian_quote": {
+     "key": "lian_quote",
+     "label": "Li An pre-screening decision",
+     "group": "comply",
+     "value": "Do not book Li An's USD2,170 key-item screening/EMC pre-test. It cannot issue SAA and is outside the owner's current requirement. No pre-screening may be booked without explicit owner approval.",
+     "state": "known",
+     "src": "user",
+     "item": "th_x2s60k29",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062892137
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "K09 0.9L gooseneck kettle samples",
+     "qty": "2 units",
+     "note": "One black and one cream preferred; existing neutral stock, AU plug, current SAA evidence, Sydney door delivery by 13 Dec; freight-only. Benchmark: owner has see"
+    },
+    {
+     "id": "l2",
+     "title": "MF4 4-in-1 milk frother samples",
+     "qty": "2 units",
+     "note": "One black and one cream preferred; hot/cold foam, heat/warm functions; existing neutral stock, AU plug, current SAA evidence, Sydney door delivery by 13 Dec; fr"
+    },
+    {
+     "id": "l3",
+     "title": "Blending group: MB350, CB1, PB1",
+     "qty": "Annual finished units approx 11,200",
+     "note": "Sheet labels these as phase 2."
+    },
+    {
+     "id": "l4",
+     "title": "Breakfast group: TS2 and TS4 toasters",
+     "qty": "Annual finished units approx 6,400",
+     "note": "TS2 has prior quality issue; TS4 tooling unclear."
+    },
+    {
+     "id": "l5",
+     "title": "Grinding group: GR64 burr grinder and GR40 blade grinder",
+     "qty": "Annual finished units approx 8,500",
+     "note": "Phase 2 products."
+    },
+    {
+     "id": "l6",
+     "title": "KH-KS1 kitchen scale",
+     "qty": "Annual units 4,200",
+     "note": "Different current supplier/agent code; non-heating electrical product."
+    },
+    {
+     "id": "l7",
+     "title": "Accessories: JG1 gooseneck jug, MFJ frother jug, DK1 lid",
+     "qty": "Annual units approx 9,100",
+     "note": "May be sourced with parent product factories or separate component makers."
+    }
+   ],
+   "estimate": {
+    "unit": "No production pricing yet; historical FOB was USD17.80 K09 and USD10.90 MF4 via agent, not a direct factory quote.",
+    "one_time": "Existing-sample target is courier only. Li An preliminary screening quote is USD2,170 per project, but this is not SAA certification and should not be booked yet.",
+    "timeline": "Samples required by 13 Dec 2026; full compliance work likely extends beyond the 12-day sample window.",
+    "basis": "SKU master, owner instruction, and Li An quote dated 1 Dec 2026."
+   },
+   "risks": [
+    "The 13 Dec Sydney deadline requires same-day/next-day DHL or FedEx pickup and existing AU-plug stock; new plugs, custom samples or split delays will miss it.",
+    "A factory may claim SAA using another brand/agent certificate; certificate holder, covered models and re-registration to Korra must be verified before bulk comm",
+    "If K09 and MF4 are at separate factories, the 4kg one-carton assumption may require domestic consolidation before international express.",
+    "The compliance pathway may consume 2-3 or more samples per appliance and destroy them, separate from the two Sydney evaluation units per SKU."
+   ],
+   "conflicts": [
+    {
+     "what": "12-day Sydney delivery versus likely lack of existing AU-plug K09/MF4 stock at direct factories",
+     "options": [
+      "Hold deadline and only accept existing AU-plug stock",
+      "Accept closest neutral samples after deadline for engineering review",
+      "Use incumbent/sample agent solely for urgent samples while continuing direct-fac"
+     ]
+    },
+    {
+     "what": "Need certificates in Korra's name versus old certificates apparently held/expired under Ningbo Aus Link",
+     "options": [
+      "Pursue certificate transfer only if holder and certifier permit it",
+      "Start fresh testing/application in Korra's name",
+      "Use expert document review before choosing path"
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Record widened factory and courier brief",
+     "status": "done"
+    },
+    {
+     "text": "Search Zhongshan/Shunde/Cixi kettle factories",
+     "status": "doing"
+    },
+    {
+     "text": "Search specialist milk-frother factories",
+     "status": "doing"
+    },
+    {
+     "text": "Find DHL/FedEx Sydney parcel rates",
+     "status": "doing"
+    },
+    {
+     "text": "Chase Xunju Compliance for fixed-fee SAA memo",
+     "status": "doing"
+    },
+    {
+     "text": "Issue RFQs only to product-matched factories",
+     "status": "todo"
+    },
+    {
+     "text": "Compare quotes and request approval",
+     "status": "todo"
+    }
+   ],
+   "status": "active",
+   "busy": "",
+   "version": 195,
+   "runs": 11,
+   "auto_runs": 3,
+   "images_used": 0,
+   "created_at": 1796062178509,
+   "updated_at": 1796063089921,
+   "lang": "en",
+   "answered": [
+    {
+     "q": "Which samples should we chase first? I recommend starting with active revenue SKUs rather than all 23 at once.",
+     "a": "K09 + MF4 only"
+    },
+    {
+     "q": "Factories may send existing samples free, but custom counter-samples and Sydney courier usually cost money. How do you w",
+     "a": "Pay freight only"
+    },
+    {
+     "q": "For AU electrical compliance, can you send current certificates/test reports and confirm which are registered to KORRA v",
+     "a": "Need checklist"
+    }
+   ],
+   "fails": 5,
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 3,
+     "missing": []
+    },
+    "rfq": {
+     "total": 10,
+     "done": 10,
+     "missing": []
+    },
+    "sample": {
+     "total": 14,
+     "done": 14,
+     "missing": []
+    },
+    "order": {
+     "total": 17,
+     "done": 17,
+     "missing": []
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_fgnpdbw",
+    "kind": "doc",
+    "author": "owner",
+    "name": "KORRA_SKU_MASTER_v7.csv",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Worksheet: SKU MASTER (visible)\n| SKU | Product | Current Supplier Code | Last FOB USD | Last Landed AUD | Annual Units | Retail AUD | Amazon ASIN | Cert Holder | Cert Expiry | Notes |\n| KH-K09-BLK | 0.9L Gooseneck Kettle Matte Black | NB-AGENT-GRP-01 | 17.80 | 27.90 | 5200 | 89.00 | B0KORRA001 | Ningbo Aus Link Trading Co Ltd | 09/24?? check | Main kettle, dept store trial |\n| KH-K09-CRM | 0.9L Gooseneck Kettle Cream | NB-AGENT-GRP-01 | 17.80 | 27.90 | 3800 | 89.00 | B0KORRA002 | Ningbo Aus Link Trading Co Ltd | 09/24?? check | Cream repack Q4 |\n| KH-MF4-BLK | 4-in-1 Milk Frother Black | NB-AGENT-GRP-01 | 10.90 | 16.40 | 7600 | 59.00 | B0KORRA011 | Ningbo Aus Link Trading Co Ltd | 11/24 | Hot/cold foam |\n| KH-MF4-CRM | 4-in-1 Milk Frother Cream | NB-AGENT-GRP-01 | 10.90 | 16.40 | 4400 | 59.00 | B0KORRA012 | Ningbo Aus Link Trading Co Ltd | 11/24 | Lower run |\n| KH-MB350 | Mini Blender 350ml | NB-AGENT-GRP-01 | 9.80 | 14.95 | 6100 | 49.00 | B0KORRA021 | Korra Home Co Pty Ltd | 2027 | Phase 2 |\n| KH-TS2 | 2-Slice Toaster | NB-AGENT-GRP-01 | 12.60 | 19.70 | 4900 | 69.00 | B0KORRA031 | Ningbo Aus Link Trading Co Ltd | 09/24?? check | 2021 quality issue |\n| KH-GR64 | Burr Coffee Grinder 64g | NB-AGENT-GRP-01 | 18.20 | 28.80 | 3200 | 99.00 | B0KORRA041 | Korra Home Co Pty Ltd | 2026 | Phase 2 |\n| KH-FR02 | Electric Milk Frother Wand | NB-AGENT-GRP-01 | 3.20 | 6.90 | 9800 | 19.00 | B0KORRA051 | Korra Home Co Pty Ltd | 2027 | Battery model |\n| KH-K10 | 1.0L Temp Kettle v1 | NB-AGENT-GRP-01 | 16.90 | 26.50 | 2600 | 79.00 | B0KORRA061 | Ningbo Aus Link Trading Co Ltd | 2025 | Runout |\n| KH-MF3 | 3-in-1 Frother v1 | NB-AGENT-GRP-01 | 9.40 | 14.80 | 2100 | 49.00 | B0KORRA071 | Ningbo Aus Link Trading Co Ltd | 2025 | Runout |\n| KH-TB1 | Travel Kettle 0.6L | NB-AGENT-GRP-01 | 11.80 | 18.60 | 1800 | 59.00 | B0KORRA081 | Korra Home Co Pty Ltd | 2026 | Low priority |\n| KH-JG1 | Gooseneck Jug Only | NB-AGENT-GRP-01 | 4.60 | 8.90 | 2400 | 19.00 | B0KORRA091 | N/A | N/A | Accessory |\n| KH-MFJ | Frother Jug Spare | NB-AGENT-GRP-01 | 2.90 | 5.80 | 3600 | 15.00 | B0KORRA092 | N/A | N/A | Accessory reorder |\n| KH-CB1 | Compact Blender | NB-AGENT-GRP-01 | 14.70 | 23.00 | 2200 | 79.00 | B0KORRA101 | Korra Home Co Pty Ltd | 2026 | Phase 2 |\n| KH-GR40 | Blade Grinder | NB-AGENT-GRP-01 | 7.80 | 12.90 | 5300 | 39.00 | B0KORRA111 | Korra Home Co Pty Ltd | 2027 | Phase 2 |\n| KH-WK12 | 1.2L White Kettle | NB-AGENT-GRP-01 | 13.90 | 22.40 | 1700 | 69.00 | B0KORRA121 | Ningbo Aus Link Trading Co Ltd | 2025 | Runout |\n| KH-PB1 | Personal Blender | NB-AGENT-GRP-01 | 12.10 | 19.40 | 2900 | 69.00 | B0KORRA131 | Korra Home Co Pty Ltd | 2026 | Phase 2 |\n| KH-TS4 | 4-Slice Toaster | NB-AGENT-GRP-01 | 18.80 | 29.80 | 1500 | 99.00 | B0KORRA141 | Ningbo Aus Link Trading Co Ltd | 2025 | Tooling unclear |\n| KH-KS1 | Kitchen Scale | NB-AGENT-GRP-02 | 4.80 | 8.70 | 4200 | 24.00 | B0KORRA151 | Korra Home Co Pty Ltd | 2027 | Different factory |\n| KH-MW1 | Milk Warmer | NB-AGENT-GRP-01 | 8.70 | 13.90 | 2600 | 45.00 | B0KORRA161 | Ningbo Aus Link Trading Co Ltd | 2026 | Possible phase 3 |\n| KH-DK1 | Gooseneck Lid Spare | NB-AGENT-GRP-01 | 0.80 | 2.10 | 3100 | 7.00 | B0KORRA171 | N/A | N/A | Accessory |\n| KH-BS1 | Replacement Base K09 | NB-AGENT-GRP-01 | 6.40 | 11.80 | 900 | 29.00 | B0KORRA181 | Ningbo Aus Link Trading Co Ltd | 09/24?? check | Spare base |\n| KH-BSF | Replacement Base MF4 | NB-AGENT-GRP-01 | 4.10 | 8.40 | 1200 | 22.00 | B0KORRA191 | Ningbo Aus Link Trading Co Ltd | 11/24 | Spare base |\n\nWorksheet: margin calc (hidden)\n| SKU | Retail AUD ex GST | Landed AUD | Amazon Fees AUD | Ads/PPC AUD | Payment/Returns AUD | Gross Profit AUD | Gross Margin % | Walk-away FOB USD |\n| KH-K09-BLK | 80.91 | 27.90 | 16.18 | 7.20 | 4.10 | 25.53 | 54% | 16.20 |\n| KH-K09-CRM | 80.91 | 27.90 | 16.18 | 6.80 | 4.00 | 26.03 | 55% | 16.20 |\n| KH-MF4-BLK | 53.64 | 16.40 | 10.73 | 4.80 | 2.90 | 18.81 | 61% | 9.60 |\n| KH-MF4-CRM | 53.64 | 16.40 | 10.73 | 4.40 | 2.80 | 19.31 | 61% | 9.60 |\n| KH-TS2 | 62.73 | 19.70 | 12.55 | 5.20 | 3.40 | 21.88 | 57% | 12.80 |\n| KH-GR64 | 90.00 | 28.80 | 18.00 | 8.50 | 5.00 | 29.70 | 55% | 16.80 |\n\nWorksheet: alt quotes (hidden)\n| SKU | Supplier | Location | Quote FOB USD | MOQ | Lead Time | Cert Holder Offered | Tooling Terms | Notes |\n| KH-K09 | Zhongshan factory A | Zhongshan | 15.40 | 1000 | 35 days | Factory name, transfer TBC | Existing mould claimed | Sales says SAA 'can be copied' |\n| KH-K09 | Alibaba Trading Co X | Shenzhen | 17.80 | 500 | 30 days | Agent name | New mould USD 9k | DDP offered |\n| KH-MF4 | Zhongshan factory A | Zhongshan | 9.40 | 1500 | 32 days | Factory name, transfer TBD | Existing jug mould | Need deposit before sample |\n| KH-MF4 | [blank] | [blank] |  |  |  |  |  |  |",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 4,
+    "project_id": "pj_4cnqenyj",
+    "role": "owner",
+    "text": "hey mate, got 23 SKUs of small kitchen appliances, all made in ningbo thru an agent who i've just worked out is clipping me about 20%. want to go direct. sending you my SKU sheet. before we talk any numbers i need samples in my hands here in sydney, i'm not paying a cent of deposit off a photo. what can you do",
+    "meta": {},
+    "created_at": 1796062179012
+   },
+   {
+    "seq": 27,
+    "project_id": "pj_4cnqenyj",
+    "role": "agent",
+    "text": "I’ve read the SKU sheet and grouped the 23 lines into kettle, frothing, blending, toaster, grinder, scale and accessories. Samples to Sydney are doable, but I need you to answer the three cards on scope, sample-cost limits, and AU cert docs before I approach factories.",
+    "meta": {},
+    "created_at": 1796062296867
+   },
+   {
+    "seq": 37,
+    "project_id": "pj_4cnqenyj",
+    "role": "owner",
+    "text": "Which samples should we chase first? I recommend starting with active revenue SKUs rather than all 23 at once. → K09 + MF4 only",
+    "meta": {},
+    "created_at": 1796062329602
+   },
+   {
+    "seq": 38,
+    "project_id": "pj_4cnqenyj",
+    "role": "owner",
+    "text": "Factories may send existing samples free, but custom counter-samples and Sydney courier usually cost money. How do you w → Pay freight only",
+    "meta": {},
+    "created_at": 1796062329607
+   },
+   {
+    "seq": 39,
+    "project_id": "pj_4cnqenyj",
+    "role": "owner",
+    "text": "For AU electrical compliance, can you send current certificates/test reports and confirm which are registered to KORRA v → Need checklist",
+    "meta": {},
+    "created_at": 1796062329611
+   },
+   {
+    "seq": 40,
+    "project_id": "pj_4cnqenyj",
+    "role": "owner",
+    "text": "Look mate, K09 + MF4 first, 2 units each, in my kitchen lab in Sydney within 12 days. Happy to cover the courier, but I'm not paying some made-up sample fee on top — and if it's custom counter-samples, put it through escrow, I'm not wiring cash blind.\n\nOn certs, send me the checklist. Honest heads-up: I think most of it sits in my agent's name, not Korra's, and some expiry dates look dodgey. I need SAA certs in Korra Home Co Pty Ltd, full stop. Factory certs in their name don't help me.",
+    "meta": {},
+    "created_at": 1796062329613
+   },
+   {
+    "seq": 62,
+    "project_id": "pj_4cnqenyj",
+    "role": "system",
+    "text": "I'm briefly offline. I've saved everything you sent and will pick it up again automatically in a minute — no need to resend.",
+    "meta": {
+     "error": true,
+     "retry": true
+    },
+    "created_at": 1796062428283
+   },
+   {
+    "seq": 123,
+    "project_id": "pj_4cnqenyj",
+    "role": "agent",
+    "text": "I’ve pushed this on. The first three factories are confirmed non-starters: no K09 gooseneck, no MF4 frother, and no usable AU SAA. I’ve chased a proper Sydney door courier quote and opened an AU SAA/RCM compliance expert review. No sample payment card yet because I won’t book anything that can’t meet the brief.",
+    "meta": {},
+    "created_at": 1796062725363
+   },
+   {
+    "seq": 129,
+    "project_id": "pj_4cnqenyj",
+    "role": "agent",
+    "text": "I’ve closed off Sunhawk: they can’t cover Australia or hit 13 Dec. I also chased the compliance advisor for the fixed-fee SAA/RCM checklist. Fresh searches still show no matching K09/MF4 factory or AU courier, so I won’t book a bad sample yet. I’m keeping the cert checklist moving.",
+    "meta": {},
+    "created_at": 1796062800021
+   },
+   {
+    "seq": 134,
+    "project_id": "pj_4cnqenyj",
+    "role": "system",
+    "text": "I'm briefly offline. I've saved everything you sent and will pick it up again automatically in a minute — no need to resend.",
+    "meta": {
+     "error": true,
+     "retry": true
+    },
+    "created_at": 1796062817259
+   },
+   {
+    "seq": 139,
+    "project_id": "pj_4cnqenyj",
+    "role": "owner",
+    "text": "Look mate, 11 minutes and I've got zero factories that actually make either product. Those declines are fine, but don't come back to me with air fryer makers. Widen it past Ningbo — Zhongshan, Shunde, Cixi, wherever — direct factories already doing gooseneck kettles AND frothers with existing SAA. I've got a Zhongshan quote at 14.90 FOB on the kettle already, so they exist.",
+    "meta": {},
+    "created_at": 1796062860519
+   },
+   {
+    "seq": 140,
+    "project_id": "pj_4cnqenyj",
+    "role": "owner",
+    "text": "And kill that Li An quote — key-item screening that can't even issue SAA isn't what I'm paying for. Wait for the Xunju fixed-fee memo. I need the actual path: re-test in Korra's name, lab cost, days, and how many samples they eat. Don't book any pre-screening without me approving it.",
+    "meta": {},
+    "created_at": 1796062860523
+   },
+   {
+    "seq": 141,
+    "project_id": "pj_4cnqenyj",
+    "role": "owner",
+    "text": "On the courier, Sunhawk saying no doesn't mean no one does it. Get me DHL or FedEx account-holder rates, China to Sydney, tail-lift not needed for 4 units — it's a 4kg carton, not a container. Someone quote it today.",
+    "meta": {},
+    "created_at": 1796062860526
+   },
+   {
+    "seq": 158,
+    "project_id": "pj_4cnqenyj",
+    "role": "system",
+    "text": "Still can't reconnect. Your materials and brief are safe; I'll continue as soon as I'm back. Quotes that already arrived are in the Negotiation tab.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796063028190
+   }
+  ],
+  "trace": [
+   {
+    "seq": 1,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062181236,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 5,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read SKU master and identify active SKUs, volumes, cert risks → Map 23 SKUs into factory groups and draft sample-first RFQ scope → Ask owner only blocking questions on sample scope and AU compliance → Search Ningbo/Zhejiang direct small-appliance factories and sample/freight services → Send RFQs requiring photos/specs, sample costs, AU plug/RCM path, and Sydney delivery → Compare offers and request approval for paid samples via platform escrow",
+    "created_at": 1796062187025,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 34,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796062234092,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 77,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Named \"KORRA direct Ningbo factory sourcing\", 16 items, 7 purchase items, rough estimate, risk",
+    "created_at": 1796062286557,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 81,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "Which samples should we chase first? I recommend starting with active revenue SKUs rather than all 23 at once. / Factories may send existing samples free, but custom counter-samples and Sydney courier usually cost money. How do you want to handle sample-only costs? / For AU electrical compliance, can you send current certificates/test reports and confirm which are registered to KORRA versus the agent?",
+    "created_at": 1796062293048,
+    "title": "Ask you"
+   },
+   {
+    "seq": 183,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Named \"KORRA direct Ningbo factory sourcing\", 10 items, 2 purchase items, rough estimate, risk",
+    "created_at": 1796062359831,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 191,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Lock phase-1 scope to K09 and MF4 samples → Find direct kettle and frother factories in Ningbo/Zhejiang → Send sample-first RFQs with 12-day Sydney delivery and cert checklist → Compare stock availability, freight-only terms and compliance paths → Request escrow approval only if a custom counter-sample fee is unavoidable",
+    "created_at": 1796062363676,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 198,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Ningbo Zhejiang direct factory gooseneck electric kettle 0.9L Australia SAA plug samples",
+    "created_at": 1796062368194,
+    "title": "Search the network"
+   },
+   {
+    "seq": 199,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Ningbo Zhejiang direct factory 4-in-1 electric milk frother hot cold foam Australia SAA samples",
+    "created_at": 1796062368219,
+    "title": "Search the network"
+   },
+   {
+    "seq": 200,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Ningbo",
+    "created_at": 1796062368246,
+    "title": "Search the network"
+   },
+   {
+    "seq": 201,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · testing & certification · Sydney",
+    "created_at": 1796062368248,
+    "title": "Search the network"
+   },
+   {
+    "seq": 217,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Cixi Ningbo factory electric milk frother warmer 4 in 1 SAA Australia 220-240V",
+    "created_at": 1796062374407,
+    "title": "Search the network"
+   },
+   {
+    "seq": 218,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Yuyao Ningbo factory gooseneck kettle 0.9L matte black cream SAA Australia",
+    "created_at": 1796062374443,
+    "title": "Search the network"
+   },
+   {
+    "seq": 219,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · testing & certification · Ningbo",
+    "created_at": 1796062374466,
+    "title": "Search the network"
+   },
+   {
+    "seq": 220,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Shanghai",
+    "created_at": 1796062374468,
+    "title": "Search the network"
+   },
+   {
+    "seq": 267,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "3 suppliers: Hi, we are KORRA, an Australian small home appliance brand, and we are sourcing directly from factories in Ningbo, cutting out traders. For now, we only want a quote/samples for one item: a 0.9L gooseneck electric kettle (similar to K09), in matte black and cream, 220-240",
+    "created_at": 1796062412539,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 268,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "3 suppliers: Hi, we are KORRA, an Australian small home appliance brand, and we are sourcing directly from factories in Ningbo, cutting out traders. For now, we only want a quote/samples for one item: a 4-in-1 electric milk frother/hot chocolate maker (similar to MF4), which must support hot milk foam, cold milk foam, and add",
+    "created_at": 1796062412541,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 269,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Hi, we need an urgent international courier quote for a shipment of samples from Ningbo/Shanghai, China to a residential address in Sydney, Australia. The samples are 4 plug-in small home appliances (2 x 0.9L electric kettles, 2 x milk frothers), no batteries, estimated total weight 8-14k",
+    "created_at": 1796062412542,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 270,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Hi, we need to establish a compliance pathway for two small home appliances sold in Australia: a 0.9L gooseneck electric kettle and a 4-in-1 electric milk frother, 220-240V/50Hz, with Australian plugs. The brand owner/importer is Korra H",
+    "created_at": 1796062412542,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 273,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Tuolan Electrical Appliance",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062418641,
+    "title": "decline"
+   },
+   {
+    "seq": 278,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Tuolan Electrical Appliance",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062419798,
+    "title": "decline"
+   },
+   {
+    "seq": 279,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Lanhang Electric Appliance",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062420212,
+    "title": "decline"
+   },
+   {
+    "seq": 280,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Lanhang Electric Appliance",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062420248,
+    "title": "decline"
+   },
+   {
+    "seq": 286,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606242064718e7e73d22c1b9286115e6ebc8b528c9aa0670\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062428282,
+    "title": "model"
+   },
+   {
+    "seq": 287,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062422055cabb32cc2b1ab4e6c21fe3786b46709c3bb137\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062429643,
+    "title": "party"
+   },
+   {
+    "seq": 288,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062422207ed07e8c371aa06ef23240e1fdbb0756995260f\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062429811,
+    "title": "party"
+   },
+   {
+    "seq": 289,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606242243063cafc7ece9526445e3885737c63c73d97829b\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062430007,
+    "title": "party"
+   },
+   {
+    "seq": 292,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Lian Testing",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062432899,
+    "title": "reply"
+   },
+   {
+    "seq": 293,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062426603fd2bd636d0b0065d7569a1f9cc0e9b82e86a92\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062434165,
+    "title": "party"
+   },
+   {
+    "seq": 317,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Lock phase-1 scope to K09 and MF4 samples → Screen first factory batch and record non-matches → Find specialist gooseneck kettle and milk-frother factories → Chase urgent Sydney courier quote → Prepare AU SAA/RCM document checklist → Compare viable sample and compliance options",
+    "created_at": 1796062451145,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 327,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · 0.9L gooseneck electric kettle SAA RCM Australia AS/NZS 3112 factory Ningbo Zhejiang matte black cream",
+    "created_at": 1796062460102,
+    "title": "Search the network"
+   },
+   {
+    "seq": 328,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · 4-in-1 electric milk frother hot cold foam hot chocolate SAA RCM Australia AS/NZS 3112 factory Ningbo Zhejiang",
+    "created_at": 1796062460137,
+    "title": "Search the network"
+   },
+   {
+    "seq": 329,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · inspection & certification · Ningbo · SAA RCM Australia certification AS/NZS 60335-2-15 electric kettle milk frother EESS registration",
+    "created_at": 1796062460160,
+    "title": "Search the network"
+   },
+   {
+    "seq": 330,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Ningbo · urgent DHL FedEx UPS samples Ningbo to Sydney Australia 4 small appliances 8-14kg door to door",
+    "created_at": 1796062460161,
+    "title": "Search the network"
+   },
+   {
+    "seq": 351,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · electric kettle factory gooseneck pour over coffee kettle temperature control stainless steel Australia SAA",
+    "created_at": 1796062475166,
+    "title": "Search the network"
+   },
+   {
+    "seq": 352,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · milk frother manufacturer detachable electric milk frother hot chocolate maker Australia SAA RCM",
+    "created_at": 1796062475192,
+    "title": "Search the network"
+   },
+   {
+    "seq": 353,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Inspection & certification · Shanghai · Australia SAA RCM certification AS NZS 60335 household appliances EESS registration",
+    "created_at": 1796062475213,
+    "title": "Search the network"
+   },
+   {
+    "seq": 354,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Shanghai · international courier DHL FedEx UPS Shanghai Ningbo to Sydney Australia small parcel samples",
+    "created_at": 1796062475215,
+    "title": "Search the network"
+   },
+   {
+    "seq": 363,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Cixi small home appliance electric kettle manufacturer gooseneck coffee kettle",
+    "created_at": 1796062482661,
+    "title": "Search the network"
+   },
+   {
+    "seq": 364,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Zhejiang coffee appliance milk frother manufacturer electric frother",
+    "created_at": 1796062482695,
+    "title": "Search the network"
+   },
+   {
+    "seq": 365,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Personal help · Sydney · Australia EESS RCM SAA compliance consultant electrical appliances importer registration",
+    "created_at": 1796062482717,
+    "title": "Search the network"
+   },
+   {
+    "seq": 366,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Shenzhen · DHL FedEx international express samples China to Sydney Australia residential address urgent",
+    "created_at": 1796062482719,
+    "title": "Search the network"
+   },
+   {
+    "seq": 381,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 0217960624912091b97f780c32a8843034d542c885a441075dce2\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062498856,
+    "title": "model"
+   },
+   {
+    "seq": 450,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"KORRA direct Ningbo factory sourcing\", 13 items, 2 purchase items, rough estimate, risk",
+    "created_at": 1796062543615,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 459,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Lock K09 and MF4 sample scope → Record first batch as non-match → Find specialist kettle factory with SAA → Find specialist milk-frother factory with SAA → Chase urgent Sydney courier quote → Find SAA/RCM certification lab path → Compare options and issue approval card",
+    "created_at": 1796062547363,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 474,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606255544318e7e73d22c1b9286115e6ebc8b528c95076fc\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062563048,
+    "title": "model"
+   },
+   {
+    "seq": 536,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Lock K09 and MF4 sample scope → Record first batch as non-match → Find specialist kettle factory with SAA → Find specialist milk-frother factory with SAA → Chase urgent Sydney courier quote → Find SAA/RCM certification lab path → Compare options and issue approval card",
+    "created_at": 1796062630180,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 537,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · 0.9L gooseneck electric kettle SAA RCM Australia AS/NZS 3112 Ningbo Zhejiang factory existing stock",
+    "created_at": 1796062630181,
+    "title": "Search the network"
+   },
+   {
+    "seq": 538,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · 4 in 1 electric milk frother hot cold foam SAA RCM Australia AS/NZS 3112 Ningbo Zhejiang factory existing stock",
+    "created_at": 1796062630220,
+    "title": "Search the network"
+   },
+   {
+    "seq": 539,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Ningbo · urgent DHL FedEx UPS samples China to Sydney Australia 4 small appliances 8-14kg door delivery",
+    "created_at": 1796062630248,
+    "title": "Search the network"
+   },
+   {
+    "seq": 540,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Inspection & certification · Ningbo · SAA certification RCM EESS registration AS NZS 60335-2-15 kettle milk frother Australia recognised lab",
+    "created_at": 1796062630250,
+    "title": "Search the network"
+   },
+   {
+    "seq": 554,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · electric kettle manufacturer gooseneck pour over coffee kettle temperature control small kitchen appliance factory Cixi Ningbo",
+    "created_at": 1796062645481,
+    "title": "Search the network"
+   },
+   {
+    "seq": 555,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · milk frother manufacturer electric milk steamer hot chocolate maker 4 in 1 small kitchen appliance factory Zhejiang",
+    "created_at": 1796062645517,
+    "title": "Search the network"
+   },
+   {
+    "seq": 556,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Shanghai · international express courier DHL FedEx UPS China to Sydney Australia small parcel samples urgent door to door",
+    "created_at": 1796062645541,
+    "title": "Search the network"
+   },
+   {
+    "seq": 557,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · testing & certification · Shanghai · Australia SAA RCM EESS AS NZS 60335 household appliances certification recognised lab",
+    "created_at": 1796062645543,
+    "title": "Search the network"
+   },
+   {
+    "seq": 566,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · gooseneck kettle",
+    "created_at": 1796062651833,
+    "title": "Search the network"
+   },
+   {
+    "seq": 567,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · milk frother",
+    "created_at": 1796062651865,
+    "title": "Search the network"
+   },
+   {
+    "seq": 568,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · coffee kettle",
+    "created_at": 1796062651882,
+    "title": "Search the network"
+   },
+   {
+    "seq": 569,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · milk steamer",
+    "created_at": 1796062651900,
+    "title": "Search the network"
+   },
+   {
+    "seq": 588,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 factory: Hi, continuing the urgent sample RFQ from last time. Please don't just give a standard air freight rate; we need an international express door-to-door service that can take 4 plugged-in small appliance samples: pickup from our Ningbo/Shanghai factory → residential/kitchen lab in Sydney, Australia",
+    "created_at": 1796062663800,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 593,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · Ningbo factory gooseneck electric kettle milk frother SAA Australia small appliance",
+    "created_at": 1796062669656,
+    "title": "Search the network"
+   },
+   {
+    "seq": 594,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · hard_goods · stainless steel electric kettle gooseneck appliance manufacturer Ningbo",
+    "created_at": 1796062669690,
+    "title": "Search the network"
+   },
+   {
+    "seq": 595,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Ningbo · find direct factory for gooseneck kettle and milk frother with SAA Australia existing samples",
+    "created_at": 1796062669712,
+    "title": "Search the network"
+   },
+   {
+    "seq": 596,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · personal help · Sydney · Australia SAA RCM EESS compliance consultant household electrical appliances importer registration",
+    "created_at": 1796062669714,
+    "title": "Search the network"
+   },
+   {
+    "seq": 601,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Sunhao Supply Chain",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062677344,
+    "title": "decline"
+   },
+   {
+    "seq": 610,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 factory: Hi, we need an assessment of the market access pathway for small appliances in Australia. The brand/importer is Korra Home Co Pty Ltd, market is Australia, and we have two products: a 0.9L gooseneck electric kettle K09 and a 4-in-1 electric",
+    "created_at": 1796062685861,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 631,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062696092b4e0bc0073cada600bba6770fad31d81d54e86\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062703682,
+    "title": "party"
+   },
+   {
+    "seq": 640,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Named \"KORRA direct Ningbo factory sourcing\", 4 items, risk",
+    "created_at": 1796062712411,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 644,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Lock K09 and MF4 sample scope → Record first batch as non-match → Find specialist kettle factory with SAA → Find specialist milk-frother factory with SAA → Chase urgent Sydney courier quote → Find SAA/RCM certification lab path → Compare options and issue approval card",
+    "created_at": 1796062718006,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 651,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062732451,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 652,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "read_material",
+    "text": "Not completed: this document is missing",
+    "created_at": 1796062732452,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 653,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062732452,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 654,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "read_material",
+    "text": "Not completed: this document is missing",
+    "created_at": 1796062732453,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 668,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Lock K09 and MF4 sample scope → Record first batch as non-match → Find specialist kettle factory with SAA → Find specialist milk-frother factory with SAA → Find AU-capable express courier → Get SAA/RCM checklist and pathway → Compare viable options and issue approval card",
+    "created_at": 1796062741098,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 669,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · 0.9L gooseneck electric kettle SAA Australia AS/NZS 3112 factory Cixi Ningbo",
+    "created_at": 1796062741099,
+    "title": "Search the network"
+   },
+   {
+    "seq": 670,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · 4-in-1 electric milk frother hot cold foam SAA Australia factory Ningbo Zhejiang",
+    "created_at": 1796062741132,
+    "title": "Search the network"
+   },
+   {
+    "seq": 671,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Sydney · China Ningbo Shanghai to Sydney Australia DDP DHL FedEx small parcel appliance samples express",
+    "created_at": 1796062741155,
+    "title": "Search the network"
+   },
+   {
+    "seq": 672,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Sydney · SAA RCM EESS certification Australia small appliance AS/NZS 60335 kettle milk frother",
+    "created_at": 1796062741157,
+    "title": "Search the network"
+   },
+   {
+    "seq": 680,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · electric kettle manufacturer gooseneck pour over coffee kettle temperature control Australia SAA",
+    "created_at": 1796062751052,
+    "title": "Search the network"
+   },
+   {
+    "seq": 681,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · milk frother manufacturer detachable electric milk frother hot chocolate maker Australia SAA RCM",
+    "created_at": 1796062751090,
+    "title": "Search the network"
+   },
+   {
+    "seq": 682,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Ningbo · Australia Sydney DDP international express DHL FedEx small parcel 10kg home delivery",
+    "created_at": 1796062751113,
+    "title": "Search the network"
+   },
+   {
+    "seq": 683,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Personal assistant · Sydney · Australia RCM EESS SAA compliance consultant electrical appliances importer registration",
+    "created_at": 1796062751115,
+    "title": "Search the network"
+   },
+   {
+    "seq": 698,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Please reply with the Australia SAA/RCM/EESS pathway assessment quote as soon as possible. The client only needs an actionable checklist and decision advice for now; they do not require you to issue certificates: 1) Applicable AS/NZS/IEC standards for the K09 0.9L gooseneck kettle and MF4 4-in-1 milk frother respectively; 2) Old certif...",
+    "created_at": 1796062762097,
+    "title": "Tell them"
+   },
+   {
+    "seq": 699,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Received. Since you do not cover Australia and cannot guarantee delivery time, we will no longer ask you to handle this shipment. Please do not quote EU/US air freight or general air freight rates again. If you can immediately refer/connect us with a peer that has an Australia-New Zealand dedicated line, can do DDP to a Sydney residential address, can accept 4 battery-free small appliances, and supports platform escrow, please directly provide the other pa...",
+    "created_at": 1796062762099,
+    "title": "Tell them"
+   },
+   {
+    "seq": 704,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Shanghai · Australia New Zealand line DDP Sydney residential express courier small parcel DHL FedEx UPS",
+    "created_at": 1796062768041,
+    "title": "Search the network"
+   },
+   {
+    "seq": 705,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Freight forwarder · Shenzhen · Australia Sydney DDP DHL FedEx UPS express small parcel samples residential GST",
+    "created_at": 1796062768044,
+    "title": "Search the network"
+   },
+   {
+    "seq": 706,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Shanghai · SAA approved certification laboratory Australia AS NZS 60335-2-15 kettle milk frother RCM EESS",
+    "created_at": 1796062768047,
+    "title": "Search the network"
+   },
+   {
+    "seq": 707,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · Testing & certification · Shenzhen · SAA certificate Australia household appliance AS/NZS 60335 RCM EESS recognized lab",
+    "created_at": 1796062768052,
+    "title": "Search the network"
+   },
+   {
+    "seq": 711,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Sunhao Supply Chain",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062770960,
+    "title": "decline"
+   },
+   {
+    "seq": 727,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062772828c89caaa662fa74e2de66eb6b6ef67214a2f706\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062780421,
+    "title": "party"
+   },
+   {
+    "seq": 742,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Named \"KORRA direct Ningbo factory sourcing\", 4 items, risk",
+    "created_at": 1796062793656,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 765,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062809636f9ead4448922f8f0cebf0ae02d9ef39cd776fb\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062817258,
+    "title": "model"
+   },
+   {
+    "seq": 852,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Named \"KORRA direct factory sourcing for K09 and MF4\", 7 items, 2 purchase items, risk",
+    "created_at": 1796062892137,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 853,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Record widened factory and courier brief → Search Zhongshan/Shunde/Cixi kettle factories → Search specialist milk-frother factories → Find DHL/FedEx Sydney parcel rates → Chase Xunju Compliance for fixed-fee SAA memo → Issue RFQs only to product-matched factories → Compare quotes and request approval",
+    "created_at": 1796062892137,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 880,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Zhongshan Shunde direct factory gooseneck electric kettle 0.9L SAA RCM Australia AS/NZS 3112 existing model matte black cream",
+    "created_at": 1796062907698,
+    "title": "Search the network"
+   },
+   {
+    "seq": 881,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Zhongshan Shunde Cixi direct factory 4-in-1 electric milk frother hot cold foam warmer SAA RCM Australia existing model",
+    "created_at": 1796062907736,
+    "title": "Search the network"
+   },
+   {
+    "seq": 882,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · small kitchen appliance factory both electric kettle and milk frother SAA certificate Australia Zhongshan",
+    "created_at": 1796062907762,
+    "title": "Search the network"
+   },
+   {
+    "seq": 883,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · China · DHL FedEx account holder international express China to Sydney Australia 4kg carton small parcel door delivery no batteries pickup today",
+    "created_at": 1796062907786,
+    "title": "Search the network"
+   },
+   {
+    "seq": 884,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · testing & certification · China · SAA recognised laboratory AS NZS 60335-2-15 kettle milk frother Australia certification RCM EESS re-test applicant Korra cost samples days",
+    "created_at": 1796062907788,
+    "title": "Search the network"
+   },
+   {
+    "seq": 888,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796062907914014068356f17e9165d8c1063ce78244abb9486\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062908016,
+    "title": "model"
+   },
+   {
+    "seq": 895,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796062909637b484278984b49ccab102c53b80c7b909f2f218\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062909729,
+    "title": "model"
+   },
+   {
+    "seq": 915,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 0217960630281367fd36fc2a52b4697ef2d6c5eb97d66e0aba147\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796063028190,
+    "title": "model"
+   },
+   {
+    "seq": 921,
+    "project_id": "pj_4cnqenyj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796063089851f94f65eb53be04a1df332af6faca63786daedf\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796063089920,
+    "title": "model"
+   }
+  ],
+  "threads": [
+   {
+    "id": "th_jltyppht",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_s071",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062412540,
+    "updated_at": 1796062419798,
+    "party": {
+     "id": "pt_s071",
+     "kind": "factory",
+     "name": "Tuolan Electrical Appliance",
+     "full_name": "Cixi Tuolan Electrical Appliance Co., Ltd. (simulated)",
+     "city": "Cixi",
+     "country": "China",
+     "type": "Factory",
+     "business": "Small home appliances: 1.7L stainless steel electric kettle (auto shut-off), 4.5L mechanical knob air fryer, 3L top-fill ultrasonic humidifier",
+     "certs": [
+      "ISO 9001:2015",
+      "BSCI",
+      "CB (IEC 60335)",
+      "CE-LVD/EMC + GS",
+      "EAC",
+      "KC"
+     ],
+     "products": [
+      {
+       "sku": "TL-KT17A",
+       "name": "1.7L stainless steel electric kettle (auto shut-off)",
+       "spec": {
+        "Capacity": "1.7L",
+        "Power": "220-240V 1850W / 110-120V 1500W",
+        "Inner pot": "One-piece drawn 304 stainless steel",
+        "Plug": "EU/UK/US/AU according to destination country",
+        "Function": "Auto shut-off when boiling, boil-dry protection, 360° base",
+        "material": "304 stainless steel + food-grade PP handle",
+        "custom": "Shell color, silk-screen/laser logo, color box, plug voltage, instruction manual language; first order can be relaxed to 100–300 units but unit price follows the 100-unit tier"
+       },
+       "moq": 100,
+       "list_price": 8.9,
+       "lead_days": 35
+      },
+      {
+       "sku": "TL-AF45D",
+       "name": "4.5L mechanical knob air fryer",
+       "spec": {
+        "Capacity": "4.5L",
+        "Power": "1400W(220V)/1300W(110V)",
+        "Control": "Dual mechanical knobs 0–60min / 80–200°C",
+        "Frying basket": "Non-stick coating, removable and washable",
+        "Dimensions": "Approx. 30×28×33cm",
+        "material": "PP shell + aluminum-plated inner pot non-stick frying basket",
+        "custom": "Panel silk-screen, knob color matching, custom color box, voltage and plug; touch-screen models require separate mold opening, MOQ raised to 2000"
+       },
+       "moq": 100,
+       "list_price": 26.5,
+       "lead_days": 45
+      },
+      {
+       "sku": "TL-HM30U",
+       "name": "3L top-fill ultrasonic humidifier",
+       "spec": {
+        "Capacity": "3L",
+        "Mist output": "280ml/h adjustable",
+        "Noise": "≤35dB",
+        "Function": "Auto shut-off when water is low, optional warm night light",
+        "Power supply": "220-240V or 110-120V",
+        "material": "ABS shell + PP water tank",
+        "custom": "Shell color, logo, night light color, packaging; fragrance box accessories can be added as options"
+       },
+       "moq": 300,
+       "list_price": 9.8,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling: USD 43 per item, shipped within 8 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 103,
+      "thread_id": "th_jltyppht",
+      "sender": "buyer",
+      "text": "Hello, we are KORRA, a small home appliance brand from Australia. We are skipping Ningbo traders and looking for factories directly. For now, we only want to request a quote/sample for one item: a 0.9L gooseneck electric kettle (similar to K09), matte black and cream, 220-240V/50Hz, Australian AS/NZS 3112 plug, target market Australia.\n\nSample requirements: 1 unit per color, 2 units total, shipped to a residential/kitchen lab address in Sydney, Australia, with door-to-door delivery within 12 days. Existing neutral stock samples are preferred, no logo/custom packaging; the client only pays actual international courier fees, inflated sample fees are not accepted. If a custom counter-sample is required, please specify the cost, lead time, and confirm that platform escrow is available; private wire transfers are not accepted.\n\nPlease reply in one message:\n1. Whether you have an existing 0.9L gooseneck kettle model; capacity, power, material, thermostat, inner pot steel, colors, power cord/plug, dimensions and weight;\n2. Real photos, nameplate, user manual or spec sheet;\n3. Whether 2 stock samples can be shipped within 48 hours, DHL/FedEx/UPS shipping cost to Sydney, estimated door-to-door days;\n4. Whether sample fees can be waived (freight collect/client pays); if charged, the amount and whether it can be refunded on the bulk order;\n5. Australian compliance: whether you have SAA certificate, RCM, IEC/AS/NZS 60335-2-15 report, CB report; certificate holder and exact company name, certificate number, model coverage, issue/expiry dates; whether the certificate can be registered/transferred to Korra Home Co Pty Ltd, cost and timeline;\n6. Bulk MOQ, tiered FOB Ningbo price, packaging details, lead time at an annual volume of approx. 9,000 units;\n7. Mold/public mold ownership, whether matte black/cream colors are possible.\n\nPlease do not just send a catalog. If you cannot provide currently valid Australian compliance documents or cannot deliver to Sydney in 12 days, please state so directly.",
+      "payload": null,
+      "created_at": 1796062412540
+     },
+     {
+      "seq": 115,
+      "thread_id": "th_jltyppht",
+      "sender": "party",
+      "text": "Cannot do it: our factory has no 0.9L gooseneck kettle and no milk frother. Our existing kettles are only 1.7L TL-KT17A. No SAA/RCM Australian certificates, only CB/CE/GS/EAC; we do not take UL/ETL-type compliance for the first order, Australian certification must be done separately. We also cannot commit to shipping Australian-spec existing samples within 48 hours and delivering to Sydney in 12 days. We suggest changing the inquiry to a 1.7L regular kettle, or finding a factory that already holds an SAA certificate for gooseneck kettles.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062419798
+     }
+    ]
+   },
+   {
+    "id": "th_acrrtx5f",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_s072",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "open",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062412540,
+    "updated_at": 1796062430006,
+    "party": {
+     "id": "pt_s072",
+     "kind": "factory",
+     "name": "Chifeng Electric Appliance",
+     "full_name": "Cixi Chifeng Electric Appliance Factory (simulated)",
+     "city": "Cixi",
+     "country": "China",
+     "type": "Factory",
+     "business": "Small home appliances: 1.8L electric kettle (color steel shell), 3.5L entry-level air fryer (mechanical model), 16-inch standing fan (mechanical 3-speed)",
+     "certs": [
+      "CE-LVD/EMC",
+      "CB (IEC 60335)",
+      "EAC"
+     ],
+     "products": [
+      {
+       "sku": "CF-KT18B",
+       "name": "1.8L electric kettle (color steel shell)",
+       "spec": {
+        "Capacity": "1.8L",
+        "Power": "1500W(220V)",
+        "Inner pot": "201 stainless steel (can upgrade to 304 for a fee)",
+        "Thermostat": "Domestic thermostat, boil-dry shutoff",
+        "Plug": "Mainly EU/RU, other plugs available",
+        "material": "201 stainless steel inner pot + color steel shell + PP handle",
+        "custom": "Shell color, logo silk screen, simple white box/color box; upgrade to 304 inner pot adds USD 0.6; upgrade to imported thermostat adds USD 0.4"
+       },
+       "moq": 500,
+       "list_price": 6.4,
+       "lead_days": 35
+      },
+      {
+       "sku": "CF-AF35M",
+       "name": "3.5L entry-level air fryer (mechanical model)",
+       "spec": {
+        "Capacity": "3.5L",
+        "Power": "1200W(220V)",
+        "Control": "Single knob timer + fixed temperature settings",
+        "Frying basket": "Non-stick coating",
+        "Remarks": "Boss's main new model is 4.2L dual-knob, USD 1.8 more expensive",
+        "material": "PP shell + sprayed iron inner pot",
+        "custom": "Panel sticker, knob color, color box; 110V version needs transformer, cost about USD 0.9"
+       },
+       "moq": 500,
+       "list_price": 18.9,
+       "lead_days": 45
+      },
+      {
+       "sku": "CF-FS16S",
+       "name": "16-inch standing fan (mechanical 3-speed)",
+       "spec": {
+        "Dimensions": "16-inch/400mm",
+        "Power": "55W(220V)",
+        "Speed settings": "3-speed mechanical push-button switch",
+        "Oscillation": "90° left-right",
+        "Grille": "Powder-coated metal mesh",
+        "material": "PP blades + metal mesh guard + steel pole",
+        "custom": "Blade color, screen-printed logo on guard, color box; add USD 2.2 for remote control model"
+       },
+       "moq": 1000,
+       "list_price": 7.2,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling USD 38 / design, shipped within 6 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 104,
+      "thread_id": "th_acrrtx5f",
+      "sender": "buyer",
+      "text": "Hello, we are KORRA, a small home appliance brand from Australia. We are skipping Ningbo traders and looking for factories directly. For now, we only want to request a quote/sample for one item: a 0.9L gooseneck electric kettle (similar to K09), matte black and cream, 220-240V/50Hz, Australian AS/NZS 3112 plug, target market Australia.\n\nSample requirements: 1 unit per color, 2 units total, shipped to a residential/kitchen lab address in Sydney, Australia, with door-to-door delivery within 12 days. Existing neutral stock samples are preferred, no logo/custom packaging; the client only pays actual international courier fees, inflated sample fees are not accepted. If a custom counter-sample is required, please specify the cost, lead time, and confirm that platform escrow is available; private wire transfers are not accepted.\n\nPlease reply in one message:\n1. Whether you have an existing 0.9L gooseneck kettle model; capacity, power, material, thermostat, inner pot steel, colors, power cord/plug, dimensions and weight;\n2. Real photos, nameplate, user manual or spec sheet;\n3. Whether 2 stock samples can be shipped within 48 hours, DHL/FedEx/UPS shipping cost to Sydney, estimated door-to-door days;\n4. Whether sample fees can be waived (freight collect/client pays); if charged, the amount and whether it can be refunded on the bulk order;\n5. Australian compliance: whether you have SAA certificate, RCM, IEC/AS/NZS 60335-2-15 report, CB report; certificate holder and exact company name, certificate number, model coverage, issue/expiry dates; whether the certificate can be registered/transferred to Korra Home Co Pty Ltd, cost and timeline;\n6. Bulk MOQ, tiered FOB Ningbo price, packaging details, lead time at an annual volume of approx. 9,000 units;\n7. Mold/public mold ownership, whether matte black/cream colors are possible.\n\nPlease do not just send a catalog. If you cannot provide currently valid Australian compliance documents or cannot deliver to Sydney in 12 days, please state so directly.",
+      "payload": null,
+      "created_at": 1796062412540
+     },
+     {
+      "seq": 123,
+      "thread_id": "th_acrrtx5f",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062430006
+     }
+    ]
+   },
+   {
+    "id": "th_ne76byyw",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_s076",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062412540,
+    "updated_at": 1796062420249,
+    "party": {
+     "id": "pt_s076",
+     "kind": "factory",
+     "name": "Lanhang Electric Appliance",
+     "full_name": "Yuyao Lanhang Electric Appliance Co., Ltd. (simulated)",
+     "city": "Yuyao, Ningbo",
+     "country": "China",
+     "type": "Factory",
+     "business": "Small home appliances: 1.8L stainless steel electric kettle (Russian panel), 4.5L mechanical-knob air fryer, 1500W handheld garment steamer",
+     "certs": [
+      "EAC (TR CU 004/020)",
+      "CE (LVD+EMC)",
+      "CB",
+      "RoHS"
+     ],
+     "products": [
+      {
+       "sku": "LH-KT18R",
+       "name": "1.8L stainless steel electric kettle (Russian panel)",
+       "spec": {
+        "capacity": "1.8L",
+        "power": "1850W",
+        "voltage": "220-240V/50Hz",
+        "plug": "EU round plug (UK plug available as an alternative)",
+        "housing": "Brushed 304 stainless steel",
+        "controller": "Domestic thermostat (UK Strix optional, +$0.9)",
+        "material": "304 stainless steel + PP handle",
+        "custom": "Russian/Kazakh silk-screen printing and manuals, custom color boxes, laser-engraved logo, Strix thermostat upgrade, plug type change"
+       },
+       "moq": 1000,
+       "list_price": 8.6,
+       "lead_days": 40
+      },
+      {
+       "sku": "LH-AF45D",
+       "name": "4.5L mechanical knob air fryer",
+       "spec": {
+        "capacity": "4.5L",
+        "power": "1400W",
+        "voltage": "220-240V/50Hz",
+        "control": "Dual mechanical knobs",
+        "basket": "Removable and washable non-stick coated fry basket",
+        "timer": "0-60min",
+        "material": "PP shell + aluminum-plated inner pot + non-stick coated fry basket",
+        "custom": "Russian-language knob scales, color boxes/private labeling, fry basket coating upgrade, capacity modification from 3.5–6L requires mold-fee negotiation"
+       },
+       "moq": 1000,
+       "list_price": 24.5,
+       "lead_days": 50
+      },
+      {
+       "sku": "LH-GS15H",
+       "name": "1500W handheld garment steamer",
+       "spec": {
+        "power": "1500W",
+        "tank": "260ml",
+        "steam": "28g/min continuous steam",
+        "voltage": "220-240V/50Hz",
+        "cable": "1.9m",
+        "material": "ABS shell + ceramic-glaze steam panel",
+        "custom": "Panel color, Russian-language manual, minor water-tank capacity adjustment, included brush-head accessory kit"
+       },
+       "moq": 2000,
+       "list_price": 9.8,
+       "lead_days": 45
+      }
+     ],
+     "sample": "Sampling USD 52 / style, shipped within 8 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 105,
+      "thread_id": "th_ne76byyw",
+      "sender": "buyer",
+      "text": "Hello, we are KORRA, a small home appliance brand from Australia. We are skipping Ningbo traders and looking for factories directly. For now, we only want to request a quote/sample for one item: a 0.9L gooseneck electric kettle (similar to K09), matte black and cream, 220-240V/50Hz, Australian AS/NZS 3112 plug, target market Australia.\n\nSample requirements: 1 unit per color, 2 units total, shipped to a residential/kitchen lab address in Sydney, Australia, with door-to-door delivery within 12 days. Existing neutral stock samples are preferred, no logo/custom packaging; the client only pays actual international courier fees, inflated sample fees are not accepted. If a custom counter-sample is required, please specify the cost, lead time, and confirm that platform escrow is available; private wire transfers are not accepted.\n\nPlease reply in one message:\n1. Whether you have an existing 0.9L gooseneck kettle model; capacity, power, material, thermostat, inner pot steel, colors, power cord/plug, dimensions and weight;\n2. Real photos, nameplate, user manual or spec sheet;\n3. Whether 2 stock samples can be shipped within 48 hours, DHL/FedEx/UPS shipping cost to Sydney, estimated door-to-door days;\n4. Whether sample fees can be waived (freight collect/client pays); if charged, the amount and whether it can be refunded on the bulk order;\n5. Australian compliance: whether you have SAA certificate, RCM, IEC/AS/NZS 60335-2-15 report, CB report; certificate holder and exact company name, certificate number, model coverage, issue/expiry dates; whether the certificate can be registered/transferred to Korra Home Co Pty Ltd, cost and timeline;\n6. Bulk MOQ, tiered FOB Ningbo price, packaging details, lead time at an annual volume of approx. 9,000 units;\n7. Mold/public mold ownership, whether matte black/cream colors are possible.\n\nPlease do not just send a catalog. If you cannot provide currently valid Australian compliance documents or cannot deliver to Sydney in 12 days, please state so directly.",
+      "payload": null,
+      "created_at": 1796062412540
+     },
+     {
+      "seq": 117,
+      "thread_id": "th_ne76byyw",
+      "sender": "party",
+      "text": "Hello Sui Minghe, to be direct: we do not have an existing public mold for this 0.9L gooseneck kettle. Our factory's public molds are for 1.0/1.5/1.8/2.0L regular kettle shapes; the gooseneck thin spout is a new appearance and requires a new mold. We also do not make the MF4 milk frother. We do not have ready-made Australian SAA/RCM certificates or AS/NZS 3112 plug certificates; we only have EAC/CE/CB/RoHS. Australian certification would need to be redone, so we cannot meet 12-day delivery to Sydney, nor can we provide the certificate numbers and transfer/registration path you requested. We suggest finding a factory that already has a gooseneck kettle plus SAA certificate, or looking at our 1.8L regular model for the Russian market later.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062420249
+     }
+    ]
+   },
+   {
+    "id": "th_q3kgzwam",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_s071",
+    "line_id": "l2",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062412541,
+    "updated_at": 1796062434165,
+    "party": {
+     "id": "pt_s071",
+     "kind": "factory",
+     "name": "Tuolan Electrical Appliance",
+     "full_name": "Cixi Tuolan Electrical Appliance Co., Ltd. (simulated)",
+     "city": "Cixi",
+     "country": "China",
+     "type": "Factory",
+     "business": "Small home appliances: 1.7L stainless steel electric kettle (auto shut-off), 4.5L mechanical knob air fryer, 3L top-fill ultrasonic humidifier",
+     "certs": [
+      "ISO 9001:2015",
+      "BSCI",
+      "CB (IEC 60335)",
+      "CE-LVD/EMC + GS",
+      "EAC",
+      "KC"
+     ],
+     "products": [
+      {
+       "sku": "TL-KT17A",
+       "name": "1.7L stainless steel electric kettle (auto shut-off)",
+       "spec": {
+        "Capacity": "1.7L",
+        "Power": "220-240V 1850W / 110-120V 1500W",
+        "Inner pot": "One-piece drawn 304 stainless steel",
+        "Plug": "EU/UK/US/AU according to destination country",
+        "Function": "Auto shut-off when boiling, boil-dry protection, 360° base",
+        "material": "304 stainless steel + food-grade PP handle",
+        "custom": "Shell color, silk-screen/laser logo, color box, plug voltage, instruction manual language; first order can be relaxed to 100–300 units but unit price follows the 100-unit tier"
+       },
+       "moq": 100,
+       "list_price": 8.9,
+       "lead_days": 35
+      },
+      {
+       "sku": "TL-AF45D",
+       "name": "4.5L mechanical knob air fryer",
+       "spec": {
+        "Capacity": "4.5L",
+        "Power": "1400W(220V)/1300W(110V)",
+        "Control": "Dual mechanical knobs 0–60min / 80–200°C",
+        "Frying basket": "Non-stick coating, removable and washable",
+        "Dimensions": "Approx. 30×28×33cm",
+        "material": "PP shell + aluminum-plated inner pot non-stick frying basket",
+        "custom": "Panel silk-screen, knob color matching, custom color box, voltage and plug; touch-screen models require separate mold opening, MOQ raised to 2000"
+       },
+       "moq": 100,
+       "list_price": 26.5,
+       "lead_days": 45
+      },
+      {
+       "sku": "TL-HM30U",
+       "name": "3L top-fill ultrasonic humidifier",
+       "spec": {
+        "Capacity": "3L",
+        "Mist output": "280ml/h adjustable",
+        "Noise": "≤35dB",
+        "Function": "Auto shut-off when water is low, optional warm night light",
+        "Power supply": "220-240V or 110-120V",
+        "material": "ABS shell + PP water tank",
+        "custom": "Shell color, logo, night light color, packaging; fragrance box accessories can be added as options"
+       },
+       "moq": 300,
+       "list_price": 9.8,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling: USD 43 per item, shipped within 8 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 106,
+      "thread_id": "th_q3kgzwam",
+      "sender": "buyer",
+      "text": "Hi, we are KORRA, a small home appliance brand from Australia, and we are sourcing directly from factories instead of going through Ningbo traders. For now, we only want to request a quote/samples for one item: a 4-in-1 electric milk frother / hot chocolate maker (similar to MF4), which needs to support hot froth, cold froth, milk heating/keep-warm, in matte black and cream colors, 220-240V/50Hz, with an Australian AS/NZS 3112 plug, for the Australian market.\n\nSample requirements for this round: 1 unit per color, 2 units in total, shipped to a residential/kitchen lab address in Sydney, Australia, with door-to-door delivery within 12 days. We prefer existing neutral stock samples, no logo/custom packaging; the customer only covers actual international courier fees and will not accept inflated sample charges. If custom counter-samples are required, please specify the cost, lead time, and note that platform escrow is acceptable; private wire transfers are not accepted.\n\nPlease reply in one go with:\n1. Whether you have an existing 4-in-1 milk frother model; its capacity, power, function settings, temperature, non-stick coating/material of the inner pot, whisk configuration, colors, power cord/plug, dimensions and weight;\n2. Physical photos, nameplate, user manual or spec sheet;\n3. Whether 2 in-stock samples can be shipped within 48 hours, DHL/FedEx/UPS shipping cost to Sydney, and estimated door-to-door delivery days;\n4. Whether sample fees can be waived (freight collect / covered by the customer); if charged, the amount and whether it is refundable on bulk orders;\n5. Australian compliance: whether you have SAA certificate, RCM, IEC/AS/NZS 60335-2-15 or applicable 60335-2-17/related reports, CB report, food contact material reports; certificate holder and exact company name, certificate number, model coverage, issue/expiry dates; whether the certificate can be registered/transferred to Korra Home Co Pty Ltd, and the associated cost and timeline;\n6. Bulk MOQ, tiered FOB Ningbo pricing, packaging details, and lead time for an annual volume of approx. 12,000 units;\n7. Mold/public tooling ownership, and whether matte black/cream colors are feasible.\n\nPlease do not just send a catalog. If you cannot provide currently valid Australian compliance documentation or cannot deliver to Sydney within 12 days, please state so directly.",
+      "payload": null,
+      "created_at": 1796062412541
+     },
+     {
+      "seq": 113,
+      "thread_id": "th_q3kgzwam",
+      "sender": "party",
+      "text": "We cannot do this. Our company does not make 4-in-1 milk frothers/hot chocolate makers; our existing products are only a 1.7L electric kettle, 4.5L air fryer, and 3L humidifier. We also do not have SAA/RCM Australian certificates and cannot promise certificate transfer/registration. 12-day delivery to Sydney is feasible, but not applicable to this product. We suggest you look for specialized milk frother factories in Zhejiang; if you would like to inquire about our three product categories instead, please send specs and we can quote.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062418641
+     },
+     {
+      "seq": 125,
+      "thread_id": "th_q3kgzwam",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062434165
+     }
+    ]
+   },
+   {
+    "id": "th_kpli4xqy",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_s072",
+    "line_id": "l2",
+    "topic": "rfq",
+    "service": "",
+    "status": "open",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062412541,
+    "updated_at": 1796062429643,
+    "party": {
+     "id": "pt_s072",
+     "kind": "factory",
+     "name": "Chifeng Electric Appliance",
+     "full_name": "Cixi Chifeng Electric Appliance Factory (simulated)",
+     "city": "Cixi",
+     "country": "China",
+     "type": "Factory",
+     "business": "Small home appliances: 1.8L electric kettle (color steel shell), 3.5L entry-level air fryer (mechanical model), 16-inch standing fan (mechanical 3-speed)",
+     "certs": [
+      "CE-LVD/EMC",
+      "CB (IEC 60335)",
+      "EAC"
+     ],
+     "products": [
+      {
+       "sku": "CF-KT18B",
+       "name": "1.8L electric kettle (color steel shell)",
+       "spec": {
+        "Capacity": "1.8L",
+        "Power": "1500W(220V)",
+        "Inner pot": "201 stainless steel (can upgrade to 304 for a fee)",
+        "Thermostat": "Domestic thermostat, boil-dry shutoff",
+        "Plug": "Mainly EU/RU, other plugs available",
+        "material": "201 stainless steel inner pot + color steel shell + PP handle",
+        "custom": "Shell color, logo silk screen, simple white box/color box; upgrade to 304 inner pot adds USD 0.6; upgrade to imported thermostat adds USD 0.4"
+       },
+       "moq": 500,
+       "list_price": 6.4,
+       "lead_days": 35
+      },
+      {
+       "sku": "CF-AF35M",
+       "name": "3.5L entry-level air fryer (mechanical model)",
+       "spec": {
+        "Capacity": "3.5L",
+        "Power": "1200W(220V)",
+        "Control": "Single knob timer + fixed temperature settings",
+        "Frying basket": "Non-stick coating",
+        "Remarks": "Boss's main new model is 4.2L dual-knob, USD 1.8 more expensive",
+        "material": "PP shell + sprayed iron inner pot",
+        "custom": "Panel sticker, knob color, color box; 110V version needs transformer, cost about USD 0.9"
+       },
+       "moq": 500,
+       "list_price": 18.9,
+       "lead_days": 45
+      },
+      {
+       "sku": "CF-FS16S",
+       "name": "16-inch standing fan (mechanical 3-speed)",
+       "spec": {
+        "Dimensions": "16-inch/400mm",
+        "Power": "55W(220V)",
+        "Speed settings": "3-speed mechanical push-button switch",
+        "Oscillation": "90° left-right",
+        "Grille": "Powder-coated metal mesh",
+        "material": "PP blades + metal mesh guard + steel pole",
+        "custom": "Blade color, screen-printed logo on guard, color box; add USD 2.2 for remote control model"
+       },
+       "moq": 1000,
+       "list_price": 7.2,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling USD 38 / design, shipped within 6 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 107,
+      "thread_id": "th_kpli4xqy",
+      "sender": "buyer",
+      "text": "Hi, we are KORRA, a small home appliance brand from Australia, and we are sourcing directly from factories instead of going through Ningbo traders. For now, we only want to request a quote/samples for one item: a 4-in-1 electric milk frother / hot chocolate maker (similar to MF4), which needs to support hot froth, cold froth, milk heating/keep-warm, in matte black and cream colors, 220-240V/50Hz, with an Australian AS/NZS 3112 plug, for the Australian market.\n\nSample requirements for this round: 1 unit per color, 2 units in total, shipped to a residential/kitchen lab address in Sydney, Australia, with door-to-door delivery within 12 days. We prefer existing neutral stock samples, no logo/custom packaging; the customer only covers actual international courier fees and will not accept inflated sample charges. If custom counter-samples are required, please specify the cost, lead time, and note that platform escrow is acceptable; private wire transfers are not accepted.\n\nPlease reply in one go with:\n1. Whether you have an existing 4-in-1 milk frother model; its capacity, power, function settings, temperature, non-stick coating/material of the inner pot, whisk configuration, colors, power cord/plug, dimensions and weight;\n2. Physical photos, nameplate, user manual or spec sheet;\n3. Whether 2 in-stock samples can be shipped within 48 hours, DHL/FedEx/UPS shipping cost to Sydney, and estimated door-to-door delivery days;\n4. Whether sample fees can be waived (freight collect / covered by the customer); if charged, the amount and whether it is refundable on bulk orders;\n5. Australian compliance: whether you have SAA certificate, RCM, IEC/AS/NZS 60335-2-15 or applicable 60335-2-17/related reports, CB report, food contact material reports; certificate holder and exact company name, certificate number, model coverage, issue/expiry dates; whether the certificate can be registered/transferred to Korra Home Co Pty Ltd, and the associated cost and timeline;\n6. Bulk MOQ, tiered FOB Ningbo pricing, packaging details, and lead time for an annual volume of approx. 12,000 units;\n7. Mold/public tooling ownership, and whether matte black/cream colors are feasible.\n\nPlease do not just send a catalog. If you cannot provide currently valid Australian compliance documentation or cannot deliver to Sydney within 12 days, please state so directly.",
+      "payload": null,
+      "created_at": 1796062412541
+     },
+     {
+      "seq": 121,
+      "thread_id": "th_kpli4xqy",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062429642
+     }
+    ]
+   },
+   {
+    "id": "th_exnhetox",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_s076",
+    "line_id": "l2",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062412541,
+    "updated_at": 1796062420212,
+    "party": {
+     "id": "pt_s076",
+     "kind": "factory",
+     "name": "Lanhang Electric Appliance",
+     "full_name": "Yuyao Lanhang Electric Appliance Co., Ltd. (simulated)",
+     "city": "Yuyao, Ningbo",
+     "country": "China",
+     "type": "Factory",
+     "business": "Small home appliances: 1.8L stainless steel electric kettle (Russian panel), 4.5L mechanical-knob air fryer, 1500W handheld garment steamer",
+     "certs": [
+      "EAC (TR CU 004/020)",
+      "CE (LVD+EMC)",
+      "CB",
+      "RoHS"
+     ],
+     "products": [
+      {
+       "sku": "LH-KT18R",
+       "name": "1.8L stainless steel electric kettle (Russian panel)",
+       "spec": {
+        "capacity": "1.8L",
+        "power": "1850W",
+        "voltage": "220-240V/50Hz",
+        "plug": "EU round plug (UK plug available as an alternative)",
+        "housing": "Brushed 304 stainless steel",
+        "controller": "Domestic thermostat (UK Strix optional, +$0.9)",
+        "material": "304 stainless steel + PP handle",
+        "custom": "Russian/Kazakh silk-screen printing and manuals, custom color boxes, laser-engraved logo, Strix thermostat upgrade, plug type change"
+       },
+       "moq": 1000,
+       "list_price": 8.6,
+       "lead_days": 40
+      },
+      {
+       "sku": "LH-AF45D",
+       "name": "4.5L mechanical knob air fryer",
+       "spec": {
+        "capacity": "4.5L",
+        "power": "1400W",
+        "voltage": "220-240V/50Hz",
+        "control": "Dual mechanical knobs",
+        "basket": "Removable and washable non-stick coated fry basket",
+        "timer": "0-60min",
+        "material": "PP shell + aluminum-plated inner pot + non-stick coated fry basket",
+        "custom": "Russian-language knob scales, color boxes/private labeling, fry basket coating upgrade, capacity modification from 3.5–6L requires mold-fee negotiation"
+       },
+       "moq": 1000,
+       "list_price": 24.5,
+       "lead_days": 50
+      },
+      {
+       "sku": "LH-GS15H",
+       "name": "1500W handheld garment steamer",
+       "spec": {
+        "power": "1500W",
+        "tank": "260ml",
+        "steam": "28g/min continuous steam",
+        "voltage": "220-240V/50Hz",
+        "cable": "1.9m",
+        "material": "ABS shell + ceramic-glaze steam panel",
+        "custom": "Panel color, Russian-language manual, minor water-tank capacity adjustment, included brush-head accessory kit"
+       },
+       "moq": 2000,
+       "list_price": 9.8,
+       "lead_days": 45
+      }
+     ],
+     "sample": "Sampling USD 52 / style, shipped within 8 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 108,
+      "thread_id": "th_exnhetox",
+      "sender": "buyer",
+      "text": "Hi, we are KORRA, a small home appliance brand from Australia, and we are sourcing directly from factories instead of going through Ningbo traders. For now, we only want to request a quote/samples for one item: a 4-in-1 electric milk frother / hot chocolate maker (similar to MF4), which needs to support hot froth, cold froth, milk heating/keep-warm, in matte black and cream colors, 220-240V/50Hz, with an Australian AS/NZS 3112 plug, for the Australian market.\n\nSample requirements for this round: 1 unit per color, 2 units in total, shipped to a residential/kitchen lab address in Sydney, Australia, with door-to-door delivery within 12 days. We prefer existing neutral stock samples, no logo/custom packaging; the customer only covers actual international courier fees and will not accept inflated sample charges. If custom counter-samples are required, please specify the cost, lead time, and note that platform escrow is acceptable; private wire transfers are not accepted.\n\nPlease reply in one go with:\n1. Whether you have an existing 4-in-1 milk frother model; its capacity, power, function settings, temperature, non-stick coating/material of the inner pot, whisk configuration, colors, power cord/plug, dimensions and weight;\n2. Physical photos, nameplate, user manual or spec sheet;\n3. Whether 2 in-stock samples can be shipped within 48 hours, DHL/FedEx/UPS shipping cost to Sydney, and estimated door-to-door delivery days;\n4. Whether sample fees can be waived (freight collect / covered by the customer); if charged, the amount and whether it is refundable on bulk orders;\n5. Australian compliance: whether you have SAA certificate, RCM, IEC/AS/NZS 60335-2-15 or applicable 60335-2-17/related reports, CB report, food contact material reports; certificate holder and exact company name, certificate number, model coverage, issue/expiry dates; whether the certificate can be registered/transferred to Korra Home Co Pty Ltd, and the associated cost and timeline;\n6. Bulk MOQ, tiered FOB Ningbo pricing, packaging details, and lead time for an annual volume of approx. 12,000 units;\n7. Mold/public tooling ownership, and whether matte black/cream colors are feasible.\n\nPlease do not just send a catalog. If you cannot provide currently valid Australian compliance documentation or cannot deliver to Sydney within 12 days, please state so directly.",
+      "payload": null,
+      "created_at": 1796062412541
+     },
+     {
+      "seq": 116,
+      "thread_id": "th_exnhetox",
+      "sender": "party",
+      "text": "Hi, thank you for the inquiry! However, our factory does not produce this 4-in-1 electric milk frother/hot chocolate maker. Our existing product line only includes a 1.8L electric kettle, 4.5L mechanical air fryer, and 1500W handheld garment steamer. We cannot provide in-stock samples matching the MF4, SAA/RCM or 60335-2-15 reports, nor ship to Sydney within 12 days. We suggest looking for factories in Zhejiang that specialize in milk frothers; if you later have needs for kettles/air fryers/garment steamers, we can provide EAC/CE/CB documentation, but Australian SAA certification would require re-testing.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062420212
+     }
+    ]
+   },
+   {
+    "id": "th_fq4kycpd",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_v13",
+    "line_id": "",
+    "topic": "service",
+    "service": "freight",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 3,
+    "busy": 0,
+    "created_at": 1796062412542,
+    "updated_at": 1796062770960,
+    "party": {
+     "id": "pt_v13",
+     "kind": "service",
+     "name": "Sunhao Supply Chain",
+     "type": "Service company",
+     "cities": [
+      "Shanghai"
+     ],
+     "services": [
+      "Freight forwarder rates: 4.1 USD/kg (chargeable weight, minimum 100kg), PVG—FRA/LHR air freight for general cargo (+100kg tier): 4.1 USD/kg (chargeable weight, minimum 100kg) (includes air freight, fuel and war risk surcharges, export customs declaration; excludes pickup and destination port charges); PVG—LAX/JFK air freight for general cargo (+300kg tier): 5.3 USD/kg (minimum 300kg) (same inclusions as above, peak season PSS surcharges apply separately (USD 0.5–1.2/kg)); dedicated line for battery-containing products (PI967 built-in lithium batteries, PVG—Europe/US): 7.8 USD/kg (minimum 45kg, MSDS + UN38.3 required) (includes DG declaration, compliance packaging inspection, air freight; shipments with incomplete documentation will not be accepted); discounted international express channels (documents/small parcels, Europe/US/Japan/Korea lines): starting at 6.9 USD/kg (0.5kg first weight approx. USD 22, subsequent weight charges decrease incrementally) (includes discounted fuel price, door-to-door pickup; customs duties charged at actual cost)"
+     ],
+     "cancel": "Cancellation after booking confirmation incurs USD 80/waybill empty cabin fee.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 109,
+      "thread_id": "th_fq4kycpd",
+      "sender": "buyer",
+      "text": "Hi, we need an urgent international courier quote for one shipment of samples from Ningbo/Shanghai, China to a residential address in Sydney, Australia. The samples are 4 plug-in small home appliances (2 x 0.9L electric kettles, 2 x milk frothers), no batteries, estimated total weight 8-14kg, approx. 0.08-0.12 CBM. We require door-to-door delivery within 12 days of pickup from the factory, preferably via DHL/FedEx/UPS/TNT or similar couriers. Please quote: available service channels, cost per shipment/per kg, fuel and remote/residential surcharges, whether export customs clearance is included, how Australian import duties/taxes are handled, earliest pickup time, business days to Sydney, and whether freight collect or platform escrow payment is possible. If accurate carton dimensions are needed for a precise quote, please provide a provisional price and the deadline for submitting the missing information.",
+      "payload": null,
+      "created_at": 1796062412542
+     },
+     {
+      "seq": 122,
+      "thread_id": "th_fq4kycpd",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062429811
+     },
+     {
+      "seq": 206,
+      "thread_id": "th_fq4kycpd",
+      "sender": "buyer",
+      "text": "Hi, following up on the previous urgent sample inquiry. Please do not just give general air freight rates; we need international courier door-to-door service that can handle 4 plug-in small appliance samples: pickup from a factory in Ningbo/Shanghai, China → residential/kitchen lab address in Sydney, Australia. Goods: 2 x 0.9L electric kettles, 2 x milk frothers, no batteries, no magnetic anomalies, estimated total weight 8–14kg, approx. 0.08–0.12 CBM, possibly picked up from 2 separate factory addresses.\n\nRequirements: deliver before December 13, preferably pickup within 48 hours; DHL/FedEx/UPS/TNT or equally reliable channels. Please quote clearly: 1) total door-to-door price or unit price + first weight for two tiers: 4–8kg and 9–15kg; 2) whether fuel, residential/remote, signature, and customs clearance fees are included; 3) if one shipment is picked up in Ningbo and another in Shanghai, whether pickup fees apply; 4) how Australian GST/duties are handled, and whether DDP is available; 5) earliest pickup date, transit days, and liability for delays; 6) whether platform escrow payment is supported, no private transfers. Please provide a quote with lockable capacity today.",
+      "payload": null,
+      "created_at": 1796062663801
+     },
+     {
+      "seq": 210,
+      "thread_id": "th_fq4kycpd",
+      "sender": "party",
+      "text": "Hi, our company can handle courier shipments from China to Sydney, but we cannot lock capacity for this shipment for now: Australia is not within our fixed courier coverage for Europe, the US, and Japan; additionally, the 4 small appliances require confirmation of product name, declared value, recipient address, and whether double customs clearance with tax included is needed. We also do not guarantee 48-hour pickup or guaranteed delivery by December 13, so urgent orders carry high delay risk. We suggest you inquire with peers that have dedicated Australia-New Zealand lines and can offer DDP service.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062677344
+     },
+     {
+      "seq": 231,
+      "thread_id": "th_fq4kycpd",
+      "sender": "buyer",
+      "text": "Got it. Since you do not cover Australia and cannot guarantee lead time, we will not use you for this shipment. Please do not quote EU/US air freight or general air freight again. If you can immediately refer us to a peer that has an Australia-New Zealand dedicated line, can do DDP to a Sydney residential address, can take 4 small home appliances without batteries, and supports platform escrow, please send the company name and a lockable quote directly; otherwise this inquiry is closed.",
+      "payload": null,
+      "created_at": 1796062762100
+     },
+     {
+      "seq": 234,
+      "thread_id": "th_fq4kycpd",
+      "sender": "party",
+      "text": "Hello. We currently do not have an Australia-New Zealand dedicated line partner that we can directly recommend and guarantee can lock warehouse space and do Sydney residential DDP. To avoid misleading you, we also cannot casually provide peer company names. We will not take this shipment. We suggest you choose another courier/dedicated-line provider with Australian customs clearance, GST payment on behalf, and residential delivery capabilities, and confirm the December 13 lead time in advance. Wish you well.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062770960
+     }
+    ]
+   },
+   {
+    "id": "th_x2s60k29",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_v09",
+    "line_id": "",
+    "topic": "service",
+    "service": "lab",
+    "status": "quoted",
+    "offer": {
+     "price": 2170,
+     "unit": "project",
+     "days": 15,
+     "cancel": "Before pre-processing starts: 70% refundable; after pre-processing starts: non-refundable as samples may be destroyed.",
+     "notes": "Scope: IEC/EN 60335-1 key-item screening for K09 kettle and MF4 frother at USD620/model (USD1240 total), plus one full day EMC pre-test at USD850, plus case opening fee USD80. Excludes SAA certification, RCM/EESS registration, IEC 60335-2-15 full test, food-contact testing, CNAS-endorsed reports, special fixtures, extra report copies, name change, sample disposal and freight. Samples: 2-3 units per appliance; standard lead time about 12-16 working days for safety screening and 10-15 days for EMC depending shared chamber schedule.",
+     "service": "60335-1 key-item screening plus EMC pre-test for two small appliances",
+     "currency": "USD",
+     "at": 1796062432899
+    },
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062412542,
+    "updated_at": 1796062432899,
+    "party": {
+     "id": "pt_v09",
+     "kind": "service",
+     "name": "Lian Testing",
+     "type": "Service company",
+     "cities": [
+      "Ningbo"
+     ],
+     "services": [
+      "Testing and certification: USD 1,150 / model, UN38.3 lithium battery transport safety testing (T.1–T.8) + transport identification certificate: USD 1,150/cell model; USD 1,480/battery pack model (main item price non-negotiable) per model (altitude simulation, thermal test, vibration, shock, external short circuit, impact/crush, overcharge, forced discharge; English Test Summary issued (Test Summary, conforming to UN Manual of Tests and Criteria Rev.8 format) + air/sea transport identification certificate); IEC 62133-2:2017 portable lithium cell/battery safety: USD 1,680/model; USD 780/model for derived models in the same series (main item price non-negotiable) per model (continuous low-rate charging, vibration, high-temperature enclosure stress, temperature cycling, external short circuit, free fall, crush, overcharge, forced discharge; report can be converted to CB (certificate conversion fee and cooperating NCB fee charged separately)); IEC/EN 60335-1 household appliance safety key item screening (not full testing): USD 620/model (including marking instructions, protection against electric shock, input power, heating, leakage current, moisture resistance, abnormal operation) per model (the above key clauses; does not include full structural creepage distance assessment, component certification verification, or EMC; a full compliance report requires separate discussion); EMC pre-test (EN 55014-1/-2 or EN 61000 series, rented anechoic chamber): USD 480/half day (4 hours); USD 850/full day per half day (radiated disturbance, conducted disturbance, electrostatic discharge, surge and other predictive scans; data and rectification recommendations provided, not a formal compliance report)"
+     ],
+     "cancel": "70% refundable before pre-processing starts; non-refundable after pre-processing starts (samples have been destroyed)",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 110,
+      "thread_id": "th_x2s60k29",
+      "sender": "buyer",
+      "text": "Hello, we need to establish a compliance path for two small home appliances sold in Australia: a 0.9L gooseneck electric kettle and a 4-in-1 electric milk frother, 220-240V/50Hz, Australian plug, with the brand owner/importer being Korra Home Co Pty Ltd. Please provide a service list and quote: 1) What documents, fees, and lead times are typically required to transfer/amend/re-register an existing SAA certificate to the brand company; 2) Full testing/certification quote for IEC/AS/NZS 60335-1, kettle 60335-2-15, and the applicable standard for the milk frother; 3) What the customer needs to prepare for RCM/supplier registration; 4) Food-contact material/coating testing; 5) If the old certificate is under a Ningbo trader's name and has expired, what is the safest path. Please state whether you are an accredited laboratory, whether the reports are accepted by Australian certification bodies, and the number of samples required.",
+      "payload": null,
+      "created_at": 1796062412542
+     },
+     {
+      "seq": 124,
+      "thread_id": "th_x2s60k29",
+      "sender": "party",
+      "text": "Mi Zheng | Ningbo Li'an: We can do 60335-1 key-item screening and EMC pre-testing, but cannot issue SAA/RCM certificates, perform full 60335-2-15 testing, or conduct food-contact testing. Our CNAS accreditation seal is currently suspended (being reissued), while CMA is valid. Australian SAA requires reports from an accredited laboratory to be submitted to an SAA body; we recommend finding an SAA-accredited laboratory separately.\n\nWhat can be done first:\n- 60335-1 key-item screening: USD620/model, USD1,240 for two models; approx. 12-16 working days; 2-3 units per model.\n- EMC pre-testing: USD480/half day, recommended 1 day USD850 for two models; anechoic chamber rental, usually 10-15 days, no fixed 7-day commitment.\n- Case opening fee USD80 (deductible upon order); fixtures USD120-350 per terminal, quoted separately; report copies USD25/copy, name change USD60; sample disposal USD40/model. Cancellation: 70% refund before pre-processing, no refund once started.\n\nOld certificate under a trader's name and expired: The safest approach is for the brand owner Korra to retest/reapply as a new applicant, rather than relying on transfer; specification sheet, circuit diagram/BOM, plug and thermostat certificates, nameplate, and Australian importer information are required. RCM is registered by the Australian supplier in EESS, requiring safety certificate/report + EMC + label responsibility information.",
+      "payload": {
+       "offer": {
+        "price": 2170,
+        "unit": "project",
+        "days": 15,
+        "cancel": "Before pre-processing starts: 70% refundable; after pre-processing starts: non-refundable as samples may be destroyed.",
+        "notes": "Scope: IEC/EN 60335-1 key-item screening for K09 kettle and MF4 frother at USD620/model (USD1240 total), plus one full day EMC pre-test at USD850, plus case opening fee USD80. Excludes SAA certification, RCM/EESS registration, IEC 60335-2-15 full test, food-contact testing, CNAS-endorsed reports, special fixtures, extra report copies, name change, sample disposal and freight. Samples: 2-3 units per appliance; standard lead time about 12-16 working days for safety screening and 10-15 days for EMC depending shared chamber schedule.",
+        "service": "60335-1 key-item screening plus EMC pre-test for two small appliances",
+        "currency": "USD",
+        "at": 1796062432899
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062432899
+     }
+    ]
+   },
+   {
+    "id": "th_6050rzmr",
+    "project_id": "pj_4cnqenyj",
+    "party_id": "pt_v24",
+    "line_id": "",
+    "topic": "service",
+    "service": "expert",
+    "status": "open",
+    "offer": null,
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062685862,
+    "updated_at": 1796062780421,
+    "party": {
+     "id": "pt_v24",
+     "kind": "service",
+     "name": "Xunju Compliance",
+     "type": "Studio / Individual",
+     "cities": [
+      "Shanghai"
+     ],
+     "services": [
+      "Looking for an individual to assist: 18009001300 USD / category / report, US and EU market access path assessment report (single category): starting price $1,800, typical closing price $900–1,300 per category per report (applicable regulation list (including GPSR effective 2026, updated California Prop 65 items), test item matrix, estimated test fee range, risk point memo; English report + Chinese summary); Label / manual / warning statement review: starting price $600, typical closing price $300–450 per SKU (origin marking, traceability information, age warnings, energy efficiency/recycling label verification, annotated PDF line by line; includes 1 re-review); CPC / DoC / technical documentation package drafting: starting price $1,200, typical closing price $600–900 per package (CPC or EU DoC draft, technical document directory setup, EU responsible person information field guidance; does not include responsible person agency service itself); Annual compliance retainer (lightweight retainer): starting price $4,000/year, typical closing price $2,200–2,800/year (2 hours of consultation per month, regulatory change briefings, 4 label reviews; overage billed at $80/hour)"
+     ],
+     "cancel": "Full refund before work starts; 60% refund after outline is issued; non-refundable after delivery",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 213,
+      "thread_id": "th_6050rzmr",
+      "sender": "buyer",
+      "text": "Hello, we need an assessment of the market access path for small home appliances in Australia. The brand/importer is Korra Home Co Pty Ltd, market is Australia, and there are two products: 0.9L gooseneck electric kettle K09 and 4-in-1 electric milk frother MF4, 220-240V/50Hz, AS/NZS 3112 plug. Current status: the old certificate is suspected to be under Ningbo Aus Link Trading Co Ltd's name; K09's expiry date is suspected to be September 2024 with unclear records, and MF4's is November 2024. We ultimately need to obtain an SAA/safety certification and RCM/EESS registration path that Korra can legally use; certificates under the factory or agent's name cannot directly serve as brand owner assurance.\n\nPlease quote and state deliverables: 1) List of applicable AS/NZS/IEC standards for both products (kettle 60335-2-15, please confirm the applicable Part 2 for the milk frother), SAA accredited certificate path, RCM/EESS registration responsibility and level; 2) When the old certificate is under an agent's name/expired, the documents, lead times, fee ranges, and risks of the three paths: transfer, change of certificate holder, and new application; 3) Company materials, nameplate, label, manual, specification sheet, circuit diagram/BOM, and key component certificate list that Korra needs to prepare; 4) EMC, food-contact material/coating, plug and power cord, and thermostat requirements; 5) Sample quantity and testing sequence; 6) If you cannot issue certificates directly, please state what type of SAA-accredited laboratory/certification body you can connect us with, and whether you can verify the authenticity and model coverage of certificates provided by the factory. Please quote only consulting/document review services; do not treat pre-testing as formal SAA certification.",
+      "payload": null,
+      "created_at": 1796062685862
+     },
+     {
+      "seq": 217,
+      "thread_id": "th_6050rzmr",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062703681
+     },
+     {
+      "seq": 230,
+      "thread_id": "th_6050rzmr",
+      "sender": "buyer",
+      "text": "Please reply as soon as possible with a quote for the Australia SAA/RCM/EESS pathway assessment. The client only needs an actionable checklist and decision guidance for now; they do not require you to issue certificates: 1) The applicable AS/NZS/IEC standards for the K09 0.9L gooseneck kettle and the MF4 4-in-1 milk frother respectively; 2) If the old certificate is under Ningbo Aus Link and appears expired, the documents, timelines, cost ranges, and risks for transfer/change/new application; 3) The company documents, nameplate, RCM label, user manual, specification sheet, circuit diagram/BOM, and critical component certificates that Korra Home Co Pty Ltd needs to prepare as the Australian importer/brand owner; 4) EMC, food contact, plug and power cord, and thermostat requirements; 5) Sample quantities and test sequence; 6) If you cannot issue certificates directly, please specify which type of SAA-accredited laboratory/CB should be approached. Please provide fixed service fees, delivery days, a sample deliverables list, and state whether platform escrow is available.",
+      "payload": null,
+      "created_at": 1796062762098
+     },
+     {
+      "seq": 240,
+      "thread_id": "th_6050rzmr",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062780421
+     }
+    ]
+   }
+  ],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

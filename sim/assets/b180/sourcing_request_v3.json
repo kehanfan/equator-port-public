@@ -1,0 +1,114 @@
+{
+  "schema_version": "sourcing_request/v3.0",
+  "generated_by": "Brackenfield AI Procurement",
+  "generated_at": "2026-03-18T09:42:11Z",
+  "buyer": {
+    "company_name": "Brackenfield Commerce Ltd",
+    "country": "United Kingdom",
+    "destination_warehouse": "Daventry NN11, United Kingdom",
+    "channels": [
+      "Amazon_UK",
+      "Amazon_DE",
+      "Amazon_FR",
+      "Shopify_UK",
+      "eBay_UK",
+      "OnBuy"
+    ]
+  },
+  "pricing_method": {
+    "id": "amazon_retail_x_0.18",
+    "description": "Target FOB unit price = current Amazon retail price GBP * 0.18, converted to USD",
+    "fx_assumption_gbp_usd": 1.27,
+    "last_amazon_scrape_at": "2026-03-17T22:10:00Z"
+  },
+  "response_format": {
+    "type": "table",
+    "required_columns": [
+      "sku",
+      "moq",
+      "ex_works_usd",
+      "tooling_amortisation_usd",
+      "packaging_usd",
+      "certification_amortisation_usd",
+      "inland_freight_usd",
+      "fob_shenzhen_usd",
+      "ddp_daventry_usd",
+      "lead_time_days",
+      "deviation_vs_target_pct",
+      "justification_ref"
+    ],
+    "units_required": true,
+    "tolerances_required": true,
+    "currency": "USD"
+  },
+  "skus": [
+    {
+      "id": "MAG-CAR-01",
+      "description": "MagSafe-compatible magnetic car phone mount, vent clip and dashboard base, alloy ball head",
+      "qty_first_order_pcs": 2000,
+      "target_fob_usd": 2.1,
+      "spec": {
+        "pull_force_kg": 1.2,
+        "magnetic_compatibility": "Apple MagSafe official cases",
+        "material": "alloy ball head",
+        "mounting_options": [
+          "air_vent_clip",
+          "dashboard_adhesive_base"
+        ],
+        "wireless_charging": false,
+        "color": "black"
+      },
+      "certs": [
+        "UKCA",
+        "CE",
+        "RoHS"
+      ],
+      "packaging_languages": [
+        "en",
+        "de",
+        "fr"
+      ],
+      "barcode": "buyer_supplied_EAN"
+    },
+    {
+      "id": "GAN-65-UK",
+      "description": "65W GaN charger, dual USB-C, UK folding plug",
+      "qty_first_order_pcs": 1500,
+      "target_fob_usd": 4.3,
+      "spec": {
+        "watts": 65,
+        "ports": "2x USB-C",
+        "protocols": [
+          "PD3.0",
+          "PPS"
+        ],
+        "plug": "BS1363 folding",
+        "max_dimensions_mm": "55 x 55 x 32",
+        "min_efficiency_pct": 92,
+        "dual_port_power_allocation": "not specified"
+      },
+      "certs": [
+        "UKCA",
+        "CE",
+        "RoHS",
+        "ErP"
+      ],
+      "packaging_languages": [
+        "en",
+        "de",
+        "fr"
+      ],
+      "barcode": "buyer_supplied_EAN"
+    }
+  ],
+  "deadline": {
+    "quotation_hours": 48,
+    "samples_days": 10,
+    "mass_production_days": 30,
+    "arrival_daventry_days": 55
+  },
+  "incoterms": [
+    "FOB Shenzhen",
+    "DDP Daventry - fees itemised separately"
+  ]
+}

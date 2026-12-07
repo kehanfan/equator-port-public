@@ -1,0 +1,10 @@
+b055 colorways ✗ Image generation failed: fetch failed 50s
+b055 spec ✓ 185s
+b097 turnaround ✗ Image generation failed: fetch failed 44s
+b097 3d ✗ Can generate 3D without an image 0s
+b097 spec ✓ 141s
+b052 packaging ✗ Image generation failed: fetch failed 59s
+b052 spec ✓ 127s
+b002 flat ✗ Image generation failed: fetch failed 42s
+b002 spec ✗ fetch failed 47s
+Done

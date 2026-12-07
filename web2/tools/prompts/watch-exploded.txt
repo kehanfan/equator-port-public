@@ -1,0 +1,8 @@
+Make the object in the reference image into a product exploded view.
+Use the same viewing angle, the same lighting, and the same hyper-realistic product photography texture, with the same object, colors, and materials as in the reference image.
+Pull its main components evenly apart along a diagonal axis and arrange them floating, with clear spacing between parts so each component’s shape and assembly relationship are visible, while the overall arrangement preserves the original object’s contour direction.
+Components include: a sapphire crystal glass, a deep blue dial with three hands, a brushed stainless steel case, a mechanical movement (with visible balance wheel, gears, and ruby bearings), a transparent glass screw-down case back, a crown, and a dark brown leather strap (with a pin buckle).
+The dial has no text, numerals, or logos.
+Center the whole assembly, occupying about 80% of the frame, with a very faint soft shadow beneath each component.
+The background is a pure warm-white seamless background, color #F2F0EB, uniform and consistent, with no texture, gradient, or vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

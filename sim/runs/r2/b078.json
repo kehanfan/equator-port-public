@@ -1,0 +1,3767 @@
+{
+ "id": "b078",
+ "tag": "r2",
+ "project_id": "pj_otqayuuj",
+ "token": "byg4iCdYjxEDrL0smQjcuB1w0mtp6Ozl",
+ "buyer": {
+  "name": "Gulnar Zhaqsylqova",
+  "type": "Knows who to contact",
+  "role": "Buyer returning from trade shows (Canton Fair / Yiwu International Commodities Fair)",
+  "country": "Kazakhstan",
+  "lang": "ru",
+  "form": "craft",
+  "stage": "Concept finalized",
+  "category": "festive_gifts"
+ },
+ "secs": 1512,
+ "first_reply_secs": 93,
+ "owner_turns": 1,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 136,
+   "where": "Question 3 in the card (DDP, EAC, duties)",
+   "what": "The abbreviations DDP and EAC are in English/Latin script in a Russian question, and it is unclear which option to choose; the 'to the border' options are cut off mid-sentence.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 136,
+   "where": "Question 2, quantity options",
+   "what": "None of the options fit: my item quantities vary widely (800/2000/1500/1200/1000), but the ranges are generic and coarse, so I have to add details in free text.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 136,
+   "where": "Brief panel (entire interface)",
+   "what": "The entire site and all buttons are in Chinese. I cannot understand the labels on the tabs and buttons, and I only navigate based on the agent's messages in Russian.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 136,
+   "where": "Agent's message about lead times",
+   "what": "The agent wrote 'we can make it by February 20' for the whole order, but the string lights are a New Year product and are only needed by October. It's good that I can correct it, but she did not split the batches herself.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 667,
+   "where": "System messages about disconnection",
+   "what": "Two messages in a row about a connection drop — it is unclear whether they are actually working on the order or everything is stuck. It is worrying; the money and the deadline are at stake.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 667,
+   "where": "Negotiations tab — Qingyaofang quote",
+   "what": "The price of the bowls is $1.52 per piece = $9 per set, but I was expecting $3.2 for the whole set — the difference is huge, but no one has yet explained in simple terms why this is the case and what to do.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 667,
+   "where": "Negotiations tab — Lanzhou / Xubai",
+   "what": "The boxes are $2.5–3 instead of $0.55 — I get confused by the numbers, not knowing where the price is per piece and where it is per set, and I cannot see the total in tenge.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 667,
+   "where": "'Negotiations' tab — 429 errors",
+   "what": "A technical error in English (ModelAccountTpmRateLimitExceeded) is shown for two suppliers — I do not understand this, and it looks like a broken website.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 667,
+   "where": "Question cards 1 and 2",
+   "what": "I already answered these questions in the chat, but the cards are still there — it seems my answer was not counted.",
+   "severity": "Awkward"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "type": "start",
+   "text": "Gulnar Zhaqslykova (knows who to contact · post-trade-show buyer (Canton Fair / Yiwu Fair) · Kazakhstan) project pj_otqayuuj, with 7 documents"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "01_pialy_ornament_yiwufair.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "02_fetrovye_podveski_stoyka.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "03_podarochnye_korobki_ryady.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "04_led_girlyanda_shtora.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "05_svechi_steklo_vaflya.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "06_bedzh_razmytyy.jpg"
+  },
+  {
+   "t": 1,
+   "type": "upload",
+   "text": "07–23_prochie_vitrinye_kadry.txt"
+  },
+  {
+   "t": 1,
+   "type": "owner",
+   "text": "Hello! 🙏 My daughter and I went to the Yiwu market for the first time on our own — there was so much beautiful stuff, I'll send you photos now. There are bowls with our traditional ornament, just like my grandmother's 😊 I used to buy everything through an agent in Almaty; he's nice, but it's expensive and slow. Now I want to try on my own — can you help? Here are the photos. Tell me how much this would cost and whether you can deliver to Astana; I have a warehouse at Baraholka. Nauryz is coming up, I need it by February 20 🙏 [23 photos]"
+  },
+  {
+   "t": 94,
+   "type": "agent",
+   "text": "I've gone through all your photos — there are five items: patterned bowls (Chaozhou, CNY 6.5 per set), felt pendants (CNY 1.2), 3×3 m LED string lights (CNY 15.8), soy candles (CNY 7.5–9.8), and gift boxes. There are no factory contacts in the photos, so I'll source the same items from manufacturers myself. We can make it by February 20, but the order needs to be launched in December. Please answer the three questions in the card — and I'll immediately send requests to factories and calculate the price with delivery to Barakholka."
+  },
+  {
+   "t": 136,
+   "type": "ux",
+   "text": "Stuck | Question 3 in the card (DDP, EAC, duties) | The abbreviations DDP and EAC in English/Latin script in the Russian question, unclear what to choose; the \"to the border\" options are cut off mid-sentence."
+  },
+  {
+   "t": 136,
+   "type": "ux",
+   "text": "Awkward | Question 2, quantity options | None of the options fit: my item quantities vary widely (800/2000/1500/1200/1000), but the ranges are generic and coarse, so I have to type the numbers in manually."
+  },
+  {
+   "t": 136,
+   "type": "ux",
+   "text": "Awkward | Brief panel (whole interface) | The whole site and buttons are in Chinese; I can't read the tab and button labels, and I only navigate using the agent's Russian messages."
+  },
+  {
+   "t": 136,
+   "type": "ux",
+   "text": "Minor issue | Agent's message about lead times | The agent wrote that we can make it by February 20 for the whole order, but the string lights are a New Year item and are only needed by October; it's good that I can correct it, but she didn't split the batches herself."
+  },
+  {
+   "t": 136,
+   "type": "think",
+   "text": "I need all five items, and I have specific quantities, but I don't understand these words DDP/DAP — please explain or just handle it properly, as long as it's delivered to the warehouse with the documents.",
+   "mood": 4
+  },
+  {
+   "t": 136,
+   "type": "owner",
+   "text": "The photos show 5 different items: bowls, felt pendants, LED string lights, candles, and gift boxes. What are we sourcing for Nauryz? → All 4 + boxes",
+   "via": "ask"
+  },
+  {
+   "t": 136,
+   "type": "owner",
+   "text": "Dear, I've already worked out the quantities — my daughter and I wrote everything down in a notebook 🙏 Bowl sets of 6 pieces — 800 sets, felt panel pendants — 2000 pcs, gift boxes with lids — 1500, 3×3 curtain string lights — 1200, soy candles in jars — 1000. That's about 6500 in total 😊"
+  },
+  {
+   "t": 136,
+   "type": "owner",
+   "text": "Approximately how many pieces per item? This affects the factory price and delivery. → From 2000 pcs per item",
+   "via": "ask"
+  },
+  {
+   "t": 136,
+   "type": "owner",
+   "text": "And about the third question, dear, I don't understand these letters DDP at all, I can't read English 🙈 Previously, an Almaty agent handled everything himself — both delivery and paperwork. I need the truck to go directly to my warehouse at Barakholka and for all the documents to be in order, so customs doesn't turn it away. You know how it's done — please handle it turnkey, and explain to me in simple terms how much that costs separately. And also, dear, I actually need the string lights for the New Year, by October — they're not for Nauryz 🌸"
+  },
+  {
+   "t": 270,
+   "type": "thread",
+   "text": "Start negotiation: Cizhen Ceramics (Chaozhou)"
+  },
+  {
+   "t": 270,
+   "type": "thread",
+   "text": "Start negotiation: Qingyaofang (Jingdezhen)"
+  },
+  {
+   "t": 270,
+   "type": "thread",
+   "text": "Start negotiation: Qitang International Trade (Yiwu)"
+  },
+  {
+   "t": 270,
+   "type": "thread",
+   "text": "Start negotiation: Xunlang Lighting (Zhongshan Guzhen)"
+  },
+  {
+   "t": 270,
+   "type": "thread",
+   "text": "Start negotiation: Cihuitong (Dehua)"
+  },
+  {
+   "t": 270,
+   "type": "thread",
+   "text": "Start negotiation: Lanzhou Packaging (Dongguan)"
+  },
+  {
+   "t": 270,
+   "type": "thread",
+   "text": "Start negotiation: Xubai Packaging (Shenzhen)"
+  },
+  {
+   "t": 270,
+   "type": "thread",
+   "text": "Start negotiation: Tuoling Huitong ()"
+  },
+  {
+   "t": 290,
+   "type": "agent",
+   "text": "Got it, I've noted everything exactly as you wrote it down: 800 sets of 6-piece bowls, 2000 felt wall hangings, 1500 gift boxes, 1200 string lights, and 1000 candles. I'll arrange door-to-door delivery — truck to the Barakholka warehouse, with customs clearance and all paperwork handled; I'll list shipping costs and duties as a separate line item, in plain language. No rush on the string lights: they're for New Year, needed by October, so I'll quote them separately. The urgent batch for Nauryz includes the bowls, felt hangings, candles, and boxes. I've already sent RFQs to factories and the freight forwarder; once I get responses, I'll put together a comparison and bring it to you on the card. The bowl samples need to be approved before Chinese New Year, so we can't waste any time."
+  },
+  {
+   "t": 385,
+   "type": "system",
+   "text": "I was briefly disconnected. Everything you sent has been saved — I'll pick up automatically in a minute, no need to repeat yourself."
+  },
+  {
+   "t": 551,
+   "type": "system",
+   "text": "I can't connect right now. Your materials and request are saved, and I'll continue as soon as the connection is back. Any quotes that have already come in are in the 'Negotiations' tab."
+  },
+  {
+   "t": 587,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the"
+  },
+  {
+   "t": 667,
+   "type": "ux",
+   "text": "Stuck | System disconnect messages | Two consecutive messages about connection drops — it's unclear whether anyone is actually working on the order or everything has frozen. It's worrying; money and the deadline are on the line."
+  },
+  {
+   "t": 667,
+   "type": "ux",
+   "text": "Stuck | Negotiations tab — Qingyaofang quote | The price of the small bowls is $1.52 per piece = $9 per set, but I was budgeting $3.2 for the whole set — the difference is huge, but no one has yet explained in simple terms why it's like this and what to do."
+  },
+  {
+   "t": 667,
+   "type": "ux",
+   "text": "Awkward | Negotiations tab — Lanzhou / Xubai | Boxes are $2.5–3 instead of $0.55 — I get confused by the numbers, where the price is per piece and where it's per set, and I can't see the total in tenge."
+  },
+  {
+   "t": 667,
+   "type": "ux",
+   "text": "Minor issue | Negotiations tab — 429 errors | A technical error in English (ModelAccountTpmRateLimitExceeded) is showing for two suppliers — I don't understand it and it looks like a broken website."
+  },
+  {
+   "t": 667,
+   "type": "ux",
+   "text": "Awkward | Question cards 1 and 2 | I already answered these questions in the chat, but the cards are still hanging there — it feels like my response wasn't counted."
+  },
+  {
+   "t": 667,
+   "type": "think",
+   "text": "Connection dropped, already replied on the cards — I'll wait, but the prices for the bowls and boxes are shocking, they're nowhere near my $3.2 and $0.55.",
+   "mood": 2
+  },
+  {
+   "t": 751,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 775,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 800,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 824,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 849,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 873,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 897,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 922,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 946,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 971,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 995,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1019,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1044,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1068,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1093,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1117,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1141,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1166,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1190,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1214,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1239,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1263,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1288,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1312,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1337,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1361,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1385,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1410,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1435,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1459,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1483,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1508,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_otqayuuj",
+   "user_id": "u_bi0wk03r",
+   "title": "Sourcing 5 items for Nauryz: bowls, felt",
+   "category": "craft",
+   "mode": "buy",
+   "summary": "The client and her daughter attended Yiwu Fair 2025, and she's sourcing 5 items with national patterns: 800 sets of 6-piece bowls, 2000 felt hangings, 1500 gift boxes, 1200 3×3 LED curtain lights, 1000 soy candles. Door-to-door delivery to the Barak",
+   "fields": {
+    "market": {
+     "key": "market",
+     "label": "Where are we selling / market",
+     "group": "use",
+     "value": "Kazakhstan, Astana (warehouse at Barakholka), retail for Nauryz",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062251917
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where to deliver",
+     "group": "deliver",
+     "value": "Astana, warehouse at Barakholka (confirm exact address before shipment)",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062251917
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Timelines by group",
+     "group": "time",
+     "value": "Bowls, felt hangings, boxes, candles — needed by 20 February 2027 (Nauryz is 21–23 March). String lights — needed by October 2027 (New Year), separate batch, not urgent for Nauryz",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "Today is 1 December 2026 — the Nauryz batch has ~2.5 months, accounting for Chinese New Year (17 February 2026 — verify the 2027 date), so we need to start immediately",
+     "private": false,
+     "at": 1796062362545
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Delivery terms",
+     "group": "deliver",
+     "value": "Door-to-warehouse turnkey at the Barakholka market (DDP): truck to the door, customs clearance, all documents. Show logistics and customs costs as a separate line",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "The client is not familiar with trade terms; previously an Almaty agent handled everything. Explain in simple terms",
+     "private": false,
+     "at": 1796062362545
+    },
+    "shipping": {
+     "key": "shipping",
+     "label": "Shipping method",
+     "group": "deliver",
+     "value": "By road or rail from China to Astana, turnkey with customs clearance; consolidate 4 items from different factories into one warehouse in Yiwu",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "Need a consolidator/cargo forwarder offering DDP to Astana",
+     "private": false,
+     "at": 1796062362545
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certification (EAEU)",
+     "group": "comply",
+     "value": "Pialas — TR CU 007 declaration (tableware); 220V string lights — TR CU 004/020, EAC, Euro plug; candles, felt, boxes — exemption letters/declarations. All in Russian, EAC labels",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "I will ask the factories and the DDP agent who prepares the documents",
+     "private": false,
+     "at": 1796062362545
+    },
+    "decider": {
+     "key": "decider",
+     "label": "Who makes the decision",
+     "group": "terms",
+     "value": "The business owner herself",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": true,
+     "at": 1796062251917
+    },
+    "known_supplier": {
+     "key": "known_supplier",
+     "label": "Specified factories",
+     "group": "who",
+     "value": "No — the photos only show Yiwu Fair booths, contacts are illegible; need to source factories from scratch (Chaozhou ceramics, felt, LED, candles)",
+     "state": "known",
+     "src": "file",
+     "item": "07–23_prochie_vitrinye_kadry.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062251917
+    },
+    "product": {
+     "key": "product",
+     "label": "What we're sourcing",
+     "group": "item",
+     "value": "4 groups: 1) ceramic pialas / pialas with ornament; 2) felt ornaments with national pattern; 3) 3×3 m 300 LED 220V curtain string lights; 4) soy scented candles in glass; plus gift boxes",
+     "state": "known",
+     "src": "file",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062251917
+    },
+    "style": {
+     "key": "style",
+     "label": "Style / design",
+     "group": "item",
+     "value": "Kazakh / Central Asian national ornament: red-brown with gold on white, turquoise, geometric; “like grandma’s”. The photos are ready-made fair samples, not her own design",
+     "state": "known",
+     "src": "file",
+     "item": "01_pialy_ornament_yiwufair.jpg",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062251917
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantity per item",
+     "group": "qty",
+     "value": "Pialas: 800 sets of 6 pcs (4800 pialas); felt ornaments: 2000 pcs; boxes: 1500 pcs; 3×3 LED curtains: 1200 pcs; soy candles: 1000 pcs. Total ~6500 units",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062362545
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment",
+     "group": "qty",
+     "value": "Equator platform: deposit/escrow; details after supplier selection",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062251917
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "Samples before mass production: pialas (pattern, match to photo), felt, candles. String lights can come later — their lead time is October",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062362545
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Acceptance",
+     "group": "quality",
+     "value": "Pre-shipment inspection: ceramic breakage, pattern, string light function, AQL 2.5; critical for a DDP shipment",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062362545
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Packaging",
+     "group": "pack",
+     "value": "Gift boxes (lid-and-base, black/burgundy/gold) are considered as a separate item or as set packaging; fragile — reinforced corrugated board",
+     "state": "known",
+     "src": "file",
+     "item": "03_podarochnye_korobki_ryady.jpg",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062251918
+    },
+    "labels": {
+     "key": "labels",
+     "label": "Labels",
+     "group": "pack",
+     "value": "For EAEU: Russian-language label, EAC marking, EU plug for string lights — confirm with the factory",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "factory",
+     "by": "Before placing the order",
+     "note": "",
+     "private": false,
+     "at": 1796062251918
+    },
+    "garlands_phase": {
+     "key": "garlands_phase",
+     "label": "String lights — separate phase",
+     "group": "time",
+     "value": "The 1200 LED curtain lights are needed by October 2027, not for Nauryz. Request pricing and terms now, but plan production/shipment for summer 2027",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062362545
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "Set of ceramic bowls with national ornament, 6 pcs per set",
+     "qty": "800 sets (4800 bowls)",
+     "note": "White porcelain, red-brown rim with gold, turquoise/geometric pattern; fair price ¥6.5/set. Confirm bowl size (bowl ~150–250ml), set packaging, whether l"
+    },
+    {
+     "id": "l2",
+     "title": "Felt hanging panels with national pattern, tassels",
+     "qty": "2000 pcs",
+     "note": "Circle/diamond, multilayer felt, confirm color mix; ¥1.2 at the fair"
+    },
+    {
+     "id": "l3",
+     "title": "LED curtain string light 3×3m, 300 LEDs, 220V, warm light",
+     "qty": "1200 pcs",
+     "note": "Timing — October 2027 (New Year), separate phase. EU plug, EAC TR CU 004/020 mandatory; ¥15.8 at the fair"
+    },
+    {
+     "id": "l4",
+     "title": "Soy scented candles in glass with lid",
+     "qty": "1000 pcs",
+     "note": "¥7.5–9.8; confirm volume (e.g. 100–200g), fragrances, lid type, mix"
+    },
+    {
+     "id": "l5",
+     "title": "Sky-earth gift boxes with embossing",
+     "qty": "1500 pcs",
+     "note": "Black/burgundy/beige/gold; ¥9 at the fair; confirm size — for the bowl set or universal; logo embossing possible"
+    }
+   ],
+   "estimate": {
+    "unit": "Fair goods ~$6,700 (retail price tags, excluding logistics); DDP and documents — calculated separately after the cargo request",
+    "one_time": "Samples for 4 categories ~$300–600 with delivery; EAC/declarations — confirm with the agent; pre-shipment inspection",
+    "timeline": "Nauryz batch (bowls/felt/candles/boxes): samples 7–15 days → production 25–40 days → DDP truck to Astana ~25–35 days → launch before December 10. String lights: request now, shipment August–September 2027",
+    "basis": "2025 fair retail price tags: bowls ¥6.5/set ×800 = ¥5200; felt ¥1.2×2000 = ¥2400; string lights ¥15.8×1200 = ¥18960; candles ~¥8.5×1000 = ¥8500; boxes ¥9×1500 = ¥13500. Goods ~¥48,560 (~$6,700) at"
+   },
+   "risks": [
+    "Nauryz deadline is tight: ~2.5 months until 20.02, Chinese factories close for New Year in February — order and samples must be finalized in December",
+    "Ceramic breakage in transit — reinforced corrugated, 2–3% allowance, inspection",
+    "Garlands without Euro plug and EAC cannot clear customs — include this in the factory request",
+    "DDP agent must prepare import documents under the client's IP/TOO — confirm her details and who is the importer of record",
+    "Storefront prices are retail — factory price and MOQ after inquiry; pattern may differ, so samples are mandatory"
+   ],
+   "conflicts": [
+    {
+     "what": "Garlands needed by October 2027, the rest by February 2027: cannot ship everything together",
+     "options": [
+      "Request everything now, produce and ship 4 items now, garlands in summer ",
+      "Order garlands immediately and put them in storage (tying up money and space)"
+     ]
+    }
+   ],
+   "asks": [
+    {
+     "key": "which_items",
+     "q": "The photo shows 5 different items: bowls, felt pendants, LED garlands, candles, and gift boxes. What are we buying for Nauryz? (m",
+     "options": [
+      "Bowls only",
+      "Bowls + felt",
+      "All 4 + boxes",
+      "Help me choose",
+      "Decide for me"
+     ]
+    },
+    {
+     "key": "customs",
+     "q": "Delivery to Astana: do you need door-to-door customs clearance (DDP, with EAC and duties), or do you only need delivery to the border / your ",
+     "options": [
+      "Yes, door-to-door to warehouse",
+      "I will handle customs clearance myself",
+      "Not sure yet",
+      "Decide for me"
+     ]
+    }
+   ],
+   "plan": [
+    {
+     "text": "Analyze the photo, confirm 5 items, quantities, DDP, and timelines",
+     "status": "done"
+    },
+    {
+     "text": "Find factories for the 5 groups and DDP cargo (Urumqi → Astana)",
+     "status": "done"
+    },
+    {
+     "text": "Wait for quotes: bowls (2 factories), felt, candles, boxes (2), garlands, DDP cargo",
+     "status": "doing"
+    },
+    {
+     "text": "Request missing details: EAC, samples, volume/weight for cargo",
+     "status": "todo"
+    },
+    {
+     "text": "Compile comparison and calculation with goods and logistics/customs as separate line items",
+     "status": "todo"
+    },
+    {
+     "text": "Decision card: samples for the 4 Nauryz items (urgent, before KNG)",
+     "status": "todo"
+    },
+    {
+     "text": "Garlands: lock the price, ship August–September 2027",
+     "status": "todo"
+    }
+   ],
+   "status": "active",
+   "busy": "",
+   "version": 213,
+   "runs": 8,
+   "auto_runs": 6,
+   "images_used": 0,
+   "created_at": 1796062178439,
+   "updated_at": 1796062908850,
+   "lang": "ru",
+   "answered": [
+    {
+     "q": "The photo shows 5 different items: bowls, felt pendants, LED garlands, candles, and gift boxes. What are we buying for Nauryz?",
+     "a": "All 4 + boxes"
+    },
+    {
+     "q": "Approximately how many pieces per item? This determines the factory price and shipping.",
+     "a": "From 2000 pcs per item"
+    }
+   ],
+   "fails": 6,
+   "category_name": "Ceramics, jewelry, and crafts",
+   "tier": "Medium",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 2,
+     "missing": [
+      "material"
+     ]
+    },
+    "rfq": {
+     "total": 8,
+     "done": 4,
+     "missing": [
+      "shape",
+      "material",
+      "craft",
+      "size"
+     ]
+    },
+    "sample": {
+     "total": 9,
+     "done": 5,
+     "missing": [
+      "shape",
+      "material",
+      "craft",
+      "size"
+     ]
+    },
+    "order": {
+     "total": 14,
+     "done": 8,
+     "missing": [
+      "shape",
+      "material",
+      "craft",
+      "size",
+      "chem",
+      "tolerance"
+     ]
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "shape": {
+     "label": "Shape (artwork / physical reference)",
+     "group": "item",
+     "private": false
+    },
+    "craft": {
+     "label": "Process (glaze color / electroplating / hand-painted)",
+     "group": "item",
+     "private": false
+    },
+    "chem": {
+     "label": "Lead and cadmium release / nickel release",
+     "group": "comply",
+     "private": false
+    },
+    "tolerance": {
+     "label": "How much handcrafted variation is acceptable",
+     "group": "quality",
+     "private": false
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_4yaea1x8",
+    "kind": "image",
+    "author": "owner",
+    "name": "01_pialy_ornament_yiwufair.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a real on-site photo of a ceramics shop display cabinet, serving as a supply reference.\nInformation:\n1. Category: ceramic rice bowls; the same shop also sells cup-and-saucer sets, lidded bowls, and other tableware sets\n2. Appearance and structure: white porcelain bowl with a flared rim and narrowed base; the rim is decorated with a red-brown base and gold scroll-pattern border, and the bowl body has thin gold lines\n3. Material: ceramic\n4. Color: main body white, patterns in red-brown and gold\n5. Text markings: stall labels \"H2-C317\" \"Chaozhou Ceramics\"; yellow paper price tag \"¥6.5/set\"\n6. Quantity: stacked in multiple piles; the specification of a single set is unclear\n7. Model: no clear model\n8. Requirements: unclear",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_dxlndat",
+    "kind": "image",
+    "author": "owner",
+    "name": "02_fetrovye_podveski_stoyka.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an on-site photo of products at an exhibition booth, showing ethnic-style handmade felt pendants and related cultural creative products on sale.\nUseful information:\n1. Category: felt decorative hangings, plus felt small animal figurines and yurt-shaped ornaments\n2. Appearance and structure: two tag shapes, round and diamond, with a hanging cord at the top, most with matching-color felt tassels hanging below; the surface features symmetrical ethnic scroll patterns made of layered felt appliqué\n3. Material: felt, some patterns have glitter material\n4. Colors: main colors are off-white, brick red, lake blue/peacock blue, accented with gold\n5. Text markings: \"FELT CRAFT\" is visible on the background board, the Chinese characters above are illegible; the price tag says \"¥1,2\", the currency/unit is illegible\n6. Quantity, model, specific dimensions: no markings, illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_ljvckty6",
+    "kind": "image",
+    "author": "owner",
+    "name": "03_podarochnye_korobki_ryady.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a real photo of a reference product in a store's glass display cabinet, showing a top-and-bottom lid gift box with hot-stamped markings.\nUseful information:\n1. Category: Rigid top-and-bottom lid gift packaging box, can be fitted with black foam lining inside\n2. Appearance structure: Square box shape, lid and base are separate, with crisp edges and corners\n3. Colors: Available in black, wine red, off-white, metallic gold, and antique bronze gold\n4. Surface finish: The box surface has a matte specialty paper texture, with a gold/silver hot-stamped calligraphy-style \"Xi\" character marking on the top\n5. Price tag note: Not ¥3.8, deduct ¥9\n6. Dimensions, specific material parameters, order quantity, and model are all illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_s5s6yyy",
+    "kind": "image",
+    "author": "owner",
+    "name": "04_led_girlyanda_shtora.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an on-site product display photo from a factory/store, showing lit decorative light strings and the corresponding quote carton.\nInformation:\n1. Category: LED icicle lights (curtain-style decorative light strings)\n2. Appearance and structure: transparent wire body, multiple hanging light strands, with a controller and a two-pin flat power plug\n3. Size marking: 3×3M, 300 LEDs in total\n4. Parameters: 220V, WW warm white light\n5. Colors: the main displayed model is warm yellow light, with cool white and multicolor models available nearby\n6. Carton text: the label reads \"3×3M 300LED WW 220V\", handwritten Dianyao quote ¥15.8; other printed text is illegible\n7. Quantity, model: not marked",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_8npqkavb",
+    "kind": "image",
+    "author": "owner",
+    "name": "05_svechi_steklo_vaflya.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a real shot of reference scented candle products on a store shelf.\n- Category: soy wax scented candles\n- Appearance and structure: mostly straight-sided glass jars, with flat wooden lids/silver metal screw lids/transparent glass lids; two jar body types: transparent and amber brown; also available in kraft paper three-compartment sample packs containing 3 mini candles\n- Size markings: no specific dimensions; price tags show a price range of ¥7.5-9.8, another identified price range is ¥15-98\n- Materials: soy wax, glass containers, bamboo/wood or metal lids, cotton wicks\n- Colors: the wax body is mainly off-white and milky white, with a small amount of light yellow; jar bodies are transparent/amber brown\n- Text logo: labels are printed with \"SOY WAX CANDLE VANILLA\", some fragrance names are illegible; no clear brand logo\n- Quantity: displayed as a full set of multiple specifications, no purchase quantity marked\n- Model/requirements: illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_7vnbnxod",
+    "kind": "image",
+    "author": "owner",
+    "name": "06_bedzh_razmytyy.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an on-site photo of a wearable employee ID badge, with a ceramic display rack in the background.\nUseful information:\n1. Category: clip-on work ID/badge\n2. Appearance and structure: transparent plastic card sleeve, with a black woven lanyard, metal clip and hanging ring, holding a white paper card inside\n3. Marked text: the large name on the card is \"Lily\"; there is a circular pattern logo in the top left corner; the rest of the company name, contact phone number, and the Chinese and English organization names above are all illegible\n4. Colors: the card sleeve is transparent, the lanyard is black, the metal parts are silver-toned, and the inner page has black text on a white background\n5. Dimensions, material thickness, quantity, model, specific production requirements: illegible/not provided",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_3zar4xsy",
+    "kind": "doc",
+    "author": "owner",
+    "name": "07–23_prochie_vitrinye_kadry.txt",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Files 07–23: 17 more phone shots: 4 photos of bowls in other patterns (turquoise, gold-on-white, red with geometric motifs), 3 photos of felt items (felt garlands, yurts, animal figurines), 3 photos of boxes and packaging materials (corrugated, ribbons, gold-printed bags), 3 photos of garlands in packaging and close-ups of controllers, 2 photos of candles and fragrances, 1 wide shot of the hall with a Yiwu Fair 2025 banner, 1 photo of a business card on a table (out of focus, contacts unreadable). Some shots were taken on the move; 3–4 are blurry. Two show the same price tag \"¥6.5 / set\", one shows \"¥1.2\". No photo shows the full factory name, domain, email, or WhatsApp. EXIF data shows trip dates and geotags for the Yiwu International Expo Center.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 9,
+    "project_id": "pj_otqayuuj",
+    "role": "owner",
+    "text": "Hello! 🙏 My daughter and I went to the Yiwu market for the first time on our own — there was so much beautiful stuff, I'll send you photos now. There are bowls with our traditional ornament, just like my grandmother's 😊 I used to buy everything through an agent in Almaty; he's nice, but it's expensive and slow. Now I want to try on my own — can you help? Here are the photos. Tell me how much this would cost and whether you can deliver to Astana; I have a warehouse at Baraholka. Nauryz is coming up, I need it by February 20 🙏 [23 photos]",
+    "meta": {},
+    "created_at": 1796062179126
+   },
+   {
+    "seq": 21,
+    "project_id": "pj_otqayuuj",
+    "role": "agent",
+    "text": "I've gone through all your photos — there are five items: patterned bowls (Chaozhou, CNY 6.5 per set), felt pendants (CNY 1.2), 3×3 m LED string lights (CNY 15.8), soy candles (CNY 7.5–9.8), and gift boxes. There are no factory contacts in the photos, so I'll source the same items from manufacturers myself. We can make it by February 20, but the order needs to be launched in December. Please answer the three questions in the card — and I'll immediately send requests to factories and calculate the price with delivery to Barakholka.",
+    "meta": {},
+    "created_at": 1796062272609
+   },
+   {
+    "seq": 32,
+    "project_id": "pj_otqayuuj",
+    "role": "owner",
+    "text": "The photos show 5 different items: bowls, felt pendants, LED string lights, candles, and gift boxes. What are we sourcing for Nauryz? → All 4 + boxes",
+    "meta": {},
+    "created_at": 1796062314614
+   },
+   {
+    "seq": 33,
+    "project_id": "pj_otqayuuj",
+    "role": "owner",
+    "text": "Dear, I've already worked out the quantities — my daughter and I wrote everything down in a notebook 🙏 Bowl sets of 6 pieces — 800 sets, felt panel pendants — 2000 pcs, gift boxes with lids — 1500, 3×3 curtain string lights — 1200, soy candles in jars — 1000. That's about 6500 in total 😊",
+    "meta": {},
+    "created_at": 1796062314643
+   },
+   {
+    "seq": 34,
+    "project_id": "pj_otqayuuj",
+    "role": "owner",
+    "text": "Approximately how many pieces per item? This affects the factory price and delivery. → From 2000 pcs per item",
+    "meta": {},
+    "created_at": 1796062314647
+   },
+   {
+    "seq": 35,
+    "project_id": "pj_otqayuuj",
+    "role": "owner",
+    "text": "And about the third question, dear, I don't understand these letters DDP at all, I can't read English 🙈 Previously, an Almaty agent handled everything himself — both delivery and paperwork. I need the truck to go directly to my warehouse at Barakholka and for all the documents to be in order, so customs doesn't turn it away. You know how it's done — please handle it turnkey, and explain to me in simple terms how much that costs separately. And also, dear, I actually need the string lights for the New Year, by October — they're not for Nauryz 🌸",
+    "meta": {},
+    "created_at": 1796062314653
+   },
+   {
+    "seq": 74,
+    "project_id": "pj_otqayuuj",
+    "role": "agent",
+    "text": "Got it, I've noted everything exactly as you wrote it down: 800 sets of 6-piece bowls, 2000 felt wall hangings, 1500 gift boxes, 1200 string lights, and 1000 candles. I'll arrange door-to-door delivery — truck to the Barakholka warehouse, with customs clearance and all paperwork handled; I'll list shipping costs and duties as a separate line item, in plain language. No rush on the string lights: they're for New Year, needed by October, so I'll quote them separately. The urgent batch for Nauryz includes the bowls, felt hangings, candles, and boxes. I've already sent RFQs to factories and the freight forwarder; once I get responses, I'll put together a comparison and bring it to you on the card. The bowl samples need to be approved before Chinese New Year, so we can't waste any time.",
+    "meta": {},
+    "created_at": 1796062468116
+   },
+   {
+    "seq": 86,
+    "project_id": "pj_otqayuuj",
+    "role": "system",
+    "text": "I was briefly disconnected. Everything you sent has been saved — I'll pick up automatically in a minute, no need to repeat yourself.",
+    "meta": {
+     "error": true,
+     "retry": true
+    },
+    "created_at": 1796062563831
+   },
+   {
+    "seq": 124,
+    "project_id": "pj_otqayuuj",
+    "role": "system",
+    "text": "I can't connect right now. Your materials and request are saved, and I'll continue as soon as the connection is back. Any quotes that have already come in are in the 'Negotiations' tab.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796062729528
+   }
+  ],
+  "trace": [
+   {
+    "seq": 36,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Brief titled \"Sourcing goods with Yiwu Fair for Nauryz (pialas, felt, garlands, candles)\", 16 items, 5 purchase items, rough estimate, risk",
+    "created_at": 1796062251917,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 44,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read 23 photos, group them by product category, and record the brief → Ask the client: which products we are sourcing, quantity for each, budget/volume, whether door-to-door customs clearance is needed → Find 3-4 factories online on Equator for the selected categories (Chaozhou ceramics, felt, LED, candles) → Send out requests: price per print run, MOQ, samples, lead time, Euro plug/EAC, packaging → Compile quotes, compare, calculate delivery to Astana by 20.02 → Show the client the comparison and decision sheet (samples → print run)",
+    "created_at": 1796062258852,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 54,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "The photo shows 5 different items: small bowls, felt pendants, LED string lights, candles, and gift boxes. What are we sourcing for Nauryz? (multiple selections allowed) / Roughly how many pieces per item? Factory pricing and shipping depend on this. / Shipping to Astana: do you need door-to-door customs clearance (DDP, with EAC and duties), or do you only need delivery to the border / your own broker?",
+    "created_at": 1796062265953,
+    "title": "Ask you"
+   },
+   {
+    "seq": 188,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Brief titled \"Sourcing 5 items for Nauryz: pialas, felt, garlands, candles, boxes (Astana, turnkey)\", 8 items, 5 purchase items, rough estimate, risk",
+    "created_at": 1796062362545,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 189,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Analyze the photo, confirm the 5 items and quantities → Confirm terms: DDP door-to-door to Baraholka, timelines (Nauryz + string lights by October) → Find factories: Chaozhou ceramics, felt, LED, soy candles, packaging/boxes → Find DDP cargo/consolidator in Yiwu → Astana with customs clearance → Send out RFQs: bulk price, MOQ, samples, lead times, EAC/EU plug, packaging → Collect quotes, compare, calculate goods + DDP as a separate line → Decision card: samples for the 4 Nauryz items, string lights as the summer phase",
+    "created_at": 1796062362546,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 203,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · ceramic piala sets with national ornament, Chaozhou porcelain",
+    "created_at": 1796062369602,
+    "title": "Search the network"
+   },
+   {
+    "seq": 204,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · felt pendants, felt decorations, national pattern",
+    "created_at": 1796062369632,
+    "title": "Search the network"
+   },
+   {
+    "seq": 205,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED curtain string light 3x3 300LED 220V EU plug EAC",
+    "created_at": 1796062369651,
+    "title": "Search the network"
+   },
+   {
+    "seq": 206,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · soy scented candles in glass with lid",
+    "created_at": 1796062369669,
+    "title": "Search the network"
+   },
+   {
+    "seq": 207,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · packaging · heaven-and-earth lid gift boxes, embossed lid",
+    "created_at": 1796062369688,
+    "title": "Search the network"
+   },
+   {
+    "seq": 225,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · felt pendant, ethnic style, decoration, felt ornament, factory",
+    "created_at": 1796062378014,
+    "title": "Search the network"
+   },
+   {
+    "seq": 226,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · soy wax scented candle, glass cup, poured, soy wax scented candle",
+    "created_at": 1796062378044,
+    "title": "Search the network"
+   },
+   {
+    "seq": 227,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · curtain string light, icicle light, 3x3 300 LEDs, festival string light, fairy curtain light string",
+    "created_at": 1796062378063,
+    "title": "Search the network"
+   },
+   {
+    "seq": 228,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Yiwu · DDP Kazakhstan Astana consolidation, customs clearance, trucking",
+    "created_at": 1796062378084,
+    "title": "Search the network"
+   },
+   {
+    "seq": 239,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · felt pendant, wool felt, ethnic style decorative pendant, laser cut, embroidery, felt hanging ornament",
+    "created_at": 1796062387899,
+    "title": "Search the network"
+   },
+   {
+    "seq": 240,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · cosmetics · scented candle, soy wax, glass cup, poured, scented soy candle jar",
+    "created_at": 1796062387928,
+    "title": "Search the network"
+   },
+   {
+    "seq": 241,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · LED curtain string light, icicle light, 3x3 m, 300 LEDs, 220V, festival decoration light, curtain icicle fairy light",
+    "created_at": 1796062387953,
+    "title": "Search the network"
+   },
+   {
+    "seq": 308,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "2 suppliers: Hello, we are a retailer from Kazakhstan. We want to purchase a batch of ceramic tea bowls (pialas) with Central Asian/Kazakh national patterns for sale in Kazakhstan (Eurasian Economic Union). Quantity: 800 sets, 6 bowls per set (total ",
+    "created_at": 1796062447819,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 309,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Hello, we are a retailer from Kazakhstan. We want to purchase ethnic-style felt pendants, quantity 2000 pcs, for sale in Kazakhstan. Product requirements (the style we saw at the Yiwu fair",
+    "created_at": 1796062447821,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 310,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Hello, we are a retailer from Kazakhstan. We want to purchase LED curtain string lights, quantity 1200 sets, for sale in Kazakhstan (Eurasian Economic Union, 220V/50Hz).",
+    "created_at": 1796062447822,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 311,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Hello, we are a retailer from Kazakhstan. We want to purchase soy scented candles, quantity 1000 pcs, for sale in Kazakhstan. Product requirements (same style as at the Yiwu fair): 1. Straight",
+    "created_at": 1796062447823,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 312,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "2 suppliers: Hello, we are a retailer from Kazakhstan. We want to purchase heaven-and-earth lid gift boxes (gift boxes), quantity 1500 pcs, for sale in Kazakhstan. Product requirements (same style as at the Yiwu fair): 1.",
+    "created_at": 1796062447824,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 313,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 supplier: Hello, we have a batch of goods to ship from China (factories are located in Chaozhou/Yiwu/Dongguan and other places; goods can first be consolidated to Yiwu) to Astana, Kazakhstan. The customer's warehouse is in Astana Baraholka (flea market)",
+    "created_at": 1796062447826,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 324,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Analyze the photo, confirm the 5 items, quantities, DDP, and timelines → Find factories for the 5 categories and DDP cargo (Urumqi → Astana) → Wait for quotes: bowls (2 factories), felt, candles, boxes (2), string lights, DDP cargo → Request missing details: EAC, samples, volume/weight for cargo → Consolidate comparison and calculation of goods + logistics/customs as a separate line → Decision card: samples for the 4 Nauryz items (urgent, before Nauryz) → String lights: lock the price, ship August–September 2027",
+    "created_at": 1796062457105,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 325,
+    "project_id": "pj_otqayuuj",
+    "actor": "Cihuitong",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062459059,
+    "title": "decline"
+   },
+   {
+    "seq": 326,
+    "project_id": "pj_otqayuuj",
+    "actor": "Cizhen Ceramic",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062459295,
+    "title": "decline"
+   },
+   {
+    "seq": 335,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606245782835bcc8cdb529b29ea5f17673d1ce5b02324b52\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062465463,
+    "title": "party"
+   },
+   {
+    "seq": 336,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 0217960624578275787a83ac3c0a16f7060cd62855fd0a0edfbe4\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062465464,
+    "title": "party"
+   },
+   {
+    "seq": 337,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606245807835bcc8cdb529b29ea5f17673d1ce5b0245f685\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062465657,
+    "title": "party"
+   },
+   {
+    "seq": 338,
+    "project_id": "pj_otqayuuj",
+    "actor": "Qingyaofang",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062468117,
+    "title": "reply"
+   },
+   {
+    "seq": 340,
+    "project_id": "pj_otqayuuj",
+    "actor": "Lanzhou Packaging",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062469304,
+    "title": "reply"
+   },
+   {
+    "seq": 349,
+    "project_id": "pj_otqayuuj",
+    "actor": "Qitang Intl",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062473318,
+    "title": "reply"
+   },
+   {
+    "seq": 355,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · soy wax scented candle glass jar filling",
+    "created_at": 1796062475581,
+    "title": "Search the network"
+   },
+   {
+    "seq": 356,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · ceramic teacup piyala, Central Asian ethnic patterns, decal, small batch",
+    "created_at": 1796062475601,
+    "title": "Search the network"
+   },
+   {
+    "seq": 357,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED curtain light string 3x3m 300LED EU standard EAC holiday light",
+    "created_at": 1796062475621,
+    "title": "Search the network"
+   },
+   {
+    "seq": 369,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · scented candle soy wax glass jar filling factory",
+    "created_at": 1796062484843,
+    "title": "Search the network"
+   },
+   {
+    "seq": 370,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · LED holiday light string, curtain light, icicle light, Christmas light 3x3 300 lights EU standard factory",
+    "created_at": 1796062484874,
+    "title": "Search the network"
+   },
+   {
+    "seq": 371,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · felt ornament ethnic style laser cutting felt craft",
+    "created_at": 1796062484894,
+    "title": "Search the network"
+   },
+   {
+    "seq": 375,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062481400ded15b18ef00df4e0e77cba3fd8c07b2c19dbc\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062488969,
+    "title": "party"
+   },
+   {
+    "seq": 376,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Yiwu · Yiwu to Astana DDP, double customs clearance, tax included, door-to-door, cargo consolidation, Central Asia dedicated line",
+    "created_at": 1796062489773,
+    "title": "Search the network"
+   },
+   {
+    "seq": 406,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Hello, it seems the previous message from the system was not delivered. Could you please reply to our inquiry: LED curtain light 3×3m 300LED 220V warm white, 1200 sets (shipment in August–September 2027, only price and certification are locked now). Key points: 1) Ex-factory unit price and 3",
+    "created_at": 1796062514886,
+    "title": "Tell them"
+   },
+   {
+    "seq": 407,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Hello, could you please reply to the inquiry for 1500 rigid gift boxes (about 305×210×105mm, holding 6 teacups, mixed batch of 3–4 colors: black/burgundy/off-white/gold, hot stamping): unit prices for 1500/3000/5000 (EVA and pulp trays separately",
+    "created_at": 1796062514887,
+    "title": "Tell them"
+   },
+   {
+    "seq": 408,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Hello, it seems the previous inquiry was not delivered by the system. Resending the key points, please quote: Yiwu cargo consolidation → Baraholka, Astana, Kazakhstan, double customs clearance, tax included, door-to-door DDP. Goods from 4 factories: 800 sets of ceramic teacups (fragile), 2000 felt ornaments, glass",
+    "created_at": 1796062514887,
+    "title": "Tell them"
+   },
+   {
+    "seq": 409,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: Hello, we are a retailer from Kazakhstan and want to purchase 1000 soy scented candles for sale in Kazakhstan, which need to arrive at the Yiwu warehouse before the end of January. I saw your CHT-AR-0115 white porcelain cup + bamboo lid 150g",
+    "created_at": 1796062514888,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 417,
+    "project_id": "pj_otqayuuj",
+    "actor": "Xunlang Lighting",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062521136,
+    "title": "decline"
+   },
+   {
+    "seq": 418,
+    "project_id": "pj_otqayuuj",
+    "actor": "Tuoling Huitong",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062521401,
+    "title": "decline"
+   },
+   {
+    "seq": 427,
+    "project_id": "pj_otqayuuj",
+    "actor": "Cihuitong",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062525851,
+    "title": "reply"
+   },
+   {
+    "seq": 439,
+    "project_id": "pj_otqayuuj",
+    "actor": "Xubai Packaging",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062533595,
+    "title": "reply"
+   },
+   {
+    "seq": 448,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062533890cabb32cc2b1ab4e6c21fe3786b46709c390feb\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062541485,
+    "title": "party"
+   },
+   {
+    "seq": 460,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Hi, thanks for the quote. A few points to confirm, and please give us a better price: 1. Price: $1.62/pc ($9.72/set) is quite high compared with similar ready stock we saw in Yiwu (¥6.5/set, about $0.9/set). We understand it's a new shape + decal + small quantity, but 800",
+    "created_at": 1796062548018,
+    "title": "Tell them"
+   },
+   {
+    "seq": 461,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Hi, thanks for the detailed quote. We'll go with 305×210×105mm and EVA insert for now; we'll confirm the bowl's 3D dimensions with the ceramic factory this week and send them to you. A few points to confirm: 1. Price: $3.05 for 1500 pcs is on the high side (similar ready-made lid-and-base boxes in Yiwu are about ¥9",
+    "created_at": 1796062548019,
+    "title": "Tell them"
+   },
+   {
+    "seq": 480,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062556193b484278984b49ccab102c53b80c7b909913f5c\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062563830,
+    "title": "model"
+   },
+   {
+    "seq": 481,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606255846526176782c2b8022ef3d97a6a7cdee4788403b4\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062566130,
+    "title": "party"
+   },
+   {
+    "seq": 485,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED curtain icicle fairy lights 3x3m 300LED 220V EU plug EAC festive string lights factory",
+    "created_at": 1796062571039,
+    "title": "Search the network"
+   },
+   {
+    "seq": 486,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Yiwu · Yiwu consolidation warehouse DDP double-clearance tax-included door-to-door Astana, Kazakhstan truck rail",
+    "created_at": 1796062571076,
+    "title": "Search the network"
+   },
+   {
+    "seq": 487,
+    "project_id": "pj_otqayuuj",
+    "actor": "Qingyaofang",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062573653,
+    "title": "reply"
+   },
+   {
+    "seq": 488,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · festive string lights LED curtain lights icicle lights 300 LEDs 220V EU plug EAC factory",
+    "created_at": 1796062575446,
+    "title": "Search the network"
+   },
+   {
+    "seq": 489,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Yiwu Kazakhstan Astana double-clearance tax-included DDP consolidation truck Central Asia logistics",
+    "created_at": 1796062575480,
+    "title": "Search the network"
+   },
+   {
+    "seq": 492,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · LED string lights curtain lights festive lights Christmas lights 220V EU plug export to Russia EAC factory",
+    "created_at": 1796062579614,
+    "title": "Search the network"
+   },
+   {
+    "seq": 493,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · sample consolidation shipping · Central Asia logistics Kazakhstan Astana double-clearance tax-included consolidation Yiwu warehouse",
+    "created_at": 1796062579645,
+    "title": "Search the network"
+   },
+   {
+    "seq": 499,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · curtain lights icicle lights string lights festive lighting 220V EU plug export factory",
+    "created_at": 1796062584415,
+    "title": "Search the network"
+   },
+   {
+    "seq": 500,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Urumqi · Russia Kazakhstan dedicated line double-clearance tax-included truck Yiwu consolidation warehouse door-to-door",
+    "created_at": 1796062584447,
+    "title": "Search the network"
+   },
+   {
+    "seq": 505,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · festive string lights Christmas lights LED decorative lights curtain string light factory",
+    "created_at": 1796062589224,
+    "title": "Search the network"
+   },
+   {
+    "seq": 506,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · glass jar soy scented candles filling factory glass cup candles",
+    "created_at": 1796062589257,
+    "title": "Search the network"
+   },
+   {
+    "seq": 508,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · string lights Christmas lights festive lights fairy light string light 220V EU EAC factory Zhejiang Guangdong",
+    "created_at": 1796062594467,
+    "title": "Search the network"
+   },
+   {
+    "seq": 509,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · sample consolidation shipping · Yiwu · Yiwu consolidation inspection LCL Central Asia Russia dedicated-line logistics freight forwarder",
+    "created_at": 1796062594501,
+    "title": "Search the network"
+   },
+   {
+    "seq": 511,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · Christmas lighting LED string lights icicle lights curtain lights festive lights factory export",
+    "created_at": 1796062599340,
+    "title": "Search the network"
+   },
+   {
+    "seq": 512,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Kazakhstan Astana dedicated-line logistics double-clearance tax-included truck rail",
+    "created_at": 1796062599374,
+    "title": "Search the network"
+   },
+   {
+    "seq": 521,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · festive lights string lights Christmas lights curtain lights icicle lights manufacturer",
+    "created_at": 1796062606335,
+    "title": "Search the network"
+   },
+   {
+    "seq": 523,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Christmas lights festive string lights LED decorative lights curtain lights icicle lights 220V EU plug export to Russia Kazakhstan EAC",
+    "created_at": 1796062614390,
+    "title": "Search the network"
+   },
+   {
+    "seq": 526,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · string lights curtain lights festive lighting Christmas lights manufacturer 220V EU plug EAC export",
+    "created_at": 1796062618920,
+    "title": "Search the network"
+   },
+   {
+    "seq": 542,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · LED festive string lights Christmas lighting icicle lights curtain lights manufacturer",
+    "created_at": 1796062630761,
+    "title": "Search the network"
+   },
+   {
+    "seq": 561,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062638955b484278984b49ccab102c53b80c7b90998446b\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062646595,
+    "title": "model"
+   },
+   {
+    "seq": 579,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED curtain icicle fairy lights 3x3m 300LED 220V EU plug EAC holiday string lights",
+    "created_at": 1796062661382,
+    "title": "Search the network"
+   },
+   {
+    "seq": 580,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · soy wax scented candle glass jar",
+    "created_at": 1796062661416,
+    "title": "Search the network"
+   },
+   {
+    "seq": 581,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Yiwu · Yiwu consolidation warehouse DDP, customs clearance and tax included, door-to-door to Astana, Kazakhstan, truck and rail",
+    "created_at": 1796062661436,
+    "title": "Search the network"
+   },
+   {
+    "seq": 582,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Hi, please reply to my previous follow-up question (we need to lock in a factory this week): 1) Best rock-bottom price for 1500 pcs of EVA trays 305×210×105mm; also quote a simplified version: 1200g grey board + standard matte coated paper (no touch paper) + EVA tray; 2) Digital",
+    "created_at": 1796062661439,
+    "title": "Tell them"
+   },
+   {
+    "seq": 598,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 0217960626695191b97f780c32a8843034d542c885a441041391f\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062677155,
+    "title": "model"
+   },
+   {
+    "seq": 604,
+    "project_id": "pj_otqayuuj",
+    "actor": "Lanzhou Packaging",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062680498,
+    "title": "reply"
+   },
+   {
+    "seq": 627,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Yiwu · Yiwu consolidation warehouse DDP, customs clearance and tax included, door-to-door to Astana, Kazakhstan, road transport",
+    "created_at": 1796062701227,
+    "title": "Search the network"
+   },
+   {
+    "seq": 628,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · soy wax scented candles, poured into glass jars, Yiwu, holiday lights, curtain string lights 3x3 300LED, EU standard, EAC",
+    "created_at": 1796062701230,
+    "title": "Search the network"
+   },
+   {
+    "seq": 641,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · holiday string lights, LED curtain lights, icicle lights 3x3 300 LEDs 220V EU standard EAC, Zhejiang",
+    "created_at": 1796062713649,
+    "title": "Search the network"
+   },
+   {
+    "seq": 642,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · cosmetics · soy wax scented candles, poured into glass jars, Yiwu, Guangzhou",
+    "created_at": 1796062713683,
+    "title": "Search the network"
+   },
+   {
+    "seq": 648,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606272190794e693bf0a1818dad1d5625d8f0d0e37dc23b7\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062729527,
+    "title": "model"
+   },
+   {
+    "seq": 719,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · custom felt pendants, laser cutting, embroidery, ethnic ornament",
+    "created_at": 1796062776974,
+    "title": "Search the network"
+   },
+   {
+    "seq": 720,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · soy wax scented candles in glass jars with lids, candle pouring",
+    "created_at": 1796062777007,
+    "title": "Search the network"
+   },
+   {
+    "seq": 721,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED curtain string lights 3x3m 300LED 220V holiday lighting EAC EU plug",
+    "created_at": 1796062777031,
+    "title": "Search the network"
+   },
+   {
+    "seq": 722,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Yiwu · DDP cargo Yiwu Astana Kazakhstan, door-to-door, customs clearance, consolidated cargo",
+    "created_at": 1796062777055,
+    "title": "Search the network"
+   },
+   {
+    "seq": 730,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · felt pendant factory, wool felt, laser cutting, embroidery, ethnic-style hanging ornaments",
+    "created_at": 1796062784807,
+    "title": "Search the network"
+   },
+   {
+    "seq": 731,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · cosmetics · soy wax scented candles, glass jars, wooden lids, pouring factory, Yiwu",
+    "created_at": 1796062784840,
+    "title": "Search the network"
+   },
+   {
+    "seq": 732,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · holiday string lights, LED curtain lights, icicle lights 300 LEDs 220V EU standard, Christmas lights",
+    "created_at": 1796062784862,
+    "title": "Search the network"
+   },
+   {
+    "seq": 733,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Urumqi · Yiwu consolidation warehouse DDP to Astana, customs clearance and tax included, Kazakhstan, truck",
+    "created_at": 1796062784885,
+    "title": "Search the network"
+   },
+   {
+    "seq": 739,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · scented candle factory, soy wax, glass jars, wooden lids, scented soy candle manufacturer",
+    "created_at": 1796062792791,
+    "title": "Search the network"
+   },
+   {
+    "seq": 740,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · LED holiday string light factory, curtain lights, icicle lights, fairy light curtain 3x3m 300led",
+    "created_at": 1796062792818,
+    "title": "Search the network"
+   },
+   {
+    "seq": 741,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · sample consolidation · Yiwu · Yiwu receiving, inspection, LCL consolidation, dedicated line to Astana, Kazakhstan, customs clearance and tax included",
+    "created_at": 1796062792843,
+    "title": "Search the network"
+   },
+   {
+    "seq": 748,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · Yiwu scented candles, soy wax, glass cups, candle pouring, factory, export",
+    "created_at": 1796062798243,
+    "title": "Search the network"
+   },
+   {
+    "seq": 749,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · Christmas holiday string lights, LED string lights, curtain lights, icicle lights, factory, Zhejiang, export, EAC",
+    "created_at": 1796062798265,
+    "title": "Search the network"
+   },
+   {
+    "seq": 762,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062806395fd2bd636d0b0065d7569a1f9cc0e9b82d1372e\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062814112,
+    "title": "model"
+   },
+   {
+    "seq": 803,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · glass jar soy scented candles, poured, 100-200g",
+    "created_at": 1796062863319,
+    "title": "Search the network"
+   },
+   {
+    "seq": 804,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · LED curtain lights 3x3m 300LED 220V EU plug EAC festive string lights",
+    "created_at": 1796062863354,
+    "title": "Search the network"
+   },
+   {
+    "seq": 805,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · Yiwu · Yiwu consolidation warehouse DDP, customs clearance and tax included, door-to-door to Astana, Kazakhstan",
+    "created_at": 1796062863387,
+    "title": "Search the network"
+   },
+   {
+    "seq": 816,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · cosmetics · soy candles in glass jars, scented candles, factory poured",
+    "created_at": 1796062869172,
+    "title": "Search the network"
+   },
+   {
+    "seq": 817,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · festive string lights, LED curtain lights, icicle lights, 3x3, 300 LEDs, 220V, EU standard, EAC, factory",
+    "created_at": 1796062869206,
+    "title": "Search the network"
+   },
+   {
+    "seq": 818,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · sample consolidation · Yiwu consolidation DDP, Kazakhstan, Astana, double customs clearance, tax included, truck, Central Asia line",
+    "created_at": 1796062869230,
+    "title": "Search the network"
+   },
+   {
+    "seq": 825,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · soy candle, glass jar, scented, factory poured, OEM",
+    "created_at": 1796062875182,
+    "title": "Search the network"
+   },
+   {
+    "seq": 826,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · festive LED curtain string lights, 3x3, 300 LEDs, 220V, factory",
+    "created_at": 1796062875216,
+    "title": "Search the network"
+   },
+   {
+    "seq": 827,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · freight forwarder · cargo China-Kazakhstan Astana, door-to-door delivery, customs clearance",
+    "created_at": 1796062875239,
+    "title": "Search the network"
+   },
+   {
+    "seq": 837,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · scented candle factory, soy wax, glass jar, poured",
+    "created_at": 1796062881293,
+    "title": "Search the network"
+   },
+   {
+    "seq": 838,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · festival string light factory, LED curtain lights, icicle lights, 220V EAC, EU standard, warm white",
+    "created_at": 1796062881327,
+    "title": "Search the network"
+   },
+   {
+    "seq": 841,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · candle factory, scented candles, soy wax, glass jar, OEM",
+    "created_at": 1796062885922,
+    "title": "Search the network"
+   },
+   {
+    "seq": 842,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · festival string lights factory, LED curtain icicle lights, 220V EU plug, EAC certificate",
+    "created_at": 1796062885957,
+    "title": "Search the network"
+   },
+   {
+    "seq": 849,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · scented soy candle factory, glass jar",
+    "created_at": 1796062892071,
+    "title": "Search the network"
+   },
+   {
+    "seq": 850,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · general · LED festival curtain string light factory, 220V EAC",
+    "created_at": 1796062892107,
+    "title": "Search the network"
+   },
+   {
+    "seq": 874,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · craft · scented candles, soy wax, glass cup, poured, factory",
+    "created_at": 1796062905704,
+    "title": "Search the network"
+   },
+   {
+    "seq": 875,
+    "project_id": "pj_otqayuuj",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · festival string lights, LED curtain lights, icicle lights, 220V EU standard EAC factory, Zhejiang",
+    "created_at": 1796062905738,
+    "title": "Search the network"
+   },
+   {
+    "seq": 889,
+    "project_id": "pj_otqayuuj",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796062908643b484278984b49ccab102c53b80c7b909a1ac44\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062908850,
+    "title": "model"
+   }
+  ],
+  "threads": [
+   {
+    "id": "th_ax0wzwru",
+    "project_id": "pj_otqayuuj",
+    "party_id": "pt_s094",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062447820,
+    "updated_at": 1796062459295,
+    "party": {
+     "id": "pt_s094",
+     "kind": "factory",
+     "name": "Cizhen Ceramic",
+     "full_name": "Chaozhou Chaoan Cizhen Ceramic Industry & Trade Co., Ltd. (simulated)",
+     "city": "Chaozhou",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Ceramic tableware / decor: 18-piece reinforced porcelain dinnerware set (in-stock white body + custom decal), 380ml large-capacity stoneware mug, 180ml bone china espresso cup and saucer, 260ml ceramic scented candle cup (three wicks)",
+     "certs": [
+      "FDA 21 CFR lead and cadmium release",
+      "LFGB",
+      "California Prop 65 (lead and cadmium)",
+      "BSCI",
+      "ISO 9001 / ISO 14001",
+      "Sedex SMETA 4-Pillar"
+     ],
+     "products": [
+      {
+       "sku": "CZ-SET-18P",
+       "name": "18-piece reinforced porcelain dinnerware set (in-stock white body + custom decal)",
+       "spec": {
+        "Configuration": "6×26.5cm plates + 6×19cm plates + 6×14cm bowls",
+        "Process": "Reinforced porcelain, underglaze or overglaze decal",
+        "White body in stock": "Regular stock equivalent to 300,000 sets",
+        "Packaging": "Color box + corrugated dividers; ISTA 1A drop test optional",
+        "Container loading": "About 1,300 sets per 20GP",
+        "material": "Reinforced porcelain",
+        "custom": "Decal artwork, rim line, backstamp, color box structure and printing, set composition; shape changes require new molds and double the MOQ"
+       },
+       "moq": 3000,
+       "list_price": 10.9,
+       "lead_days": 30
+      },
+      {
+       "sku": "CZ-MUG-380",
+       "name": "Large-capacity stoneware mug 380ml",
+       "spec": {
+        "Capacity": "380ml",
+        "Height": "100mm",
+        "Process": "Colored glaze / underglaze, 1240°C",
+        "Handle": "Oversized square handle",
+        "Packaging": "Egg crate 36 pcs/ctn",
+        "Dishwasher safe": "Passed 500-cycle testing",
+        "material": "Stoneware",
+        "custom": "Glaze color (Pantone matched), two-tone interior, fired backstamp, embossed logo (within existing molds)"
+       },
+       "moq": 3000,
+       "list_price": 1.12,
+       "lead_days": 28
+      },
+      {
+       "sku": "CZ-CUP-180",
+       "name": "Bone china espresso cup and saucer 180ml",
+       "spec": {
+        "Capacity": "180ml",
+        "Bone ash content": "≥42%",
+        "Configuration": "Cup + 14cm saucer",
+        "Process": "In-stock white body + overglaze decal",
+        "Packaging": "Egg crate 48 set/ctn",
+        "material": "Bone china",
+        "custom": "Decal artwork, gold rim, saucer diameter, gift box; cup shape changes not accepted"
+       },
+       "moq": 2000,
+       "list_price": 2.68,
+       "lead_days": 25
+      },
+      {
+       "sku": "CZ-CND-260",
+       "name": "Ceramic scented candle vessel 260ml (three wicks)",
+       "spec": {
+        "Capacity": "260ml",
+        "Diameter": "88mm",
+        "Wall thickness": "5mm",
+        "Heat resistance": "Passed 3 ignition cycle tests (wax ≤85°C)",
+        "Glaze surface": "Matte exterior, glossy interior glaze",
+        "Packaging": "Egg crate 36 pcs/ctn",
+        "Remarks": "Wax, wicks, and lid not included",
+        "material": "Reinforced porcelain + matte glaze",
+        "custom": "Exterior glaze color, interior glaze color, bottom embossed logo, matching bamboo/glass lid (sourced externally)"
+       },
+       "moq": 3000,
+       "list_price": 1.72,
+       "lead_days": 32
+      }
+     ],
+     "sample": "Sampling USD 31 per style, shipped within 6 days",
+     "visits": "No factory visits (online first).",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 127,
+      "thread_id": "th_ax0wzwru",
+      "sender": "buyer",
+      "text": "Hello, we are a retailer from Kazakhstan looking to order a batch of ceramic tea bowls (piala) with Central Asian/Kazakh ethnic patterns for sale in Kazakhstan (Eurasian Economic Union). Quantity: 800 sets, 6 bowls per set (4,800 pcs total).\n\nProduct requirements:\n1. White porcelain / strengthened porcelain tea bowls, wide opening with tapered base, capacity approx. 150-250ml (please quote your closest standard size);\n2. Bowl rim in reddish-brown base with gold scrollwork trim, thin gold lines on the body; also blue-green (peacock blue) and geometric pattern versions, about 3-4 designs in total, decal customization acceptable (we will provide pattern photos/AI artwork);\n3. Food-contact grade, must meet EAEU requirements: please confirm whether you can provide lead/cadmium migration test reports (we will handle EAC declaration TR TS 007 in Kazakhstan);\n4. Each bowl in an egg-crate / bubble compartment, 6 bowls per set (bulk packing first, gift box optional separately); outer carton in five-ply corrugated, suitable for long-distance road transport; please state the allowable breakage rate;\n5. Our brand can be fired/printed on the bowl bottom.\n\nPlease reply with:\n- Ex-factory unit price for 800 sets (4,800 pcs) (per set and per piece) and total price; if tiered pricing is available (1,000 / 3,000 sets), please provide that too;\n- Decal customization plate fees / decal paper costs, and whether mold-opening fees are required;\n- Sample cost and lead time (1-2 pcs per design);\n- Mass production lead time (we hope to place the order in mid-to-late December and deliver to the Yiwu warehouse before the end of January);\n- Payment terms and MOQ;\n- Whether EAC/Russian-language bottom labels can be made.\n\nThank you, please quote as soon as possible.",
+      "payload": null,
+      "created_at": 1796062447820
+     },
+     {
+      "seq": 137,
+      "thread_id": "th_ax0wzwru",
+      "sender": "party",
+      "text": "Hello, thank you for the inquiry. However, our MOQ per design is 3,000 pcs (counted by pattern/shape). Your 800 sets total 4,800 pcs, but if split across 3–4 designs, each design would only be about 1,200–1,600 pcs, which does not meet the MOQ, so we cannot accept the order; mixing patterns to meet quantity is also not accepted. Suggestions: ① consolidate to 1 pattern for 4,800 pcs; ② or increase to over 3,000 pcs per design; ③ for small batches, we suggest finding a trading company to consolidate orders. In addition, we do not have a standard 150–250ml tea bowl mold, so a new mold must be opened (MOQ doubles to 6,000 pcs, mold fee non-refundable). For DDP to Astana, we only cover major US West Coast/European ports, so this route is not available. If you adjust the quantity and shape, you may contact us again; detailed quotes cannot be provided before an NDA is signed.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062459295
+     }
+    ]
+   },
+   {
+    "id": "th_ezdbed1t",
+    "project_id": "pj_otqayuuj",
+    "party_id": "pt_s097",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "name": "Custom strengthened porcelain ceramic tea bowls (approx. 200ml, decal ethnic patterns, 6 pcs/set, EXW Jingdezhen)",
+       "qty": 4800,
+       "unit_price": 1.52,
+       "moq": 4800,
+       "lead_days": 35
+      },
+      {
+       "name": "Custom strengthened porcelain ceramic tea bowls (approx. 200ml, decal ethnic patterns, 6 pcs/set, delivered to Yiwu warehouse, all-inclusive)",
+       "qty": 4800,
+       "unit_price": 1.57,
+       "moq": 4800,
+       "lead_days": 40
+      }
+     ],
+     "currency": "USD",
+     "sample_fee": 35,
+     "sample_days": 14,
+     "payment": "T/T 30% deposit + 70% against B/L copy",
+     "incoterm": "EXW Jingdezhen",
+     "valid_days": 10,
+     "notes": "EXW $1.52/pc, $9.12/set, total $7,296; delivered to Yiwu warehouse all-inclusive $1.57/pc. 2 patterns, 2,400 pcs each; decal plate-making $60–120/color/design; single-color brand firing on bowl bottom free. SGS 84/500/EEC lead/cadmium test $800–1,200, 15–20 working days. Samples $35/design, refundable on orders over $3,000; freight collect. Artwork must be finalized in early December for the Spring Festival window.",
+     "at": 1796062573653
+    },
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062447821,
+    "updated_at": 1796062573653,
+    "party": {
+     "id": "pt_s097",
+     "kind": "factory",
+     "name": "Qingyaofang",
+     "full_name": "Jingdezhen Qingyaofang Ceramics Co., Ltd. (simulated)",
+     "city": "Jingdezhen",
+     "country": "China",
+     "type": "Factory",
+     "business": "ceramic tableware / decor: 20-piece reinforced porcelain tableware set (underglaze blue and white), hand-painted underglaze color mug 400ml, bone china coffee cup and saucer (gold rim decal), ceramic hollowed-out decor (aromatherapy burner)",
+     "certs": [
+      "FDA",
+      "LFGB",
+      "California Prop 65 (lead and cadmium)",
+      "BSCI"
+     ],
+     "products": [
+      {
+       "sku": "QYF-DW-2010",
+       "name": "20-piece reinforced porcelain tableware set (underglaze blue and white)",
+       "spec": {
+        "pieces": 20,
+        "dinner_plate_cm": 27,
+        "soup_bowl_cm": 15,
+        "mug_ml": 300,
+        "decoration": "Underglaze blue and white",
+        "dishwasher_safe": true,
+        "material": "reinforced porcelain (fired at 1300°C high temperature)",
+        "custom": "Full custom artwork (underglaze / decal), shape adjustment, bottom mark, packaging"
+       },
+       "moq": 500,
+       "list_price": 11.5,
+       "lead_days": 40
+      },
+      {
+       "sku": "QYF-MG-0560",
+       "name": "Hand-painted underglaze mug 400ml",
+       "spec": {
+        "capacity_ml": 400,
+        "height_cm": 10,
+        "weight_g": 340,
+        "glaze": "Hand-painted underglaze",
+        "microwave_safe": true,
+        "material": "Reinforced porcelain",
+        "custom": "Custom hand-painted artwork, cup shape options (straight / belly / tapered), inner-wall printing"
+       },
+       "moq": 1000,
+       "list_price": 2.1,
+       "lead_days": 35
+      },
+      {
+       "sku": "QYF-CS-0780",
+       "name": "Bone china coffee cup and saucer (gold rim decal)",
+       "spec": {
+        "cup_ml": 180,
+        "saucer_dia_cm": 14,
+        "bone_ash_pct": 42,
+        "rim": "Gold rim",
+        "packing": "Gift box per set",
+        "material": "High bone china (bone ash ≥40%)",
+        "custom": "Custom artwork, gold / platinum rim, hot-stamped gift box"
+       },
+       "moq": 800,
+       "list_price": 4.5,
+       "lead_days": 45
+      },
+      {
+       "sku": "QYF-DC-0230",
+       "name": "Ceramic openwork ornament (aroma burner)",
+       "spec": {
+        "height_cm": 15,
+        "base_dia_cm": 10,
+        "style": "Openwork carving",
+        "function": "Essential oil aroma burner / candle heating",
+        "glaze": "Matte white / celadon glaze",
+        "material": "White porcelain",
+        "custom": "Shape development (mold required), glaze color, openwork pattern"
+       },
+       "moq": 500,
+       "list_price": 5.8,
+       "lead_days": 45
+      }
+     ],
+     "sample": "Sampling $35/design, shipped within 13 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 128,
+      "thread_id": "th_ezdbed1t",
+      "sender": "buyer",
+      "text": "Hello, we are a retailer from Kazakhstan looking to order a batch of ceramic tea bowls (piala) with Central Asian/Kazakh ethnic patterns for sale in Kazakhstan (Eurasian Economic Union). Quantity: 800 sets, 6 bowls per set (4,800 pcs total).\n\nProduct requirements:\n1. White porcelain / strengthened porcelain tea bowls, wide opening with tapered base, capacity approx. 150-250ml (please quote your closest standard size);\n2. Bowl rim in reddish-brown base with gold scrollwork trim, thin gold lines on the body; also blue-green (peacock blue) and geometric pattern versions, about 3-4 designs in total, decal customization acceptable (we will provide pattern photos/AI artwork);\n3. Food-contact grade, must meet EAEU requirements: please confirm whether you can provide lead/cadmium migration test reports (we will handle EAC declaration TR TS 007 in Kazakhstan);\n4. Each bowl in an egg-crate / bubble compartment, 6 bowls per set (bulk packing first, gift box optional separately); outer carton in five-ply corrugated, suitable for long-distance road transport; please state the allowable breakage rate;\n5. Our brand can be fired/printed on the bowl bottom.\n\nPlease reply with:\n- Ex-factory unit price for 800 sets (4,800 pcs) (per set and per piece) and total price; if tiered pricing is available (1,000 / 3,000 sets), please provide that too;\n- Decal customization plate fees / decal paper costs, and whether mold-opening fees are required;\n- Sample cost and lead time (1-2 pcs per design);\n- Mass production lead time (we hope to place the order in mid-to-late December and deliver to the Yiwu warehouse before the end of January);\n- Payment terms and MOQ;\n- Whether EAC/Russian-language bottom labels can be made.\n\nThank you, please quote as soon as possible.",
+      "payload": null,
+      "created_at": 1796062447821
+     },
+     {
+      "seq": 141,
+      "thread_id": "th_ezdbed1t",
+      "sender": "party",
+      "text": "Hello! Ceramic tea bowls can be made, but the shape you provided is new, so we need to confirm the diameter/height drawing or reference sample first; our existing molds do not have a 150–250ml piala that matches exactly. The 4,800 pcs can be produced in strengthened porcelain with decals, estimated at approx. 200ml: $1.62/pc, $9.72/set; total for 800 sets is $7,776, EXW Jingdezhen. 1,000 sets $9.30/set, 3,000 sets $8.58/set.\n\nNew shape mold opening $150–400; decal plate-making $60–120/color/design, 3–4 patterns based on actual color count. Custom samples $35/design, 10–14 days, hand-painted/complex decals may add 3–5 days. Mass production 35–40 days; placing the order in mid-to-late December and delivering to the Yiwu warehouse by the end of January is theoretically feasible, but artwork must be finalized as soon as possible.\n\nWe can provide FDA/Prop65 lead/cadmium report samples; EAC declarations will be handled by your company; we can send samples to SGS for lead/cadmium testing, with costs reimbursed at actual. Russian-language bottom labels/EAC labels cannot be fired on food-contact surfaces; we can make the brand on the bowl bottom plus Russian-language labels on the outer carton/hang tags. Payment T/T 30% + 70% against B/L copy; bulk egg-crate packing + five-ply corrugated, transport breakage ≤2% can be replaced/discounted. Please send the shape drawing, AI artwork, and packaging requirements first.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "name": "Custom strengthened porcelain ceramic tea bowls (approx. 200ml, decal ethnic patterns, 6 pcs/set)",
+          "qty": 4800,
+          "unit_price": 1.62,
+          "moq": 4800,
+          "lead_days": 40
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 35,
+        "sample_days": 14,
+        "payment": "T/T 30% deposit + 70% against B/L copy",
+        "incoterm": "EXW Jingdezhen",
+        "valid_days": 15,
+        "notes": "Unit price is per piece; 800 sets × 6 pcs = 4,800 pcs, $9.72/set, total $7,776. New shape mold opening $150–400; decal plate-making $60–120/color/design. 1,000 sets $9.30/set; 3,000 sets $8.58/set. Allowable transport breakage ≤2%.",
+        "at": 1796062468117
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062468117
+     },
+     {
+      "seq": 174,
+      "thread_id": "th_ezdbed1t",
+      "sender": "buyer",
+      "text": "Hi, thanks for the quote. A few points to confirm, and please give us a better price:\n\n1. Price: $1.62/pc ($9.72/set) is quite high compared to similar ready stock we saw in Yiwu (¥6.5/set, about $0.9/set). We understand the new shape + decal + small batch, but 800 sets is a first trial order, and there will be replenishment after Nowruz plus other tableware orders later. Please re-quote your best price for 4800 pcs, targeting close to $1.3/pc or below; if EXW Jingdezhen is changed to delivered to Yiwu warehouse (including domestic freight), please give an all-in unit price.\n2. Shape: we do not want you to open a completely new mold — please provide a list of your existing bowl shapes closest to the Central Asian piyala (open rim, tapered base) (diameter × height × capacity, photos preferred). We will choose from your existing molds to avoid the $150–400 mold fee; 150–250ml capacity is acceptable.\n3. Patterns: for the first order, can we do only 2 patterns (red-brown-gold, peacock blue), 2400 pcs each? Please quote the decal plate-making fee clearly by actual number of colors (cost per color per pattern); is the brand firing mark on the bowl bottom free?\n4. Lead & cadmium: please arrange SGS testing for lead and cadmium migration per 84/500/EEC (aligned with TR TS 007 limits). What is the cost and turnaround, and can samples be drawn from mass production for testing? Please provide a sample report.\n5. Samples: 2 pcs per pattern, 2 patterns. Can the sample fee be refunded against the mass production order? Can samples be shipped in December (we can pay the courier)?\n6. Lead time: please confirm in writing that goods will be delivered within 35 days after sample approval and reach the Yiwu warehouse before January 25 (taking the Spring Festival into account).\n\nPlease reply today or tomorrow; we need to lock in the factory for sampling this week. Thank you.",
+      "payload": null,
+      "created_at": 1796062548018
+     },
+     {
+      "seq": 186,
+      "thread_id": "th_ezdbed1t",
+      "sender": "party",
+      "text": "Hi, the $1.3/pc target is not feasible — reinforced porcelain + decal + small batch of 2 patterns cannot cover the cost. Here is our rock-bottom price for the first order: $1.52/pc, $9.12/set, 4800 pcs = $7,296. Delivered to Yiwu warehouse all-in adds $0.05/pc, i.e. $1.57/pc. I will organize photos of existing molds and send them to you; choosing a shape from existing molds waives the mold fee.\n\n2 patterns, 2400 pcs each: decal plate-making is $60–120/color/pattern, based on actual color count; single-color brand firing mark on the bowl bottom is free. SGS lead/cadmium testing per 84/500/EEC can be sampled from mass production, cost about $800–1,200, 15–20 working days; a sample report can be sent.\n\nSamples: 2 patterns, 2 pcs each, $35/pattern; sample fee is refundable on orders over $3,000. Can ship in December, freight collect. Delivery within 35 days after sample approval can be accommodated, but Spring Festival production slots are tight; we recommend finalizing the design in early December and leaving a land-transit buffer for arrival in Yiwu before January 25. Payment: T/T 30% deposit + 70% balance.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "name": "Custom strengthened porcelain ceramic tea bowls (approx. 200ml, decal ethnic patterns, 6 pcs/set, EXW Jingdezhen)",
+          "qty": 4800,
+          "unit_price": 1.52,
+          "moq": 4800,
+          "lead_days": 35
+         },
+         {
+          "name": "Custom strengthened porcelain ceramic tea bowls (approx. 200ml, decal ethnic patterns, 6 pcs/set, delivered to Yiwu warehouse, all-inclusive)",
+          "qty": 4800,
+          "unit_price": 1.57,
+          "moq": 4800,
+          "lead_days": 40
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 35,
+        "sample_days": 14,
+        "payment": "T/T 30% deposit + 70% against B/L copy",
+        "incoterm": "EXW Jingdezhen",
+        "valid_days": 10,
+        "notes": "EXW $1.52/pc, $9.12/set, total $7,296; delivered to Yiwu warehouse all-inclusive $1.57/pc. 2 patterns, 2,400 pcs each; decal plate-making $60–120/color/design; single-color brand firing on bowl bottom free. SGS 84/500/EEC lead/cadmium test $800–1,200, 15–20 working days. Samples $35/design, refundable on orders over $3,000; freight collect. Artwork must be finalized in early December for the Spring Festival window.",
+        "at": 1796062573653
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062573653
+     }
+    ]
+   },
+   {
+    "id": "th_7oq52rxy",
+    "project_id": "pj_otqayuuj",
+    "party_id": "pt_s145",
+    "line_id": "l2",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "sku": "QT-XM-ORN-PET",
+       "name": "Custom felt ornaments (polyester felt, laser cut + applique embroidery, OPP bag + paper card)",
+       "qty": 2000,
+       "unit_price": 0.95,
+       "moq": 1000,
+       "lead_days": 22
+      },
+      {
+       "sku": "QT-XM-ORN-WOOL",
+       "name": "Custom felt ornaments (wool-blend felt, laser cut + embroidery, OPP bag + paper card)",
+       "qty": 2000,
+       "unit_price": 1.17,
+       "moq": 1000,
+       "lead_days": 22
+      }
+     ],
+     "currency": "USD",
+     "sample_fee": 26,
+     "sample_days": 7,
+     "payment": "T/T 50% deposit + 50% before shipment; or platform escrow",
+     "incoterm": "EXW Yiwu",
+     "valid_days": 15,
+     "notes": "5000-pcs tier: polyester $0.78, wool blend $1.00. Die-cutting fee $35–110/pattern, plate fee $15–40/color; includes 2 revision rounds, $15/round from the 3rd. AZO supplier declaration free; third-party testing $180–420/pattern borne by the buyer. Size and number of patterns to be confirmed.",
+     "at": 1796062473318
+    },
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062447822,
+    "updated_at": 1796062488968,
+    "party": {
+     "id": "pt_s145",
+     "kind": "factory",
+     "name": "Qitang Intl",
+     "full_name": "Yiwu Qitang International Trading Co., Ltd. (simulated)",
+     "city": "Yiwu",
+     "country": "China",
+     "type": "Trading company",
+     "business": "Holiday decorations / small commodities: original small gift development (keychains/fridge magnets/hair accessories, including sampling), plush hair accessories/hair ties (original prints), stationery gift sets (custom logo), custom Christmas ornaments (acrylic/felt)",
+     "certs": [
+      "EN71-1/2/3",
+      "CE",
+      "BSCI"
+     ],
+     "products": [
+      {
+       "sku": "QT-DEV-CUSTOM",
+       "name": "Original small gift development (keychains/fridge magnets/hair accessories, including sampling)",
+       "spec": {
+        "service": "Structural design + 3D printing prototype + silicone molding + mass production coordination",
+        "sample_rounds": "Includes 2 rounds of revisions",
+        "file": "Accepts AI/PDF/STEP/physical photos",
+        "output": "1–3 prototypes + mass production quote",
+        "material": "Material based on final mass production selection: soft PVC/acrylic/zinc alloy/ultra-soft plush",
+        "custom": "Integrated development of new shape, structure, color scheme, and packaging; exclusive regional agreement available (requires annual volume commitment)"
+       },
+       "moq": 500,
+       "list_price": 6.8,
+       "lead_days": 30
+      },
+      {
+       "sku": "QT-HB-SCRUN",
+       "name": "Plush hair accessories/hair ties (original prints)",
+       "spec": {
+        "diameter_cm": 9,
+        "fabric_gsm": 260,
+        "packing": "Custom paper card + OPP bag",
+        "carton": "1200 pcs/carton",
+        "material": "Ultra-soft short plush/chiffon + PP cotton + high-elasticity elastic band",
+        "custom": "Digital printed patterns, woven labels, embroidered badges, paper cards and hang tags, set combinations"
+       },
+       "moq": 500,
+       "list_price": 1.55,
+       "lead_days": 25
+      },
+      {
+       "sku": "QT-ST-MINI",
+       "name": "Stationery gift set (custom logo)",
+       "spec": {
+        "contents": "Sticky note pad + gel pen + metal bookmark + stickers",
+        "packing": "Color box or kraft paper bag",
+        "carton": "150 sets/carton",
+        "material": "Paper + ABS + stainless steel etched sheet",
+        "custom": "Full set of logo, color box structure, content replacement, corporate gift card"
+       },
+       "moq": 1000,
+       "list_price": 2.45,
+       "lead_days": 28
+      },
+      {
+       "sku": "QT-XM-ORN",
+       "name": "Custom Christmas ornaments (acrylic / felt)",
+       "spec": {
+        "size_mm": "80×80×3",
+        "process": "UV printing or laser cutting + embroidered felt",
+        "packing": "OPP + back card",
+        "carton": "2000 pcs / carton",
+        "material": "PMMA acrylic or wool-blend felt",
+        "custom": "Personalized names / years, family sets, pet photo transfer, backing card design"
+       },
+       "moq": 1000,
+       "list_price": 0.95,
+       "lead_days": 22
+      }
+     ],
+     "sample": "Sampling $26/pattern, shipped within 7 days",
+     "visits": "No factory visits (online first).",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 129,
+      "thread_id": "th_7oq52rxy",
+      "sender": "buyer",
+      "text": "Hi, we are a retailer from Kazakhstan looking to source ethnic-style felt ornaments (felt pendants), quantity 2000 pcs, for sale in Kazakhstan.\n\nProduct requirements (styles we saw at the Yiwu trade show):\n1. Round or diamond tag shape, about 10-15cm diameter, hanging cord at top, matching-color felt tassel below;\n2. Symmetrical ethnic scroll patterns made of layered felt applique, some motifs with glitter gold finish;\n3. Colors: off-white, brick red, lake blue/peacock blue with gold accents, about 4-6 patterns mixed in the batch;\n4. Material: wool-blend felt or polyester felt (please quote separately and state thickness in mm and weight per square meter);\n5. Process: laser cutting + applique embroidery/embroidery, can be made from our photos and AI artwork;\n6. Individual OPP bag + paper card, export carton packaging.\n\nPlease reply with:\n- Ex-works unit price for 2000 pcs (by material tier), and the 5000-pcs tier price;\n- Sampling fee, sampling lead time, and number of revision rounds per pattern;\n- Whether die-cutting/plate fees apply and the amounts;\n- Mass production lead time (arrival at Yiwu warehouse before mid-January);\n- MOQ and payment terms;\n- Whether material testing can be provided (azo/formaldehyde etc., for Kazakh customs clearance exemption letter).\n\nIf you mainly make acrylic/felt Christmas ornaments, please also clarify whether the felt styles are made in-house. Thank you.",
+      "payload": null,
+      "created_at": 1796062447822
+     },
+     {
+      "seq": 148,
+      "thread_id": "th_7oq52rxy",
+      "sender": "party",
+      "text": "Hello! We can make the felt ornaments. They fall under the QT-XM-ORN custom ornament (felt) category and are not produced in-house — design and sampling are handled at our Yiwu sampling center, while bulk production is outsourced to our partner felt factory; a video factory tour is available. For 2000 pcs at the 1000-unit tier: polyester felt $0.95/pc; wool blend adds $0.22 → $1.17/pc. For 5000 pcs: polyester $0.78, wool blend $1.00. Standard polyester is 2mm approx. 450gsm; wool blend 3mm approx. 550gsm.\nSampling is $26 per design, shipped in 7 days, including 2 revision rounds; from the 3rd round onward it is $15 per round. One-time fees: cutting die $35–110 per design, UV/screen printing plate $15–40 per color; glitter finishes are priced separately by process.\nLead time for bulk is 22 days; delivery to the Yiwu warehouse by mid-January is feasible (we recommend finalizing the design by end of December). MOQ is 1000. Payment: for new customers, 50% T/T deposit + 50% before shipment, or platform escrow.\nTesting: for AZO we can issue a fabric supplier declaration (free, not a formal report); third-party SGS testing for azo/formaldehyde is $180–420 per design, at your expense; we cannot arrange the Kazakh refusal letter on your behalf.\nAlso note: the 10–15cm size is larger than our standard 80mm, so we need to confirm the final dimensions and number of designs (cutting die fees are charged separately for each of the 4–6 designs). Please provide the AI artwork/photos, Pantone color codes, and material choice, and I will issue a formal all-in quote.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "sku": "QT-XM-ORN-PET",
+          "name": "Custom felt ornaments (polyester felt, laser cut + applique embroidery, OPP bag + paper card)",
+          "qty": 2000,
+          "unit_price": 0.95,
+          "moq": 1000,
+          "lead_days": 22
+         },
+         {
+          "sku": "QT-XM-ORN-WOOL",
+          "name": "Custom felt ornaments (wool-blend felt, laser cut + embroidery, OPP bag + paper card)",
+          "qty": 2000,
+          "unit_price": 1.17,
+          "moq": 1000,
+          "lead_days": 22
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 26,
+        "sample_days": 7,
+        "payment": "T/T 50% deposit + 50% before shipment; or platform escrow",
+        "incoterm": "EXW Yiwu",
+        "valid_days": 15,
+        "notes": "5000-pcs tier: polyester $0.78, wool blend $1.00. Die-cutting fee $35–110/pattern, plate fee $15–40/color; includes 2 revision rounds, $15/round from the 3rd. AZO supplier declaration free; third-party testing $180–420/pattern borne by the buyer. Size and number of patterns to be confirmed.",
+        "at": 1796062473318
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062473318
+     },
+     {
+      "seq": 154,
+      "thread_id": "th_7oq52rxy",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062488968
+     }
+    ]
+   },
+   {
+    "id": "th_myfahv81",
+    "project_id": "pj_otqayuuj",
+    "party_id": "pt_s084",
+    "line_id": "l3",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062447823,
+    "updated_at": 1796062521136,
+    "party": {
+     "id": "pt_s084",
+     "kind": "factory",
+     "name": "Xunlang Lighting",
+     "full_name": "(simulated) Zhongshan Guzhen Xunlang Lighting Industrial Co., Ltd.",
+     "city": "Guzhen, Zhongshan",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Lighting: North American ultra-thin ceiling light 30W (in-stock kit), track light 20W fast-delivery model, low-voltage ambient light strip 5 m (warm white in stock), solar street light engineering model 100W equivalent",
+     "certs": [
+      "CE + RoHS",
+      "ETL",
+      "FCC"
+     ],
+     "products": [
+      {
+       "sku": "XL-CL30W-US",
+       "name": "North American ultra-thin ceiling light 30W (in-stock kit)",
+       "spec": {
+        "Power": "30W",
+        "Luminous flux": "2900lm",
+        "Color temperature": "5CCT DIP switch",
+        "Voltage": "120V",
+        "Thickness": "24mm",
+        "Installation": "Quick-install snap",
+        "material": "Powder-coated steel chassis + PS diffuser",
+        "custom": "Color box, barcode label, CCT DIP switch combination; structure cannot be modified (public mold kit)"
+       },
+       "moq": 200,
+       "list_price": 11.2,
+       "lead_days": 15
+      },
+      {
+       "sku": "XL-TR20W",
+       "name": "Track light 20W fast-delivery model",
+       "spec": {
+        "Power": "20W",
+        "Efficacy": "100lm/W",
+        "Beam angle": "38°",
+        "Color": "Black/white housing in stock",
+        "Interface": "3-wire track",
+        "material": "Die-cast aluminum (outsourced) + self-assembly",
+        "custom": "Housing color, laser logo, packaging; optical changes require MOQ 2000 and lead time back to 30 days"
+       },
+       "moq": 200,
+       "list_price": 9.8,
+       "lead_days": 18
+      },
+      {
+       "sku": "XL-ST5M-W",
+       "name": "Low-voltage ambient light strip 5 m (warm white in stock)",
+       "spec": {
+        "LED type": "2835 120 LEDs/m",
+        "Voltage": "24V",
+        "Color temperature": "3000K in stock",
+        "Protection": "IP20; IP65 made to order",
+        "Power supply": "Includes adapter with regional plug",
+        "material": "FPC + silicone sleeve (IP65 version)",
+        "custom": "Plug type, packaging, and length cutting are customizable; LED density cannot be changed."
+       },
+       "moq": 500,
+       "list_price": 5.6,
+       "lead_days": 15
+      },
+      {
+       "sku": "XL-SL100",
+       "name": "Solar street light for engineering projects, 100W equivalent.",
+       "spec": {
+        "Solar panel": "6V 25W",
+        "Battery": "LiFePO4 3.2V 30Ah.",
+        "Luminous flux": "1800lm",
+        "Control": "Light control + time control with segmented dimming.",
+        "Protection": "IP65",
+        "Pole diameter compatibility.": "60–76mm",
+        "material": "Die-cast aluminum body + tempered glass panel",
+        "custom": "Battery capacity, segmented power curve, bracket, and municipal project nameplate; non-standard engineering requirements are negotiable, but sampling fees must be paid first."
+       },
+       "moq": 100,
+       "list_price": 68,
+       "lead_days": 25
+      }
+     ],
+     "sample": "Sampling $57 per design, shipped within 4 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 130,
+      "thread_id": "th_myfahv81",
+      "sender": "buyer",
+      "text": "Hello, we are a retailer from Kazakhstan sourcing LED curtain string lights (girlyanda-shtora), quantity 1200 sets, for sale in Kazakhstan (Eurasian Economic Union, 220V/50Hz).\n\nSpecifications (same model as seen at the Yiwu trade show):\n1. 3×3 m, 300 LEDs, transparent wire, hanging icicle/curtain style, with controller (8 modes / steady on and flashing);\n2. Warm white WW (please also quote the price difference for cool white and multicolor);\n3. Voltage 220–240V, must come with a European round plug (EU plug), not the Chinese two-flat-pin plug;\n4. Must have EAC certification (TR TS 004/020), or be able to provide LVD/EMC test reports for us to register the deklaratsiya in Kazakhstan;\n5. Russian-language user manual and labels;\n6. Color box packaging, retail-ready.\n\nNote: this batch is not urgent; shipment in August–September 2027 is fine (for the New Year season), but we would like to confirm pricing and certification now.\n\nPlease reply with:\n- Ex-factory unit price for 1200 sets and tiered pricing for 3000 sets;\n- Whether the EAC certificate is already available (if not, the cost and lead time to obtain EAC);\n- Whether changing to a European plug incurs a surcharge;\n- Sample fee and lead time;\n- Bulk production lead time, MOQ, and payment terms;\n- Warranty period and handling of defect rates.\n\nIf your company does not manufacture this type of festive string light, please recommend a partner factory. Thank you.",
+      "payload": null,
+      "created_at": 1796062447823
+     },
+     {
+      "seq": 138,
+      "thread_id": "th_myfahv81",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062465463
+     },
+     {
+      "seq": 157,
+      "thread_id": "th_myfahv81",
+      "sender": "buyer",
+      "text": "Hello, our previous message seems not to have been delivered. Could you please reply to our inquiry again: LED curtain light 3×3m 300LED 220V warm white, 1200 sets (shipment in August–September 2027; we are only locking in price and certification now). Key points: 1) ex-factory unit price and tiered pricing for 3000 sets; 2) whether a ready-made EAC (TR CU 004/020) certificate is available; if not, the cost and lead time for obtaining EAC, or whether LVD/EMC reports can be provided; 3) whether the European round plug incurs a surcharge; 4) Russian-language manual and labels; 5) sample fee/lead time, MOQ, production lead time, payment terms, warranty, and defect rate handling. Thank you.",
+      "payload": null,
+      "created_at": 1796062514886
+     },
+     {
+      "seq": 161,
+      "thread_id": "th_myfahv81",
+      "sender": "party",
+      "text": "Hello, thank you for your inquiry. We are a self-owned assembly factory in Guzhen, Zhongshan, specializing in North American ultra-thin ceiling lights, track lights, low-voltage strip lights, and solar street lights. The 3×3m/300LED high-voltage 220V curtain string light (with 8-function controller) you requested is not part of our product line, and we do not have a ready-made EAC/TR CU 004/020 certificate, so we cannot pretend to supply it. We suggest looking for a professional festive light factory in Zhejiang or Shenzhen, and verifying the European plug, the EAC certificate holder, and AQL inspection first. If you can switch to a 24V low-voltage ambient strip light, we can provide a quote.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062521136
+     }
+    ]
+   },
+   {
+    "id": "th_ym3arhuz",
+    "project_id": "pj_otqayuuj",
+    "party_id": "pt_s096",
+    "line_id": "l4",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "sku": "CHT-AR-0115",
+       "name": "Ceramic aromatherapy cup (150g soy wax, white porcelain cup + bamboo lid)",
+       "qty": 1000,
+       "unit_price": 2.9,
+       "moq": 1000,
+       "lead_days": 35
+      }
+     ],
+     "currency": "USD",
+     "sample_fee": 55,
+     "sample_days": 18,
+     "payment": "T/T 30% advance payment + 70% before shipment",
+     "incoterm": "FOB Xiamen",
+     "valid_days": 7,
+     "notes": "1000 pcs $2.9; 3000 pcs $2.5. White tea / cedar / lavender can be mixed in one order; we recommend at least 300 per scent; vanilla requires fragrance adjustment confirmation. Labels can be applied free of charge; screen printing plate $50–100 per design. Default is individual box + safety packaging; bubble wrap columns are priced separately. MSDS/IFRA/wax composition can be provided; formal burn test reports require separate third-party testing.",
+     "at": 1796062525851
+    },
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062447824,
+    "updated_at": 1796062541485,
+    "party": {
+     "id": "pt_s096",
+     "kind": "factory",
+     "name": "Cihuitong",
+     "full_name": "Dehua Cihuitong Trading Co., Ltd. (simulated)",
+     "city": "Dehua",
+     "country": "China",
+     "type": "Trading company",
+     "business": "Ceramic tableware / decor: 16-pc stoneware plate and bowl set (underglaze color), 350ml kiln-change glaze mug, bone china coffee cup and saucer set (decal), ceramic aromatherapy cup (soy wax filled)",
+     "certs": [
+      "FDA",
+      "LFGB",
+      "California Prop 65 (lead and cadmium)",
+      "BSCI"
+     ],
+     "products": [
+      {
+       "sku": "CHT-DW-1601",
+       "name": "16-pc stoneware plate and bowl set (underglaze color)",
+       "spec": {
+        "pieces": 16,
+        "plate_dia_cm": 26,
+        "bowl_dia_cm": 12,
+        "glaze": "Underglaze color",
+        "finish": "Matte / glossy optional",
+        "packing": "Color box + pearl cotton lining",
+        "material": "High-temperature stoneware (1260°C)",
+        "custom": "Custom decal patterns, bottom logo, color box design; mold opening fee quoted separately"
+       },
+       "moq": 500,
+       "list_price": 11.8,
+       "lead_days": 40
+      },
+      {
+       "sku": "CHT-MG-0822",
+       "name": "350ml kiln-change glaze mug",
+       "spec": {
+        "capacity_ml": 350,
+        "height_cm": 9.5,
+        "glaze": "Flamed glaze",
+        "handle": "C-shaped handle",
+        "packing": "Egg-crate paper tray + outer carton",
+        "material": "Reinforced porcelain",
+        "custom": "Glaze color options (blue / green / brown kiln change), cup body screen print or decal logo, handle shape fine-tuning"
+       },
+       "moq": 1000,
+       "list_price": 1.65,
+       "lead_days": 35
+      },
+      {
+       "sku": "CHT-CS-0340",
+       "name": "Bone china coffee cup and saucer set (decal)",
+       "spec": {
+        "cup_ml": 200,
+        "saucer_dia_cm": 15,
+        "bone_ash_pct": 38,
+        "decoration": "overglaze decal",
+        "packing": "gift box (1 cup and 1 saucer)",
+        "material": "bone china (bone ash content ≥36%)",
+        "custom": "fully custom decal patterns, gold/platinum rim, gift box printing"
+       },
+       "moq": 800,
+       "list_price": 3.8,
+       "lead_days": 45
+      },
+      {
+       "sku": "CHT-AR-0115",
+       "name": "ceramic aromatherapy cup (filled with soy wax)",
+       "spec": {
+        "wax_g": 150,
+        "vessel_dia_cm": 8,
+        "burn_hours": 30,
+        "fragrance": "white tea / cedar / lavender available",
+        "lid": "bamboo lid",
+        "material": "white ceramic cup + natural soy wax",
+        "custom": "cup relief / silk screen, fragrance blending, label and packaging design"
+       },
+       "moq": 1000,
+       "list_price": 2.9,
+       "lead_days": 35
+      }
+     ],
+     "sample": "Sampling $30 per design, shipped within 12 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 131,
+      "thread_id": "th_ym3arhuz",
+      "sender": "buyer",
+      "text": "Hello, we are a retailer from Kazakhstan sourcing 1000 pcs of soy scented candles for sale in Kazakhstan.\n\nProduct requirements (same as the model seen at the Yiwu trade show):\n1. Straight-sided clear or amber glass jar with a bamboo-wood lid or metal screw lid;\n2. Soy wax, cotton wick, off-white / creamy white wax;\n3. Please quote separately for 100g and 200g capacities; state the burn time;\n4. Scents: vanilla, white tea / cedar, lavender, etc. — a mixed batch of 3–4 fragrances (please list available scents);\n5. Custom labels possible (we will provide the Russian artwork); logo can be screen-printed on the jar;\n6. Individual paper box or safe packaging suitable for long-distance overland transport.\n\nPlease reply with:\n- Ex-factory unit price for 1000 pcs (quote separately for 100g / 200g and for clear / amber jars), plus the tiered price for 3000 pcs;\n- Sample fee and lead time;\n- Mass production lead time (arrival at the Yiwu warehouse before end of January);\n- MOQ and payment terms;\n- Wax composition certificate / IFRA fragrance certificate, MSDS (Kazakh customs clearance requires a no-objection letter / declaration);\n- Anti-breakage packaging method for the glass jars.\n\nThank you.",
+      "payload": null,
+      "created_at": 1796062447824
+     },
+     {
+      "seq": 136,
+      "thread_id": "th_ym3arhuz",
+      "sender": "party",
+      "text": "Hello! Thank you for your inquiry. We make ceramic-cup filled soy wax scented candles (CHT-AR-0115, white porcelain cup + bamboo lid, 150g, MOQ 1000, US$2.9/pc, US$2.5 at 3000 pcs). However, what you are looking for is clear / amber glass jar candles, which falls under the glass-container + professional filling category. We do not have a glass jar supply chain, so we cannot quote for 100g / 200g glass jars, nor can we conveniently handle EAC / refusal letters on your behalf.\n\nWe suggest looking for a specialist glass candle factory in Yiwu or Guangzhou; if you can switch to ceramic cup candles, we can immediately quote FOB Xiamen and provide MSDS and IFRA documents.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062459060
+     },
+     {
+      "seq": 160,
+      "thread_id": "th_ym3arhuz",
+      "sender": "buyer",
+      "text": "Hello, we are a retailer from Kazakhstan looking to source 1000 pcs of soy scented candles for sale in Kazakhstan, which must arrive at the Yiwu warehouse before the end of January. We saw your CHT-AR-0115 white porcelain cup + bamboo lid 150g soy wax candle (MOQ 1000, $2.9). Please provide a formal quote for this model and answer the following:\n\n1. Unit price for 1000 pcs and tiered price for 3000 pcs; is there a clear / amber glass jar version (if not, please clearly state that only the white porcelain cup version is quoted);\n2. Burn time for the 150g version (your materials state 30 hours — please confirm), cup dimensions, and lid material;\n3. List of available scents (white tea / cedar / lavender / vanilla, etc.); can 1000 pcs be a mixed batch of 3–4 fragrances, and what is the MOQ per scent;\n4. Customization: is it free to apply Russian label stickers (we will provide the artwork); what is the cost and MOQ for screen-printed or fired-on logos on the cup body / cup bottom;\n5. Individual packaging (color box / kraft paper box / air-cushion column — please quote separately for each tier), outer carton specifications, packing quantity, and gross weight;\n6. Sample fee, sample lead time, and how many scents can be sent per model;\n7. Mass production lead time and payment terms;\n8. Documents: MSDS, soy wax composition statement, IFRA fragrance certificate, burn test report — please clearly state which can be provided free of charge (for Kazakh customs clearance, refusal letter);\n9. Allowable breakage rate in transit and the replacement method.\n\nNote: We originally wanted glass jar candles, but if you only have the ceramic cup version, please quote it directly — we will choose between the two options. Thank you.",
+      "payload": null,
+      "created_at": 1796062514889
+     },
+     {
+      "seq": 163,
+      "thread_id": "th_ym3arhuz",
+      "sender": "party",
+      "text": "Hello! We are quoting only the white porcelain cup model CHT-AR-0115: 150g soy wax, cup diameter 8cm, bamboo lid, rated burn time 30h; $2.9/pc for 1000 pcs, $2.5/pc for 3000 pcs, MOQ 1000, lead time 35 days. A mixed batch of 3 scents — white tea / cedar / lavender — is possible, with a recommended minimum of ≥300 pcs per scent; vanilla requires fragrance adjustment confirmation.\n\nRussian label stickers can be applied free of charge; screen printing on the cup body incurs a screen fee of $50–100 per design. Default is individual box + safe packaging; air-cushion columns require separate verification. Custom samples are $30–70 per design (filled sample vials add +$15–25 each), 14–18 days, and 3 scents can be sent. Payment is T/T 30% + 70% before shipment, FOB Xiamen.\n\nMSDS, IFRA, and wax composition statement can be provided; burn testing is per factory standard, and a formal third-party report requires separate testing. Arrival at the Yiwu warehouse by end of January is tight, so we recommend finalizing samples this week.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "sku": "CHT-AR-0115",
+          "name": "Ceramic aromatherapy cup (150g soy wax, white porcelain cup + bamboo lid)",
+          "qty": 1000,
+          "unit_price": 2.9,
+          "moq": 1000,
+          "lead_days": 35
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 55,
+        "sample_days": 18,
+        "payment": "T/T 30% advance payment + 70% before shipment",
+        "incoterm": "FOB Xiamen",
+        "valid_days": 7,
+        "notes": "1000 pcs $2.9; 3000 pcs $2.5. White tea / cedar / lavender can be mixed in one order; we recommend at least 300 per scent; vanilla requires fragrance adjustment confirmation. Labels can be applied free of charge; screen printing plate $50–100 per design. Default is individual box + safety packaging; bubble wrap columns are priced separately. MSDS/IFRA/wax composition can be provided; formal burn test reports require separate third-party testing.",
+        "at": 1796062525851
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062525851
+     },
+     {
+      "seq": 167,
+      "thread_id": "th_ym3arhuz",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062541485
+     }
+    ]
+   },
+   {
+    "id": "th_ys0z185h",
+    "project_id": "pj_otqayuuj",
+    "party_id": "pt_s106",
+    "line_id": "l5",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "name": "Rigid gift box with lid and base (touch paper version, EVA insert, 305×210×105mm, 1200g grey board + 157g specialty touch paper + 8×8cm hot stamping, 500 each in black / burgundy / off-white)",
+       "qty": 1500,
+       "unit_price": 2.99,
+       "moq": 1000,
+       "lead_days": 22
+      },
+      {
+       "name": "Rigid gift box with lid and base (simplified version, EVA insert, same dimensions, 1200g grey board + 157g ordinary coated paper + matte film + hot stamping)",
+       "qty": 1500,
+       "unit_price": 2.77,
+       "moq": 1000,
+       "lead_days": 22
+      }
+     ],
+     "currency": "USD",
+     "sample_fee": 90,
+     "sample_days": 8,
+     "payment": "T/T 30% deposit + 70% against copy of bill of lading, or Alibaba Trade Assurance",
+     "incoterm": "FOB Shenzhen (DAP Yiwu available, freight charged separately; DDP not available)",
+     "valid_days": 15,
+     "notes": "Digital white sample free, 2 days (freight collect); official sample USD90, first order special approval deducts USD50; structural development + white sample USD260; hot stamping plate USD45 (shared by 3 colors, free for repeat orders within 2 years); EVA cutting die USD120 (free for repeat orders); outer carton 24 sets/carton, approx. 64×33×46cm, gross weight approx. 19kg; samples must be signed and deposit paid before 2026-12-20 to ensure arrival in Yiwu before 2027-01-25; Russian shipping marks can be typeset; FSC paper available at no extra charge.",
+     "at": 1796062680499
+    },
+    "buyer_turns": 3,
+    "busy": 0,
+    "created_at": 1796062447825,
+    "updated_at": 1796062680499,
+    "party": {
+     "id": "pt_s106",
+     "kind": "factory",
+     "name": "Lanzhou Packaging",
+     "full_name": "Dongguan Lanzhou Packaging Products Co., Ltd. (simulated)",
+     "city": "Dongguan",
+     "country": "China",
+     "type": "Factory",
+     "business": "Packaging and printing: folding color boxes (single-sided coated card/art paper, four-color + lamination), rigid lid-and-base gift boxes (gray board mounted with art paper), flip-top magnetic boxes (hidden magnets), clothing hang tags + self-adhesive labels (shipped together)",
+     "certs": [
+      "FSC-CoC",
+      "ISO 9001:2015",
+      "G7 Master Facility Qualification",
+      "Sedex SMETA 4-Pillar"
+     ],
+     "products": [
+      {
+       "sku": "LZ-CB-350",
+       "name": "Folding color box (single-sided coated card/art paper, four-color + lamination)",
+       "spec": {
+        "Flat size": "300×220mm",
+        "Finished size": "120×80×60mm",
+        "Paper": "350g single-sided coated card (FSC)",
+        "Printing": "CMYK 4-color + matte lamination",
+        "Process": "Optional hot stamping / spot UV / embossing (extra charge)",
+        "Packing": "500 pcs/carton, carton size 55×40×35cm",
+        "material": "350g single-sided coated cardstock (FSC mixed sources), water-based varnish / PP matte lamination",
+        "custom": "Size, grammage (250–400g), window with PET film, gold/silver stamping, spot UV, embossing, inner insert slots, Russian/Kazakh layout"
+       },
+       "moq": 3000,
+       "list_price": 0.185,
+       "lead_days": 15
+      },
+      {
+       "sku": "LZ-RGB-1200",
+       "name": "Rigid lid-and-base gift box (gray board wrapped in art paper)",
+       "spec": {
+        "Outer dimensions": "260×180×70mm",
+        "Gray board": "1200g double gray board",
+        "Face paper": "157g art paper + soft-touch film",
+        "Process": "Hot-stamped LOGO + embossing",
+        "Inner Tray": "EVA or molded pulp insert (optional)",
+        "Packing": "40 sets/carton",
+        "material": "1200g gray board + 157g art paper face + EVA insert",
+        "custom": "Size, face paper material (specialty paper / soft-touch paper), stamping color, insert slots, ribbon handle, magnetic closure changed to lid-and-base"
+       },
+       "moq": 1000,
+       "list_price": 2.65,
+       "lead_days": 22
+      },
+      {
+       "sku": "LZ-MAG-900",
+       "name": "Flip-top magnetic box (hidden magnets)",
+       "spec": {
+        "Outer dimensions": "220×150×60mm",
+        "Gray board": "1000g",
+        "Magnet": "φ10×2mm ×4",
+        "Face paper": "128g art paper + matte lamination",
+        "Process": "Spot UV",
+        "Packing": "50 pcs/box",
+        "material": "1000g gray board + 128g art paper + NdFeB magnets",
+        "custom": "Magnet count and placement, book-style / flip-top, inner lining flannel or paper insert, stamping area"
+       },
+       "moq": 1000,
+       "list_price": 2.15,
+       "lead_days": 20
+      },
+      {
+       "sku": "LZ-TAG-250",
+       "name": "Garment hang tag + self-adhesive label (shipped together)",
+       "spec": {
+        "Hang tag size": "50×90mm",
+        "Paper": "300g white card, 4-color both sides",
+        "Accessories": "Cotton string / plastic fastener (optional)",
+        "Label": "50×30mm coated self-adhesive, roll form",
+        "Packing": "Hang tags 5000 pcs/carton; labels 10 rolls/carton",
+        "material": "300g white card / 80g coated self-adhesive + glassine liner",
+        "custom": "Custom die-cut, hot stamping, string hole, variable QR code / barcode, Russian wash-care label layout"
+       },
+       "moq": 10000,
+       "list_price": 0.052,
+       "lead_days": 12
+      }
+     ],
+     "sample": "Sampling USD 39 per design, shipped within 6 days.",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 132,
+      "thread_id": "th_ys0z185h",
+      "sender": "buyer",
+      "text": "Hello, we are a retailer from Kazakhstan sourcing rigid lid-and-base gift boxes, quantity 1500 pcs, for sale in Kazakhstan.\n\nProduct requirements (same style as seen at the Yiwu Fair):\n1. Rigid lid-and-base box, grey board laminated with specialty paper, matte finish;\n2. Colors: black, wine red, off-white/champagne gold, approx. 3-4 colors mixed;\n3. Hot stamping on the box surface (we provide AI artwork of the logo/pattern), optional partial embossing;\n4. Use: to hold a set of 6 ceramic tea bowls (bowl diameter approx. 10-12 cm). Please recommend a box size that fits 6 tea bowls plus an insert (estimated approx. 30x20x10 cm, please confirm and advise);\n5. Insert options: EVA / molded pulp insert (please quote separately);\n6. Export five-layer corrugated outer carton.\n\nPlease reply with:\n- Ex-factory unit price for 1500 pcs (tiered by recommended size and whether insert is included), plus tiered pricing for 3000/5000 pcs;\n- Hot stamping plate fee, die-cutting tooling fee, sampling fee and lead time;\n- Mass production lead time (arrive at Yiwu warehouse before end of January);\n- MOQ and payment terms;\n- Whether Russian shipping marks can be done; whether FSC paper is available.\n\nThank you.",
+      "payload": null,
+      "created_at": 1796062447825
+     },
+     {
+      "seq": 143,
+      "thread_id": "th_ys0z185h",
+      "sender": "party",
+      "text": "Hello, 1500 pcs of lid-and-base boxes is feasible. Recommended outer dimensions 305×210×105 mm, 1200 g grey board + 157 g specialty touch paper, hot stamping, suitable for 6 bowls + EVA. Dimensions need to be confirmed with physical samples/3D.\n\nUnit price (FOB Shenzhen, same price for 3–4 mixed colors):\n1500 pcs: EVA insert USD 3.05; molded pulp insert USD 3.28\n3000 pcs: 2.62 / 2.82; 5000 pcs: 2.36 / 2.54\nMOQ 1000. Lead time 22 days after sample confirmation. Arrival in Yiwu by end of January can be done via DAP Yiwu, goods must arrive 10 days in advance; we do not do DDP, Kazakhstan customs clearance is to be handled by your side.\n\nFees: structure + white sample USD 260 (4–6 days); hot stamping plate USD 45/color; EVA die-cutting tooling USD 120; official sample USD 90/design, 7–8 days, deductible on first order ≥ 5000; digital white sample free. Russian shipping marks can be typeset, FSC paper available at no extra charge. Payment T/T 30/70 or Trade Assurance. Please provide the 3D dimensions of the bowls, quantity per color, and hot stamping area.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "name": "Rigid lid-and-base gift box (EVA insert, 305×210×105 mm, 1200 g grey board + 157 g specialty touch paper + hot stamping)",
+          "qty": 1500,
+          "unit_price": 3.05,
+          "moq": 1000,
+          "lead_days": 22
+         },
+         {
+          "name": "Rigid lid-and-base gift box (molded pulp insert, same specs)",
+          "qty": 1500,
+          "unit_price": 3.28,
+          "moq": 1000,
+          "lead_days": 22
+         },
+         {
+          "name": "Rigid lid-and-base gift box (EVA insert) - 3000 tier",
+          "qty": 3000,
+          "unit_price": 2.62,
+          "moq": 1000,
+          "lead_days": 22
+         },
+         {
+          "name": "Rigid lid-and-base gift box (molded pulp insert) - 3000 tier",
+          "qty": 3000,
+          "unit_price": 2.82,
+          "moq": 1000,
+          "lead_days": 22
+         },
+         {
+          "name": "Rigid lid-and-base gift box (EVA insert) - 5000 tier",
+          "qty": 5000,
+          "unit_price": 2.36,
+          "moq": 1000,
+          "lead_days": 22
+         },
+         {
+          "name": "Rigid lid-and-base gift box (molded pulp insert) - 5000 tier",
+          "qty": 5000,
+          "unit_price": 2.54,
+          "moq": 1000,
+          "lead_days": 22
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 90,
+        "sample_days": 8,
+        "payment": "T/T 30% deposit + 70% against copy of bill of lading, or Alibaba Trade Assurance",
+        "incoterm": "FOB Shenzhen",
+        "valid_days": 15,
+        "notes": "Structure development + white sample USD 260; hot stamping plate USD 45/color; EVA die-cutting tooling USD 120; official sample USD 90/design (fully deductible on first order ≥ USD 5000); digital white sample free; FSC paper available at no extra charge; Russian shipping marks can be typeset; DDP not available, DAP possible for Central Asia, buyer responsible for customs clearance; 3–4 mixed colors require quantity per color and physical/3D dimensions of the bowls.",
+        "at": 1796062469305
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062469305
+     },
+     {
+      "seq": 175,
+      "thread_id": "th_ys0z185h",
+      "sender": "buyer",
+      "text": "Hello, thank you for the detailed quote. We will proceed with 305×210×105 mm and EVA insert for now; the 3D dimensions of the bowls will be provided after we confirm with the ceramic factory this week. Please confirm the following:\n\n1. Pricing: USD 3.05 for 1500 pcs is on the high side (similar off-the-shelf lid-and-base boxes in Yiwu are about CNY 9/pc). We understand custom hot stamping + small quantity, please give your best price for 1500 pcs; also please quote a simplified version: 1200 g grey board + ordinary matte coated paper (no touch paper), EVA insert, so we can choose between the two tiers.\n2. Fee bundling: structure white sample USD 260 + EVA die-cutting tooling USD 120 + hot stamping plate USD 45/color + official sample USD 90, the one-time fees are quite high in total. First order is 1500 pcs, with annual replenishment after Nowruz going forward. Please confirm: a) digital white sample free to review the structure first; b) whether the official sample fee of USD 90 can be deducted on the first order (you wrote deductible only for first order ≥ USD 5000, our first order value is below that, can the sample fee be specially approved for refund in the mass production); c) whether the hot stamping plate/die-cutting tooling can be reused for free on repeat orders.\n3. Mixed colors: black, wine red, off-white, 3 colors, 500 pcs per color, same hot stamping logo, is the price the same; hot stamping area approx. 8×8 cm, one color.\n4. Lead time: please confirm in writing delivery 22 days after official sample confirmation, delivered to Yiwu warehouse by January 25 (DAP Yiwu), taking into account Spring Festival production scheduling.\n5. Outer carton: please quote packing quantity per carton, carton dimensions, gross weight; whether the five-layer corrugated export carton is included in the unit price.\n6. Please provide a layout sample for the Russian shipping marks.\n\nWe need to decide on the factory this week, please reply as soon as possible, thank you.",
+      "payload": null,
+      "created_at": 1796062548019
+     },
+     {
+      "seq": 183,
+      "thread_id": "th_ys0z185h",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062566130
+     },
+     {
+      "seq": 204,
+      "thread_id": "th_ys0z185h",
+      "sender": "buyer",
+      "text": "Hi, please reply to my follow-up (we must lock the factory this week):\n1) Best bottom price for 1500 pcs EVA insert, 305×210×105mm; also quote the simplified version: 1200g grey board + ordinary matte coated paper (no touch paper) + EVA insert;\n2) Whether the digital white sample can be sent for free first; whether the $90 formal sample fee can be refunded in the first bulk order (first order value about $4600, below $5000, please special-approve); whether the hot stamping plate $45/color and EVA die $120 can be reused for free on repeat orders;\n3) Whether 500 pcs each in black/burgundy/off-white, same hot stamping logo (about 8×8cm, one color) are the same price;\n4) Written confirmation: delivery 22 days after formal sample approval, DAP to Yiwu warehouse before Jan 25, 2027;\n5) Qty per carton, carton dimensions, gross weight.\nThe 3D dimensions of the bowls will be sent to you once the ceramic factory finalizes them this week.",
+      "payload": null,
+      "created_at": 1796062661439
+     },
+     {
+      "seq": 211,
+      "thread_id": "th_ys0z185h",
+      "sender": "party",
+      "text": "Hi, reply item by item:\n\n1) Pricing: 305×210×105mm, 1200g grey board, EVA insert, 500 pcs each in 3 colors, same hot stamping plate:\n- Touch paper version, 1500 pcs: best price USD2.99/pc (from 3.05, 2% off)\n- Simplified version (157g ordinary coated paper + matte film, replacing touch paper, saves about USD0.22): USD2.77/pc\nPrice is at the floor, no further reduction; to save more, we can only remove hot stamping (about -0.04) or change grey board to 1000g (about -0.08, not recommended for holding 6 bowls).\n\n2) Fees: digital white sample free, freight collect, ready in 2 days; formal sample USD90 cannot be fully credited since the first order is below 5000, but we can special-approve crediting USD50; hot stamping plate and EVA die are free for repeat orders within 2 years, structural plate is free for repeat orders.\n\n3) Mixed order of 3 colors at the same price, sharing one hot stamping plate USD45.\n\n4) Lead time: 22 days after sample approval can be confirmed in writing; but arrival at Yiwu warehouse before Jan 25 is affected by the Spring Festival, samples must be approved and deposit paid before Dec 20, DAP Yiwu freight is extra, we do not do DDP.\n\n5) Outer carton included in unit price: recommended 24 sets/carton, 5-ply corrugated, carton dimensions about 64×33×46cm, gross weight about 19kg/carton (net weight about 17kg), to be rechecked once bowl dimensions are finalized.\nRussian shipping marks can be provided with a layout sample along with the PI. Please send the 3D dimensions of the bowls.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "name": "Rigid gift box with lid and base (touch paper version, EVA insert, 305×210×105mm, 1200g grey board + 157g specialty touch paper + 8×8cm hot stamping, 500 each in black / burgundy / off-white)",
+          "qty": 1500,
+          "unit_price": 2.99,
+          "moq": 1000,
+          "lead_days": 22
+         },
+         {
+          "name": "Rigid gift box with lid and base (simplified version, EVA insert, same dimensions, 1200g grey board + 157g ordinary coated paper + matte film + hot stamping)",
+          "qty": 1500,
+          "unit_price": 2.77,
+          "moq": 1000,
+          "lead_days": 22
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 90,
+        "sample_days": 8,
+        "payment": "T/T 30% deposit + 70% against copy of bill of lading, or Alibaba Trade Assurance",
+        "incoterm": "FOB Shenzhen (DAP Yiwu available, freight charged separately; DDP not available)",
+        "valid_days": 15,
+        "notes": "Digital white sample free, 2 days (freight collect); official sample USD90, first order special approval deducts USD50; structural development + white sample USD260; hot stamping plate USD45 (shared by 3 colors, free for repeat orders within 2 years); EVA cutting die USD120 (free for repeat orders); outer carton 24 sets/carton, approx. 64×33×46cm, gross weight approx. 19kg; samples must be signed and deposit paid before 2026-12-20 to ensure arrival in Yiwu before 2027-01-25; Russian shipping marks can be typeset; FSC paper available at no extra charge.",
+        "at": 1796062680499
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062680499
+     }
+    ]
+   },
+   {
+    "id": "th_t8my7fbx",
+    "project_id": "pj_otqayuuj",
+    "party_id": "pt_s109",
+    "line_id": "l5",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "sku": "XB-RGB-1200",
+       "name": "Rigid lid-and-base gift box (no inner insert, 305×210×105mm, 1200g grey board, hot stamping)",
+       "qty": 1500,
+       "unit_price": 2.55,
+       "moq": 1000,
+       "lead_days": 21
+      },
+      {
+       "sku": "XB-RGB-1200",
+       "name": "Rigid lid-and-base gift box (no inner insert, 3000pcs tier)",
+       "qty": 3000,
+       "unit_price": 2.18,
+       "moq": 1000,
+       "lead_days": 21
+      },
+      {
+       "sku": "XB-RGB-1200",
+       "name": "Rigid lid-and-base gift box (no inner insert, 5000pcs tier)",
+       "qty": 5000,
+       "unit_price": 2.18,
+       "moq": 1000,
+       "lead_days": 21
+      }
+     ],
+     "currency": "USD",
+     "sample_fee": 80,
+     "sample_days": 8,
+     "payment": "T/T 30% deposit + 70% before shipment / Alibaba Trade Assurance",
+     "incoterm": "DAP Yiwu warehouse",
+     "valid_days": 7,
+     "notes": "EVA insert about +$0.65–1.10/set, pulp insert about +$0.35–0.55/set, subject to tea bowl dimensions/3D confirmation; hot stamping plate $60–120, die $90–220; Russian shipping marks available; FSC paper available at no extra charge; mixed order of 3–4 colors requires confirmation of quantity per color.",
+     "at": 1796062533595
+    },
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062447825,
+    "updated_at": 1796062533595,
+    "party": {
+     "id": "pt_s109",
+     "kind": "factory",
+     "name": "Xubai Packaging",
+     "full_name": "Shenzhen Xubai Packaging Products Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Factory",
+     "business": "Packaging printing: standard folding color boxes (350g white card), top-and-bottom lid gift boxes (1200g grey board), magnetic flip-lid boxes, roll-form self-adhesive labels (stockable in overseas warehouses)",
+     "certs": [
+      "FSC-CoC",
+      "ISO 9001:2015",
+      "G7 Master Facility Qualification",
+      "C-TPAT Supply Chain Security (Customer Audit Version)"
+     ],
+     "products": [
+      {
+       "sku": "XB-CB-350",
+       "name": "Standard Folding Color Box (350g White Card)",
+       "spec": {
+        "Finished size": "130×85×50mm",
+        "Paper": "350g White Card (FSC)",
+        "Printing": "CMYK + Matte Film",
+        "Packing": "800 pcs/carton",
+        "Overseas warehouse": "Blank generic models are regularly stocked in the US West warehouse",
+        "material": "350g FSC white card paper + PP matte film",
+        "custom": "Size, paper weight, hot stamping, spot UV, embossing, window cut; annual framework volume agreement is required for overseas warehouse stocking"
+       },
+       "moq": 3000,
+       "list_price": 0.176,
+       "lead_days": 15
+      },
+      {
+       "sku": "XB-RGB-1200",
+       "name": "Rigid Gift Box (1200g Grey Board)",
+       "spec": {
+        "Outer dimensions": "250×180×70mm",
+        "Gray board": "1200g",
+        "Face paper": "157g coated paper + matte lamination",
+        "Process": "Hot Stamping",
+        "Packing": "40 sets/carton",
+        "material": "1200g grey board + 157g coated paper",
+        "custom": "Size, surface paper, hot stamping color, inner tray (EVA/pulp/blister)"
+       },
+       "moq": 1000,
+       "list_price": 2.55,
+       "lead_days": 21
+      },
+      {
+       "sku": "XB-MAG-1000",
+       "name": "Magnetic Flip-Top Box",
+       "spec": {
+        "Outer dimensions": "230×160×65mm",
+        "Gray board": "1000g",
+        "Magnet": "φ10×2mm ×4",
+        "Face paper": "128g Coated Paper + Soft-Touch Film",
+        "Packing": "50 pcs/box",
+        "material": "1000g gray board + 128g art paper + NdFeB magnets",
+        "custom": "Magnet position, inner lining material, hot stamping/UV, book-style structure"
+       },
+       "moq": 1000,
+       "list_price": 2.22,
+       "lead_days": 20
+      },
+      {
+       "sku": "XB-STK-ROLL",
+       "name": "Roll of Self-Adhesive Labels (can be stocked in overseas warehouses)",
+       "spec": {
+        "Dimensions": "50×30mm",
+        "Face material": "80g Coated Paper / White PP",
+        "Printing": "Four-color / Single-color variable code",
+        "Per Roll": "3000 pcs",
+        "Packing": "20 rolls/carton",
+        "material": "80g coated paper or white PP, with removable/permanent adhesive options",
+        "custom": "Custom die-cut shapes, water/oil-resistant materials, variable data, roll core size and label dispensing direction"
+       },
+       "moq": 10000,
+       "list_price": 0.045,
+       "lead_days": 10
+      }
+     ],
+     "sample": "Sampling USD 38 / design, shipped within 6 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 133,
+      "thread_id": "th_t8my7fbx",
+      "sender": "buyer",
+      "text": "Hello, we are a retailer from Kazakhstan sourcing rigid lid-and-base gift boxes, quantity 1500 pcs, for sale in Kazakhstan.\n\nProduct requirements (same style as seen at the Yiwu Fair):\n1. Rigid lid-and-base box, grey board laminated with specialty paper, matte finish;\n2. Colors: black, wine red, off-white/champagne gold, approx. 3-4 colors mixed;\n3. Hot stamping on the box surface (we provide AI artwork of the logo/pattern), optional partial embossing;\n4. Use: to hold a set of 6 ceramic tea bowls (bowl diameter approx. 10-12 cm). Please recommend a box size that fits 6 tea bowls plus an insert (estimated approx. 30x20x10 cm, please confirm and advise);\n5. Insert options: EVA / molded pulp insert (please quote separately);\n6. Export five-layer corrugated outer carton.\n\nPlease reply with:\n- Ex-factory unit price for 1500 pcs (tiered by recommended size and whether insert is included), plus tiered pricing for 3000/5000 pcs;\n- Hot stamping plate fee, die-cutting tooling fee, sampling fee and lead time;\n- Mass production lead time (arrive at Yiwu warehouse before end of January);\n- MOQ and payment terms;\n- Whether Russian shipping marks can be done; whether FSC paper is available.\n\nThank you.",
+      "payload": null,
+      "created_at": 1796062447825
+     },
+     {
+      "seq": 140,
+      "thread_id": "th_t8my7fbx",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062465657
+     },
+     {
+      "seq": 158,
+      "thread_id": "th_t8my7fbx",
+      "sender": "buyer",
+      "text": "Hi, please reply to the RFQ for 1500 pcs rigid lid-and-base gift box (about 305×210×105mm, holds 6 tea bowls, mixed order of 3–4 colors in black/burgundy/off-white/gold, hot stamping): unit price for 1500/3000/5000 (EVA and pulp insert separately), sampling fee and days, hot stamping plate/die fee, lead time, MOQ, payment, whether Russian shipping marks are available, whether DAP Yiwu warehouse is available. We have received another quote and hope to compare within this week, thank you.",
+      "payload": null,
+      "created_at": 1796062514887
+     },
+     {
+      "seq": 166,
+      "thread_id": "th_t8my7fbx",
+      "sender": "party",
+      "text": "Available. 305×210×105mm, 1200g grey board + 157g coated matte film, hot stamping:\nNo inner insert: 1500pcs $2.55, 3000 $2.18, 5000 $2.18\nEVA insert extra: to be confirmed after bowl 3D/actual dimensions, about +$0.65–1.10/set; pulp insert about +$0.35–0.55/set.\nMOQ 1000. Lead time 21 days, arrival in Yiwu by end of January is feasible, DAP Yiwu available.\nHot stamping plate $60–120; die $90–220; formal sample $80/design, 7–8 days. Russian shipping marks available; FSC available.\nPayment T/T 30%+70% or Trade Assurance.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "sku": "XB-RGB-1200",
+          "name": "Rigid lid-and-base gift box (no inner insert, 305×210×105mm, 1200g grey board, hot stamping)",
+          "qty": 1500,
+          "unit_price": 2.55,
+          "moq": 1000,
+          "lead_days": 21
+         },
+         {
+          "sku": "XB-RGB-1200",
+          "name": "Rigid lid-and-base gift box (no inner insert, 3000pcs tier)",
+          "qty": 3000,
+          "unit_price": 2.18,
+          "moq": 1000,
+          "lead_days": 21
+         },
+         {
+          "sku": "XB-RGB-1200",
+          "name": "Rigid lid-and-base gift box (no inner insert, 5000pcs tier)",
+          "qty": 5000,
+          "unit_price": 2.18,
+          "moq": 1000,
+          "lead_days": 21
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 80,
+        "sample_days": 8,
+        "payment": "T/T 30% deposit + 70% before shipment / Alibaba Trade Assurance",
+        "incoterm": "DAP Yiwu warehouse",
+        "valid_days": 7,
+        "notes": "EVA insert about +$0.65–1.10/set, pulp insert about +$0.35–0.55/set, subject to tea bowl dimensions/3D confirmation; hot stamping plate $60–120, die $90–220; Russian shipping marks available; FSC paper available at no extra charge; mixed order of 3–4 colors requires confirmation of quantity per color.",
+        "at": 1796062533595
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062533595
+     }
+    ]
+   },
+   {
+    "id": "th_ggndk6k9",
+    "project_id": "pj_otqayuuj",
+    "party_id": "pt_v12",
+    "line_id": "",
+    "topic": "service",
+    "service": "freight",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 2,
+    "busy": 0,
+    "created_at": 1796062447826,
+    "updated_at": 1796062521402,
+    "party": {
+     "id": "pt_v12",
+     "kind": "service",
+     "name": "Tuoling Huitong",
+     "type": "Service company",
+     "cities": [
+      "Urumqi"
+     ],
+     "services": [
+      "Forwarder: USD 3200 / truck (limit 22 tons / 90 CBM), Urumqi—Almaty TIR road full truckload (13.5m high-side/box truck): 3200 USD / truck (limit 22 tons / 90 CBM) (domestic drayage, Khorgos export customs clearance, Kazakhstan transit; excluding Kazakhstan import duties and taxes); Urumqi—Tashkent road LTL: 95 USD / CBM (minimum 3 CBM) (LTL, export customs clearance, self-pickup at unloading point in Tashkent city); Xi'an/Urumqi—Almaty railway 40HQ: 4300 USD / 40HQ (railway freight, transshipment, departure station handling; customs clearance at both ends by client); double clearance tax-included door delivery (Almaty/Bishkek, general cargo): 2.6 USD / kg (minimum 500kg, items with batteries or liquids quoted separately) (including destination customs clearance and duties, city delivery)"
+     ],
+     "cancel": "Free cancellation available 24 hours before loading; port detention fee of USD 120/day charged separately.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 134,
+      "thread_id": "th_ggndk6k9",
+      "sender": "buyer",
+      "text": "Hello, we have a shipment from China (factories in Chaozhou, Yiwu, Dongguan, etc.; goods can first be consolidated in Yiwu) to Astana, Kazakhstan. The customer's warehouse is at the Astana Baraholka market, and we need double-clearing, tax-included door-to-door DDP service.\n\nGoods (estimated total volume/gross weight to be confirmed later against factory packing lists; reference price for now):\n1. Ceramic tea bowls: 800 sets × 6 pcs (about 4800 pcs; fragile, reinforced packaging);\n2. Felt pendants: 2000 pcs (light, bulky cargo);\n3. Glass-jar soy candles: 1000 pcs (fragile, no batteries);\n4. Rigid gift boxes with lids: 1500 pcs (light, bulky cargo);\nEstimated total volume about 8–14 CBM, gross weight about 1.2–2 tons (subject to actual warehousing).\nIn addition, LED light strings: 1200 sets (220V with wires, no batteries) are a separate batch and will only ship in August–September 2027, so they are not included in this shipment.\n\nPlease reply with:\n1. Yiwu consolidation warehouse address and inbound operation process (do you provide Yiwu receiving, inspection, and consolidation?);\n2. Yiwu → Astana DDP door-to-door price: quote by CBM and by kg separately, and the minimum chargeable quantity; whether it is split into FTL/LTL;\n3. Transit time: how many days after loading to reach the Astana warehouse;\n4. Which fees are included in the quote (domestic pickup, export customs declaration, port of entry, Kazakh import customs clearance, customs duty, VAT 12%, last-mile delivery) and which are charged separately; please list each item;\n5. Documents for customs clearance: our customer is a Kazakh sole proprietor/LLC; what do they need to provide? Is the EAC declaration handled by you or provided by the customer (ceramic tableware, candles, felt, paper boxes)?\n6. Compensation rules for breakage of fragile items (ceramics, glass) and insurance rate;\n7. Port queuing and surcharges around the Spring Festival (January–February 2027);\n8. Payment methods and milestones.\n\nThe customer does not understand English or trade terms, so please reply in Chinese and we will translate. Thank you.",
+      "payload": null,
+      "created_at": 1796062447826
+     },
+     {
+      "seq": 139,
+      "thread_id": "th_ggndk6k9",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062465464
+     },
+     {
+      "seq": 159,
+      "thread_id": "th_ggndk6k9",
+      "sender": "buyer",
+      "text": "Hello, the previous RFQ seems not to have been delivered by the system. Resending the key points; please quote: Yiwu consolidation → Astana, Kazakhstan Baraholka, double-clearing, tax-included door-to-door DDP. Goods from 4 factories: ceramic tea bowls 800 sets (fragile), felt pendants 2000, glass-jar soy candles 1000 (no batteries, no liquids), rigid gift boxes with lids 1500; estimated 8–14 CBM, 1.2–2 tons, arriving at Yiwu consolidation warehouse at the end of January 2027. Please quote: 1) Yiwu warehouse address and consolidation/inspection process; 2) DDP door-to-Astana price (by CBM and kg, minimum chargeable quantity, LTL/FTL); 3) transit time; 4) whether the quote includes domestic pickup, export customs declaration, port of entry, Kazakh import customs clearance, customs duty, VAT 12%, last-mile delivery; 5) fragile-item coverage and breakage compensation; 6) what customs clearance documents we need to provide (sole proprietorship/LLC, EAC, etc.); 7) whether there are surcharges for candles and ceramics. LED light strings are a separate batch and will ship in August–September 2027.",
+      "payload": null,
+      "created_at": 1796062514888
+     },
+     {
+      "seq": 162,
+      "thread_id": "th_ggndk6k9",
+      "sender": "party",
+      "text": "Hello friend! We cannot handle the full route for this order: our self-operated consolidation is in Urumqi, and we have no receiving or inspection warehouse in Yiwu; double-clearing, tax-included door-to-door service only covers Almaty/Bishkek, and Astana requires transfer to a local truck and cannot be quoted at standard DDP rates. Candles are sensitive cargo and ceramics are fragile, which also need separate confirmation. We suggest switching to a peer that has a warehouse in Yiwu and can do Astana DDP; if the goods can be delivered to Urumqi, I can quote Urumqi–Almaty double-clearing, with Astana last-mile delivery charged separately.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062521402
+     }
+    ]
+   }
+  ],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

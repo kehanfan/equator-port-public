@@ -1,0 +1,4112 @@
+{
+ "id": "b017",
+ "tag": "r3n",
+ "project_id": "pj_r8ijp3m3",
+ "token": "k6SB2DwENs_RvmQMb79ibavR7fkp_rEA",
+ "buyer": {
+  "name": "Éloïse Marchand-Dufresne",
+  "type": "Just an idea",
+  "role": "DTC brand founder (just starting out)",
+  "country": "France",
+  "lang": "fr",
+  "form": "soft",
+  "stage": "Idea",
+  "category": "plush_toy"
+ },
+ "secs": 1215,
+ "first_reply_secs": 249,
+ "owner_turns": 5,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [
+  "Material \"competitor_jellycat_bashful_bunny.png\" failed: image generation failed {\"code\":\"OutputImageSensitiveContentDetected.PolicyViolation\",\"message\":\"Th"
+ ],
+ "ux": [
+  {
+   "t": 307,
+   "where": "Cartes de questions du chat",
+   "what": "L'agent redemande taille/quantité/poids alors que je les ai déjà fournis dans mon brief initial — impression de devoir tout répéter.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 307,
+   "where": "Chat / Brief",
+   "what": "L'agent résume mon produit comme un « nuage » alors que c'est un personnage nommé avec une identité émotionnelle forte ; j'ai peur qu'il transmette ça aux usines.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 307,
+   "where": "Cartes de questions",
+   "what": "Les options de taille (20/30/40) et de quantité (300/1000/3000) ne correspondent pas à mon besoin réel (22 cm, 500 pièces en deux coloris) — impossible de répondre via les boutons, je dois tout écrire.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 637,
+   "where": "Rendu généré (carte de review dans le chat)",
+   "what": "La description du rendu est coupée en plein milieu ('four very short...') — impossible de savoir ce que l'image montre vraiment sans faire confiance à une miniature. Pour un produit où les proportions du visage sont critiques, il faudrait un zoom cliquable et plusieurs vues par défaut.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 637,
+   "where": "Brief / kanban",
+   "what": "Le brief affiche 'Samples: 1' alors que j'ai demandé un processus proto → révision → PP sample avec validation physique avant production ; et 'échantillon 1' ne reflète pas ça. Le système a mal interprété mon besoin.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 637,
+   "where": "Brief / kanban",
+   "what": "La barre de progression indique 51/100 mais '0/19 confirmed' alors que j'ai déjà tout détaillé en long — les champs sont remplis mais pas cochés, c'est à moi de tout recocher un par un alors que l'agent dit avoir tout corrigé. Double saisie pénible.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 637,
+   "where": "Chat",
+   "what": "L'agent m'a redemandé la taille (20/30/40 cm) et la quantité (300/1000/3000) alors que j'avais déjà donné 22 cm et 500 pièces dans mon brief — questions en double, impression que mes réponses précédentes n'ont pas été lues.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 784,
+   "where": "Rendus générés dans le chat",
+   "what": "Les images sont décrites mais je ne vois pas les fichiers en haute résolution dans le chat ; impossible de zoomer sur les détails de broderie ou de comparer les Pantone côte à côte — pour un contrôle de ±1,5 mm c'est insuffisant.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 784,
+   "where": "Brief board",
+   "what": "Le champ [samples] indique « 1 échantillon » alors qu'il y aura proto + échantillon de révision + PP sample, possiblement en deux coloris ; le libellé ne reflète pas le processus peluche.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 784,
+   "where": "Brief board",
+   "what": "La progression indique 52/100 et « 0/20 confirmées » alors que j'ai déjà fourni oralement la quasi-totalité des infos ; tout repasser un par un pour cocher est répétitif et décourageant.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 784,
+   "where": "Brief board",
+   "what": "Le style référence des captures comme s'il s'agissait de MON design ; or ce sont des références marché (Jellycat, etc.), Dodo est un personnage original — formulation ambiguë qui pourrait créer un problème de copie chez l'usine.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 981,
+   "where": "Cartes de rendus (Draft 3) dans le chat",
+   "what": "Le bouton « Use this » est proposé alors que les images ne sont montrées qu'en aperçu tronqué et sans zoom ; impossible de juger une densité de broderie ou une teinte Pantone sur une vignette. Pour un produit premium c'est angoissant : un clic équivaut à une validation.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 981,
+   "where": "Brief (panneau droit)",
+   "what": "J'avais déjà donné 22 cm / 500 pcs / 120 g dans mon premier message et l'agent m'a reposé les questions 20/30/40 cm et 300/1000/3000 — puis tout est resté « à confirmer » avec 0/23 cochés. On doit tout re-valider à la main, c'est très répétitif après 15 minutes.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 981,
+   "where": "Brief · ligne [samples]",
+   "what": "La fiche avait généré « 1 échantillon » alors que le process peluche en impose 3 étapes (proto/révision/PP) ; l'AI a mal interprété et il faut corriger à la main. Risque de blocage usine si on ne voit pas l'item.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 981,
+   "where": "Brief · ligne [filling]",
+   "what": "\"Remplissage : mixte\" is too vague — it's PP cotton + a 120 g pocket of micro glass beads; the wording doesn't reflect the spec and could be sent out as-is for a request for quote.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 981,
+   "where": "Chat / langue",
+   "what": "L'interface et les messages système sont en anglais, les cartes aussi, alors que j'écris en français et que les usines écrivent en chinois : on jongle avec 3 langues sur le même écran.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1174,
+   "where": "Cartes de rendus dans le chat",
+   "what": "Les boutons « Use this » sont en anglais alors que le produit et les échanges sont en français, et un simple clic validerait un rendu — risque de validation accidentelle ; il faudrait un bouton explicite « Valider avec réserves (lab dip physique) ».",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1174,
+   "where": "Chat — enchaînement Draft 2/3/4",
+   "what": "Quatre itérations de rendus sont arrivées en rafale avec le même texte répété ; difficile de savoir ce qui a changé entre chaque version sans un diff visuel ou une liste de modifications.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 1174,
+   "where": "Brief board",
+   "what": "La fiche technique usine promise (composition, grammage, densité de broderie, tolérances) est évoquée dans le chat mais n'apparaît nulle part comme item ou document dans le panneau Brief — impossible de suivre sa complétude.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 1174,
+   "where": "Brief board — progression 76/100",
+   "what": "Les items « samples » et « qc » sont déjà longuement discutés et décidés dans le chat mais restent « à confirmer » dans la kanban ; la confirmation manuelle par cases démultiplicie la saisie.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 1174,
+   "where": "Chat — planning et séquestre",
+   "what": "Les confirmations de jalons, rétroplanning et clauses de paiement sont noyées dans des messages longs ; il n'y a pas d'encart dédié où voir d'un coup d'œil : dates clés, montants bloqués, conditions de déblocage.",
+   "severity": "Awkward"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 12,
+   "type": "start",
+   "text": "Éloïse Marchand-Dufresne (ideas only · DTC brand founder (just starting) · France) project pj_r8ijp3m3, with 4 materials"
+  },
+  {
+   "t": 12,
+   "type": "upload",
+   "text": "competitor_squishmallow_amazon_fr.jpg"
+  },
+  {
+   "t": 12,
+   "type": "upload",
+   "text": "competitor_mr_donothing_flatlay.jpg"
+  },
+  {
+   "t": 12,
+   "type": "upload",
+   "text": "competitor_doux_amis_weighted_unboxing.jpg"
+  },
+  {
+   "t": 12,
+   "type": "upload",
+   "text": "pinterest_pastel_plush_desk_aesthetic.jpg"
+  },
+  {
+   "t": 12,
+   "type": "owner",
+   "text": "Bonjour ! Je développe ma propre peluche — un petit nuage tout rond, tissu minky lavande, yeux brodés (pas de pièces plastiques), fond lesté avec des microbilles. J'ai des captures d'écran de ce qui existe sur le marché mais mon design est original. Est-ce que vous pouvez me trouver une usine qui fait du plush haut de gamme ? J'ai besoin de détails sur les tissus, la densité de remplissage, les certifications EN 71… je veux tout comprendre avant de lancer la production."
+  },
+  {
+   "t": 261,
+   "type": "agent",
+   "text": "Bonjour ! J’ai bien reçu vos 4 captures (Squishmallow 40 cm à 19,99 €, la peluche lestée lavande à 45 €, le style pastel Pinterest, et M. Donothing) et noté votre cahier des charges : nuage rond, minky lavande, yeux brodés, base lestée en microbilles, design 100 % original, vente visée UE donc EN 71-1/2/3 + CE + REACH. Avant de lancer les recherches d’usines premium, j’ai besoin de 3 décisions : la taille (20, 30 ou 40 cm ?), la quantité du premier lot (300, 1 000 ou 3 000 pièces — ça change beaucoup le prix), et le poids visé pour la base lestée (je peux vous proposer un ratio standard si vous n’avez pas de préférence). Dès que vous validez, je vous sors un rendu couleur du nuage et une fiche technique complète (minky, densité du rembourrage, billes, coutures) avant de contacter les usines."
+  },
+  {
+   "t": 307,
+   "type": "ux",
+   "text": "Awkward | Chat question cards | The agent asks again for size/quantity/weight even though I already provided them in my initial brief — feels like I have to repeat everything."
+  },
+  {
+   "t": 307,
+   "type": "ux",
+   "text": "Minor issue | Chat / Brief | The agent summarizes my product as a \"cloud\" when it is a named character with a strong emotional identity; I am afraid it will pass that on to the factories."
+  },
+  {
+   "t": 307,
+   "type": "ux",
+   "text": "Awkward | Question cards | The size options (20/30/40) and quantity options (300/1000/3000) do not match my actual need (22 cm, 500 pcs in two colors) — impossible to answer via the buttons, I have to type everything."
+  },
+  {
+   "t": 307,
+   "type": "think",
+   "text": "L'agent me repose des choses déjà dites (22 cm, 500 pièces, 120 g) et n'a pas compris que c'est un personnage assis, pas un nuage générique. Je dois corriger poliment mais fermement, et clarifier les options.",
+   "mood": 3
+  },
+  {
+   "t": 307,
+   "type": "owner",
+   "text": "Bonjour, merci pour la récap ! Deux petites corrections importantes avant tout :\n\n• Ce n'est pas un « nuage » générique, c'est Dodo, un personnage original (créature-nuage endormie, membres courts, visage brodé, base lestée). Le design doit rester fidèle à mes proportions — je ne veux pas que l'usine les modifie.\n• J'avais déjà indiqué ces points dans mon brief initial :\n  – Taille : 22 cm de haut en position assise (~18 cm de large). Pas 20/30/40.\n  – Quantité 1er lot : 500 pièces au total = 300 lavande (Pantone 7451 C) + 200 pêche (Pantone 489 C). Si l'usine refuse le split de coloris à ce MOQ, je pars sur 500 lavande uniquement.\n  – Base lestée : ~120 g de microbilles de verre dans une poche cousue. Dites-moi le ratio standard que vous proposez, mais je veux que la peluche tienne assise seule sans basculer.\n\nAutres points à bien intégrer à la fiche technique :\n– Yeux : arcs fermés brodés (pas d'yeux plastiques !), petit sourire brodé, tolérance de positionnement très stricte (écart entre yeux ±2 mm, décalage bouche ±1,5 mm) — c'est non-négociable, j'ai déjà eu un lot raté là-dessus.\n– Minky super soft, panneau de ventre blanc, 4 membres courts d'environ 4 cm.\n– Étiquette tissée logo + marquage CE + âge « 0+ » dans la couture latérale.\n– Packaging : papier de soie imprimé + boîte kraft avec fenêtre + hang tag avec carte d'histoire du personnage.\n– Conformité EN 71-1/2/3, REACH SVHC, rapport de labo accrédité (SGS/BV/TÜV), et DDP Paris 11e.\n\nAvant de contacter les usines, j'aimerais voir : (1) votre rendu couleur, (2) la fiche technique complète avec densité de broderie, composition et grammage du minky, et (3) que vous me confirmiez qui fait les fichiers (je fournis logo vectorisé + design du packaging ; l'usine doit sortir le patron, le placement broderie et le plan de l'étiquette tissée). Je ne signe rien avant d'avoir validé un échantillon physique PP."
+  },
+  {
+   "t": 430,
+   "type": "agent",
+   "text": "Draft 1 of the render is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 584,
+   "type": "agent",
+   "text": "Bonjour ! Tout est corrigé dans la fiche : Dodo (créature-nuage originale, pas un nuage générique), 22 cm assise / ~18 cm de large, 500 pièces (300 lavande 7451 C + 200 pêche 489 C, repli 500 lavande), 120 g de microbilles en poche cousue, broderie avec tolérances ±2 mm / ±1,5 mm, minky super soft, membres de 4 cm, ventre blanc, packaging et conformité EN71/REACH/CE, DDP Paris 11e.\n\nLe rendu couleur de Dodo est en cours de génération et arrivera dans la conversation dans quelques secondes : validez-le (ou demandez les modifs), et j'enchaîne avec la fiche technique complète — composition et grammage du minky, densité de broderie, ratio de lestage proposé — avant de contacter les usines. Côté fichiers, c'est noté : vous fournissez le logo vectorisé et le design du packaging ; l'usine produit le patron, le placement broderie et le plan de l'étiquette tissée."
+  },
+  {
+   "t": 637,
+   "type": "ux",
+   "text": "Blocked | Generated render (review card in chat) | The render description is cut off mid-sentence ('four very short...') — impossible to know what the image really shows without trusting a thumbnail. For a product where facial proportions are critical, a clickable zoom and several default views would be needed."
+  },
+  {
+   "t": 637,
+   "type": "ux",
+   "text": "Awkward | Brief / kanban | The brief shows 'Samples: 1' even though I requested a proto → revision → PP sample process with physical validation before production; 'sample 1' doesn't reflect that. The system misinterpreted my need."
+  },
+  {
+   "t": 637,
+   "type": "ux",
+   "text": "Awkward | Brief / kanban | The progress bar shows 51/100 but '0/19 confirmed' even though I've already detailed everything at length — the fields are filled but not checked, so I have to recheck everything one by one even though the agent says it fixed everything. Painful double entry."
+  },
+  {
+   "t": 637,
+   "type": "ux",
+   "text": "Awkward | Chat | The agent asked me again for the size (20/30/40 cm) and quantity (300/1000/3000) even though I already gave 22 cm and 500 pcs in my brief — duplicate questions, feels like my previous answers weren't read."
+  },
+  {
+   "t": 637,
+   "type": "think",
+   "text": "Le rendu est visible mais la description est tronquée — impossible de juger les proportions, le visage et la couleur correctement. Je dois demander des précisions avant de valider quoi que ce soit.",
+   "mood": 2
+  },
+  {
+   "t": 637,
+   "type": "owner",
+   "text": "Review: revise I cannot approve this V1: the render description is cut off ('four very short...') and I don't see the critical points. Please provide:\n\n1. Full views: front, side, back, and a close-up detail view of the face.\n2. Body shape: cloud silhouette with rounded bumps, not a perfect circle — the body must be 22 cm tall when seated, ~18 cm wide.\n3. Face: closed arc-shaped embroidered eyes (no open eyes, no plastic), small subtle smile, sleepy/relaxed expression. Show me the exact placement with tolerances ±2 mm / ±1.5 mm.\n4. Limbs: 4 very short limbs (~4 cm), stubby, in the same minky as the body — no long ears or dangling arms.\n5. White belly panel: teardrop or rounded oval shape, clean edge without wrinkles, bright white color (Pantone 11-0601 TCX Bright White), not off-white/ecru.\n6. Weighted base: the render must show Dodo sitting upright on its own, with a slight flattening at the bottom where the microbead pouch (120 g) is located.\n7. Color: show BOTH colorways separately — lavender Pantone 7451 C and peach Pantone 489 C — with the white belly on both.\n8. Texture: the minky should have a soft 'short-pile velvet' look, not shiny, no long plush.\n9. Proportions: I repeat, DO NOT change the character's proportions. If the factory suggests making it longer or rounding it differently, I refuse.\n\nAlso send me a swatch/sketch of the planned embroidery density (stitch length ~0.4 mm) and the exact placement of the woven label on the side seam. I won't approve anything until I see the face and both colorways in detail.",
+   "via": "review"
+  },
+  {
+   "t": 693,
+   "type": "agent",
+   "text": "Draft 2 of the colourways is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 696,
+   "type": "agent",
+   "text": "Draft 2 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 724,
+   "type": "agent",
+   "text": "Bonjour ! La fiche est à jour (silhouette nuage non circulaire, 22 cm assise, membres 4 cm, broderie ±2/±1,5 mm, deux coloris Pantone, ventre Bright White, minky ras mat, poche 120 g avec fond légèrement aplati, étiquette tissée en couture latérale).\n\nDeux nouveaux rendus sont en génération et arrivent dans quelques secondes : une planche multivues (face, profil, dos, gros plan visage avec annotations de tolérances et emplacement de l'étiquette) et une planche des deux coloris lavande 7451 C et pêche 489 C. Dites-moi si le visage et les proportions sont bons — ensuite je fais la fiche technique usine."
+  },
+  {
+   "t": 784,
+   "type": "ux",
+   "text": "Stuck | Rendus générés dans le chat | Les images sont décrites mais je ne vois pas les fichiers en haute résolution dans le chat ; impossible de zoomer sur les détails de broderie ou de comparer les Pantone côte à côte — pour un contrôle de ±1,5 mm c'est insuffisant. | simulated"
+  },
+  {
+   "t": 784,
+   "type": "ux",
+   "text": "Awkward | Brief dashboard | The [samples] field says \"1 sample\" when there will be proto + revision sample + PP sample, possibly in two colors; the label doesn't reflect the plush process. | simulated"
+  },
+  {
+   "t": 784,
+   "type": "ux",
+   "text": "Awkward | Brief dashboard | Progress shows 52/100 and \"0/20 confirmed\" even though I've already provided almost all the info verbally; going through everything one by one to check boxes is repetitive and discouraging. | simulated"
+  },
+  {
+   "t": 784,
+   "type": "ux",
+   "text": "Stuck | Brief dashboard | The style references screenshots as if they were MY design; but these are market references (Jellycat, etc.), Dodo is an original character — ambiguous wording that could create a copying issue at the factory. | simulated"
+  },
+  {
+   "t": 784,
+   "type": "think",
+   "text": "Les deux rendus sont là — je dois les examiner attentivement avant toute validation, et la fiche technique n'est toujours pas complète. Je ne peux pas accepter sans vérifier les proportions, le visage et les coloris.",
+   "mood": 3
+  },
+  {
+   "t": 784,
+   "type": "owner",
+   "text": "Artwork review: revise À vérifier sur la planche multivues : (1) les proportions doivent rester celles de Dodo — silhouette nuage non circulaire, corps arrondi mais avec les lobes du nuage, membres très courts (~4 cm), position assise stable ; (2) les yeux sont des arcs fermés brodés (pas de points, pas d'yeux ouverts) avec un petit sourire — montrez une vue de gros plan avec les cotations de tolérance (écart inter-yeux ±2 mm, décalage bouche ±1,5 mm) ; (3) le panneau de ventre blanc doit être visible en vue de face ET indiqué en vue de profil (forme, limite de la couture) ; (4) vue de dos : préciser l'emplacement exact de l'étiquette tissée dans la couture latérale (hauteur par rapport à la base) ; (5) vue de profil/dessous : montrer le fond légèrement aplati de la poche lestée et sa ligne de couture, je veux que ce soit discret et propre (pas de bourrelets comme sur la capture Doux Amis) ; (6) ajouter une vue avec les cotes : 220 mm de haut assis, ~180 mm de large, membres 40 mm. Pas de « simplification » du personnage par l'usine, je validerai chaque écart par écrit.",
+   "via": "review"
+  },
+  {
+   "t": 784,
+   "type": "owner",
+   "text": "Review notes: revise color board: (1) verify the body matches Pantone 7451 C (soft lavender, not too purple or too gray) and the second one Pantone 489 C (pale peach, not orange) — provide Pantone swatches placed next to the body on the board for comparison; (2) the belly in Bright White 11-0601 TCX must be identical on both colorways; (3) specify the embroidery thread color on each colorway (I lean toward dark gray rather than pure black — show both options in close-up); (4) both boards must show the product in its kraft box with window + tissue paper, to judge the premium look; (5) the minky must be rendered with its short, matte finish, not shiny. Safety net: if the 300/200 split is not accepted by the factory, I'll switch to 500 lavender — keep both colorways on file for restocking.",
+   "via": "review"
+  },
+  {
+   "t": 784,
+   "type": "owner",
+   "text": "Merci, j'ai annoté les deux planches (détails dans mes commentaires). Deux points de process :\n\n• Tant que je n'ai pas validé les rendus, ne contactez aucune usine — et interdiction de laisser l'usine « améliorer » les proportions de Dodo. Tout écart au design validé me revient par écrit avant exécution.\n• Il me manque toujours la fiche technique usine promise : composition exacte du minky (100 % polyester ?), grammage (g/m²) et hauteur de poil (mm), densité de broderie (longueur de point ~0,4 mm, stabilisateur hydrosoluble), spec de la poche de lestage (tissu de la poche, fermeture, répartition des 120 g, test de stabilité assise), composition du rembourrage PP, et le tableau de tolérances dimensionnelles.\n\nCôté planning : il faut que la marchandise soit à Paris pour la mi-octobre (saison Noël), donc départ usine fin août au plus tard. Confirmez-moi que le cycle patron → proto → échantillon PP validé → production 500 pcs est tenu en DDP. Je ne signe rien et ne verse rien avant d'avoir l'échantillon PP physique en main et le rapport de test EN 71-1/2/3 d'un labo accrédité (SGS, BV ou TÜV) sur le tissu, le rembourrage et les billes."
+  },
+  {
+   "t": 888,
+   "type": "agent",
+   "text": "Draft 3 of the colourways is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 904,
+   "type": "agent",
+   "text": "Bonjour ! Tout est pris en compte.\n\nProcess verrouillé dans la fiche : aucun contact usine avant votre validation écrite des rendus, et interdiction de modifier les proportions de Dodo — tout écart vous reviendra par écrit avant exécution. Planning enregistré : arrivée Paris 15 octobre 2027, départ usine 31 août au plus tard, avec le cycle patron → proto → PP + tests EN71 → production 500. Côté paiement : rien avant le PP physique approuvé et le rapport EN 71-1/2/3 (SGS/BV/TÜV), puis jalons via séquestre.\n\nDeux nouvelles planches V3 arrivent dans quelques secondes : la multivues cotée (silhouette nuage fidèle, tolérances ±2/±1,5 mm, ventre en profil, étiquette latérale, fond de poche aplati, cotes 220/180/40 mm) et la planche coloris avec pastilles Pantone 7451 C / 489 C, ventre 11-0601 TCX identique, fil gris foncé vs noir, et rendu en boîte kraft. La fiche technique usine détaillée (minky, densité de broderie, poche de lestage, tableau de tolérances) sortira juste après votre validation des rendus."
+  },
+  {
+   "t": 906,
+   "type": "agent",
+   "text": "Draft 3 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 981,
+   "type": "ux",
+   "text": "Awkward | Render cards (Draft 3) in chat | The \"Use this\" button is offered even though the images are only shown as truncated previews with no zoom; it's impossible to judge embroidery density or a Pantone shade on a thumbnail. For a premium product this is distressing: one click equals approval."
+  },
+  {
+   "t": 981,
+   "type": "ux",
+   "text": "Awkward | Brief (right panel) | I had already given 22 cm / 500 pcs / 120 g in my first message and the agent re-asked me the 20/30/40 cm and 300/1000/3000 questions — then everything stayed \"to confirm\" with 0/23 checked. We have to re-validate everything by hand, which is very repetitive after 15 minutes."
+  },
+  {
+   "t": 981,
+   "type": "ux",
+   "text": "Minor issue | Brief · [samples] line | The sheet had generated \"1 sample\" whereas the plush process requires 3 steps (proto/revision/PP); the AI misinterpreted it and it has to be corrected by hand. Risk of factory blockage if the item isn't visible."
+  },
+  {
+   "t": 981,
+   "type": "ux",
+   "text": "Minor issue | Brief · line [filling] | \"Filling: mixed\" is too vague — it's PP cotton + a 120 g pouch of micro glass beads; the wording doesn't reflect the spec and could go straight to request for quote as is."
+  },
+  {
+   "t": 981,
+   "type": "ux",
+   "text": "Minor issue | Chat / language | The interface and system messages are in English, and the cards are too, while I write in French and the factories write in Chinese: we're juggling 3 languages on the same screen."
+  },
+  {
+   "t": 981,
+   "type": "think",
+   "text": "Les deux planches V3 sont arrivées, mais je ne peux pas les inspecter en détail réel — en tant qu'Éloïse je dois les passer au crible avant toute validation. Je vais demander les zooms et les points bloquants plutôt que de cliquer « Use this » à l'aveugle, et confirmer les items du brief qui sont déjà corrects.",
+   "mood": 2
+  },
+  {
+   "t": 981,
+   "type": "owner",
+   "text": "Review: revise Before approving the color artwork, please provide: (1) HD close-ups of both plush toys to judge the hand of the matte short minky and the uniformity of the pile; (2) Pantone 7451 C and 489 C swatches placed DIRECTLY on the fabric (not on a white background) with a numbered reference, since the perceived shade changes depending on the surface; (3) the 11-0601 TCX Bright White belly must appear clearly on BOTH colorways with its panel boundary — I can't make it out; (4) a close-up comparison of dark gray thread vs black thread for the eye arcs AND the smile, since the choice hasn't been decided yet; (5) a render of the kraft box with window: I want to see the window size/orientation, the hang tag placement, and how the logo reads; (6) clarify whether this is a screen render only — I will NOT approve any color without a physical lab dip on the correct minky (screen renders are not authoritative). No factory contact until I've approved.",
+   "via": "review"
+  },
+  {
+   "t": 981,
+   "type": "owner",
+   "text": "Review the artwork: revise Comments on the V3 multiviews: (1) add a BOTTOM view showing the weighted pocket (seam, flatness of the base, how discreet the line is) and a rear 3/4 view; (2) on the close-up of the face, explicitly dimension: length and radius of the arcs, eye spacing with the nominal dimension and ±2 mm, mouth offset ±1.5 mm, eye-to-mouth distance; (3) confirm in profile that the white belly is indeed an APPLIQUÉ PANEL (clean visible seam, not just a printed color) and show the edge of the piece; (4) the 4 limbs of 40 mm must be dimensioned on the views where they appear, with their exact position; (5) point out the exact location of the woven label in the side seam (height from the base, which side); (6) verify that the silhouette remains a NON-circular cloud creature, with the correct bumps — I refuse any “improvement” of the proportions; (7) add a 1:1 scale or a graduated ruler. As soon as these two sheets are good, I expect the full promised factory spec sheet (composition, weight g/m², pile height mm, stitch density, pocket spec, PP, dimensional tolerances) BEFORE any factory contact.",
+   "via": "review"
+  },
+  {
+   "t": 981,
+   "type": "owner",
+   "text": "Check off: size, quantity, color, market, filling, certs, labels, packaging, ip, incoterm, supplier_req, product, fabric, eyes, ship_to, ownership, hs_code, style, deadline, payment, timeline l1",
+   "via": "confirm",
+   "n": 22
+  },
+  {
+   "t": 981,
+   "type": "error",
+   "text": "edit failed: /api/projects/pj_r8ijp3m3/field 400 {\"error\":\"bad_value\",\"message\":\"Write it as a number (unit: pcs), e.g. \"300\"; put the explanation in why\"}"
+  },
+  {
+   "t": 981,
+   "type": "error",
+   "text": "edit failed: /api/projects/pj_r8ijp3m3/field 400 {\"error\":\"bad_value\",\"message\":\"Only select standard options (separated by commas), do not write sentences; put the explanation in why\"}"
+  },
+  {
+   "t": 981,
+   "type": "owner",
+   "text": "Petits ajustements sur le brief que je viens de cocher :\n• Échantillons : je ne me contente pas d'1 pièce — il faut proto → échantillon de retouche → PP physique, que j'approuve par écrit AVANT coupe. Frais d'échantillon payés d'avance mais déduits de la commande bulk (à confirmer avec l'usine).\n• QC : je veux une inspection tierce SGS/BV/TÜV avant départ, en AQL 1.0 majeurs / 2,5 mineurs (positionnement premium), ET un contrôle 100 % du placement broderie avec photos archivées — c'est ce qui a fait échouer mon précédent lot.\n• Ligne l1 validée. Pour l2 (étiquette tissée + hang tag) et l3 (boîte + papier de soie), j'attends les propositions de formats : je fournis le logo vectorisé et les fichiers packaging, mais il me faut les fichiers de découpe (dielines) et les specs de fond perdu avant de produire mes designs. Je ne signe donc pas la fiche dans son ensemble tant que les planches V3 corrigées et la fiche technique usine ne sont pas revenues.\n• Question ouverte : confirmez-vous par écrit que le séquestre ne débite RIEN avant mon approbation du PP ET la réception du rapport EN 71-1/2/3 ? Et qui porte le risque de change si la facture est en USD — je préfère un prix DDP ferme en EUR porte Paris 11e."
+  },
+  {
+   "t": 1044,
+   "type": "agent",
+   "text": "Draft 4 of the colourways is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 1046,
+   "type": "agent",
+   "text": "Draft 4 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change."
+  },
+  {
+   "t": 1098,
+   "type": "agent",
+   "text": "Bonjour, tout est pris en compte.\n\nFiche à jour : échantillons en 3 étapes (proto → retouche → PP physique, approbation écrite avant coupe, frais déductibles du bulk à faire confirmer par l'usine), QC tierce SGS/BV/TÜV en AQL 1.0/2.5 plus contrôle 100 % broderie avec photos archivées, et DDP ferme en EUR rendu Paris 11e — c'est bien noté que vous refusez le risque de change USD. Côté argent, le séquestre ne débitera rien avant votre approbation du PP et la réception du rapport EN 71-1/2/3 conforme ; les jalons de déblocage seront fixés à la commande.\n\nLes deux planches V4 sont en génération : la multivues ajoute la vue de dessous (poche de lestage), la 3/4 arrière, toutes les cotations du visage avec tolérances, les 4 membres cotés, l'étiquette latérale et une échelle 1:1 ; la planche coloris montre les gros plans du minky, les pastilles Pantone posées directement sur le tissu, le ventre blanc sur les deux coloris, le comparatif fil gris/noir et la boîte kraft avec fenêtre, hang tag et logo. Une mention « rendu écran, validation après lab dip physique » est imprimée sur la planche.\n\nAucun contact usine tant que vous n'avez pas validé les deux planches — la fiche technique usine complète suivra juste après."
+  },
+  {
+   "t": 1174,
+   "type": "ux",
+   "text": "Minor issue | Render cards in chat | The \"Use this\" buttons are in English even though the product and the conversation are in French, and a single click would confirm a render — risk of accidental confirmation; there should be an explicit \"Confirm with reservations (physical lab dip)\" button."
+  },
+  {
+   "t": 1174,
+   "type": "ux",
+   "text": "Awkward | Chat — Draft 2/3/4 sequence | Four render iterations arrived in a burst with the same repeated text; it's hard to tell what changed between versions without a visual diff or a list of modifications."
+  },
+  {
+   "t": 1174,
+   "type": "ux",
+   "text": "Blocked | Brief board | The promised factory spec sheet (composition, grammage, embroidery density, tolerances) is mentioned in chat but doesn't appear anywhere as an item or document in the Brief panel — impossible to track its completion."
+  },
+  {
+   "t": 1174,
+   "type": "ux",
+   "text": "Awkward | Brief board — progression 76/100 | The \"samples\" and \"qc\" items have already been discussed at length and decided in the chat, but still show as \"to be confirmed\" on the kanban; manual checkbox confirmation multiplies the data entry."
+  },
+  {
+   "t": 1174,
+   "type": "ux",
+   "text": "Awkward | Chat — planning and escrow | Confirmations of milestones, back-scheduling and payment terms are buried in long messages; there is no dedicated panel where you can see at a glance: key dates, held amounts, release conditions."
+  },
+  {
+   "t": 1174,
+   "type": "think",
+   "text": "V4 arrive enfin, je dois examiner les deux planches en détail avant de valider — mais je ne peux pas les accepter sans les voir vraiment ; je demande les points de contrôle précis et je signale que la fiche technique usine reste le vrai bloqueur.",
+   "mood": 2
+  },
+  {
+   "t": 1174,
+   "type": "owner",
+   "text": "Artwork review: revise V4 — check point by point before any “Use this”: (1) the Pantone 7451 C and 489 C swatches must be shown PLACED ON the minky, not on a white background — screen rendering only; I will only approve the color after a physical lab dip in both light tones (daylight 6500K and warm light 2700K); (2) the belly must be 11-0601 TCX Bright White on BOTH colorways, not an off-white on the peach version; (3) I want to see a close-up of the minky texture (nap direction, matte sheen, no shiny velvet effect); (4) show the dark gray thread AND the black thread on the same face close-up for comparison, not two separate boards; (5) the kraft box: show the window with a real view of Dodo sitting inside, the hang tag with the story card visible, and the printed tissue paper peeking out — I need to judge the premium feel of the whole set. (6) Add a view of the weighted base (slightly flattened bottom) on both colorways. (7) Confirm that the proportions have NOT been changed between V3 and V4: cloud silhouette not circular, limbs 40 mm. As long as these 7 points are not visible on the board, I will not approve.",
+   "via": "review"
+  },
+  {
+   "t": 1174,
+   "type": "owner",
+   "text": "Review: revise Planche multivues V4 — corrections demandées : (1) l'échelle 1:1 doit être accompagnée d'un fichier PDF imprimable A3 avec traits de coupe, pas seulement une règle dessinée ; (2) cotation visage : je veux les cotes EXACTES en mm (pas seulement les tolérances ±2 mm / ±1,5 mm) : distance centre-à-centre des yeux, position verticale des yeux par rapport au sommet, largeur et position du sourire, décalage par rapport à l'axe médian — avec un schéma d'axes en croix ; (3) vue de dessous de la poche de lestage : montrer le contour de la poche, sa position (distance aux coutures), le type de surpiqûre de fermeture, et confirmer que les 120 g sont bien en microbilles de verre (pas de billes plastique) dans une poche fermée indépendante ; (4) vue 3/4 arrière : montrer l'absence de tout élément décoratif au dos ET l'emplacement exact de l'étiquette tissée en couture latérale (distance depuis la base, dimensions de l'étiquette) ; (5) les 4 membres cotés : longueur 40 mm, mais aussi largeur à la base et au bout, rayon de courbure, et type de jonction au corps (couture rentrée ou applique) ; (6) ajouter une vue en coupe schématique montrant : couche minky extérieure, rembourrage PP, poche à billes en bas, panneau de ventre blanc en insertion (pas en applique plaquée) ; (7) tableau de tolérances dimensionnelles complet : taille assise 220 mm (± combien ?), largeur 180 mm (± combien ?), aplomb/stabilité (test d'inclinaison en degrés). (8) Confirmer qu'aucune proportion n'a été « améliorée » par rapport à V3 — je comparerai les deux fichiers superposés.",
+   "via": "review"
+  },
+  {
+   "t": 1174,
+   "type": "owner",
+   "text": "Questions de process après revue V4 :\n\n1. Les deux planches sont des RENDUS, pas des photos produit. Mon approbation écrite portera sur le design, mais la validation couleur et toucher ne pourra se faire que sur lab dip physique + échantillon PP — confirmez que c'est bien ainsi que c'est tracé dans le process (ne marquez pas « couleur validée » après mon « Use this »).\n\n2. La fiche technique USINE promise depuis V2 n'est toujours pas là. Je ne signe pas la fiche globale tant que je n'ai pas PAR ÉCRIT : composition du minky (100 % polyester ?), grammage g/m², hauteur de poil mm, composition exacte du PP (virgine, pas de recyclé sans validation), densité de broderie (longueur de point 0,4 mm, stabilisateur hydrosoluble confirmé), spec complète de la poche de lestage, tableau de tolérances.\n\n3. Planning : on est déjà en cours de process et vous annoncez un départ usine 31 août 2027. Donnez-moi le rétroplanning daté : deadline de validation des planches, deadline lab dip, date proto, date échantillon retouche, date PP, date tests EN71 (délai labo ~10–15 j ouvrés), date de coupe, fin de production, inspection SGS, mise en container, ETA Paris. Si une étape déborde, que saute-t-on ? (Je ne saute pas le PP ni les tests.)\n\n4. Séquestre : votre message dit « rien avant PP approuvé + rapport EN71 conforme ». Je veux cette clause dans le bon de commande en français ET en anglais, avec les jalons de déblocage exacts (ex. : 0 % à la commande, X % après PP, Y % après inspection, solde après livraison Paris). Confirmez aussi que les frais d'échantillon sont bien déductibles du bulk.\n\n5. DDP EUR ferme : qui porte le risque de change ET le risque de hausse maritime entre la commande et l'expédition ? Aucun surcoût « fuel adjustment » ou « currency adjustment » ne doit m'être refacturé après signature.\n\n6. Éléments restés en suspens dans le brief : dielines de la boîte kraft (format ouvert à plat, dimensions intérieures, spécification fenêtre PET vs cellophane, grammage du carton), f"
+  },
+  {
+   "t": 1174,
+   "type": "owner",
+   "text": "Checked: samples, qc l2, l3",
+   "via": "confirm",
+   "n": 4
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_r8ijp3m3",
+   "user_id": "u_eid0nj",
+   "title": "Dodo weighted cloud plush (original char",
+   "category": "plush_toy",
+   "mode": "make",
+   "summary": "Dodo: original sleeping cloud-creature plush, seated 220 mm, ~180 mm wide, short-pile matte minky, embroidered closed arcs + smile (dark grey thread option), white belly panel, four ~40 mm limbs, sewn 120 g glass-microbead pouch with discre",
+   "fields": {
+    "size": {
+     "key": "size",
+     "label": "Dimensions",
+     "group": "item",
+     "value": "180 × 180 × 220 mm",
+     "v": {
+      "l": 180,
+      "w": 180,
+      "h": 220
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "22 cm de haut en position assise, ~18 cm de large",
+        "item": "it_fgyvoy6a",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "4 membres très courts (~4 cm)",
+        "item": "it_fgyvoy6a",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Seated height 220 mm, width ~180 mm, depth ~180 mm (AI estimate, factory to confirm in pattern); limbs ~40 mm",
+      "assume": [
+       "Depth ~180 mm estimated from chubby seated proportions"
+      ],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139807609,
+     "confirmed": true,
+     "locked": true
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantity",
+     "group": "qty",
+     "value": "500 pcs",
+     "v": {
+      "n": 500,
+      "unit": "pcs"
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "500 pièces au total = 300 lavande + 200 pêche",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Split 300 lavender + 200 peach; if factory refuses split at this MOQ, 500 lavender only",
+      "assume": [],
+      "alt": [
+       "500 lavender only if split refused"
+      ],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139655715,
+     "confirmed": true,
+     "locked": true
+    },
+    "color": {
+     "key": "color",
+     "label": "Color",
+     "group": "item",
+     "value": "Pantone color code",
+     "v": {
+      "codes": [
+       "pantone"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Pantone 7451 C et Pantone 489 C",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Board must show physical Pantone chips beside body; belly identical 11-0601 TCX on both",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139972282,
+     "confirmed": true,
+     "locked": true
+    },
+    "market": {
+     "key": "market",
+     "label": "Where it's sold to",
+     "group": "use",
+     "value": "European Union",
+     "v": {
+      "codes": [
+       "EU"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "DDP Paris 11e",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "marquage CE + âge « 0+ »",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Mainly France; age grade 0+",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139655715,
+     "confirmed": true,
+     "locked": true
+    },
+    "filling": {
+     "key": "filling",
+     "label": "Filling",
+     "group": "item",
+     "value": "Blend",
+     "v": {
+      "codes": [
+       "mixed"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "spéc de la poche de lestage, répartition des 120 g",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "PP cotton body + 120 g glass microbeads in sewn inner pouch; pouch spec to be confirmed by factory and tested",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139972281,
+     "confirmed": true,
+     "locked": true
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certifications and testing",
+     "group": "comply",
+     "value": "EN71, CE, REACH",
+     "v": {
+      "codes": [
+       "en71",
+       "ce",
+       "reach"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "PP sample stage",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "rapport de test EN 71-1/2/3 d'un labo accrédité (SGS, BV ou TÜV)",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Tests on fabric, filling and beads before any payment; accredited lab only",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139972283,
+     "confirmed": true,
+     "locked": true
+    },
+    "labels": {
+     "key": "labels",
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "value": "Other: side seam woven label",
+     "v": {
+      "codes": [],
+      "other": [
+       "Side seam woven label"
+      ],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before PP sample",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "étiquette tissée dans la couture latérale (hauteur par rapport à la base)",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Exact height from base to be dimensioned on multi-view drawing",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139972285,
+     "confirmed": true,
+     "locked": true
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Individual package",
+     "group": "pack",
+     "value": "Window box",
+     "v": {
+      "codes": [
+       "window_box"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "boîte kraft avec fenêtre + papier de soie",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Color board must show plush in kraft window box with tissue for premium look",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139972287,
+     "confirmed": true,
+     "locked": true
+    },
+    "ip": {
+     "key": "ip",
+     "label": "IP / licensing",
+     "group": "comply",
+     "value": "My own design",
+     "v": {
+      "codes": [
+       "own"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "mon design est original",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "je ne veux pas que l'usine les modifie",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Dodo is 100% owner's original; factory must keep proportions and never reuse the design",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139655717,
+     "confirmed": true,
+     "locked": true
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "3 pcs",
+     "v": {
+      "n": 3,
+      "unit": "pcs"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "proto → échantillon de retouche → PP physique",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "1 proto + 1 retouche + 1 PP ; approbation écrite du PP avant coupe",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796140168124,
+     "confirmed": true,
+     "locked": true
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "DDP (delivered to door, tax included)",
+     "v": {
+      "codes": [
+       "DDP"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "DDP Paris 11e",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Delivery duty paid to Paris 11e, incl. EU import VAT",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139655718,
+     "confirmed": true,
+     "locked": true
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "value": "Factory-direct, export experience, relevant certifications, accepts small orders, can do customization / OEM",
+     "v": {
+      "codes": [
+       "direct",
+       "export",
+       "certs",
+       "small",
+       "oem"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "ne contactez aucune usine tant que je n'ai pas validé les rendus",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Sourcing frozen until render sign-off; then premium plush factory with pattern, embroidery, weighted pouch, EN71 support, accepts 500 split",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139972290,
+     "confirmed": true,
+     "locked": true
+    },
+    "product": {
+     "key": "product",
+     "label": "What is it",
+     "group": "item",
+     "value": "Dodo cloud plush",
+     "v": {
+      "text": "Dodo cloud plush"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "c'est Dodo, un personnage original (créature-nuage endormie)",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139670093,
+     "confirmed": true,
+     "locked": true
+    },
+    "fabric": {
+     "key": "fabric",
+     "label": "Fabric",
+     "group": "item",
+     "value": "Other: short-pile matte minky (parameters to be confirmed by factory)",
+     "v": {
+      "codes": [],
+      "other": [
+       "Short-pile matte minky (parameters to be confirmed by factory)"
+      ],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "composition exacte du minky, grammage, hauteur de poil",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Owner requests exact specs; AI proposes 100% polyester, 280–320 g/m², 1.5–2 mm pile, factory to confirm",
+      "assume": [
+       "100% polyester short-pile super soft (95/5 spandex if stretch needed, to be confirmed separately)",
+       "Weight 280–320 g/m²",
+       "Pile height 1.5–2 mm, matte non-directional velvet"
+      ],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139972279,
+     "confirmed": true,
+     "locked": true
+    },
+    "eyes": {
+     "key": "eyes",
+     "label": "Eyes",
+     "group": "item",
+     "value": "Embroidered eyes",
+     "v": {
+      "codes": [
+       "embroidered"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "yeux sont des arcs fermés brodés",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Closed arcs + small smile; dark grey thread preferred vs pure black, both shown on board",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139972280,
+     "confirmed": true,
+     "locked": true
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "value": "Paris 11e 75011 France",
+     "v": {
+      "text": "Paris 11e 75011 France"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "DDP Paris 11e",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139670093,
+     "confirmed": true,
+     "locked": true
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection standard",
+     "group": "quality",
+     "value": "Other: third-party inspection AQL 1.0/2.5 + 100% embroidery inspection",
+     "v": {
+      "codes": [],
+      "other": [
+       "Third-party inspection AQL 1.0/2.5 + 100% embroidery inspection"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "AQL 1.0 majeurs / 2,5 mineurs",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "contrôle 100 % du placement broderie avec photos archivées",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "SGS/BV/TÜV avant départ ; le lot précédent a échoué sur la broderie",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796140175820,
+     "confirmed": true,
+     "locked": true
+    },
+    "ownership": {
+     "key": "ownership",
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "value": "Sign NDA; design belongs to me",
+     "v": {
+      "codes": [
+       "nda",
+       "design"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "interdiction de laisser l'usine « améliorer » les proportions",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "NDA + design ownership; any deviation needs written approval before execution",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139983933,
+     "confirmed": true,
+     "locked": true
+    },
+    "hs_code": {
+     "key": "hs_code",
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "value": "9503.00",
+     "v": {
+      "text": "950300"
+     },
+     "state": "handoff",
+     "src": "agent",
+     "to": "service",
+     "by": "Before shipment",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Stuffed plush toys under HS 9503; customs broker to confirm full code",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139670094,
+     "confirmed": true,
+     "locked": true
+    },
+    "style": {
+     "key": "style",
+     "label": "Style / design",
+     "group": "item",
+     "value": "Use competitor_doux_amis_weighted_unboxing.jpg and pinterest_pastel_plush_desk_aesthetic.jpg as the reference.",
+     "v": {
+      "items": [
+       "it_pc3996ax",
+       "it_musnpqya"
+      ]
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "silhouette de nuage avec des bosses arrondies, pas un cercle parfait",
+        "item": "it_fgyvoy6a",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "NE PAS modifier les proportions du personnage",
+        "item": "it_fgyvoy6a",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "V2 renders in progress per revision note; cloud lobes, seated, four ~4 cm stubby limbs, tiny cloud ears, white droplet belly; proportions locked",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139816513,
+     "confirmed": true,
+     "locked": true
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Need-by / listing date",
+     "group": "time",
+     "value": "2027-10-15",
+     "v": {
+      "date": "2027-10-15"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "marchandise soit à Paris pour la mi-octobre",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Noël season; latest ex-factory 2027-08-31 per owner",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [
+      {
+       "label": "Delivered to Paris",
+       "value": "2027-10-15",
+       "v": {
+        "date": "2027-10-15"
+       },
+       "why": {
+        "basis": [],
+        "logic": "",
+        "assume": [],
+        "alt": [],
+        "confidence": "mid",
+        "said": false,
+        "text": false,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      },
+      {
+       "label": "Latest ex-factory date",
+       "value": "2027-08-31",
+       "v": {
+        "date": "2027-08-31"
+       },
+       "why": {
+        "basis": [],
+        "logic": "",
+        "assume": [],
+        "alt": [],
+        "confidence": "mid",
+        "said": false,
+        "text": false,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      }
+     ],
+     "private": false,
+     "at": 1796139972276,
+     "confirmed": true,
+     "locked": true
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment method",
+     "group": "qty",
+     "value": "Other: payment after PP sample approval",
+     "v": {
+      "codes": [],
+      "other": [
+       "Payment after PP sample approval"
+      ],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "ai",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Je ne signe rien et ne verse rien avant échantillon PP",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Escrow milestones only after PP sample + EN71 report; split to be set at order",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139983932,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Other: payment after PP sample approval",
+      "v": {
+       "codes": [],
+       "other": [
+        "Payment after PP sample approval"
+       ],
+       "detail": ""
+      },
+      "state": "known",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "le séquestre ne débite RIEN avant mon approbation du PP ET la réception du rapport",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Séquestre : aucun débit avant approbation PP + rapport EN71 ; jalons à définir à la commande (30/70 écarté a priori)",
+       "assume": [],
+       "alt": [],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [],
+      "at": 1796140181218
+     }
+    },
+    "timeline": {
+     "key": "timeline",
+     "label": "Timeline",
+     "group": "time",
+     "value": "May–Oct 2027 see details",
+     "v": {
+      "text": "May–Oct 2027 see details"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "cycle patron → proto → échantillon PP validé → production 500",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Backward plan from 31 Aug ex-factory; DDP sea + clearance ~4–5 weeks",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796139994327,
+     "confirmed": true,
+     "locked": true
+    },
+    "logo": {
+     "key": "logo",
+     "label": "Logo / customization",
+     "group": "item",
+     "value": "Woven labels / tags printed only on the packaging",
+     "v": {
+      "codes": [
+       "label",
+       "pack"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "person",
+     "by": "avant phase PP",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Je fournis le logo vectorisé et les fichiers packaging",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Logo sur étiquette tissée en couture latérale, hang tag et boîte ; fichiers vectorisés fournis par le boss après dielines",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796140175821,
+     "confirmed": false
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "Dodo weighted plush",
+     "qty": 500,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "First batch 500 pcs: 300 lavender 7451 C + 200 peach 489 C; fallback 500 lavender if split refused",
+     "status": "confirmed"
+    },
+    {
+     "id": "l2",
+     "title": "Woven label and hang tag",
+     "qty": 500,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Side-seam woven label with logo/CE/0+ and hang tag with character story card",
+     "status": "confirmed"
+    },
+    {
+     "id": "l3",
+     "title": "Kraft window box and tissue",
+     "qty": 500,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "Kraft window box + printed tissue paper, one set per plush",
+     "status": "confirmed"
+    }
+   ],
+   "estimate": {},
+   "risks": [
+    "Planning tendu : rendus à valider début mai pour tenir ex-factory 31 août 2027",
+    "Split 300/200 refusé ou surcoût possible ; plan B = 500 lavande",
+    "Tolérances broderie ±2 mm / ±1,5 mm et poche lestée à prouver sur PP (test EN71-1)",
+    "DDP EUR ferme : le fournisseur porte le change et la TVA 20 % — risque de refus ou de majoration ; à verrouiller au devis",
+    "Aucune couleur validée sans lab dip physique sur le bon minky — les rendus V4 restent des rendus écran",
+    "Frais d'échantillon déductibles du bulk : à faire confirmer par écrit par l'usine"
+   ],
+   "conflicts": [],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Enregistrer planning, samples 3 étapes, QC AQL 1.0/2.5 + 100 % broderie, DDP EUR ferme, règles de paiement séquestre",
+     "status": "done"
+    },
+    {
+     "text": "Rendus V4 : multivues (dessous, 3/4 arrière, cotations visage, étiquette, échelle 1:1) + planche coloris (gros plans, Pa",
+     "status": "doing"
+    },
+    {
+     "text": "Après validation V4 : fiche technique usine PDF (composition, g/m², poil mm, densité points, spec poche, PP, tolérances)",
+     "status": "todo"
+    },
+    {
+     "text": "Boss : logo vectorisé + fichiers packaging après réception des dielines ; lab dip physique obligatoire avant validation ",
+     "status": "todo"
+    },
+    {
+     "text": "Chercher 3–4 usines premium EN71 (uniquement après feu vert explicite du boss)",
+     "status": "todo"
+    },
+    {
+     "text": "Proto → retouche → PP + rapport EN 71-1/2/3, puis production 500, inspection, DDP Paris 11e",
+     "status": "todo"
+    }
+   ],
+   "status": "draft",
+   "busy": "think",
+   "version": 156,
+   "runs": 5,
+   "auto_runs": 0,
+   "images_used": 7,
+   "created_at": 1796139099751,
+   "updated_at": 1796140273758,
+   "lang": "en",
+   "answered": [],
+   "fails": 0,
+   "currency": "EUR",
+   "vat": "",
+   "cur_lock": 0,
+   "signoff": null,
+   "sim_gate": "off",
+   "category_name": "Plush toys",
+   "tier": "Light",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 3,
+     "missing": []
+    },
+    "rfq": {
+     "total": 8,
+     "done": 8,
+     "missing": []
+    },
+    "sample": {
+     "total": 9,
+     "done": 9,
+     "missing": []
+    },
+    "order": {
+     "total": 13,
+     "done": 13,
+     "missing": []
+    }
+   },
+   "score": {
+    "score": 77,
+    "gates": {
+     "estimate": {
+      "zh": "Rough estimate",
+      "min": 30,
+      "ok": true,
+      "unconfirmed": [],
+      "missing": []
+     },
+     "rfq": {
+      "zh": "Request a quote",
+      "min": 70,
+      "ok": true,
+      "unconfirmed": [],
+      "missing": []
+     },
+     "sample": {
+      "zh": "Sampling",
+      "min": 85,
+      "ok": false,
+      "unconfirmed": [],
+      "missing": []
+     },
+     "order": {
+      "zh": "Place an order",
+      "min": 95,
+      "ok": false,
+      "unconfirmed": [],
+      "missing": []
+     }
+    },
+    "next": "sample",
+    "todo": [
+     {
+      "key": "certs",
+      "label": "Certifications and testing",
+      "credit": 0.6,
+      "who": "ai",
+      "how": "The agent lists the certifications needed; the testing itself is done by a lab",
+      "weight": 2
+     },
+     {
+      "key": "purpose",
+      "label": "Use and sales channel",
+      "credit": 0,
+      "who": "owner",
+      "how": "Who to sell to and where",
+      "weight": 1
+     },
+     {
+      "key": "material",
+      "label": "Material",
+      "credit": 0,
+      "who": "ai",
+      "how": "Agent suggests materials based on use case, you confirm",
+      "weight": 1
+     },
+     {
+      "key": "carton",
+      "label": "Cartons and shipping marks",
+      "credit": 0,
+      "who": "factory",
+      "how": "Factory provides packing plan based on product dimensions",
+      "weight": 1
+     },
+     {
+      "key": "target_price",
+      "label": "Target unit price / budget",
+      "credit": 0,
+      "who": "owner",
+      "how": "Target price (stored on platform only, not shared with factory)",
+      "weight": 1
+     },
+     {
+      "key": "tooling",
+      "label": "Tooling / one-time fees",
+      "credit": 0,
+      "who": "factory",
+      "how": "Factory quotes tooling / one-time fees",
+      "weight": 1
+     },
+     {
+      "key": "shipping",
+      "label": "Shipping method",
+      "credit": 0,
+      "who": "ai",
+      "how": "Agent recommends sea or air freight based on time and volume",
+      "weight": 1
+     },
+     {
+      "key": "barcode",
+      "label": "Barcode number (GTIN)",
+      "credit": 0,
+      "who": "source",
+      "how": "Register a number prefix with GS1 (their own number, cannot be made up)",
+      "weight": 1
+     }
+    ],
+    "spec": false,
+    "model3d": false,
+    "design": true
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "hs_code": {
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "private": false
+    },
+    "barcode": {
+     "label": "Barcode number (GTIN)",
+     "group": "pack",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "fabric": {
+     "label": "Fabric",
+     "group": "item",
+     "private": false
+    },
+    "eyes": {
+     "label": "Eyes",
+     "group": "item",
+     "private": false
+    },
+    "filling": {
+     "label": "Filling",
+     "group": "item",
+     "private": false
+    }
+   },
+   "schema": {
+    "purpose": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "inside",
+       "zh": "For own use / internal sampling",
+       "en": "Own use / internal sample",
+       "ru": "For personal use / internal sample"
+      },
+      {
+       "code": "merch",
+       "zh": "Fan merchandise",
+       "en": "Fan merch",
+       "ru": "Fan merchandise"
+      },
+      {
+       "code": "retail",
+       "zh": "Retail stores",
+       "en": "Retail stores",
+       "ru": "Retail"
+      },
+      {
+       "code": "ecom",
+       "zh": "E-commerce",
+       "en": "E-commerce",
+       "ru": "Online store"
+      },
+      {
+       "code": "wholesale",
+       "zh": "Wholesale",
+       "en": "Wholesale",
+       "ru": "Wholesale"
+      },
+      {
+       "code": "corporate",
+       "zh": "Corporate gifts / custom",
+       "en": "Corporate gifts",
+       "ru": "Corporate gifts"
+      },
+      {
+       "code": "crowd",
+       "zh": "Crowdfunding",
+       "en": "Crowdfunding",
+       "ru": "Crowdfunding"
+      },
+      {
+       "code": "gift",
+       "zh": "Gift giving",
+       "en": "Gifts",
+       "ru": "Gifts"
+      }
+     ],
+     "l": {
+      "en": "Purpose & channel",
+      "ru": "Purpose and channel"
+     }
+    },
+    "market": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not for sale (own use / internal)",
+       "en": "Not for sale",
+       "ru": "Not for sale"
+      },
+      {
+       "code": "CN",
+       "zh": "China",
+       "en": "China",
+       "ru": "China"
+      },
+      {
+       "code": "US",
+       "zh": "United States",
+       "en": "USA",
+       "ru": "USA"
+      },
+      {
+       "code": "EU",
+       "zh": "European Union",
+       "en": "EU",
+       "ru": "EU"
+      },
+      {
+       "code": "UK",
+       "zh": "United Kingdom",
+       "en": "UK",
+       "ru": "UK"
+      },
+      {
+       "code": "JP",
+       "zh": "Japan",
+       "en": "Japan",
+       "ru": "Japan"
+      },
+      {
+       "code": "KR",
+       "zh": "South Korea",
+       "en": "Korea",
+       "ru": "Korea"
+      },
+      {
+       "code": "SEA",
+       "zh": "Southeast Asia",
+       "en": "Southeast Asia",
+       "ru": "Southeast Asia"
+      },
+      {
+       "code": "ME",
+       "zh": "Middle East",
+       "en": "Middle East",
+       "ru": "Middle East"
+      },
+      {
+       "code": "EAEU",
+       "zh": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+       "en": "Kazakhstan / Russia (EAEU)",
+       "ru": "Kazakhstan / Russia (EAEU)"
+      },
+      {
+       "code": "AU",
+       "zh": "Australia / New Zealand",
+       "en": "Australia / NZ",
+       "ru": "Australia / NZ"
+      },
+      {
+       "code": "LATAM",
+       "zh": "Latin America",
+       "en": "Latin America",
+       "ru": "Latin America"
+      },
+      {
+       "code": "AF",
+       "zh": "Africa",
+       "en": "Africa",
+       "ru": "Africa"
+      }
+     ],
+     "l": {
+      "en": "Markets",
+      "ru": "Markets"
+     }
+    },
+    "product": {
+     "type": "text",
+     "max": 16,
+     "options": null,
+     "l": {
+      "en": "Product",
+      "ru": "Product"
+     }
+    },
+    "style": {
+     "type": "ref",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Design reference",
+      "ru": "Design sample"
+     }
+    },
+    "size": {
+     "type": "dims",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Size",
+      "ru": "Size"
+     }
+    },
+    "material": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "resin",
+       "zh": "resin",
+       "en": "Resin",
+       "ru": "Resin"
+      },
+      {
+       "code": "pu",
+       "zh": "PU (polyurethane)",
+       "en": "PU",
+       "ru": "PU"
+      },
+      {
+       "code": "pvc",
+       "zh": "PVC",
+       "en": "PVC",
+       "ru": "PVC"
+      },
+      {
+       "code": "abs",
+       "zh": "ABS",
+       "en": "ABS",
+       "ru": "ABS"
+      },
+      {
+       "code": "pp",
+       "zh": "PP",
+       "en": "PP",
+       "ru": "PP"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone",
+       "en": "Silicone",
+       "ru": "Silicone"
+      },
+      {
+       "code": "ss304",
+       "zh": "Stainless steel 304",
+       "en": "Stainless 304",
+       "ru": "304 stainless steel"
+      },
+      {
+       "code": "al",
+       "zh": "Aluminum",
+       "en": "Aluminium",
+       "ru": "Aluminum"
+      },
+      {
+       "code": "zinc",
+       "zh": "Zinc alloy",
+       "en": "Zinc alloy",
+       "ru": "Zinc alloy"
+      },
+      {
+       "code": "wood",
+       "zh": "Wood",
+       "en": "Wood",
+       "ru": "Wood"
+      },
+      {
+       "code": "bamboo",
+       "zh": "Bamboo",
+       "en": "Bamboo",
+       "ru": "Bamboo"
+      },
+      {
+       "code": "ceramic",
+       "zh": "Ceramic",
+       "en": "Ceramic",
+       "ru": "Ceramics"
+      },
+      {
+       "code": "glass",
+       "zh": "Glass",
+       "en": "Glass",
+       "ru": "Glass"
+      },
+      {
+       "code": "plush",
+       "zh": "Plush",
+       "en": "Plush",
+       "ru": "Plush"
+      },
+      {
+       "code": "cotton",
+       "zh": "Cotton",
+       "en": "Cotton",
+       "ru": "Cotton"
+      },
+      {
+       "code": "polyester",
+       "zh": "Polyester",
+       "en": "Polyester",
+       "ru": "Polyester"
+      },
+      {
+       "code": "leather",
+       "zh": "Leather",
+       "en": "Leather",
+       "ru": "Leather"
+      },
+      {
+       "code": "paper",
+       "zh": "Paper",
+       "en": "Paper",
+       "ru": "Paper"
+      }
+     ],
+     "l": {
+      "en": "Material",
+      "ru": "Material"
+     }
+    },
+    "color": {
+     "type": "enum",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "as_ref",
+       "zh": "Colors per reference image",
+       "en": "As in the reference",
+       "ru": "As per sample"
+      },
+      {
+       "code": "pantone",
+       "zh": "Pantone color code",
+       "en": "Pantone numbers",
+       "ru": "Per Pantone"
+      },
+      {
+       "code": "multi",
+       "zh": "Provide several color options",
+       "en": "Several colourways",
+       "ru": "Multiple colors"
+      },
+      {
+       "code": "tbd",
+       "zh": "TBD",
+       "en": "To be decided",
+       "ru": "Undecided"
+      }
+     ],
+     "l": {
+      "en": "Colour",
+      "ru": "Color"
+     }
+    },
+    "logo": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "None"
+      },
+      {
+       "code": "print",
+       "zh": "Silk screen / pad printing",
+       "en": "Screen / pad print",
+       "ru": "Silk screen / pad printing"
+      },
+      {
+       "code": "emb",
+       "zh": "Embroidery",
+       "en": "Embroidery",
+       "ru": "Embroidery"
+      },
+      {
+       "code": "laser",
+       "zh": "Laser",
+       "en": "Laser",
+       "ru": "Laser"
+      },
+      {
+       "code": "foil",
+       "zh": "Hot Stamping",
+       "en": "Foil",
+       "ru": "Embossing / debossing"
+      },
+      {
+       "code": "label",
+       "zh": "Woven label / tag",
+       "en": "Woven label",
+       "ru": "Woven label"
+      },
+      {
+       "code": "pack",
+       "zh": "Print on packaging only",
+       "en": "Packaging only",
+       "ru": "On packaging only"
+      }
+     ],
+     "l": {
+      "en": "Logo / branding",
+      "ru": "Logo"
+     }
+    },
+    "packaging": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No packaging",
+       "en": "None",
+       "ru": "No packaging"
+      },
+      {
+       "code": "opp",
+       "zh": "Clear bag",
+       "en": "Clear bag",
+       "ru": "Clear bag"
+      },
+      {
+       "code": "header",
+       "zh": "Hang tag",
+       "en": "Header card",
+       "ru": "Hang card"
+      },
+      {
+       "code": "color_box",
+       "zh": "Color Box",
+       "en": "Printed box",
+       "ru": "Color box"
+      },
+      {
+       "code": "window_box",
+       "zh": "Window box",
+       "en": "Window box",
+       "ru": "Window box"
+      },
+      {
+       "code": "kraft",
+       "zh": "Kraft paper box",
+       "en": "Kraft box",
+       "ru": "Kraft box"
+      },
+      {
+       "code": "gift_box",
+       "zh": "gift box",
+       "en": "Gift box",
+       "ru": "Gift box"
+      },
+      {
+       "code": "mailer",
+       "zh": "Mailer box",
+       "en": "Mailer box",
+       "ru": "Mailer box"
+      }
+     ],
+     "l": {
+      "en": "Retail packaging",
+      "ru": "Packaging"
+     }
+    },
+    "carton": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Carton & marks",
+      "ru": "Carton & shipping marks"
+     }
+    },
+    "labels": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "barcode",
+       "zh": "Barcode (UPC / EAN)",
+       "en": "Barcode (UPC/EAN)",
+       "ru": "Barcode"
+      },
+      {
+       "code": "care",
+       "zh": "Wash label",
+       "en": "Care label",
+       "ru": "Care label"
+      },
+      {
+       "code": "warning",
+       "zh": "Warning label",
+       "en": "Warning label",
+       "ru": "Warning"
+      },
+      {
+       "code": "origin",
+       "zh": "Country of origin label",
+       "en": "Country of origin",
+       "ru": "Country of origin"
+      },
+      {
+       "code": "manual",
+       "zh": "User Manual",
+       "en": "Manual",
+       "ru": "Instruction"
+      },
+      {
+       "code": "tracking",
+       "zh": "Tracking label (CPSIA)",
+       "en": "Tracking label (CPSIA)",
+       "ru": "CPSIA marking"
+      }
+     ],
+     "l": {
+      "en": "Labels / barcode",
+      "ru": "Labels / barcode"
+     }
+    },
+    "certs": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "Not needed"
+      },
+      {
+       "code": "cpc",
+       "zh": "CPC / CPSIA",
+       "en": "CPC / CPSIA",
+       "ru": "CPC / CPSIA"
+      },
+      {
+       "code": "astm",
+       "zh": "ASTM F963",
+       "en": "ASTM F963",
+       "ru": "ASTM F963"
+      },
+      {
+       "code": "en71",
+       "zh": "EN71",
+       "en": "EN71",
+       "ru": "EN71"
+      },
+      {
+       "code": "ce",
+       "zh": "CE",
+       "en": "CE",
+       "ru": "CE"
+      },
+      {
+       "code": "ukca",
+       "zh": "UKCA",
+       "en": "UKCA",
+       "ru": "UKCA"
+      },
+      {
+       "code": "fcc",
+       "zh": "FCC",
+       "en": "FCC",
+       "ru": "FCC"
+      },
+      {
+       "code": "rohs",
+       "zh": "RoHS",
+       "en": "RoHS",
+       "ru": "RoHS"
+      },
+      {
+       "code": "reach",
+       "zh": "REACH",
+       "en": "REACH",
+       "ru": "REACH"
+      },
+      {
+       "code": "fda",
+       "zh": "FDA food contact",
+       "en": "FDA food contact",
+       "ru": "FDA food contact"
+      },
+      {
+       "code": "lfgb",
+       "zh": "LFGB",
+       "en": "LFGB",
+       "ru": "LFGB"
+      },
+      {
+       "code": "eac",
+       "zh": "EAC",
+       "en": "EAC",
+       "ru": "EAC"
+      },
+      {
+       "code": "ccc",
+       "zh": "CCC",
+       "en": "CCC",
+       "ru": "CCC"
+      },
+      {
+       "code": "pse",
+       "zh": "PSE",
+       "en": "PSE",
+       "ru": "PSE"
+      },
+      {
+       "code": "kc",
+       "zh": "KC",
+       "en": "KC",
+       "ru": "KC"
+      },
+      {
+       "code": "un383",
+       "zh": "UN38.3",
+       "en": "UN38.3",
+       "ru": "UN38.3"
+      },
+      {
+       "code": "msds",
+       "zh": "MSDS",
+       "en": "MSDS",
+       "ru": "MSDS"
+      },
+      {
+       "code": "prop65",
+       "zh": "California Prop 65",
+       "en": "Prop 65",
+       "ru": "Prop 65"
+      }
+     ],
+     "l": {
+      "en": "Certifications",
+      "ru": "Certifications"
+     }
+    },
+    "ip": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "own",
+       "zh": "My own design",
+       "en": "My own design",
+       "ru": "My own design"
+      },
+      {
+       "code": "licensed",
+       "zh": "Authorized",
+       "en": "Licensed",
+       "ru": "Licensed"
+      },
+      {
+       "code": "unsure",
+       "zh": "Not sure",
+       "en": "Not sure",
+       "ru": "Not sure"
+      },
+      {
+       "code": "na",
+       "zh": "Not applicable",
+       "en": "Not applicable",
+       "ru": "Not applicable"
+      }
+     ],
+     "l": {
+      "en": "IP / licence",
+      "ru": "Rights / license"
+     }
+    },
+    "samples": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Samples",
+      "ru": "Samples"
+     }
+    },
+    "qc": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "aql",
+       "zh": "Third-party inspection (AQL 2.5 / 4.0)",
+       "en": "Third-party inspection (AQL 2.5/4.0)",
+       "ru": "Inspection (AQL 2.5/4.0)"
+      },
+      {
+       "code": "factory",
+       "zh": "Factory self-inspection",
+       "en": "Factory self-check",
+       "ru": "Factory self-inspection"
+      },
+      {
+       "code": "photo",
+       "zh": "Acceptance based on photos / videos",
+       "en": "Photo / video check",
+       "ru": "Photo/video inspection"
+      },
+      {
+       "code": "none",
+       "zh": "No inspection",
+       "en": "No inspection",
+       "ru": "No inspection"
+      }
+     ],
+     "l": {
+      "en": "Quality check",
+      "ru": "Quality control"
+     }
+    },
+    "quantity": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Quantity",
+      "ru": "Quantity"
+     }
+    },
+    "target_price": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Target price / budget",
+      "ru": "Target price / budget"
+     }
+    },
+    "payment": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "escrow_30_70",
+       "zh": "Platform escrow: 30% deposit, 70% balance payment",
+       "en": "Escrow: 30% deposit, 70% balance",
+       "ru": "Escrow: 30% / 70%"
+      },
+      {
+       "code": "escrow_full",
+       "zh": "Platform escrow: full payment, released after delivery",
+       "en": "Escrow: full, released on delivery",
+       "ru": "Escrow: 100% after delivery"
+      },
+      {
+       "code": "other",
+       "zh": "Other",
+       "en": "Other",
+       "ru": "Other"
+      }
+     ],
+     "l": {
+      "en": "Payment",
+      "ru": "Payment"
+     }
+    },
+    "tooling": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No tooling needed",
+       "en": "No tooling",
+       "ru": "No tooling"
+      },
+      {
+       "code": "existing",
+       "zh": "Use existing / off-the-shelf mold",
+       "en": "Existing mould",
+       "ru": "Existing mold"
+      },
+      {
+       "code": "new",
+       "zh": "New tooling",
+       "en": "New mould",
+       "ru": "New mold"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone mold casting",
+       "en": "Silicone mould",
+       "ru": "Silicone mold"
+      },
+      {
+       "code": "unsure",
+       "zh": "Factory recommendation needed",
+       "en": "Factory to advise",
+       "ru": "As advised by the factory"
+      }
+     ],
+     "l": {
+      "en": "Tooling",
+      "ru": "Tooling"
+     }
+    },
+    "deadline": {
+     "type": "date",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Needed by",
+      "ru": "Lead time"
+     }
+    },
+    "timeline": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Timeline",
+      "ru": "Schedule"
+     }
+    },
+    "ship_to": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Deliver to",
+      "ru": "Where to deliver"
+     }
+    },
+    "incoterm": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "EXW",
+       "zh": "EXW (Ex Works)",
+       "en": "EXW",
+       "ru": "EXW"
+      },
+      {
+       "code": "FOB",
+       "zh": "FOB (loaded at Chinese port)",
+       "en": "FOB",
+       "ru": "FOB"
+      },
+      {
+       "code": "CIF",
+       "zh": "CIF (to destination port)",
+       "en": "CIF",
+       "ru": "CIF"
+      },
+      {
+       "code": "DAP",
+       "zh": "DAP (delivered to door, tax excluded)",
+       "en": "DAP",
+       "ru": "DAP"
+      },
+      {
+       "code": "DDP",
+       "zh": "DDP (delivered to door, tax included)",
+       "en": "DDP",
+       "ru": "DDP"
+      }
+     ],
+     "l": {
+      "en": "Incoterm",
+      "ru": "Incoterms"
+     }
+    },
+    "shipping": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "sea",
+       "zh": "Ocean freight",
+       "en": "Sea",
+       "ru": "By sea"
+      },
+      {
+       "code": "air",
+       "zh": "Air freight",
+       "en": "Air",
+       "ru": "By air"
+      },
+      {
+       "code": "express",
+       "zh": "Express",
+       "en": "Express",
+       "ru": "By express"
+      },
+      {
+       "code": "rail",
+       "zh": "Rail freight",
+       "en": "Rail",
+       "ru": "By rail"
+      },
+      {
+       "code": "pickup",
+       "zh": "Self-pickup",
+       "en": "Pick-up",
+       "ru": "Self-pickup"
+      }
+     ],
+     "l": {
+      "en": "Shipping",
+      "ru": "Delivery"
+     }
+    },
+    "hs_code": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "barcode": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "supplier_req": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "direct",
+       "zh": "Direct from factory",
+       "en": "Direct factory",
+       "ru": "Direct factory"
+      },
+      {
+       "code": "export",
+       "zh": "Export experience",
+       "en": "Export experience",
+       "ru": "Export experience"
+      },
+      {
+       "code": "certs",
+       "zh": "Relevant certifications",
+       "en": "Has the certifications",
+       "ru": "Certifications available"
+      },
+      {
+       "code": "small",
+       "zh": "Accepts small orders",
+       "en": "Accepts small orders",
+       "ru": "Small batches"
+      },
+      {
+       "code": "oem",
+       "zh": "Customization / OEM available",
+       "en": "Custom / OEM",
+       "ru": "Custom / OEM"
+      }
+     ],
+     "l": {
+      "en": "Supplier requirements",
+      "ru": "Factory requirements"
+     }
+    },
+    "known_supplier": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Named supplier",
+      "ru": "Specific factory"
+     }
+    },
+    "defects": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Defects",
+      "ru": "Defects"
+     }
+    },
+    "ownership": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "nda",
+       "zh": "Signs NDA",
+       "en": "NDA",
+       "ru": "NDA"
+      },
+      {
+       "code": "design",
+       "zh": "Design belongs to me",
+       "en": "Design is mine",
+       "ru": "My design"
+      },
+      {
+       "code": "mould",
+       "zh": "Mold belongs to me",
+       "en": "Mould is mine",
+       "ru": "My mold"
+      },
+      {
+       "code": "exclusive",
+       "zh": "Exclusivity",
+       "en": "Exclusive",
+       "ru": "Exclusive rights"
+      }
+     ],
+     "l": {
+      "en": "NDA & ownership",
+      "ru": "NDA and IP rights"
+     }
+    },
+    "decider": {
+     "type": "text",
+     "max": 40,
+     "options": null,
+     "l": {
+      "en": "Decision maker",
+      "ru": "Who makes the decision"
+     }
+    },
+    "fabric": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "short_plush",
+       "zh": "Short plush",
+       "en": "Short plush",
+       "ru": "Short plush"
+      },
+      {
+       "code": "long_plush",
+       "zh": "Plush",
+       "en": "Long plush",
+       "ru": "Long plush"
+      },
+      {
+       "code": "minky",
+       "zh": "Crystal super-soft",
+       "en": "Minky",
+       "ru": "Minky"
+      },
+      {
+       "code": "cotton",
+       "zh": "Cotton",
+       "en": "Cotton",
+       "ru": "Cotton"
+      },
+      {
+       "code": "linen",
+       "zh": "Linen",
+       "en": "Linen",
+       "ru": "Linen"
+      },
+      {
+       "code": "polyester",
+       "zh": "Polyester",
+       "en": "Polyester",
+       "ru": "Polyester"
+      },
+      {
+       "code": "knit",
+       "zh": "Knit",
+       "en": "Knit",
+       "ru": "Knit"
+      },
+      {
+       "code": "denim",
+       "zh": "Denim",
+       "en": "Denim",
+       "ru": "Denim"
+      }
+     ],
+     "l": {
+      "en": "Fabric",
+      "ru": "Fabric"
+     }
+    },
+    "eyes": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "embroidered",
+       "zh": "Embroidered eyes",
+       "en": "Embroidered",
+       "ru": "Embroidered"
+      },
+      {
+       "code": "safety",
+       "zh": "Safety eyes.",
+       "en": "Safety eyes",
+       "ru": "Safety eyes"
+      },
+      {
+       "code": "printed",
+       "zh": "Printing",
+       "en": "Printed",
+       "ru": "Printed"
+      }
+     ],
+     "l": {
+      "en": "Eyes",
+      "ru": "Eyes"
+     }
+    },
+    "filling": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "pp",
+       "zh": "PP cotton",
+       "en": "PP fibre",
+       "ru": "Polyester fiberfill"
+      },
+      {
+       "code": "memory",
+       "zh": "Memory foam",
+       "en": "Memory foam",
+       "ru": "Memory foam"
+      },
+      {
+       "code": "pellets",
+       "zh": "Beads",
+       "en": "Pellets",
+       "ru": "Granules"
+      },
+      {
+       "code": "mixed",
+       "zh": "Blend",
+       "en": "Mixed",
+       "ru": "Mixed"
+      }
+     ],
+     "l": {
+      "en": "Filling",
+      "ru": "Padding"
+     }
+    }
+   },
+   "brief": {
+    "total": 24,
+    "confirmed": 23,
+    "todo": [
+     "logo"
+    ],
+    "proposals": [
+     "payment"
+    ],
+    "lines_todo": [],
+    "can_signoff": false,
+    "signoff": null
+   }
+  },
+  "items": [
+   {
+    "id": "it_fcf4tvxo",
+    "kind": "image",
+    "author": "owner",
+    "name": "competitor_squishmallow_amazon_fr.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "- Material type: Screenshot of an Amazon.fr product page, with product photos of a plush toy.\n- Main object shown: 1 pink unicorn plush (Squishmallow-style), round chubby body, white belly, white muzzle, black eyes with lashes, pink cheeks, iridescent pink horn, pastel pink/purple/blue mane and tail.\n- Useful information:\n  - Category: ultra-soft plush toy\n  - Product name: Squishmallow 16 inch (40 cm) - Peluche Ultra Douce - Licorne Rose\n  - Size: 16 inch / 40 cm\n  - Color: pink unicorn; filter offers other color options\n  - Brand: Squishmallow\n  - Price: €19.99, VAT included\n  - Rating: 4.7 stars, 12,847 reviews\n  - Stock: only 7 units left\n  - Delivery to Paris 75001; standard delivery Wed 21 May, accelerated delivery Sat 16 May\n  - Search term: \"squishmallow 16 inch unicorn\"\n  - Quantity requested: unclear",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_nd9pp9nr",
+    "kind": "image",
+    "author": "owner",
+    "name": "competitor_mr_donothing_flatlay.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "- Material type: Lifestyle product photo showing 4 main items on a light wood table; main subject is a plush doll.\n- Objects:\n  1. Off-white linen/cotton humanoid plush doll: round featureless head, two small black dot eyes, no mouth; simple rounded arms/legs, visible stitched seams, soft stuffed.\n  2. Clear glass of iced milk coffee/tea with ice cubes, on round light wood coaster.\n  3. Partial off-white canvas tote bag.\n  4. Partial printed café magazine/book.\n- Useful details:\n  - Category: Stuffed plush character toy, matching branded drinkware/merch.\n  - Color: Natural unbleached off-white, black print, light wood, coffee beige.\n  - Texture: Woven slubbed linen-like fabric; canvas; clear glass; smooth wood.\n  - Text/logo: Glass printed “Mr.Donothing” plus simple line logo of the same slouched character; tote repeats the logo and vertical “Mr.Donothing”; book shows “KERN…” and “A Delicious Day”.\n  - Structure: Minimal seamed body, separate stuffed limbs, flat neutral face.\n  - Dimensions: Not marked; unclear.\n  - Quantity shown: 1 doll, 1 glass, 1 coaster, 1 tote, 1 book.\n  - Model/spec requirements: Not stated; unclear.",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_pc3996ax",
+    "kind": "image",
+    "author": "owner",
+    "name": "competitor_doux_amis_weighted_unboxing.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "- Material type: Product photo (lifestyle shot)\n- Item shown: 1 weighted plush toy, viewed from the back; face not visible. It is a soft lavender-purple rounded chubby figure with two small stubby side protrusions (ears/arms), gathered stitched seam at its rounded base, short smooth plush fabric. A person holds it over a bed with white bedding.\n- Useful information:\n  - Category: Weighted plush / stuffed toy\n  - Color: Solid light lavender purple\n  - Structure: Bulbous round body, two small padded side lobes, radial closing seam at bottom\n  - Material: Soft short-pile plush; weighted filling implied, exact filling material unclear\n  - Text on image: \"Is this weighted plush worth €45?\"\n  - Reference price: €45\n  - Dimensions: Not specified\n  - Quantity, model, brand/logo: Not shown / unclear\n  - Front design, facial features: Not visible",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_musnpqya",
+    "kind": "image",
+    "author": "owner",
+    "name": "pinterest_pastel_plush_desk_aesthetic.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "- Material type: Lifestyle product photo of a plush toy, with desk props in background.\n- Main subject: 1 character, a round chubby lavender purple fluffy plush bear/sheep-like animal, it is the protagonist.\n- Plush details: Curly fuzzy light purple fur; smoother pale lavender oval face panel; small round pom-pom ears, arms, feet; dark purple embroidered dot eyes, small nose, gentle curved smile; no clothing/accessories.\n- Category: Stuffed soft plush toy / decorative desk doll.\n- Color: Mainly pastel lavender purple, face is lighter pale lilac, facial embroidery dark purple.\n- Structure: Rounded egg-shaped body, 2 ears, 2 short arms, 2 short feet, seated design.\n- Background props (not part of product): Silver Apple laptop, lit cream candle, dried pink/purple/white flower bouquet, white desk.\n- Text/logo: Apple logo visible on laptop; no text/logo on plush.\n- Size, material specs, quantity, model number, custom requirements: Not shown / unclear.\n- OCR detected irrelevant character: \"cross\"",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_fgyvoy6a",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Rendering · Draft 1",
+    "text": "",
+    "url": "",
+    "status": "replaced",
+    "reading": "Rendered preview generated by your agent (for reference, not actual factory photos): Original character plush toy named \"Dodo\": a sleeping cloud-creature, round puffy cloud-shaped body sitting upright, four very short stubby limbs (~4 cm each), a smooth white oval belly panel, tiny rounded cloud-lobe ears on top. Face is fully embroidered (no plastic parts): two closed sleeping eye arcs (curved lines like upside-down U) and a tiny gentle smile, dark lavender thread. Lavender minky super-soft short-pile fabric in Pantone 7451 C pastel lavender. Weighted flat base so it sits stably alone. Seated height 22 cm, width ~18 cm. Cute premium designer-toy aesthetic, faithful fixed proportions, centered face with strict symmetry. Clean white background, product render, soft studio light.",
+    "meta": {
+     "draft": true,
+     "round": 1,
+     "group": "g_gpezlfh5",
+     "review": "revise",
+     "note": "Je ne peux pas valider cette V1 : la description du rendu est tronquée ('four very short...') et je ne vois pas les points critiques. Merci de me fournir :\n\n1. Vues complètes : de face, de profil, de dos, et une vue de détail du visage en gros plan.\n2. Forme du corps : silhouette de nuage avec des bosses arrondies, pas un cercle parfait — le corps doit faire 22 cm de haut en position assise, ~18 cm de large.\n3. Visage : yeux en arcs fermés brodés (pas d'yeux ouverts, pas de plastique), petit sourire discret, expression endormie/détendue. Montrez-moi le placement exact avec les tolérances ±2 mm",
+     "style": "render",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_hodrenms",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Colorway · Draft 2",
+    "text": "",
+    "url": "",
+    "status": "replaced",
+    "reading": "Your agent's colorway proposal (mockup, not a real factory photo): Two colorway boards of the same original plush character \"Dodo\", a sleeping cloud-creature, shown as identical front-view seated plush figures side by side on a clean white background, each labeled. Character design (identical in both): puffy cloud-shaped body with rounded cloud lobes (not a perfect circle), seated 22 cm high × ~18 cm wide, slight flat bottom from a 120 g weighted glass-microbead inner pouch so it sits alone, four very short thick stubby limbs (~4 cm) in body fabric, tiny rounded cloud-lobe ears, fully embroidered face with closed sleeping eye arcs and a tiny discreet smile (no plastic eyes), and a smooth crisp-edged droplet/oval bright-white belly panel. Short-pile matte minky, velvety, not shiny, not long fur. Colorway A \"Lavande\": body Pantone 7451 C soft lavender. Colorway B \"Pêche\": body Pantone 489 C soft peach. Both: belly panel Pantone 11-0601 TCX Bright White (vivid pure white, not off-white/ecru), embroidery in matching muted dark tone. Keep proportions identical between the two figures and do not alter the character shape. Realistic plush prototype rendering, soft even lighting.",
+    "meta": {
+     "draft": true,
+     "round": 2,
+     "group": "g_gpezlfh5",
+     "review": "revise",
+     "note": "Planche coloris : (1) vérifiez que le corps correspond bien au Pantone 7451 C (lavande doux, pas trop violet ni trop gris) et le second au Pantone 489 C (pêche pâle, pas orange) — fournissez des pastilles Pantone posées à côté du corps sur la planche pour comparaison ; (2) le ventre en Bright White 11-0601 TCX doit être identique sur les deux coloris ; (3) précisez la couleur du fil de broderie sur chaque coloris (je penche gris foncé plutôt que noir pur — montrez les deux options en gros plan) ; (4) les deux planches doivent montrer le produit dans sa boîte kraft avec fenêtre + papier de soie",
+     "style": "colorways",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_blovb8gk",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Multi-angle design draft · Draft 2",
+    "text": "",
+    "url": "",
+    "status": "replaced",
+    "reading": "Multi-angle design draft generated by your agent (illustrative, not actual factory photos): Production multi-view sheet of \"Dodo\", an original sleeping cloud-creature plush toy (NOT a generic cloud, NOT a perfect circle). Show FOUR views on one clean white sheet: front, side profile, back, and a large close-up detail of the face. Seated height 22 cm, width ~18 cm. Body: puffy cloud silhouette with several rounded cloud lobes/bumps along the top and sides, chubby seated body with a very slight flat area at the bottom where the weighted bead pouch sits, so it sits upright on its own. Four VERY short stubby limbs (~4 cm each), thick and rounded, in the same minky as the body — no long ears, no dangling arms. Two tiny rounded cloud-lobe ears on top. Face fully embroidered, zero plastic parts: two closed sleeping eye arcs (gentle downward curved lines like upside-down U / ∩ shape), a tiny discreet stitched smile, calm sleepy relaxed expression. Smooth white belly panel on the front: droplet or rounded-oval shape, crisp clean edge without puckers, in vivid bright white. Fabric: short-pile minky with a matte velvety \"short velvet\" look — not shiny, not long fluffy fur. This sheet in LAVENDER colorway: body Pantone 7451 C lavender, belly Pantone 11-0601 TCX Bright White (pure bright white, not cream/ecru). Soft studio lighting, realistic plush prototype look, proportions must stay exactly as described (do not elongate or over-round). Include subtle annotation marks on the face close-up indicating eye placement tolerance ±2 mm and mouth ±1.5 mm, and embroidery stitch pitch ~0.4 mm; mark the woven side-seam label position on the side view.",
+    "meta": {
+     "draft": true,
+     "round": 2,
+     "group": "g_gpezlfh5",
+     "review": "revise",
+     "note": "À vérifier sur la planche multivues : (1) les proportions doivent rester celles de Dodo — silhouette nuage non circulaire, corps arrondi mais avec les lobes du nuage, membres très courts (~4 cm), position assise stable ; (2) les yeux sont des arcs fermés brodés (pas de points, pas d'yeux ouverts) avec un petit sourire — montrez une vue de gros plan avec les cotations de tolérance (écart inter-yeux ±2 mm, décalage bouche ±1,5 mm) ; (3) le panneau de ventre blanc doit être visible en vue de face ET indiqué en vue de profil (forme, limite de la couture) ; (4) vue de dos : préciser l'emplacement e",
+     "style": "views",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_k8jqntc8",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Colorway · Draft 3",
+    "text": "",
+    "url": "",
+    "status": "replaced",
+    "reading": "Colorway generated by your agent (illustrative, not a real factory photo): Colorway board V3 of \"Dodo\", an original sleeping cloud-creature plush, shown as two identical seated plush figures side by side on a clean white sheet, each inside its own kraft window box with printed tissue paper visible (premium unboxing look). Figure 1: body in soft lavender matched to Pantone 7451 C (gentle lavender, not too violet, not grey). Figure 2: body in pale peach matched to Pantone 489 C (pale peach, not orange). Both: identical smooth white oval belly panel in Pantone Bright White 11-0601 TCX (pure white, not cream). Place a physical-style Pantone color chip swatch directly next to each body and next to each belly with the Pantone codes labeled for visual comparison. Face: embroidered closed eye arcs and tiny smile; show TWO embroidery thread options per colorway in small face close-up insets — dark charcoal grey thread (preferred) vs pure black thread — labeled. Fabric rendered as short-pile matte minky, flat and non-shiny, with subtle short nap texture. Cloud-lobe silhouette, four ~40 mm stubby limbs, stable seated pose. Labels: \"7451 C ×300\" and \"489 C ×200\". Production color approval board, neutral soft lighting, no lifestyle clutter.",
+    "meta": {
+     "draft": true,
+     "round": 3,
+     "group": "g_gpezlfh5",
+     "review": "revise",
+     "note": "Avant validation de la planche coloris, merci de fournir : (1) gros plans HD des deux peluches pour juger la main du minky ras mat et la régularité du poil ; (2) pastilles Pantone 7451 C et 489 C posées DIRECTEMENT sur le tissu (pas sur fond blanc) avec référence numérotée, car la teinte perçue change selon le support ; (3) le ventre 11-0601 TCX Bright White doit apparaître clairement sur les DEUX coloris avec sa limite de panneau — je ne le distingue pas ; (4) comparatif fil gris foncé vs fil noir pour les arcs des yeux ET le sourire, en gros plan, car le choix n'est pas encore tranché ; (5) ",
+     "style": "colorways",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_pocbeq0d",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Multi-angle design draft · Draft 3",
+    "text": "",
+    "url": "",
+    "status": "replaced",
+    "reading": "Multi-angle design sheet generated by your agent (illustrative, not actual factory photos): Production multi-view sheet V3 of \"Dodo\", an original sleeping cloud-creature plush (NOT a generic cloud, NOT a perfect circle). Clean white technical sheet, four views: front, side profile, back, and a large close-up of the face. Keep Dodo's exact proportions: puffy cloud silhouette with visible rounded cloud lobes on top and sides, rounded but non-circular body, stable seated pose, FOUR very short stubby limbs ~40 mm each, tiny rounded cloud-lobe ears. Smooth white oval belly panel clearly visible on front AND its shape/seam boundary indicated with a dashed line on the side profile. Face: fully embroidered closed sleeping eye arcs (curved lines, NOT dots, NOT open eyes) and a tiny discreet smile, sleepy relaxed expression; no plastic parts. Face close-up must show dimension callouts: inter-eye distance tolerance ±2 mm, mouth position tolerance ±1.5 mm, stitch pitch ~0.4 mm. Back view: show a small woven label in the left side seam with an explicit height dimension from the base (60 mm). Side/bottom detail: slightly flattened bottom of the weighted bead pouch with a clean discreet seam line, flat and neat, no lumps or bulges. Add a dimensioned view with overall callouts: seated height 220 mm, width ~180 mm, depth ~180 mm, limbs 40 mm. Short-pile matte minky look (flat, non-shiny). Soft lavender body (Pantone 7451 C), bright white belly. Production design sheet, annotated line arrows, no marketing scenery.",
+    "meta": {
+     "draft": true,
+     "round": 3,
+     "group": "g_gpezlfh5",
+     "review": "revise",
+     "note": "Commentaires sur la multivues V3 : (1) ajouter une vue de DESSOUS montrant la poche de lestage (couture, aplat du fond, discrétion de la ligne) et une vue de 3/4 arrière ; (2) sur le gros plan visage, coter explicitement : longueur et rayon des arcs, écart entre yeux avec la cote nominale et ±2 mm, décalage bouche ±1,5 mm, distance yeux/bouche ; (3) confirmer en profil que le ventre blanc est bien un PANNEAU rapporté (couture visible nette, pas une simple couleur imprimée) et montrer la limite de la pièce ; (4) les 4 membres de 40 mm doivent être cotés sur les vues où ils apparaissent, avec le",
+     "style": "views",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_n7upwvtq",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Color scheme · Draft 4",
+    "text": "",
+    "url": "",
+    "status": "draft",
+    "reading": "The colorway generated by your agent (illustrative, not a real factory photo): Colorway board V4 of \"Dodo\", an original sleeping cloud-creature plush (puffy non-circular cloud silhouette, seated, four 40 mm stubby limbs, tiny cloud ears, white oval droplet belly panel). Two identical figures side by side: Figure 1 body soft lavender matched to Pantone 7451 C; Figure 2 body pale peach matched to Pantone 489 C (pale peach, not orange).\n\nFor EACH figure include:\n1. HD macro close-up inset of the body fabric showing the short matte minky pile hand and pile regularity/nap.\n2. A physical numbered Pantone chip (7451 C on lavender, 489 C on peach) laid DIRECTLY ON the minky fabric surface (not on white background), with the Pantone reference number printed beside it.\n3. The belly panel in Bright White 11-0601 TCX clearly visible on BOTH figures, with the panel seam boundary clearly delineated; add a small white TCX chip on the belly fabric.\n4. A macro close-up comparison strip: dark grey thread vs pure black thread for BOTH the closed eye arcs AND the smile, shown as actual stitch swatches on the body fabric.\n5. Each plush shown inside its kraft window box with printed tissue paper: clearly show window size and orientation, hang tag placement position, and logo legibility area on the box.\n\nAdd a small note printed on the board: \"Rendu écran — la validation couleur nécessite un lab dip physique sur le minky de production\". Clean premium layout, numbered labels.",
+    "meta": {
+     "draft": true,
+     "round": 4,
+     "group": "g_gpezlfh5",
+     "review": "revise",
+     "note": "V4 à vérifier point par point avant tout « Use this » : (1) les pastilles Pantone 7451 C et 489 C doivent être montrées POSÉES SUR le minky, pas sur fond blanc — rendu écran seulement, je ne valide la couleur qu'après lab dip physique physique dans les deux tonalités de lumière (jour 6500K et lumière chaude 2700K) ; (2) le ventre doit être en 11-0601 TCX Bright White sur les DEUX coloris, pas un blanc cassé sur la version pêche ; (3) je veux voir le gros plan de texture du minky (sens du poil, brillance mat, pas d'effet velours brillant) ; (4) montrer le fil gris foncé ET le fil noir sur un mê",
+     "style": "colorways",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_2wrdeus",
+    "kind": "generated",
+    "author": "agent",
+    "name": "Multi-angle design draft · Draft 4",
+    "text": "",
+    "url": "",
+    "status": "draft",
+    "reading": "Multi-angle design draft generated by your agent (illustrative, not actual factory photos): Production multi-view sheet V4 of \"Dodo\", an original sleeping cloud-creature plush toy (NOT a perfect circle — puffy cloud silhouette with distinct rounded lobes, seated upright). Clean white technical sheet with SIX views: (1) front, (2) side profile, (3) back, (4) 3/4 rear view, (5) BOTTOM view showing the weighted pouch area — flattened base with a discreet stitched pouch line, show the seam and how subtle the line is, (6) large HD close-up of the face.\n\nKeep Dodo's exact locked proportions: seated height 220 mm, width ~180 mm, four very short stubby limbs each 40 mm (dimension every limb on every view where visible, with exact positions), tiny cloud-lobe ears, white oval droplet belly panel.\n\nFace close-up with explicit dimension callouts: arc length and arc radius of each closed embroidered eye, inter-eye gap with nominal value and ±2 mm tolerance, mouth offset ±1.5 mm, eye-to-mouth distance. Closed sleeping eye arcs + small discreet smile, fully embroidered, no plastic.\n\nSide profile: clearly show the white belly as a SEWN-ON APPLIQUÉ PANEL with a clean visible seam line and panel boundary (not printed colour).\n\nWoven label: point to exact location in side seam with dimension — height from base, which side.\n\nAdd a 1:1 scale reference / graduated ruler bar on the sheet. Short matte minky fabric texture visible. Technical annotation style, numbered labels.",
+    "meta": {
+     "draft": true,
+     "round": 4,
+     "group": "g_gpezlfh5",
+     "review": "revise",
+     "note": "Planche multivues V4 — corrections demandées : (1) l'échelle 1:1 doit être accompagnée d'un fichier PDF imprimable A3 avec traits de coupe, pas seulement une règle dessinée ; (2) cotation visage : je veux les cotes EXACTES en mm (pas seulement les tolérances ±2 mm / ±1,5 mm) : distance centre-à-centre des yeux, position verticale des yeux par rapport au sommet, largeur et position du sourire, décalage par rapport à l'axe médian — avec un schéma d'axes en croix ; (3) vue de dessous de la poche de lestage : montrer le contour de la poche, sa position (distance aux coutures), le type de surpiqûre",
+     "style": "views",
+     "stl": false,
+     "preview": false,
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 139,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Bonjour ! Je développe ma propre peluche — un petit nuage tout rond, tissu minky lavande, yeux brodés (pas de pièces plastiques), fond lesté avec des microbilles. J'ai des captures d'écran de ce qui existe sur le marché mais mon design est original. Est-ce que vous pouvez me trouver une usine qui fait du plush haut de gamme ? J'ai besoin de détails sur les tissus, la densité de remplissage, les certifications EN 71… je veux tout comprendre avant de lancer la production.",
+    "meta": {},
+    "created_at": 1796139111769
+   },
+   {
+    "seq": 166,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Bonjour ! J’ai bien reçu vos 4 captures (Squishmallow 40 cm à 19,99 €, la peluche lestée lavande à 45 €, le style pastel Pinterest, et M. Donothing) et noté votre cahier des charges : nuage rond, minky lavande, yeux brodés, base lestée en microbilles, design 100 % original, vente visée UE donc EN 71-1/2/3 + CE + REACH. Avant de lancer les recherches d’usines premium, j’ai besoin de 3 décisions : la taille (20, 30 ou 40 cm ?), la quantité du premier lot (300, 1 000 ou 3 000 pièces — ça change beaucoup le prix), et le poids visé pour la base lestée (je peux vous proposer un ratio standard si vous n’avez pas de préférence). Dès que vous validez, je vous sors un rendu couleur du nuage et une fiche technique complète (minky, densité du rembourrage, billes, coutures) avant de contacter les usines.",
+    "meta": {},
+    "created_at": 1796139360698
+   },
+   {
+    "seq": 168,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Bonjour, merci pour la récap ! Deux petites corrections importantes avant tout :\n\n• Ce n'est pas un « nuage » générique, c'est Dodo, un personnage original (créature-nuage endormie, membres courts, visage brodé, base lestée). Le design doit rester fidèle à mes proportions — je ne veux pas que l'usine les modifie.\n• J'avais déjà indiqué ces points dans mon brief initial :\n  – Taille : 22 cm de haut en position assise (~18 cm de large). Pas 20/30/40.\n  – Quantité 1er lot : 500 pièces au total = 300 lavande (Pantone 7451 C) + 200 pêche (Pantone 489 C). Si l'usine refuse le split de coloris à ce MOQ, je pars sur 500 lavande uniquement.\n  – Base lestée : ~120 g de microbilles de verre dans une poche cousue. Dites-moi le ratio standard que vous proposez, mais je veux que la peluche tienne assise seule sans basculer.\n\nAutres points à bien intégrer à la fiche technique :\n– Yeux : arcs fermés brodés (pas d'yeux plastiques !), petit sourire brodé, tolérance de positionnement très stricte (écart entre yeux ±2 mm, décalage bouche ±1,5 mm) — c'est non-négociable, j'ai déjà eu un lot raté là-dessus.\n– Minky super soft, panneau de ventre blanc, 4 membres courts d'environ 4 cm.\n– Étiquette tissée logo + marquage CE + âge « 0+ » dans la couture latérale.\n– Packaging : papier de soie imprimé + boîte kraft avec fenêtre + hang tag avec carte d'histoire du personnage.\n– Conformité EN 71-1/2/3, REACH SVHC, rapport de labo accrédité (SGS/BV/TÜV), et DDP Paris 11e.\n\nAvant de contacter les usines, j'aimerais voir : (1) votre rendu couleur, (2) la fiche technique complète avec densité de broderie, composition et grammage du minky, et (3) que vous me confirmiez qui fait les fichiers (je fournis logo vectorisé + design du packaging ; l'usine doit sortir le patron, le placement broderie et le plan de l'étiquette tissée). Je ne signe rien avant d'avoir validé un échantillon physique PP.",
+    "meta": {},
+    "created_at": 1796139407201
+   },
+   {
+    "seq": 180,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Draft 1 of the render is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_fgyvoy6a"
+     ],
+     "kind": "render"
+    },
+    "created_at": 1796139529317
+   },
+   {
+    "seq": 196,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Bonjour ! Tout est corrigé dans la fiche : Dodo (créature-nuage originale, pas un nuage générique), 22 cm assise / ~18 cm de large, 500 pièces (300 lavande 7451 C + 200 pêche 489 C, repli 500 lavande), 120 g de microbilles en poche cousue, broderie avec tolérances ±2 mm / ±1,5 mm, minky super soft, membres de 4 cm, ventre blanc, packaging et conformité EN71/REACH/CE, DDP Paris 11e.\n\nLe rendu couleur de Dodo est en cours de génération et arrivera dans la conversation dans quelques secondes : validez-le (ou demandez les modifs), et j'enchaîne avec la fiche technique complète — composition et grammage du minky, densité de broderie, ratio de lestage proposé — avant de contacter les usines. Côté fichiers, c'est noté : vous fournissez le logo vectorisé et le design du packaging ; l'usine produit le patron, le placement broderie et le plan de l'étiquette tissée.",
+    "meta": {},
+    "created_at": 1796139683882
+   },
+   {
+    "seq": 202,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Render · Draft 1 — please revise: I cannot approve this V1: the render description is cut off ('four very short...') and I cannot see the critical points. Please provide:\n\n1. Full views: front, side, back, and a close-up detail view of the face.\n2. Body shape: cloud silhouette with rounded bumps, not a perfect circle — the body must be 22 cm tall when seated, ~18 cm wide.\n3. Face: closed arc embroidered eyes (no open eyes, no plastic), small subtle smile, sleepy/relaxed expression. Show me the exact placement with ±2 mm / ±1.5 mm tolerances.\n4. Limbs: 4 very short (~4 cm), stubby limbs, in the same minky as the body — no long ears or dangling arms.\n5. White belly panel: teardrop or rounded oval shape, clean edge without wrinkles, bright white (Pantone 11-0601 TCX Bright White), not off-white/cream.\n6. Weighted base: the render must show Dodo sitting upright on its own, with a slight flattening at the bottom where the microbead pouch (120 g) is located.\n7. Color: show BOTH colorways separately — lavender Pantone 7451 C and peach Pantone 489 C — with the white belly on both.\n8. Texture: the minky must have a soft 'short-pile velvet' look, not shiny, no long plush.\n9. Proportions: I repeat, DO NOT change the character's proportions. If the factory suggests making it longer or rounding it differently, I refuse.\n\nAlso send me a swatch/sketch of the planned embroidery density (stitch length ~0.4 mm) and the exact location of the woven label on the side seam. I will not approve anything until I see the face and both colorways in detail.",
+    "meta": {
+     "review": "it_fgyvoy6a",
+     "action": "revise"
+    },
+    "created_at": 1796139736827
+   },
+   {
+    "seq": 210,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Draft 2 of the colourways is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_hodrenms"
+     ],
+     "kind": "colorways"
+    },
+    "created_at": 1796139792609
+   },
+   {
+    "seq": 211,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Draft 2 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_blovb8gk"
+     ],
+     "kind": "views"
+    },
+    "created_at": 1796139795398
+   },
+   {
+    "seq": 214,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Bonjour ! La fiche est à jour (silhouette nuage non circulaire, 22 cm assise, membres 4 cm, broderie ±2/±1,5 mm, deux coloris Pantone, ventre Bright White, minky ras mat, poche 120 g avec fond légèrement aplati, étiquette tissée en couture latérale).\n\nDeux nouveaux rendus sont en génération et arrivent dans quelques secondes : une planche multivues (face, profil, dos, gros plan visage avec annotations de tolérances et emplacement de l'étiquette) et une planche des deux coloris lavande 7451 C et pêche 489 C. Dites-moi si le visage et les proportions sont bons — ensuite je fais la fiche technique usine.",
+    "meta": {},
+    "created_at": 1796139823504
+   },
+   {
+    "seq": 222,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Multi-angle design draft · Draft 2 Revise: Please verify on the multi-view board: (1) proportions must stay true to Dodo — cloud silhouette, not circular; rounded body but with cloud lobes; very short limbs (~4 cm); stable sitting pose; (2) eyes are closed embroidered arcs (no dots, no open eyes) with a small smile — include a close-up view with tolerance callouts (eye spacing ±2 mm, mouth offset ±1.5 mm); (3) the white belly panel must be visible in the front view AND indicated in the side view (shape, seam boundary); (4) back view: specify the exact placement of the woven label in the side seam (height from the base); (5) side/bottom view: show the slightly flattened bottom of the weighted pouch and its seam line — I want it discreet and clean (no bulges like in the Doux Amis screenshot); (6) add a dimensioned view: 220 mm sitting height, ~180 mm width, 40 mm limbs. No factory \"simplification\" of the character; I will approve every deviation in writing.",
+    "meta": {
+     "review": "it_blovb8gk",
+     "action": "revise"
+    },
+    "created_at": 1796139884229
+   },
+   {
+    "seq": 223,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Colorway sheet · Draft 2 — revisions: Colorway sheet: (1) confirm the body matches Pantone 7451 C (soft lavender, not too purple or too grey) and the second one Pantone 489 C (pale peach, not orange) — provide Pantone swatches placed next to the body on the sheet for comparison; (2) the belly in Bright White 11-0601 TCX must be identical across both colorways; (3) specify the embroidery thread color on each colorway (I lean towards dark grey rather than pure black — show both options in close-up); (4) both sheets must show the product in its kraft box with window + tissue paper, to judge the premium feel; (5) the minky must be rendered with its short-pile matte look, not shiny. Fallback: if the 300/200 split is not accepted by the factory, I'll switch to 500 lavender — keep both colorways in the file for replenishment.",
+    "meta": {
+     "review": "it_hodrenms",
+     "action": "revise"
+    },
+    "created_at": 1796139884235
+   },
+   {
+    "seq": 224,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Merci, j'ai annoté les deux planches (détails dans mes commentaires). Deux points de process :\n\n• Tant que je n'ai pas validé les rendus, ne contactez aucune usine — et interdiction de laisser l'usine « améliorer » les proportions de Dodo. Tout écart au design validé me revient par écrit avant exécution.\n• Il me manque toujours la fiche technique usine promise : composition exacte du minky (100 % polyester ?), grammage (g/m²) et hauteur de poil (mm), densité de broderie (longueur de point ~0,4 mm, stabilisateur hydrosoluble), spec de la poche de lestage (tissu de la poche, fermeture, répartition des 120 g, test de stabilité assise), composition du rembourrage PP, et le tableau de tolérances dimensionnelles.\n\nCôté planning : il faut que la marchandise soit à Paris pour la mi-octobre (saison Noël), donc départ usine fin août au plus tard. Confirmez-moi que le cycle patron → proto → échantillon PP validé → production 500 pcs est tenu en DDP. Je ne signe rien et ne verse rien avant d'avoir l'échantillon PP physique en main et le rapport de test EN 71-1/2/3 d'un labo accrédité (SGS, BV ou TÜV) sur le tissu, le rembourrage et les billes.",
+    "meta": {},
+    "created_at": 1796139884239
+   },
+   {
+    "seq": 236,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Draft 3 of the colourways is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_k8jqntc8"
+     ],
+     "kind": "colorways"
+    },
+    "created_at": 1796139987125
+   },
+   {
+    "seq": 240,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Bonjour ! Tout est pris en compte.\n\nProcess verrouillé dans la fiche : aucun contact usine avant votre validation écrite des rendus, et interdiction de modifier les proportions de Dodo — tout écart vous reviendra par écrit avant exécution. Planning enregistré : arrivée Paris 15 octobre 2027, départ usine 31 août au plus tard, avec le cycle patron → proto → PP + tests EN71 → production 500. Côté paiement : rien avant le PP physique approuvé et le rapport EN 71-1/2/3 (SGS/BV/TÜV), puis jalons via séquestre.\n\nDeux nouvelles planches V3 arrivent dans quelques secondes : la multivues cotée (silhouette nuage fidèle, tolérances ±2/±1,5 mm, ventre en profil, étiquette latérale, fond de poche aplati, cotes 220/180/40 mm) et la planche coloris avec pastilles Pantone 7451 C / 489 C, ventre 11-0601 TCX identique, fil gris foncé vs noir, et rendu en boîte kraft. La fiche technique usine détaillée (minky, densité de broderie, poche de lestage, tableau de tolérances) sortira juste après votre validation des rendus.",
+    "meta": {},
+    "created_at": 1796140003895
+   },
+   {
+    "seq": 241,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Draft 3 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_pocbeq0d"
+     ],
+     "kind": "views"
+    },
+    "created_at": 1796140005355
+   },
+   {
+    "seq": 246,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Color scheme · Draft 3 — please revise: Avant validation de la planche coloris, merci de fournir : (1) gros plans HD des deux peluches pour juger la main du minky ras mat et la régularité du poil ; (2) pastilles Pantone 7451 C et 489 C posées DIRECTEMENT sur le tissu (pas sur fond blanc) avec référence numérotée, car la teinte perçue change selon le support ; (3) le ventre 11-0601 TCX Bright White doit apparaître clairement sur les DEUX coloris avec sa limite de panneau — je ne le distingue pas ; (4) comparatif fil gris foncé vs fil noir pour les arcs des yeux ET le sourire, en gros plan, car le choix n'est pas encore tranché ; (5) rendu de la boîte kraft avec fenêtre : je veux voir la taille/orientation de la fenêtre, le positionnement du hang tag et la lecture du logo ; (6) préciser s'il s'agit d'un rendu écran uniquement — je ne validerai AUCUNE couleur sans lab dip physique sur le bon minky (les rendus écran ne font pas foi). Pas de contact usine tant que je n'ai pas validé.",
+    "meta": {
+     "review": "it_k8jqntc8",
+     "action": "revise"
+    },
+    "created_at": 1796140080944
+   },
+   {
+    "seq": 247,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Multi-angle design draft · Draft 3 Revise: Comments on the multi-views V3: (1) add a BOTTOM view showing the weight pocket (stitching, flatness of the bottom, discreetness of the line) and a rear 3/4 view; (2) on the face close-up, explicitly dimension: length and radius of the arcs, gap between eyes with nominal dimension and ±2 mm, mouth offset ±1.5 mm, eye/mouth distance; (3) confirm in profile that the white belly is indeed an APPLIED PANEL (clear visible stitching, not just a printed color) and show the edge of the piece; (4) the 4 limbs of 40 mm must be dimensioned on the views where they appear, with their exact position; (5) point out the exact location of the woven label in the side seam (height from the base, side); (6) verify that the silhouette remains a NON-circular cloud creature, with the right bumps — I refuse any \"improvement\" of proportions; (7) add a 1:1 scale or a graduated ruler. As soon as these two boards are good, I expect the complete factory technical sheet that was promised (composition, weight g/m², pile height mm, stitch density, pocket spec, PP, dimensional tolerances) BEFORE any factory contact.",
+    "meta": {
+     "review": "it_pocbeq0d",
+     "action": "revise"
+    },
+    "created_at": 1796140080955
+   },
+   {
+    "seq": 248,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Petits ajustements sur le brief que je viens de cocher :\n• Échantillons : je ne me contente pas d'1 pièce — il faut proto → échantillon de retouche → PP physique, que j'approuve par écrit AVANT coupe. Frais d'échantillon payés d'avance mais déduits de la commande bulk (à confirmer avec l'usine).\n• QC : je veux une inspection tierce SGS/BV/TÜV avant départ, en AQL 1.0 majeurs / 2,5 mineurs (positionnement premium), ET un contrôle 100 % du placement broderie avec photos archivées — c'est ce qui a fait échouer mon précédent lot.\n• Ligne l1 validée. Pour l2 (étiquette tissée + hang tag) et l3 (boîte + papier de soie), j'attends les propositions de formats : je fournis le logo vectorisé et les fichiers packaging, mais il me faut les fichiers de découpe (dielines) et les specs de fond perdu avant de produire mes designs. Je ne signe donc pas la fiche dans son ensemble tant que les planches V3 corrigées et la fiche technique usine ne sont pas revenues.\n• Question ouverte : confirmez-vous par écrit que le séquestre ne débite RIEN avant mon approbation du PP ET la réception du rapport EN 71-1/2/3 ? Et qui porte le risque de change si la facture est en USD — je préfère un prix DDP ferme en EUR porte Paris 11e.",
+    "meta": {},
+    "created_at": 1796140080969
+   },
+   {
+    "seq": 253,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Draft 4 of the colourways is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_n7upwvtq"
+     ],
+     "kind": "colorways"
+    },
+    "created_at": 1796140143367
+   },
+   {
+    "seq": 254,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Draft 4 of the multi-view sheet is ready (based on your image). Tap “Use this” if it's right, or tell me what to change.",
+    "meta": {
+     "drafts": [
+      "it_2wrdeus"
+     ],
+     "kind": "views"
+    },
+    "created_at": 1796140145239
+   },
+   {
+    "seq": 259,
+    "project_id": "pj_r8ijp3m3",
+    "role": "agent",
+    "text": "Bonjour, tout est pris en compte.\n\nFiche à jour : échantillons en 3 étapes (proto → retouche → PP physique, approbation écrite avant coupe, frais déductibles du bulk à faire confirmer par l'usine), QC tierce SGS/BV/TÜV en AQL 1.0/2.5 plus contrôle 100 % broderie avec photos archivées, et DDP ferme en EUR rendu Paris 11e — c'est bien noté que vous refusez le risque de change USD. Côté argent, le séquestre ne débitera rien avant votre approbation du PP et la réception du rapport EN 71-1/2/3 conforme ; les jalons de déblocage seront fixés à la commande.\n\nLes deux planches V4 sont en génération : la multivues ajoute la vue de dessous (poche de lestage), la 3/4 arrière, toutes les cotations du visage avec tolérances, les 4 membres cotés, l'étiquette latérale et une échelle 1:1 ; la planche coloris montre les gros plans du minky, les pastilles Pantone posées directement sur le tissu, le ventre blanc sur les deux coloris, le comparatif fil gris/noir et la boîte kraft avec fenêtre, hang tag et logo. Une mention « rendu écran, validation après lab dip physique » est imprimée sur la planche.\n\nAucun contact usine tant que vous n'avez pas validé les deux planches — la fiche technique usine complète suivra juste après.",
+    "meta": {},
+    "created_at": 1796140197706
+   },
+   {
+    "seq": 264,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Color scheme · Draft 4 Revise: V4 must be checked point by point before any \"Use this\": (1) the Pantone 7451 C and 489 C swatches must be shown PLACED ON the minky, not on a white background — screen rendering only, I will only approve the color after physical lab dips in both light tones (daylight 6500K and warm light 2700K); (2) the belly must be 11-0601 TCX Bright White on BOTH colorways, not an off-white on the peach version; (3) I want to see a close-up of the minky texture (nap direction, matte sheen, no shiny velvet effect); (4) show the dark gray thread AND the black thread on the same face close-up for comparison, not two separate boards; (5) the kraft box: show the window with a real view of Dodo sitting inside, the hang tag with the story card visible, and the printed tissue paper peeking out — I need to judge the premium feel as a whole. (6) Add a view of the weighted base (slightly flattened bottom) on both colorways. (7) Confirm that the proportions have NOT been changed between V3 and V4: non-circular cloud silhouette, 40 mm limbs. As long as these 7 points are not visible on the board, I will not approve.",
+    "meta": {
+     "review": "it_n7upwvtq",
+     "action": "revise"
+    },
+    "created_at": 1796140273443
+   },
+   {
+    "seq": 265,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Multi-angle design draft · Draft 4 Revisions: Planche multivues V4 — corrections demandées : (1) l'échelle 1:1 doit être accompagnée d'un fichier PDF imprimable A3 avec traits de coupe, pas seulement une règle dessinée ; (2) cotation visage : je veux les cotes EXACTES en mm (pas seulement les tolérances ±2 mm / ±1,5 mm) : distance centre-à-centre des yeux, position verticale des yeux par rapport au sommet, largeur et position du sourire, décalage par rapport à l'axe médian — avec un schéma d'axes en croix ; (3) vue de dessous de la poche de lestage : montrer le contour de la poche, sa position (distance aux coutures), le type de surpiqûre de fermeture, et confirmer que les 120 g sont bien en microbilles de verre (pas de billes plastique) dans une poche fermée indépendante ; (4) vue 3/4 arrière : montrer l'absence de tout élément décoratif au dos ET l'emplacement exact de l'étiquette tissée en couture latérale (distance depuis la base, dimensions de l'étiquette) ; (5) les 4 membres cotés : longueur 40 mm, mais aussi largeur à la base et au bout, rayon de courbure, et type de jonction au corps (couture rentrée ou applique) ; (6) ajouter une vue en coupe schématique montrant : couche minky extérieure, rembourrage PP, poche à billes en bas, panneau de ventre blanc en insertion (pas en applique plaquée) ; (7) tableau de tolérances dimensionnelles complet : taille assise 220 mm (± combien ?), largeur 180 mm (± combien ?), aplomb/stabilité (test d'inclinaison en degrés). (8) Confirmer qu'aucune proportion n'a été « améliorée » par rapport à V3 — je comparerai les deux fichiers superposés.",
+    "meta": {
+     "review": "it_2wrdeus",
+     "action": "revise"
+    },
+    "created_at": 1796140273449
+   },
+   {
+    "seq": 266,
+    "project_id": "pj_r8ijp3m3",
+    "role": "owner",
+    "text": "Questions de process après revue V4 :\n\n1. Les deux planches sont des RENDUS, pas des photos produit. Mon approbation écrite portera sur le design, mais la validation couleur et toucher ne pourra se faire que sur lab dip physique + échantillon PP — confirmez que c'est bien ainsi que c'est tracé dans le process (ne marquez pas « couleur validée » après mon « Use this »).\n\n2. La fiche technique USINE promise depuis V2 n'est toujours pas là. Je ne signe pas la fiche globale tant que je n'ai pas PAR ÉCRIT : composition du minky (100 % polyester ?), grammage g/m², hauteur de poil mm, composition exacte du PP (virgine, pas de recyclé sans validation), densité de broderie (longueur de point 0,4 mm, stabilisateur hydrosoluble confirmé), spec complète de la poche de lestage, tableau de tolérances.\n\n3. Planning : on est déjà en cours de process et vous annoncez un départ usine 31 août 2027. Donnez-moi le rétroplanning daté : deadline de validation des planches, deadline lab dip, date proto, date échantillon retouche, date PP, date tests EN71 (délai labo ~10–15 j ouvrés), date de coupe, fin de production, inspection SGS, mise en container, ETA Paris. Si une étape déborde, que saute-t-on ? (Je ne saute pas le PP ni les tests.)\n\n4. Séquestre : votre message dit « rien avant PP approuvé + rapport EN71 conforme ». Je veux cette clause dans le bon de commande en français ET en anglais, avec les jalons de déblocage exacts (ex. : 0 % à la commande, X % après PP, Y % après inspection, solde après livraison Paris). Confirmez aussi que les frais d'échantillon sont bien déductibles du bulk.\n\n5. DDP EUR ferme : qui porte le risque de change ET le risque de hausse maritime entre la commande et l'expédition ? Aucun surcoût « fuel adjustment » ou « currency adjustment » ne doit m'être refacturé après signature.\n\n6. Éléments restés en suspens dans le brief : dielines de la boîte kraft (format ouvert à plat, dimensions intérieures, spécification fenêtre PET vs cellophane, grammage du carton), format de l'étiquette tissée et du hang tag, spécification papier de soie (g/m², nombre de couleurs d'impression). Il me faut TOUT ça pour produire mes fichiers — ne les demandez pas à la dernière minute.\n\nJe reste en attente de la V5 corrigée des deux planches ET de la fiche technique usine complète avant toute mise en contact avec une usine.",
+    "meta": {},
+    "created_at": 1796140273453
+   }
+  ],
+  "trace": [
+   {
+    "seq": 311,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the boss's French requirements and 4 reference images into the brief → produce a rendering of an original cloud plush for him to approve the appearance → ask him for key items such as quantity, size, sales destination, and delivery date → organize a technical checklist for the factory to answer regarding fabric/filling/EN71, etc. → find 3-4 high-end plush factories to send RFQs → compare prices and create a sampling decision card",
+    "created_at": 1796139177522,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 312,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139177523,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 329,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139225018,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 348,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139309899,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 361,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Original Lavender Cloud Plush Toy (Weighted Bottom)\", 10 items, 3 purchase items, risk",
+    "created_at": 1796139352549,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 399,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139462768,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 424,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Dodo Original Weighted Cloud Plush Toy\", 20 items, 3 purchase items, risk",
+    "created_at": 1796139508310,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 429,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Original character plush toy named \"Dodo\": a sleeping cloud-creature, round puff",
+    "created_at": 1796139517017,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 434,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: rendering · Draft 1",
+    "created_at": 1796139529318,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 442,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139557881,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 458,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796139611334,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 463,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Dodo weighted cloud plush (original character)\", 13 items, 3 purchase items, risk",
+    "created_at": 1796139655712,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 472,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "8 items, 3 purchase items",
+    "created_at": 1796139670092,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 474,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Record corrected brief: Dodo character, 22 cm, 500 pcs split, Pantone colors, weighted base, tolerances → Produce color render of Dodo (lavender) for appearance approval → After render approval: produce spec sheet (minky composition/grammage, embroidery density, bead ratio) → Confirm file split: owner supplies vector logo + packaging artwork; factory does pattern, embroidery placement, woven label layout → Source 3–4 premium plush factories and send inquiries → Compare offers, propose PP sample order card",
+    "created_at": 1796139674968,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 516,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "7 items",
+    "created_at": 1796139774573,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 517,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Production multi-view sheet of \"Dodo\", an original sleeping cloud-creature plush",
+    "created_at": 1796139774574,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 518,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Two colorway boards of the same original plush character \"Dodo\", a sleeping clou",
+    "created_at": 1796139774681,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 522,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: Color scheme · Draft 2",
+    "created_at": 1796139792609,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 523,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "7 items",
+    "created_at": 1796139794166,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 524,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Record corrected brief: Dodo character, 22 cm, 500 pcs split, Pantone colors, weighted base, tolerances → V2 renders: multi-view sheet (front/side/back/face close-up) + two colorways (lavender/peach) → After render approval: spec sheet (minky specs, embroidery density, bead ratio, label position) → Owner supplies vector logo + packaging artwork → Source 3–4 premium plush factories, send inquiries → Compare offers, propose PP sample approval card",
+    "created_at": 1796139794173,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 525,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: multi-angle design draft · Draft 2",
+    "created_at": 1796139795399,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 527,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "2 items",
+    "created_at": 1796139799950,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 528,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "2 items",
+    "created_at": 1796139807607,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 529,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139811893,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 533,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139816511,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 574,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "13 items, risk",
+    "created_at": 1796139972272,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 575,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Production multi-view sheet V3 of \"Dodo\", an original sleeping cloud-creature pl",
+    "created_at": 1796139972292,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 576,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Colorway board V3 of \"Dodo\", an original sleeping cloud-creature plush, shown as",
+    "created_at": 1796139972417,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 577,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Enregistrer planning (Paris 15 oct, usine 31 août), specs techniques et garde-fous process → Rendus V3 : planche multivues cotée + planche coloris avec pastilles Pantone, fil gris/noir, boîte kraft → Après validation des rendus : fiche technique usine PDF (minky, densité broderie, poche lestage, tolérances) → Boss fournit logo vectoriel + fichier design boîte → Chercher 3–4 usines premium EN71 (après feu vert explicite du boss) → PP sample physique + rapport EN71-1/2/3 (SGS/BV/TÜV) avant tout paiement → Production 500 pcs, inspection, expédition DDP Paris 11e",
+    "created_at": 1796139972473,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 583,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items",
+    "created_at": 1796139983929,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 586,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: Color scheme · Draft 3",
+    "created_at": 1796139987125,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 587,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139988557,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 592,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139994324,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 593,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: multi-angle design draft · Draft 3",
+    "created_at": 1796140005357,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 608,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "7 items, risk",
+    "created_at": 1796140123218,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 609,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Production multi-view sheet V4 of \"Dodo\", an original sleeping cloud-creature pl",
+    "created_at": 1796140123221,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 610,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "design",
+    "text": "Colorway board V4 of \"Dodo\", an original sleeping cloud-creature plush (puffy no",
+    "created_at": 1796140123373,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 611,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: Color scheme · Draft 4",
+    "created_at": 1796140143368,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 614,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "note",
+    "name": "design",
+    "text": "Draft ready: multi-angle design draft · Draft 4",
+    "created_at": 1796140145239,
+    "title": "Draft ready"
+   },
+   {
+    "seq": 615,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "7 items, risk",
+    "created_at": 1796140147408,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 618,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "7 items, risk",
+    "created_at": 1796140168121,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 621,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items",
+    "created_at": 1796140175817,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 622,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796140181215,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 624,
+    "project_id": "pj_r8ijp3m3",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Enregistrer planning, samples 3 étapes, QC AQL 1.0/2.5 + 100 % broderie, DDP EUR ferme, règles de paiement séquestre → Rendus V4 : multivues (dessous, 3/4 arrière, cotations visage, étiquette, échelle 1:1) + planche coloris (gros plans, Pantone sur tissu, fil gris/noir, boîte) → Après validation V4 : fiche technique usine PDF (composition, g/m², poil mm, densité points, spec poche, PP, tolérances) → Boss : logo vectorisé + fichiers packaging après réception des dielines ; lab dip physique obligatoire avant validation couleur → Chercher 3–4 usines premium EN71 (uniquement après feu vert explicite du boss) → Proto → retouche → PP + rapport EN 71-1/2/3, puis production 500, inspection, DDP Paris 11e",
+    "created_at": 1796140189511,
+    "title": "Write a plan"
+   }
+  ],
+  "threads": [],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "tickets": [],
+  "roles": {
+   "designer": {
+    "zh": "Designer",
+    "en": "Designer",
+    "ru": "Designer",
+    "does": "Finalize shape and appearance, packaging and logo design, figurine sculpt refinement"
+   },
+   "engineer": {
+    "zh": "Structural engineer",
+    "en": "Mechanical engineer",
+    "ru": "Mechanical Design Engineer",
+    "does": "Finalize structure, part splitting and mold parting, STEP engineering drawings, DFM"
+   },
+   "sourcing": {
+    "zh": "Sourcing consultant",
+    "en": "Sourcing advisor",
+    "ru": "Procurement Consultant",
+    "does": "Finding factories and materials outside the network, negotiation strategy, factory visit arrangements"
+   },
+   "qc": {
+    "zh": "Quality inspection and compliance",
+    "en": "QC & compliance",
+    "ru": "Quality & Certification",
+    "does": "Certification path, testing plan, inspection standards"
+   },
+   "support": {
+    "zh": "Customer service",
+    "en": "Support",
+    "ru": "Support",
+    "does": "Account, escrow, payment, platform usage"
+   }
+  },
+  "can_draw": true,
+  "image_limit": 12,
+  "fx": {
+   "cur": "EUR",
+   "date": "2026-12-01",
+   "rates": {
+    "EUR": 0.918265
+   },
+   "symbols": {
+    "USD": "$",
+    "CNY": "¥",
+    "EUR": "€",
+    "GBP": "£",
+    "KZT": "₸",
+    "RUB": "₽",
+    "AED": "AED ",
+    "THB": "฿",
+    "KRW": "₩",
+    "JPY": "JP¥",
+    "AUD": "A$",
+    "MXN": "MX$",
+    "BRL": "R$",
+    "INR": "₹",
+    "VND": "₫",
+    "IDR": "Rp ",
+    "TRY": "₺",
+    "SAR": "SAR "
+   },
+   "vat_cn": 0.13
+  },
+  "currencies": [
+   "USD",
+   "CNY",
+   "EUR",
+   "GBP",
+   "KZT",
+   "RUB",
+   "AED",
+   "THB",
+   "KRW",
+   "JPY",
+   "AUD",
+   "MXN",
+   "BRL",
+   "INR",
+   "VND",
+   "IDR",
+   "TRY",
+   "SAR"
+  ]
+ }
+}

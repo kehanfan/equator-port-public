@@ -1,0 +1,1215 @@
+{
+ "id": "b024",
+ "tag": "r1",
+ "project_id": "pj_kyt17y2e",
+ "token": "FFRxl9MHzRVobRPqexTDAa4JM3axEvIs",
+ "buyer": {
+  "name": "Ha Jun-hyuk",
+  "type": "Just an idea",
+  "role": "Hardware inventor / side-project engineer",
+  "country": "South Korea",
+  "lang": "ko",
+  "form": "hardware",
+  "stage": "Idea",
+  "category": "3c_accessory"
+ },
+ "secs": 1513,
+ "first_reply_secs": 76,
+ "owner_turns": 0,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [],
+ "timeline": [
+  {
+   "t": 54,
+   "type": "start",
+   "text": "Ha Jun-hyuk (idea only · hardware inventor / side-project engineer · South Korea) project pj_kyt17y2e, with 4 attachments"
+  },
+  {
+   "t": 54,
+   "type": "upload",
+   "text": "ref_brand_detail_01-06.jpg"
+  },
+  {
+   "t": 54,
+   "type": "upload",
+   "text": "ref_magsafe_apple_and_3rdparty_pack.jpg"
+  },
+  {
+   "t": 54,
+   "type": "upload",
+   "text": "proto_breadboard_v0_20251214.jpg"
+  },
+  {
+   "t": 54,
+   "type": "upload",
+   "text": "moodlab_spec_memo_v3.txt"
+  },
+  {
+   "t": 54,
+   "type": "owner",
+   "text": "Hello... I have a question. I'd like to make a MagSafe-style stand power bank. Is an initial run of about 1000 units possible? I really want to keep the thickness under 12mm. I'll send you a reference image. But how long does KC certification take for this... and is it okay to write MagSafe on the packaging? Everyone else uses it, but I'm a bit worried. Oh, and I'm still deciding whether to go with 3 colors or 2."
+  },
+  {
+   "t": 129,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 131,
+   "type": "agent",
+   "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry."
+  },
+  {
+   "t": 151,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 176,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 200,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 225,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 249,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 273,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 298,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 322,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 347,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 371,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 396,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 420,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 444,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 469,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 493,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 518,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 542,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 566,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 591,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 615,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 640,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 664,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 689,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 713,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 725,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 749,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 773,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 784,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 811,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 835,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 853,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 877,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 895,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 919,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 944,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 968,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 993,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1017,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1042,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1067,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1092,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1116,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1141,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1166,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1190,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1215,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1239,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1264,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1289,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1313,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1338,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1362,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1387,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1411,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1436,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1460,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1485,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1509,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_kyt17y2e",
+   "user_id": "u_vliefn2a",
+   "title": "Moodlab MagStand 5K Magnetic Stand Power Bank (initial 1,",
+   "category": "electronics",
+   "mode": "make",
+   "summary": "5,000mAh MagSafe-compatible magnetic stand power bank. Thickness ≤12mm is the top priority. 15W wireless / USB-C PD 20W, built-in kickstand. For Korean Wadiz crowdfunding, KC certification is required. Initial 1,000 pcs, target unit price $9.5 FOB. Whether to use the MagSafe trademark and number of colors TBD.",
+   "fields": {
+    "product": {
+     "key": "product",
+     "label": "What is it",
+     "group": "item",
+     "value": "Magnetic stand power bank (MagStand 5K), 5,000mAh pouch type, built-in kickstand (horizontal/vertical rotation)",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "style": {
+     "key": "style",
+     "label": "Style/Design",
+     "group": "item",
+     "value": "Slim pouch type + ring magnet + foldable kickstand. See 3 reference images (brand details, Apple/third-party packaging, breadboard prototype)",
+     "state": "known",
+     "src": "file",
+     "item": "it_i5ttat7m",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "size": {
+     "key": "size",
+     "label": "Dimensions",
+     "group": "item",
+     "value": "Thickness ≤12mm (non-negotiable), weight ≤130g",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "Achieving ≤12mm at 5,000mAh may be engineering-tight — must confirm with the factory",
+     "private": false,
+     "at": 1796060174420
+    },
+    "material": {
+     "key": "material",
+     "label": "Material/Surface",
+     "group": "item",
+     "value": "TBD: silicone coating vs hard coating (Apple genuine case feel). Was leaning silicone until yesterday, now considering hard coating",
+     "state": "handoff",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "person",
+     "by": "Before sampling",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "color": {
+     "key": "color",
+     "label": "Color",
+     "group": "item",
+     "value": "Candidates: sand beige / deep green / lilac. TBD whether 3 colors (333 pcs each) or 2 colors (excluding lilac)",
+     "state": "handoff",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "person",
+     "by": "Before asking for a quote",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "battery": {
+     "key": "battery",
+     "label": "Battery / electrical specs",
+     "group": "item",
+     "value": "5,000mAh / 15W wireless (7.5W real-world on iPhone) / USB-C PD 20W in/out / N52 ring magnet, adhesion ≥1.2kgf",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "market": {
+     "key": "market",
+     "label": "Where it's sold to",
+     "group": "use",
+     "value": "South Korea (Wadiz crowdfunding → 3PL)",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "purpose": {
+     "key": "purpose",
+     "label": "Use/Channel",
+     "group": "use",
+     "value": "Wadiz campaign opens 3/18, shipping late May. If successful, expected additional order of 3,000 pcs",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantity",
+     "group": "qty",
+     "value": "Initial 1,000 pcs (approx. 333 pcs per color if 3 colors)",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "target_price": {
+     "key": "target_price",
+     "label": "Target Unit Price",
+     "group": "qty",
+     "value": "Target $9.5 FOB, ceiling approx. $11. Total budget ₩18,000,000 (approx. $13,000, ideally including development/certification costs)",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": true,
+     "at": 1796060174420
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment method",
+     "group": "qty",
+     "value": "Prefer 30/70 (30% on contract, 70% before shipment)",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certification/Testing",
+     "group": "comply",
+     "value": "Korea KC: battery cell KC 62133 + main unit EMC conformity registration required. UN38.3 + MSDS required (air freight). Lead time TBD",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "KC certification lead time must be confirmed with the factory / certification agent. Whether existing cell certification can be inherited greatly affects the schedule",
+     "private": false,
+     "at": 1796060174420
+    },
+    "ip": {
+     "key": "ip",
+     "label": "IP / trademark",
+     "group": "comply",
+     "value": "Considering 'MagSafe' marking on packaging. MagSafe is an Apple trademark and cannot be used without an official MFi/MagSafe license. 'MagSafe compatible' is also restricted under Apple's guidelines",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "A competitor using it does not make it legal. Alternative wording such as 'magnetic wireless charging' is recommended. Final decision is the buyer's",
+     "private": false,
+     "at": 1796060174420
+    },
+    "logo": {
+     "key": "logo",
+     "label": "logo/engraving",
+     "group": "item",
+     "value": "Moodlab brand. Method of engraving on packaging/body TBD",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "factory",
+     "by": "Before sampling",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Packaging",
+     "group": "pack",
+     "value": "Cut off at 'MagSa...' in the packaging spec notes — must reconfirm once trademark wording is finalized. See reference packaging images",
+     "state": "handoff",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "person",
+     "by": "Before placing the order",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "labels": {
+     "key": "labels",
+     "label": "Label / KC mark",
+     "group": "pack",
+     "value": "KC mark, Korean-language warnings, model name / manufacture date, and other legally required Korean markings",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Required Delivery Time",
+     "group": "time",
+     "value": "Receive samples early Feb → Wadiz opens 3/18 → ship late May",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "value": "3PL warehouse in Daegot-myeon, Gimpo-si, Gyeonggi-do. Prefer door-to-door delivery included (DDP practice)",
+     "state": "known",
+     "src": "file",
+     "item": "moodlab_spec_memo_v3.txt",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "FOB factory quote vs DDP Gimpo preference — get quotes on FOB basis and calculate logistics separately",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "Target early Feb. Breadboard prototype v0 on hand",
+     "state": "known",
+     "src": "file",
+     "item": "it_z0vjjs6i",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection standard",
+     "group": "quality",
+     "value": "Third-party Inspection Before Shipment",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "Factory Requirements",
+     "group": "who",
+     "value": "Experience in power bank / wireless charging development, use of KC-certified cells or ability to inherit certification, ability to handle small MOQ of 1,000 pcs, capability to achieve ≤12mm thickness",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    },
+    "tooling": {
+     "key": "tooling",
+     "label": "Tooling / development fee",
+     "group": "qty",
+     "value": "TBD — kickstand structure may incur mold costs. Ideally include development/certification costs in the budget",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "factory",
+     "by": "Before asking for a quote",
+     "note": "",
+     "private": false,
+     "at": 1796060174420
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "MagStand 5K power bank units (initial 1,000 pcs)",
+     "qty": "1,000",
+     "note": "Split depending on whether 2 or 3 colors"
+    },
+    {
+     "id": "l2",
+     "title": "Development / mold / sampling costs",
+     "qty": "1 lot",
+     "note": "Varies by factory"
+    },
+    {
+     "id": "l3",
+     "title": "KC certification (62133 cell + EMC conformity registration) and UN38.3",
+     "qty": "1 lot",
+     "note": "Inheriting existing certified cells can reduce cost and lead time"
+    }
+   ],
+   "estimate": {
+    "unit": "Target $9.5, ceiling $11 (factory preferred price on FOB basis). Product cost for 1,000 pcs $9,500~$11,000 + development/mold/certification costs separate. Including development/certification/logistics within a total budget of approx. $13,000 may be tight",
+    "one_time": "Mold/development costs + KC/UN38.3 certification costs + sampling costs (to be confirmed after quoting)",
+    "timeline": "Sampling in early Feb → mass production in Mar–Apr → delivery by end of May. KC certification schedule may be a bottleneck.",
+    "basis": "Boss's note + 5000mAh magnetic power bank, general market price"
+   },
+   "risks": [
+    "At 5,000 mAh, keeping thickness under 12 mm and weight under 130 g is physically very tight (cell thickness + magnet + frame + kickstand). The pool of capable manufacturers may be limited, and unit cost will rise.",
+    "Printing MagSafe on packaging without an Apple license risks trademark infringement (in both Korea and the US). Competitors using it is not a legal defense.",
+    "If KC certification (cell 62133 + EMC) takes longer, the Mar 18 Wadiz launch will be affected. Using pre-certified cells is key.",
+    "A total budget of about $13,000 likely won't cover product cost, development, certification, and shipping to Korea.",
+    "Splitting 1,000 pcs across 3 colors means 333 pcs per color, which is unfavorable for MOQ and painting costs, and spreads inventory thin."
+   ],
+   "conflicts": [
+    {
+     "what": "2 vs 3 colors",
+     "options": [
+      "2 colors (beige/green): 500 pcs per color, better for MOQ, inventory concentrated",
+      "3 colors (+ lilac): more attractive lineup, 333 pcs per color, more inventory pressure"
+     ]
+    },
+    {
+     "what": "Surface material",
+     "options": [
+      "Silicone: Apple-case feel, better grip, thickness and lint issues",
+      "Hard coating: slim/durable, cold feel"
+     ]
+    },
+    {
+     "what": "MagSafe labeling",
+     "options": [
+      "Official license (high cost and lead time, not suitable for small quantities)",
+      "Workaround wording (\"magnetic wireless charging\" and \"MagSafe compatible\" are also risky)",
+      "No labeling (safest)"
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Review spec notes/reference and consolidate requirements",
+     "status": "done"
+    },
+    {
+     "text": "Confirm the 3 unresolved items (number of colors, surface material, MagSafe labeling)",
+     "status": "doing"
+    },
+    {
+     "text": "Source 3–4 electronics factories (capable of ≤12 mm, KC experience, small-batch MOQ)",
+     "status": "todo"
+    },
+    {
+     "text": "Send RFQs: specs/unit price/MOQ/samples/development cost/KC timeline/DDP availability",
+     "status": "todo"
+    },
+    {
+     "text": "Compare replies, ask follow-ups, negotiate discounts if needed",
+     "status": "todo"
+    },
+    {
+     "text": "Vendor for sample development decision card",
+     "status": "todo"
+    },
+    {
+     "text": "Back-calculate the Mar 18 Wadiz schedule after confirming the KC certification timeline",
+     "status": "todo"
+    }
+   ],
+   "status": "draft",
+   "busy": "",
+   "version": 28,
+   "runs": 2,
+   "auto_runs": 0,
+   "images_used": 0,
+   "created_at": 1796060045575,
+   "updated_at": 1796060176260,
+   "lang": "ko",
+   "answered": [],
+   "fails": 0,
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 2,
+     "missing": [
+      "function"
+     ]
+    },
+    "rfq": {
+     "total": 10,
+     "done": 6,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "enclosure"
+     ]
+    },
+    "sample": {
+     "total": 14,
+     "done": 7,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "enclosure",
+      "dev_stages",
+      "firmware",
+      "power"
+     ]
+    },
+    "order": {
+     "total": 17,
+     "done": 11,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "enclosure",
+      "reliability",
+      "ownership"
+     ]
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_i5ttat7m",
+    "kind": "image",
+    "author": "owner",
+    "name": "ref_brand_detail_01-06.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a reference product screenshot with handwritten Korean annotations, serving as a product reference for a magnetic power bank with a stand.\n- Category: 10000mAh magnetic wireless power bank with stand\n- Appearance and structure: rounded rectangular body with a magnetic ring and hidden foldable stand on the back; annotations require retaining the reference angle, magnetic ring size/position as per reference, horizontal support angle as per reference, inquiry about the hinge design, and question whether the chamfer is 0.4\n- Parameters: capacity 10000mAh, wireless output up to 15W, USB-C PD 20W; reference thickness 19.6mm, weight 232g, N52 magnet; target thickness 12mm\n- Color: light milk tea beige\n- Text logo: REFERENCE BRAND\n- Pricing: reference selling price USD 45.99, planned selling price KRW 34,900\n- Other markings: illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_mxlelllm",
+    "kind": "image",
+    "author": "owner",
+    "name": "ref_magsafe_apple_and_3rdparty_pack.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is an e-commerce screenshot of a reference product + packaging, used to make a magnetic power bank and its packaging.\n- Category: MagSafe magnetic power bank, compatible with iPhone12/13/14/15, 15W\n- Appearance & structure: white rounded rectangular power bank with a Type-C port at the bottom, mimicking the original Apple finish; matching white rectangular paper box\n- Material: surface should feel similar to an original Apple case, choose between silicone/hard-coat texture\n- Packaging text: printed with \"MagSafe Compattible\", \"for iPhone 12/13/14/15\", \"15W\", with KC certification mark\n- Other: Korean annotations; asking whether using the MagSafe wording on packaging is feasible; quantity, model, and exact dimensions are illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_z0vjjs6i",
+    "kind": "image",
+    "author": "owner",
+    "name": "proto_breadboard_v0_20251214.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a **real product photo of a DIY wireless power bank prototype (on-site development/sampling)**. Useful info:\n1. Category: homemade wireless power bank prototype\n2. Appearance & structure: includes a green perfboard, IP5306 main control board, copper wireless charging coil, soft-pack lithium battery, 2 white 3D-printed split shells, multiple neodymium magnets (including stacked magnet sets and 2 round magnet discs)\n3. Marked dimensions: measured thickness 15.8mm\n4. Battery parameters: 5000mAh, 3.85V\n5. Version: v0.2\n6. Korean sticky note: the wireless function still does not work properly\n7. Other small text labels are illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_ukrzbqe8",
+    "kind": "doc",
+    "author": "owner",
+    "name": "moodlab_spec_memo_v3.txt",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Moodlab magnetic stand power bank — spec notes v3 (written 12/14, 2 AM)\n※ I put this together late at night, so it's a bit messy... sorry.\n\n1. Product name (working title): Moodlab MagStand 5K\n2. Capacity: 5,000 mAh (pouch cell)\n3. Thickness: 12 mm or less ← this is a hard requirement. If it can't be done, I'd rather not do the product at all.\n4. Weight: 130 g or less\n5. Magnet: N52 ring magnet, holding force 1.2 kgf or more\n6. Wireless output: 15 W (I know iPhones only do 7.5 W)\n7. Wired: USB-C PD 20 W in / out\n8. Kickstand: built-in, rotates for portrait / landscape\n9. Colors: sand beige / deep green / lilac (3 colors)... but would 2 colors be better? Would dropping lilac reduce inventory risk?\n10. Surface: 'that feel of an official Apple case' — silicone or hard coating? Until yesterday I was set on silicone, but today hard coating feels right...\n11. Quantity: initial 1,000 pcs (333 per color), +3,000 if the Wadiz campaign succeeds\n12. Target unit price: $9.5 FOB per unit. Up to $11 max... probably.\n13. Budget: total ₩18,000,000 (about $13,000). I'm assuming this covers development and certification costs.\n14. Timeline: receive samples in early February → Wadiz launch on March 18 (already teased on Instagram) → delivery in late May\n15. Shipping: to a 3PL warehouse in Daegot-myeon, Gimpo-si, Gyeonggi-do. I want 'door-to-door, shipping included'. I'm not sure how Incoterms work.\n16. Payment: I'd like 30/70.\n17. Certification: I know KC is required. Battery cell KC 62133, main unit EMC registration. I also heard UN38.3 + MSDS are needed. I don't know how long this takes.\n18. Packaging: I want to use the word 'MagSafe'. Everyone else uses it, but I'm a bit worried about it.\n19. Appearance: see attached reference images. I'd like to match the engraving position and chamfer angle exactly. Korean consumers already trust that look.\n20. Firmware: I have an engineering background, so I think I can handle it myself. Though this is my first time with wireless charging.\n\n※ Last year when I imported cables via a buying agent, there were some issues... I'll tell you about that later.\n※ I don't have drawings yet. I'll ask a designer, but I feel bad changing things every time, so I want to ask everything up front.",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 20,
+    "project_id": "pj_kyt17y2e",
+    "role": "owner",
+    "text": "Hello... I have a question. I'd like to make a MagSafe-style stand power bank. Is an initial run of about 1000 units possible? I really want to keep the thickness under 12mm. I'll send you a reference image. But how long does KC certification take for this... and is it okay to write MagSafe on the packaging? Everyone else uses it, but I'm a bit worried. Oh, and I'm still deciding whether to go with 3 colors or 2.",
+    "meta": {},
+    "created_at": 1796060099317
+   },
+   {
+    "seq": 39,
+    "project_id": "pj_kyt17y2e",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060174584
+   },
+   {
+    "seq": 41,
+    "project_id": "pj_kyt17y2e",
+    "role": "agent",
+    "text": "My connection just dropped (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because yo), please say that again or wait a moment while I retry.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796060176260
+   }
+  ],
+  "trace": [
+   {
+    "seq": 79,
+    "project_id": "pj_kyt17y2e",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060103682,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 80,
+    "project_id": "pj_kyt17y2e",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060103683,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 81,
+    "project_id": "pj_kyt17y2e",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796060103683,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 119,
+    "project_id": "pj_kyt17y2e",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Moodlab MagStand 5K magnetic stand-type power bank (initial 1,000 pcs)\", 23 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796060174419,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 120,
+    "project_id": "pj_kyt17y2e",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read spec notes/references and organize requirements → confirm the 3 stuck items (number of colors, surface material, MagSafe labeling) → explore 3–4 electronics category factories (capable of ≤12mm, KC experience, small-batch MOQ) → send RFQ: specs/unit price/MOQ/samples/development cost/KC schedule/DDP feasibility → compare replies, ask follow-up questions, negotiate discounts if needed → sampling vendor decision card → verify KC certification schedule and back-calculate the 3/18 Wadiz timeline",
+    "created_at": 1796060174420,
+    "title": "Write a plan"
+   }
+  ],
+  "threads": [],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

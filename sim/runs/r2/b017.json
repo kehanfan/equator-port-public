@@ -1,0 +1,2701 @@
+{
+ "id": "b017",
+ "tag": "r2",
+ "project_id": "pj_oaqlgwae",
+ "token": "D1Ttyu2FsE__97Zmf0Lma84dAYIsrbQq",
+ "buyer": {
+  "name": "Éloïse Marchand-Dufresne",
+  "type": "Just an idea",
+  "role": "DTC brand founder (just starting out)",
+  "country": "France",
+  "lang": "fr",
+  "form": "soft",
+  "stage": "Idea",
+  "category": "plush_toy"
+ },
+ "secs": 1513,
+ "first_reply_secs": 112,
+ "owner_turns": 2,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [
+  "Material \"competitor_jellycat_bashful_bunny.png\" failed: image generation failed {\"code\":\"OutputImageSensitiveContentDetected.PolicyViolation\",\"message\":\"Th"
+ ],
+ "ux": [
+  {
+   "t": 287,
+   "where": "Carte de décision dans le chat",
+   "what": "La première question est affichée avec une phrase tronquée (« pour les enfan »), ce qui rend le contexte réglementaire moins clair avant de choisir.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 287,
+   "where": "Question sur la quantité",
+   "what": "Le texte de l’option 500 pièces et la question sont tronqués (« de meill… »), alors que le détail sur les avantanges tarifaires serait utile pour comparer.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 287,
+   "where": "Demandes répétées de l’agent",
+   "what": "L’agent redemande trois décisions déjà présentées dans plusieurs messages presque identiques ; cela donne une impression de boucle et alourdit la lecture.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 287,
+   "where": "Demandes répétées de l’agent",
+   "what": "Il faut répéter les contraintes clés (0+, 22 cm, 500 pièces, DDP, tests) alors qu’elles figurent déjà dans le besoin et les échanges, ce qui fait perdre du temps.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 419,
+   "where": "Message système « briefly offline »",
+   "what": "Le message est en anglais alors que l’interface est en chinois et que mon échange est en français ; je dois faire un effort pour comprendre qu’il ne faut pas renvoyer mes consignes.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 419,
+   "where": "Negotiation tab",
+   "what": "Les réponses des usines sont en chinois sans traduction française visible, alors que l’agent échange en français ; je ne peux pas vérifier seul les arguments techniques des usines.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 419,
+   "where": "Carte de décision / conversation",
+   "what": "Les décisions sur l’âge, la taille et la quantité sont encore présentées comme en attente alors que j’y ai déjà répondu plusieurs fois, notamment le maintien strict du 0+ et les 500 pièces.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 517,
+   "where": "Bannière système « I'm briefly offline »",
+   "what": "Le message d'indisponibilité est en anglais alors que tout l'interface et les échanges sont en français/Chine ; je ne sais pas si mon message précédent est bien parti ni si je dois attendre ou relancer.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 517,
+   "where": "Brief tab / brief card",
+   "what": "Le champ « Date souhaitée » reste affiché « Inconnue » alors que j'ai déjà indiqué livraison mi-octobre et expédition fin août dans le chat — l'info ne remonte pas dans la fiche.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 517,
+   "where": "Carte de décision (tranche d'âge / taille / quantité)",
+   "what": "La carte est toujours présentée comme « en attente » alors que j'ai répondu aux trois points à deux reprises (0+ maintenu, 22 cm, 500 pces) ; je dois me répéter.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 517,
+   "where": "Negotiation tab",
+   "what": "Les réponses des usines sont en chinois sans traduction française complète à côté ; je dois deviner le contenu via les fragments et le résumé de l'agent.",
+   "severity": "Awkward"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 17,
+   "type": "start",
+   "text": "Éloïse Marchand-Dufresne (idea only · DTC brand founder (just starting) · France) project pj_oaqlgwae, with 4 attachments"
+  },
+  {
+   "t": 17,
+   "type": "upload",
+   "text": "competitor_squishmallow_amazon_fr.jpg"
+  },
+  {
+   "t": 17,
+   "type": "upload",
+   "text": "competitor_mr_donothing_flatlay.jpg"
+  },
+  {
+   "t": 17,
+   "type": "upload",
+   "text": "competitor_doux_amis_weighted_unboxing.jpg"
+  },
+  {
+   "t": 17,
+   "type": "upload",
+   "text": "pinterest_pastel_plush_desk_aesthetic.jpg"
+  },
+  {
+   "t": 17,
+   "type": "owner",
+   "text": "Bonjour ! Je développe ma propre peluche — un petit nuage tout rond, tissu minky lavande, yeux brodés (pas de pièces plastiques), fond lesté avec des microbilles. J'ai des captures d'écran de ce qui existe sur le marché mais mon design est original. Est-ce que vous pouvez me trouver une usine qui fait du plush haut de gamme ? J'ai besoin de détails sur les tissus, la densité de remplissage, les certifications EN 71… je veux tout comprendre avant de lancer la production."
+  },
+  {
+   "t": 119,
+   "type": "thread",
+   "text": "Start negotiation: Rongheng Craft (Lianyungang)"
+  },
+  {
+   "t": 119,
+   "type": "thread",
+   "text": "Start negotiation: Nuan Rong Hui (Yangzhou)"
+  },
+  {
+   "t": 119,
+   "type": "thread",
+   "text": "Start negotiation: Rongqi Toys (Dongguan)"
+  },
+  {
+   "t": 119,
+   "type": "thread",
+   "text": "Start negotiation: Rongxu Design (Yangzhou)"
+  },
+  {
+   "t": 129,
+   "type": "agent",
+   "text": "Bonjour ! J'ai bien analysé vos 4 captures (Squishmallow, peluche lestée à 45€, style pastel et Mr.Donothing) et structuré votre cahier des charges : nuage rond en minky lavande premium, yeux brodés zéro plastique, poche de microbilles double couture, EN 71-1/2/3 pour l'UE. J'ai déjà envoyé une demande de devis détaillée à 4 usines plush (tissus, densités de fibre, billes EPS vs verre, certifs, NDA, prototypes). Trois petites choses me bloquent pour finaliser : taille, quantité du premier lot et délai — répondez via la carte, je compare les retours dès qu'ils arrivent."
+  },
+  {
+   "t": 185,
+   "type": "agent",
+   "text": "Bonjour ! Point d'étape important : sur 4 usines consultées, 3 refusent de certifier le lest microbilles pour les moins de 3 ans (norme EN 71-1 stricte sur les doubles coutures) ; une seule a déjà une référence avec poche de perles et doit répondre. J'ai aussi noté que 300 pièces limite le choix d'usines. Trois décisions vous attendent sur la carte : tranche d'âge (0-3 ans ou 3+ ans, le vrai verrou), taille et quantité. Dès votre réponse je relance la bonne usine et j'élargis si besoin."
+  },
+  {
+   "t": 239,
+   "type": "agent",
+   "text": "Hello! The 4th factory (Rongheng) has responded: it's the only one that can do microbead weighting, with a double-stitched inner pocket. Quote for 20 cm, 3 years and up: USD 10.2 / 9.8 / 8.6 per piece for 300 / 500 / 1000 pcs, FOB Lianyungang, prototype USD 150 in 15 days, production 35 days. It refuses to make for under 3 years and doesn't have a valid REACH/BSCI report (SGS tests to be arranged separately). The decision card (age range, size, quantity) is still waiting for you — without your choice I can neither negotiate firmly nor order the prototype."
+  },
+  {
+   "t": 287,
+   "type": "ux",
+   "text": "Minor issue | Decision card in chat | The first question is displayed with a truncated phrase ('for child'), which makes the regulatory context less clear before choosing."
+  },
+  {
+   "t": 287,
+   "type": "ux",
+   "text": "Minor issue | Quantity question | The text for the 500 pcs option and the question are cut off (« de meill… »), whereas the details on the pricing benefits would be useful for comparison."
+  },
+  {
+   "t": 287,
+   "type": "ux",
+   "text": "Awkward | Repeated requests from the agent | The agent asks again for three decisions already presented in several nearly identical messages; this gives an impression of going in circles and makes reading heavier."
+  },
+  {
+   "t": 287,
+   "type": "ux",
+   "text": "Awkward | Repeated requests from the agent | Key constraints (0+, 22 cm, 500 pcs, DDP, tests) have to be repeated even though they are already in the requirement and the exchanges, which wastes time."
+  },
+  {
+   "t": 287,
+   "type": "think",
+   "text": "Le vrai verrou, c'est 0+ : mon positionnement premium et la sécurité sont non négociables, même si ça limite les usines. Je maintiens 22 cm et 500 pièces, mais je dois clarifier le poids de lest, les tests et le DDP avant tout prototype.",
+   "mood": 2
+  },
+  {
+   "t": 287,
+   "type": "owner",
+   "text": "Point dur détecté au premier tour : 3 usines sur 4 refusent de certifier une peluche lestée à microbilles pour les enfan → 0-3 ans, exigence maintenue (usines limitées, tests renforcés)",
+   "via": "ask"
+  },
+  {
+   "t": 287,
+   "type": "owner",
+   "text": "Quelle taille pour le premier modèle ? (impacte le prix, le poids de lest et le MOQ) → ~20 cm format bureau/compagnie",
+   "via": "ask"
+  },
+  {
+   "t": 287,
+   "type": "owner",
+   "text": "Quantité du premier lot de lancement ? (300 pcs passe chez 2 usines seulement ; 500 pcs ouvre plus de portes et de meill → 500 pièces",
+   "via": "ask"
+  },
+  {
+   "t": 287,
+   "type": "owner",
+   "text": "Hello, thank you for this clear point.\n\nI am keeping the following requirements for the first model:\n\n- Age range: **0+ / 0-3 years**, with **EN 71-1/2/3** certification and CE marking. This is a strong positioning point for Maison Câline; I do not want to switch to 3+ just to simplify production.\n- Size: **22 cm sitting height, about 18 cm wide**. A size close to 20 cm can work as a working base, but the final silhouette must stay round and compact.\n- Quantity: **500 pcs in total**, with a preference for **300 lavender + 200 pale peach**. If the color split is not possible, I can accept **500 pcs in lavender** for this first order.\n\nRongheng's offer of USD 9.80 FOB for 500 pcs is still too high compared with my target of **USD 4.50-5.50/pc FOB**, and their refusal of 0+ makes this offer incompatible as it is.\n\nBefore ordering a prototype, I need to clarify:\n1. Can we look for a factory able to certify the microbead pouch for 0+ with **double stitching, pull test and leak test**?\n2. What weight of filling is realistic for 20-22 cm? My original intention was about **120 g of glass microbeads**, not 200-400 g.\n3. Can SGS/Bureau Veritas/TÜV tests be arranged before production, with EN 71-1/2/3 reports and REACH SVHC screening?\n4. What would be the total cost **DDP Paris 11e**, including prototype, production, tests, packaging and delivery?\n5. Is it possible to first get minky fabric samples with weight, pile height, composition sheet and lavender/peach color cards?\n\nI will not approve the prototype or production without checking the fabric quality, embroidery density and the real safety of the weighted pouch."
+  },
+  {
+   "t": 390,
+   "type": "system",
+   "text": "I'm briefly offline. I've saved everything you sent and will pick it up again automatically in a minute — no need to resend."
+  },
+  {
+   "t": 419,
+   "type": "ux",
+   "text": "Minor issue | System message \"briefly offline\" | The message is in English even though the interface is in Chinese and my conversation is in French; I have to make an effort to understand that I shouldn't resend my instructions."
+  },
+  {
+   "t": 419,
+   "type": "ux",
+   "text": "Awkward | \"Negotiation\" tab | The factories' replies are in Chinese with no visible French translation, while the agent communicates in French; I can't verify the factories' technical arguments on my own."
+  },
+  {
+   "t": 419,
+   "type": "ux",
+   "text": "Stuck | Decision card / conversation | The decisions on age range, size, and quantity are still shown as pending even though I've already answered them several times, especially keeping 0+ and 500 pcs."
+  },
+  {
+   "t": 419,
+   "type": "think",
+   "text": "Le système est annoncé hors ligne, donc inutile d'envoyer un long message maintenant ; j'attends qu'il revienne, mais le blocage usine reste entier.",
+   "mood": 2
+  },
+  {
+   "t": 517,
+   "type": "ux",
+   "text": "Minor issue | System banner \"I'm briefly offline\" | The unavailability message is in English even though the entire interface and conversations are in French/Chinese; I don't know if my previous message went through or whether I should wait or follow up."
+  },
+  {
+   "t": 517,
+   "type": "ux",
+   "text": "Awkward | \"Brief\" tab / requirement card | The \"Desired date\" field still shows \"Unknown\" even though I already indicated mid-October delivery and end-of-August shipping in the chat — the info isn't carried over to the sheet."
+  },
+  {
+   "t": 517,
+   "type": "ux",
+   "text": "Stuck | Decision card (age range / size / quantity) | The card is still shown as \"pending\" even though I've answered all three points twice (0+ kept, 22 cm, 500 pcs); I have to repeat myself."
+  },
+  {
+   "t": 517,
+   "type": "ux",
+   "text": "Awkward | \"Negotiation\" tab | The factories' replies are in Chinese with no complete French translation alongside; I have to guess the content from the fragments and the agent's summary."
+  },
+  {
+   "t": 517,
+   "type": "think",
+   "text": "L'agent est marqué hors ligne mais mes 5 questions sont toujours sans réponse ; je relance poliment en exigeant une recherche élargie et un chiffrage DDP, sans rien valider.",
+   "mood": 2
+  },
+  {
+   "t": 517,
+   "type": "owner",
+   "text": "Hi, I noticed you were briefly offline — my earlier points still stand.\n\nTo unblock things concretely:\n\n1. **Do not proceed with Rongheng as-is**: 0+ refusal, no valid REACH report, and USD 9.80 FOB = double block on safety + price.\n2. **Broaden the search** to other factories (including outside the initial panel) with a PROVEN track record of 0-3 years certified weighted plush, with an existing EN 71-1 report on the bead pocket (double stitching, pull, leakage). Please request this report at first contact.\n3. **Weighting**: I'm sticking with ~120 g of micro glass beads for 20-22 cm, not 200-400 g. Please confirm what is realistic with the lab.\n4. **Swatches first**: have 2-3 minky qualities sent (weight, pile height, composition, lavender Pantone 7451 C and peach Pantone 489 C color charts) before any prototype. What is the cost and lead time for shipping to Paris?\n5. **Comparative quote**: for each candidate factory, give me FOB AND DDP Paris 75011 for 500 pcs (300+200 if split is possible), detailing: prototype, pattern making, color split, woven CE label, kraft box with window, SGS/BV/TÜV EN 71-1/2/3 + REACH testing, AQL inspection, freight and customs clearance.\n6. **Timeline**: production to be shipped by end of August at the latest for mid-October delivery — please confirm real feasibility, including the swatches → proto → PP sample → testing → bulk sequence.\n\nI will not sign anything or pay for any prototype until I have: (a) a factory that accepts 0+ in writing, (b) touched the minky, (c) a DDP cost consistent with my target. Please come back to me with an action plan and a timeline."
+  },
+  {
+   "t": 697,
+   "type": "thread",
+   "text": "Start talking: Kuotuo Rongmao (Yangzhou)"
+  },
+  {
+   "t": 697,
+   "type": "thread",
+   "text": "Start talking: Rongsu Industry & Trade (Suzhou)"
+  },
+  {
+   "t": 697,
+   "type": "thread",
+   "text": "Start talking: Mengjian Testing ()"
+  },
+  {
+   "t": 713,
+   "type": "system",
+   "text": "Still can't reconnect. Your materials and brief are safe; I'll continue as soon as I'm back. Quotes that already arrived are in the Negotiation tab."
+  },
+  {
+   "t": 751,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 776,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 800,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 825,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 849,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 874,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 898,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 922,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 947,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 971,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 995,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1020,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1044,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1069,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1093,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1117,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1142,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1166,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1190,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1215,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1239,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1263,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1288,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1313,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1337,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1361,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1386,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1410,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1435,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1459,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1484,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1509,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_oaqlgwae",
+   "user_id": "u_0lhefsp3",
+   "title": "Peluche nuage lestée Maison Câline — 0+,",
+   "category": "plush_toy",
+   "mode": "make",
+   "summary": "Premier modèle Maison Câline : petit nuage boule rond en minky premium (lavande 7451 C + pêche 489 C), yeux 100% brodés, poche de lest indépendante en microbilles de verre ~120 g double couture, certifié EN 71-1/2/3 + CE pour 0-3 ans (non n",
+   "fields": {
+    "product": {
+     "key": "product",
+     "label": "Produit",
+     "group": "item",
+     "value": "Peluche en forme de petit nuage tout rond, design original du client",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "style": {
+     "key": "style",
+     "label": "Style / design",
+     "group": "item",
+     "value": "Silhouette boule/nuage arrondie type squish, style pastel minimaliste ; pas de pièces rapportées dures",
+     "state": "known",
+     "src": "file",
+     "item": "it_edmtayby;it_err48el;it_psuts5md;it_8m",
+     "to": "",
+     "by": "",
+     "note": "Design original du client, les images sont des références marché, pas à copier",
+     "private": false,
+     "at": 1796062268060
+    },
+    "material": {
+     "key": "material",
+     "label": "Tissu extérieur",
+     "group": "item",
+     "value": "Minky lavande (couleur lavande pastel) ; le client veut comparer les qualités de minky (grammage, douceur, pilosité)",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "fill": {
+     "key": "fill",
+     "label": "Remplissage",
+     "group": "item",
+     "value": "Corps en fibre PP polyester (densité à définir avec l'usine, toucher squish moelleux) ; base lestée avec microbilles",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "Demander à l'usine : options de densité fibre, ratio fibre/billes, type de microbilles (EPS ou verre), poids total et répartition",
+     "private": false,
+     "at": 1796062268060
+    },
+    "eyes": {
+     "key": "eyes",
+     "label": "Yeux",
+     "group": "item",
+     "value": "Yeux 100% brodés fil, aucune pièce plastique (sécurité jeunes enfants)",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "color": {
+     "key": "color",
+     "label": "Couleurs",
+     "group": "item",
+     "value": "Lavande pastel (principale) et pêche pâle (seconde couleur). Nuanciers physiques à valider (lab dip) avant coupe.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "size": {
+     "key": "size",
+     "label": "Taille",
+     "group": "item",
+     "value": "22 cm en position assise, environ 18 cm de large. Base de travail possible depuis patron 20 cm, mais silhouette finale ronde et compacte.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "weight": {
+     "key": "weight",
+     "label": "Poids total visé",
+     "group": "item",
+     "value": "À chiffrer par l'usine : ~120 g billes de verre + fibre PP ; poids total estimé 200-280 g pièce (à confirmer au prototype)",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "market": {
+     "key": "market",
+     "label": "Marché de vente",
+     "group": "use",
+     "value": "France / UE (références Amazon FR, prix en euros, Paris)",
+     "state": "infer",
+     "src": "file",
+     "item": "it_edmtayby",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certifications & tests",
+     "group": "comply",
+     "value": "EN 71-1 (propriétés physiques/mécaniques incl. traction coutures et broderies, test de fuite des billes), EN 71-2 (inflammabilité), EN 71-3 (migration métaux lourds) ; screening REACH SVHC (AZO, formaldéhyde) ; marquage CE ; étiquetage textile. Tests par labo tiers SGS / Bureau Veritas / TÜV AVANT production, sur échantillon PP.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "ip": {
+     "key": "ip",
+     "label": "IP / propriété design",
+     "group": "comply",
+     "value": "Design original du client : accord de confidentialité (NDA) et non-usage du moule/patron par l'usine à exiger",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "logo": {
+     "key": "logo",
+     "label": "Logo / étiquette",
+     "group": "item",
+     "value": "Probable étiquette tissée brodée de marque + label CE lavable ; position à définir",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Emballage unitaire",
+     "group": "pack",
+     "value": "Boîte kraft avec fenêtre (à chiffrer dans le devis). Étiquette tissée de marque + label CE lavable.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062732755
+    },
+    "labels": {
+     "key": "labels",
+     "label": "Étiquettes / code-barres",
+     "group": "pack",
+     "value": "Étiquette CE + code-barres EAN probablement requis pour Amazon FR",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantité premier lot",
+     "group": "qty",
+     "value": "500 pièces au total. Split souhaité : 300 lavande + 200 pêche pâle. Repli acceptable : 500 pièces 100% lavande si le split deux couleurs n'est pas faisable à ce MOQ.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Séquence et swatches",
+     "group": "quality",
+     "value": "ÉTAPE 1 immédiate : envoi à Paris de 2-3 qualités de minky avec fiche technique (grammage g/m², hauteur de poil mm, composition %, nuanciers lavande 7451 C et pêche 489 C) — coût et délai d'envoi à chiffrer. ÉTAPE 2 prototype forme. ÉTAPE 3 PP sample (minky validé + 120 g billes verre + broderie) envoyé au labo. Aucun prototype payé avant d'avoir touché le minky.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062732755
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Contrôle qualité",
+     "group": "quality",
+     "value": "Inspection AQL 2.5 avant expédition (pre-shipment) à chiffrer dans le DDP ; tests spécifiques poche billes : traction coutures, fuite, poids, tenue broderies.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062732755
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Date impérative",
+     "group": "time",
+     "value": "Expédition production fin août au plus tard pour livraison mi-octobre à Paris. Séquence : swatches → prototype → PP sample → tests labo → production → inspection AQL → expédition.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062732755
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Livraison",
+     "group": "deliver",
+     "value": "Paris 11e (75011), France",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Incoterm et détail devis",
+     "group": "deliver",
+     "value": "Pour chaque usine : FOB ET DDP Paris 75011 pour 500 pces (300+200 si split possible), détaillant prototype, patronnage, split de couleur, étiquette tissée CE, boîte kraft fenêtre, tests SGS/BV/TÜV EN 71-1/2/3 + REACH, inspection AQL, fret et dédouanement.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062732755
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "Profil d'usine recherché",
+     "group": "who",
+     "value": "Usine peluche premium avec référence PROUVÉE de peluche lestée certifiée 0-3 ans et rapport EN 71-1 existant sur la poche à billes (double couture, traction, fuite) à fournir dès le premier contact. Minky premium multi-qualités, accepte 500 pces en split 300/200 deux couleurs, chiffre FOB et DDP Paris, signe NDA, propriété du patron au client. BSCI/IETP apprécié.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062732755
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Paiement",
+     "group": "qty",
+     "value": "À négocier (typiquement acompte 30% / solde 70% avant expédition)",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "defects": {
+     "key": "defects",
+     "label": "Gestion des défauts",
+     "group": "terms",
+     "value": "Réassort ou remboursement proportionnel selon résultat d'inspection",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "ownership": {
+     "key": "ownership",
+     "label": "Confidentialité & propriété",
+     "group": "terms",
+     "value": "Patron et design appartenant au client ; NDA ; usine ne doit pas revendre le modèle",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062268060
+    },
+    "age_target": {
+     "key": "age_target",
+     "label": "Tranche d'âge / étiquetage",
+     "group": "comply",
+     "value": "0+ / 0-3 ans (moins de 36 mois) — EXIGENCE MAINTENUE. Marquage CE, EN 71-1/2/3. Pas de bascule en 3+ pour simplifier.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "supplier_status": {
+     "key": "supplier_status",
+     "label": "Statut recherche usines",
+     "group": "who",
+     "value": "Panel 1 clos : Rongheng (th_xlq56xgf) ruled out per client instruction (0+ refusal, no valid REACH, USD 9.80 FOB); Nuan Ronghui, Rongqi, Rongxu refuse microbead filling for 0-3 age group. Equator network rescanned: only one factory not consulted (Kuotuo Rongmao pt_s010, IETP+BSCI, EN71-1/2/3, but standard MOQ 3000 and no listed filling reference); Rongsu (pt_s014) is faster but also has no 0+ filling reference. Verification RFQ",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062808482
+    },
+    "bead_spec": {
+     "key": "bead_spec",
+     "label": "Spécification lest",
+     "group": "item",
+     "value": "Microbilles de VERRE, environ 120 g pour 20-22 cm (et non 200-400 g). Poche intérieure indépendante renforcée, double couture, tests traction et fuite EN 71-1. Faisabilité technique de 120 g à confirmer par l'usine et le labo. Reste du corps en fibre PP.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062732755
+    },
+    "offer_rh": {
+     "key": "offer_rh",
+     "label": "Quote from Rongheng Craft (th_xlq56xgf)",
+     "group": "qty",
+     "value": "20cm 3+ : 300p = USD 10.20 ; 500p = USD 9.80 ; 1000p = USD 8.60 FOB Lianyungang. Prototype USD 150/modèle, 15j. Production 35j. T/T 30%+70%. Validité 15j. 30cm non chiffré (patronnage requis). Boîte couleur en sus. CIF/DDP France sur demande. Rachat du patron à négocier.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062411016
+    },
+    "target_price": {
+     "key": "target_price",
+     "label": "Prix cible FOB",
+     "group": "qty",
+     "value": "USD 4.50–5.50 / piece FOB for 500 pcs. Rongheng's quote of USD 9.80 was deemed too high and incompatible (0+ refusal).",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": true,
+     "at": 1796062552335
+    },
+    "lab": {
+     "key": "lab",
+     "label": "Tests tiers pré-production",
+     "group": "comply",
+     "value": "À organiser via SGS, Bureau Veritas ou TÜV : EN 71-1/2/3 + screening REACH SVHC sur PP sample, avant lancement production. Coût estimé 300-900 USD selon forfait, à confirmer auprès du labo.",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "service",
+     "by": "Before sampling",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "embroidery": {
+     "key": "embroidery",
+     "label": "Broderie",
+     "group": "item",
+     "value": "Yeux et expression 100% brodés, densité de points élevée, pas de pièce plastique. Densité à valider sur échantillon.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "fabric": {
+     "key": "fabric",
+     "label": "Minky - fiche technique attendue",
+     "group": "item",
+     "value": "Comparer au moins 2-3 qualités de minky : grammage (g/m²), hauteur de poil (mm), composition, toucher, résistance au boulochage, certificat OEKO-TEK si disponible.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062552335
+    },
+    "pantone": {
+     "key": "pantone",
+     "label": "Références couleur",
+     "group": "item",
+     "value": "Lavande = Pantone 7451 C ; pêche = Pantone 489 C. Nuanciers physiques minky à faire valider (lab dip) avant coupe.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062732755
+    },
+    "lab_candidate": {
+     "key": "lab_candidate",
+     "label": "Labo tiers candidat",
+     "group": "comply",
+     "value": "Mengjian Testing (pt_v07, Shenzhen): EN71-1/2/3 USD 260/model (≤3 materials/colors, +USD 22 per additional material/color), EU+US package EN71+ASTM+CPSIA+REACH SVHC 250 substances USD 690/model, 1 free re-test on the same item. To ask about 0+ feasibility for a 22cm 120g glass microbead pocket, the number of billable materials/colors (2-color minky + embroidery + inner pocket), the",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062808482
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "Peluche nuage lestée 22cm - 500 pces (300 lavande / 200 pêch",
+     "qty": "500",
+     "note": "Minky premium, yeux brodés, poche indépendante microbilles de verre ~120g, double couture, EN71-1/2/3 0+, DDP Paris 11e"
+    },
+    {
+     "id": "l2",
+     "title": "Swatches minky (lavande + pêche) avec fiches techniques",
+     "qty": "1 lot",
+     "note": "À obtenir AVANT le prototype : grammage, hauteur poil, composition, nuancier"
+    },
+    {
+     "id": "l3",
+     "title": "Prototype 22cm puis PP sample avec lest 120g verre",
+     "qty": "1-2 pièces",
+     "note": "PP sample envoyé au labo pour EN71-1/2/3 + REACH SVHC"
+    },
+    {
+     "id": "l4",
+     "title": "Tests labo tiers SGS/BV/TÜV EN71-1/2/3 + REACH SVHC",
+     "qty": "1 forfait",
+     "note": "Sur PP sample, avant production"
+    }
+   ],
+   "estimate": {
+    "unit": "Cible 4,50–5,50 USD FOB pour 500 pces 22cm avec poche billes de verre 120g — objectif ambitieux mais atteignable chez une usine habituée au weighted 0+ (pas un intermédiaire). DDP Paris à demander sur",
+    "one_time": "Swatches : souvent gratuits ou 30-80 USD de fret. Prototype 22cm : 80-200 USD. PP sample : inclus ou 50-150 USD. Tests SGS/BV/TÜV EN71-1/2/3 + REACH SVHC : environ 500-1 200 USD forfait. Patron/coupe ",
+    "timeline": "Recherche usine + RFQ 1 sem. ; swatches 1-2 sem. ; prototype 2-3 sem. ; ajustements 1-2 sem. ; PP sample + tests labo 3-4 sem. ; production 500 pces 30-40 j ; maritime DDP Paris 35-40 j. Total ~4-5 mois après choix usine.",
+    "basis": "Industry benchmarks for premium plush + Rongheng's feedback; to be refined after new RFQs."
+   },
+   "risks": [
+    "Réseau usines actuel épuisé pour le verrou 0+ lesté : sur 7 usines plush scannées, 4 déjà refusées, les 2 restantes n'affichent aucune référence poche à billes ",
+    "Le test EN71-1 sur poche à billes est le vrai point de passage : même avec une usine volontaire, un échec au PP sample (fuite, traction) imposerait de revoir la",
+    "120 g de billes de verre sur 22 cm est un lest léger : effet 'posé bureau' subtil ; à valider au prototype entre 100 et 150 g.",
+    "Le split 300/200 deux couleurs peut être refusé ou surfacturé ; repli 500 lavande.",
+    "DDP Paris sur 500 pces : frais fixes douane et TVA 20% élevés par pièce ; le DDP peut dépasser sensiblement la cible même à FOB conforme.",
+    "Le marquage CE est une auto-déclaration du responsable de mise sur le marché (Maison Câline) : l'usine fournit les rapports, le dossier technique reste à la cha"
+   ],
+   "conflicts": [
+    {
+     "what": "Cible prix 4,50-5,50 USD FOB vs capacité des usines acceptant le 0+ weighted (souvent 6-9 USD en petit lot)",
+     "options": [
+      "Maintenir 4,50-5,50 et chercher plus longtemps (usine directe spécialisée, volum",
+      "Accepter jusqu'à 6,50 USD FOB si usine avec rapport EN71-1 existant sur poche bi",
+      "Augmenter le lot à 1000 pces pour faire baisser le prix unitaire"
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Update the brief: stop Rongheng, end-of-August timeline, Pantone, packaging, swatches first sequence",
+     "status": "done"
+    },
+    {
+     "text": "Chercher de nouvelles usines 0+ weighted plush avec rapport EN71-1 poche billes existant",
+     "status": "doing"
+    },
+    {
+     "text": "Chercher un labo SGS/BV/TÜV pour forfait tests et avis faisabilité 120g verre",
+     "status": "todo"
+    },
+    {
+     "text": "Envoyer RFQ ciblée : swatches d'abord, FOB + DDP Paris 500p, détail complet",
+     "status": "todo"
+    },
+    {
+     "text": "Comparer les offres et présenter une carte de décision",
+     "status": "todo"
+    }
+   ],
+   "status": "active",
+   "busy": "",
+   "version": 126,
+   "runs": 9,
+   "auto_runs": 3,
+   "images_used": 0,
+   "created_at": 1796062178439,
+   "updated_at": 1796062933883,
+   "lang": "en",
+   "answered": [
+    {
+     "q": "Point dur détecté au premier tour : 3 usines sur 4 refusent de certifier une peluche lestée à microbilles pour les enfan",
+     "a": "0-3 ans, exigence maintenue (usines limitées, tests renforcés)"
+    },
+    {
+     "q": "Quelle taille pour le premier modèle ? (impacte le prix, le poids de lest et le MOQ)",
+     "a": "~20 cm format bureau/compagnie"
+    },
+    {
+     "q": "Quantité du premier lot de lancement ? (300 pcs passe chez 2 usines seulement ; 500 pcs ouvre plus de portes et de meill",
+     "a": "500 pièces"
+    }
+   ],
+   "fails": 6,
+   "category_name": "Plush toys",
+   "tier": "Light",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 3,
+     "missing": []
+    },
+    "rfq": {
+     "total": 8,
+     "done": 8,
+     "missing": []
+    },
+    "sample": {
+     "total": 9,
+     "done": 9,
+     "missing": []
+    },
+    "order": {
+     "total": 13,
+     "done": 13,
+     "missing": []
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "fabric": {
+     "label": "Fabric",
+     "group": "item",
+     "private": false
+    },
+    "eyes": {
+     "label": "Eyes",
+     "group": "item",
+     "private": false
+    },
+    "filling": {
+     "label": "Filling",
+     "group": "item",
+     "private": false
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_edmtayby",
+    "kind": "image",
+    "author": "owner",
+    "name": "competitor_squishmallow_amazon_fr.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a screenshot of the product page on Amazon France, a reference product/shopping screenshot.\nUseful information:\n1. Category: Squishmallow ultra-soft plush toy, unicorn shape\n2. Appearance and structure: chubby pillow shape, pink body, white belly; pink-purple-blue gradient mane and tail, glittery horn, round black eyes, pink blush\n3. Size: 16 inches (40cm)\n4. Color: main color pink, multiple other colors available\n5. Text labels: brand Squishmallow, product name \"Licorne Rose\"\n6. Price: EUR 19.99 (tax included)\n7. Stock: only 7 pcs left\n8. Rating: 4.7 stars, 12847 reviews total\n9. Shipping location: Paris 75001",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_8mk9765i",
+    "kind": "image",
+    "author": "owner",
+    "name": "competitor_mr_donothing_flatlay.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a real-life scene photo of the reference product, showing the styled display effect of merchandise from the same IP:\n1. Category: fabric stuffed doll, paired with a same-brand glass cup, canvas tote bag, and magazine as styling reference\n2. Appearance and structure: simple featureless human-shaped cloth doll, round head, short cylindrical arms and legs, only 2 small black dot eyes on the face, no other decorations\n3. Size: not marked\n4. Material: the doll is made of off-white cotton-linen/linen textured fabric, filled with soft filling; the coaster is wooden\n5. Color: the doll is natural white/off-white, eyes are black\n6. Text logos: the cup and canvas tote bag both are printed with black \"Mr.Donothing\" text + matching stick-figure logo; visible text on the magazine reads \"KERN A Delicious Day\"\n7. Quantity, model, specific requirements: illegible",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_err48el",
+    "kind": "image",
+    "author": "owner",
+    "name": "competitor_doux_amis_weighted_unboxing.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a product reference photo (a real shot of a handheld plush toy). Useful information:\n1. Category: weighted plush\n2. Appearance and structure: overall round and plump, with two symmetrical small round ears/limbs exposed at the top, a circle of hand-sewn stitches visible at the bottom, held in both hands\n3. Color: overall light purple\n4. Material: short plush fabric, internally filled with weighted material (weighted style)\n5. Text in the image: \"Is this weighted plush worth €45?\"\n6. Size: no label, only visible that it can be held in both hands\n7. Quantity, model, logo, other requirements: all unclear/not mentioned",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   },
+   {
+    "id": "it_psuts5md",
+    "kind": "image",
+    "author": "owner",
+    "name": "pinterest_pastel_plush_desk_aesthetic.jpg",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is a product scene reference photo showing a purple plush doll placed on a desktop.\nUseful information:\n- Category: round sitting plush doll\n- Appearance and structure: short and chubby spherical body, 2 round plush ears on top, short plush arms on both sides, 2 round plush feet below; the face is light purple smooth plush surface, embroidered with dark purple round eyes, small round nose, and curved smiling mouth\n- Material: the main body is curly fluffy plush, and the face is short plush\n- Color: the main body is light purple, the face is light purple, and the facial features are dark purple\n- Text/logo: the doll itself has no text logo; the background notebook has an Apple logo, which does not belong to the product\n- Size, quantity, model, specific requirements: unclear",
+    "meta": {
+     "frames": 0,
+     "previews": 0
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 12,
+    "project_id": "pj_oaqlgwae",
+    "role": "owner",
+    "text": "Bonjour ! Je développe ma propre peluche — un petit nuage tout rond, tissu minky lavande, yeux brodés (pas de pièces plastiques), fond lesté avec des microbilles. J'ai des captures d'écran de ce qui existe sur le marché mais mon design est original. Est-ce que vous pouvez me trouver une usine qui fait du plush haut de gamme ? J'ai besoin de détails sur les tissus, la densité de remplissage, les certifications EN 71… je veux tout comprendre avant de lancer la production.",
+    "meta": {},
+    "created_at": 1796062195442
+   },
+   {
+    "seq": 31,
+    "project_id": "pj_oaqlgwae",
+    "role": "agent",
+    "text": "Bonjour ! J'ai bien analysé vos 4 captures (Squishmallow, peluche lestée à 45€, style pastel et Mr.Donothing) et structuré votre cahier des charges : nuage rond en minky lavande premium, yeux brodés zéro plastique, poche de microbilles double couture, EN 71-1/2/3 pour l'UE. J'ai déjà envoyé une demande de devis détaillée à 4 usines plush (tissus, densités de fibre, billes EPS vs verre, certifs, NDA, prototypes). Trois petites choses me bloquent pour finaliser : taille, quantité du premier lot et délai — répondez via la carte, je compare les retours dès qu'ils arrivent.",
+    "meta": {},
+    "created_at": 1796062307505
+   },
+   {
+    "seq": 48,
+    "project_id": "pj_oaqlgwae",
+    "role": "agent",
+    "text": "Bonjour ! Point d'étape important : sur 4 usines consultées, 3 refusent de certifier le lest microbilles pour les moins de 3 ans (norme EN 71-1 stricte sur les doubles coutures) ; une seule a déjà une référence avec poche de perles et doit répondre. J'ai aussi noté que 300 pièces limite le choix d'usines. Trois décisions vous attendent sur la carte : tranche d'âge (0-3 ans ou 3+ ans, le vrai verrou), taille et quantité. Dès votre réponse je relance la bonne usine et j'élargis si besoin.",
+    "meta": {},
+    "created_at": 1796062363296
+   },
+   {
+    "seq": 59,
+    "project_id": "pj_oaqlgwae",
+    "role": "agent",
+    "text": "Hello! The 4th factory (Rongheng) has responded: it's the only one that can do microbead weighting, with a double-stitched inner pocket. Quote for 20 cm, 3 years and up: USD 10.2 / 9.8 / 8.6 per piece for 300 / 500 / 1000 pcs, FOB Lianyungang, prototype USD 150 in 15 days, production 35 days. It refuses to make for under 3 years and doesn't have a valid REACH/BSCI report (SGS tests to be arranged separately). The decision card (age range, size, quantity) is still waiting for you — without your choice I can neither negotiate firmly nor order the prototype.",
+    "meta": {},
+    "created_at": 1796062417263
+   },
+   {
+    "seq": 70,
+    "project_id": "pj_oaqlgwae",
+    "role": "owner",
+    "text": "Point dur détecté au premier tour : 3 usines sur 4 refusent de certifier une peluche lestée à microbilles pour les enfan → 0-3 ans, exigence maintenue (usines limitées, tests renforcés)",
+    "meta": {},
+    "created_at": 1796062465305
+   },
+   {
+    "seq": 71,
+    "project_id": "pj_oaqlgwae",
+    "role": "owner",
+    "text": "Quelle taille pour le premier modèle ? (impacte le prix, le poids de lest et le MOQ) → ~20 cm format bureau/compagnie",
+    "meta": {},
+    "created_at": 1796062465307
+   },
+   {
+    "seq": 72,
+    "project_id": "pj_oaqlgwae",
+    "role": "owner",
+    "text": "Quantité du premier lot de lancement ? (300 pcs passe chez 2 usines seulement ; 500 pcs ouvre plus de portes et de meill → 500 pièces",
+    "meta": {},
+    "created_at": 1796062465308
+   },
+   {
+    "seq": 73,
+    "project_id": "pj_oaqlgwae",
+    "role": "owner",
+    "text": "Hello, thank you for this clear point.\n\nI am keeping the following requirements for the first model:\n\n- Age range: **0+ / 0-3 years**, with **EN 71-1/2/3** certification and CE marking. This is a strong positioning point for Maison Câline; I do not want to switch to 3+ just to simplify production.\n- Size: **22 cm sitting height, about 18 cm wide**. A size close to 20 cm can work as a working base, but the final silhouette must stay round and compact.\n- Quantity: **500 pcs in total**, with a preference for **300 lavender + 200 pale peach**. If the color split is not possible, I can accept **500 pcs in lavender** for this first order.\n\nRongheng's offer of USD 9.80 FOB for 500 pcs is still too high compared with my target of **USD 4.50-5.50/pc FOB**, and their refusal of 0+ makes this offer incompatible as it is.\n\nBefore ordering a prototype, I need to clarify:\n1. Can we look for a factory able to certify the microbead pouch for 0+ with **double stitching, pull test and leak test**?\n2. What weight of filling is realistic for 20-22 cm? My original intention was about **120 g of glass microbeads**, not 200-400 g.\n3. Can SGS/Bureau Veritas/TÜV tests be arranged before production, with EN 71-1/2/3 reports and REACH SVHC screening?\n4. What would be the total cost **DDP Paris 11e**, including prototype, production, tests, packaging and delivery?\n5. Is it possible to first get minky fabric samples with weight, pile height, composition sheet and lavender/peach color cards?\n\nI will not approve the prototype or production without checking the fabric quality, embroidery density and the real safety of the weighted pouch.",
+    "meta": {},
+    "created_at": 1796062465309
+   },
+   {
+    "seq": 87,
+    "project_id": "pj_oaqlgwae",
+    "role": "system",
+    "text": "I'm briefly offline. I've saved everything you sent and will pick it up again automatically in a minute — no need to resend.",
+    "meta": {
+     "error": true,
+     "retry": true
+    },
+    "created_at": 1796062568005
+   },
+   {
+    "seq": 118,
+    "project_id": "pj_oaqlgwae",
+    "role": "owner",
+    "text": "Hi, I noticed you were briefly offline — my earlier points still stand.\n\nTo unblock things concretely:\n\n1. **Do not proceed with Rongheng as-is**: 0+ refusal, no valid REACH report, and USD 9.80 FOB = double block on safety + price.\n2. **Broaden the search** to other factories (including outside the initial panel) with a PROVEN track record of 0-3 years certified weighted plush, with an existing EN 71-1 report on the bead pocket (double stitching, pull, leakage). Please request this report at first contact.\n3. **Weighting**: I'm sticking with ~120 g of micro glass beads for 20-22 cm, not 200-400 g. Please confirm what is realistic with the lab.\n4. **Swatches first**: have 2-3 minky qualities sent (weight, pile height, composition, lavender Pantone 7451 C and peach Pantone 489 C color charts) before any prototype. What is the cost and lead time for shipping to Paris?\n5. **Comparative quote**: for each candidate factory, give me FOB AND DDP Paris 75011 for 500 pcs (300+200 if split is possible), detailing: prototype, pattern making, color split, woven CE label, kraft box with window, SGS/BV/TÜV EN 71-1/2/3 + REACH testing, AQL inspection, freight and customs clearance.\n6. **Timeline**: production to be shipped by end of August at the latest for mid-October delivery — please confirm real feasibility, including the swatches → proto → PP sample → testing → bulk sequence.\n\nI will not sign anything or pay for any prototype until I have: (a) a factory that accepts 0+ in writing, (b) touched the minky, (c) a DDP cost consistent with my target. Please come back to me with an action plan and a timeline.",
+    "meta": {},
+    "created_at": 1796062695674
+   },
+   {
+    "seq": 147,
+    "project_id": "pj_oaqlgwae",
+    "role": "system",
+    "text": "Still can't reconnect. Your materials and brief are safe; I'll continue as soon as I'm back. Quotes that already arrived are in the Negotiation tab.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796062891187
+   }
+  ],
+  "trace": [
+   {
+    "seq": 60,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Analyser les 4 images de référence et structurer la demande peluche → Mettre à jour la fiche produit (nuage rond, minky lavande, yeux brodés, lesté microbilles, EN 71) → Chercher 3-4 usines plush premium dans le réseau Equator → Envoyer les RFQ détaillées (tissus, densité, certifs, MOQ, échantillon) → Comparer les offres et préparer une carte de décision échantillon",
+    "created_at": 1796062268059,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 61,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Peluche nuage ronde lestée - minky lavande, yeux brodés\", 24 items, 2 purchase items, rough estimate, risk",
+    "created_at": 1796062268060,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 69,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · plush_toy · premium minky plush toy weighted microbeads embroidered eyes EN71 small batch custom design",
+    "created_at": 1796062272770,
+    "title": "Search the network"
+   },
+   {
+    "seq": 70,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · testing and certification · EN 71 plush toy safety testing",
+    "created_at": 1796062272792,
+    "title": "Search the network"
+   },
+   {
+    "seq": 85,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Analyser les 4 images de référence et structurer la demande peluche → Mettre à jour la fiche produit (nuage rond, minky lavande, yeux brodés, lesté microbilles, EN 71) → Chercher 3-4 usines plush premium dans le réseau Equator → Envoyer les RFQ détaillées (tissus, densité, lest, certifs, MOQ, échantillon) → Comparer les offres et préparer une carte de décision échantillon",
+    "created_at": 1796062297157,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 86,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "4 suppliers: Bonjour, nous développons une peluche originale haut de gamme pour le marché fra",
+    "created_at": 1796062297159,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 96,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "Quelle taille pour le nuage ? (impacte le prix, le poids de lest et le MOQ) / Quantité du premier lot de lancement ? / Avez-vous une date de lancement visée ?",
+    "created_at": 1796062302284,
+    "title": "Ask you"
+   },
+   {
+    "seq": 107,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Rongxu Design",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062305920,
+    "title": "decline"
+   },
+   {
+    "seq": 109,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Rongqi Toy",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062306650,
+    "title": "decline"
+   },
+   {
+    "seq": 118,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Nengronghui",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062309950,
+    "title": "decline"
+   },
+   {
+    "seq": 132,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · plush_toy · weighted plush minky microbeads EN71 under 3 baby toy premium small MOQ",
+    "created_at": 1796062323518,
+    "title": "Search the network"
+   },
+   {
+    "seq": 133,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · plush_toy · weighted plush toy microbeads glass beads minky baby EN71 BSCI small batch",
+    "created_at": 1796062323554,
+    "title": "Search the network"
+   },
+   {
+    "seq": 136,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Rongheng Crafts",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062325720,
+    "title": "reply"
+   },
+   {
+    "seq": 170,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Peluche nuage ronde lestée - minky lavande\", 2 items, risk",
+    "created_at": 1796062349640,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 171,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Analyser les 4 images de référence et structurer la demande → Mettre à jour la fiche produit (minky, broderie, lest, EN 71) → Envoyer les RFQ à 4 usines plush → Analyser les 3 refus et identifier le verrou âge 0-3 vs microbilles → Poser le choix stratégique âge/taille/quantité au client → Relancer Rongheng (déjà expérience poche de perles PE) et élargir si besoin → Comparer les offres et proposer une carte de décision prototype",
+    "created_at": 1796062349641,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 180,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "Point dur détecté au premier tour : 3 usines sur 4 refusent de certifier une peluche lestée à microbilles pour les enfants de MOINS de 3 ans (risque de fuite de billes, norme EN 71-1 très stricte sur les doubles coutures). Une seule usine du réseau a déjà une référence avec poche de perles. Comment souhaitez-vous positionner le nuage ? / Quelle taille pour le premier modèle ? (impacte le prix, le poids de lest et le MOQ) / Quantité du premier lot de lancement ? (300 pcs passe chez 2 usines seulement ; 500 pcs ouvre plus de portes et de meilleurs prix)",
+    "created_at": 1796062357085,
+    "title": "Ask you"
+   },
+   {
+    "seq": 261,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Peluche nuage ronde lestée - minky lavande\", 3 items, 2 purchase items, rough estimate, risk",
+    "created_at": 1796062411015,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 262,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Analyze the 4 reference images and structure the request → Update the product sheet (minky, embroidery, weight, EN 71) → Send RFQs to 4 plush factories → Analyze the 3 rejections and identify the 0-3 age vs microbeads blocker → Present the strategic age/size/quantity choice to the client (open card) → Receive and record the Rongheng offer (3+, 20cm, FOB) → Depending on the response: follow up with Rongheng (CIF/DDP, 30cm, counter-offer) or look for a 0-3 age factory → Compare offers and propose a prototype decision card",
+    "created_at": 1796062411016,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 350,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Update the sheet: 0+ maintained, 22cm seated, 500pcs 300 lavender/200 peach, target 4.50-5.50 USD, 120g glass → Look for new factories capable of 0-3 age + microbeads + premium minky (BSCI/IETP, weighted experience) → Look for an SGS/BV/TÜV lab for EN71-1/2/3 + REACH SVHC pre-production → Follow up with Rongheng: 0+ rejection confirmed? otherwise inform them we are looking elsewhere → Send targeted 0+ RFQ to new factories (22cm, 500pcs, color split, 120g glass, double stitching, DDP Paris) → Request minky swatches first (weight, pile height, composition, lavender/peach color chart) → Compare and present a swatch/prototype decision card",
+    "created_at": 1796062474218,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 465,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Weighted Cloud Plush Maison Câline - 0+ EN71, 22cm, 500pcs\", 16 items, 4 purchase items, rough estimate, risk",
+    "created_at": 1796062552335,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 482,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 02179606256040726176782c2b8022ef3d97a6a7cdee47874e71b\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062568004,
+    "title": "model"
+   },
+   {
+    "seq": 548,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062636086fd2bd636d0b0065d7569a1f9cc0e9b82cd12e1\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062643718,
+    "title": "model"
+   },
+   {
+    "seq": 657,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Update the brief: stop Rongheng, timeline end of August, Pantone 7451C/489C, kraft window packaging, woven CE label, AQL → Search for new factories for 0+ weighted plush (existing EN71-1 bead pocket), excluding the first panel → Find an SGS/BV/TÜV lab to confirm feasibility of 120g glass and test package → Send targeted RFQ: swatches first, FOB + DDP Paris 500pcs, full details, timeline → Compare quotes and present a decision matrix",
+    "created_at": 1796062732754,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 658,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Maison Câline weighted cloud plush — 0+, 22cm, 500 pcs\", 9 items, risk",
+    "created_at": 1796062732754,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 664,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · plush_toy · weighted plush micro glass beads baby 0-3 EN71 certified minky premium",
+    "created_at": 1796062737970,
+    "title": "Search the network"
+   },
+   {
+    "seq": 665,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · plush_toy · baby 0-36 months weighted plush glass beads double-stitched pocket EN71-1 IETP BSCI",
+    "created_at": 1796062738005,
+    "title": "Search the network"
+   },
+   {
+    "seq": 666,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · testing & certification · Shanghai",
+    "created_at": 1796062738025,
+    "title": "Search the network"
+   },
+   {
+    "seq": 685,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062746072b648e9cf9b6a9b44c934b76ba0ecd10ddc8c32\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062753671,
+    "title": "model"
+   },
+   {
+    "seq": 716,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Update the brief: stop Rongheng, timeline end of August, Pantone, packaging, swatches-first sequence → Search for new factories for 0+ weighted plush with existing EN71-1 bead pocket report → Find an SGS/BV/TÜV lab for test package and feasibility opinion on 120g glass → Send targeted RFQ: swatches first, FOB + DDP Paris 500pcs, full details → Compare quotes and present a decision matrix",
+    "created_at": 1796062775059,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 717,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · plush_toy · weighted plush stuffed toy with glass bead pouch certified EN71 for 0-3 years infants, minky premium, double stitching, small batch 500pcs",
+    "created_at": 1796062775060,
+    "title": "Search the network"
+   },
+   {
+    "seq": 718,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Service provider · testing & certification · EN71-1-2-3 toy testing REACH SVHC plush weighted bead pouch infant",
+    "created_at": 1796062775097,
+    "title": "Search the network"
+   },
+   {
+    "seq": 728,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · plush_toy · baby plush 0 months rattle comfort toy embroidered seeds EN71 infant, minky, small batches 500",
+    "created_at": 1796062780453,
+    "title": "Search the network"
+   },
+   {
+    "seq": 729,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · plush_toy · weighted lap pad blanket bead bag sensory toy children EN71 tested seam tension leakage",
+    "created_at": 1796062780488,
+    "title": "Search the network"
+   },
+   {
+    "seq": 758,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Peluche nuage lestée Maison Câline — 0+, 22cm, 500 pcs, DDP Paris\", 2 items, risk",
+    "created_at": 1796062808482,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 828,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: Bonjour, nous développons une peluche originale haut de gamme pour bébés, marché",
+    "created_at": 1796062875450,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 829,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: Bonjour, nous développons une peluche originale haut de gamme pour bébés, marché",
+    "created_at": 1796062875451,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 830,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "1 company: Bonjour, nous sommes une marque française et préparons la certification d'une pe",
+    "created_at": 1796062875453,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 843,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Kuotuo Plush",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062886830,
+    "title": "decline"
+   },
+   {
+    "seq": 847,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062883561f00ab3c91cce5b216816087670abe71cf981ff\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062891186,
+    "title": "model"
+   },
+   {
+    "seq": 854,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062885005224e48d86a92802fb042a98fb209ea2b6e81c6\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062892544,
+    "title": "party"
+   },
+   {
+    "seq": 861,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Rongsu Industry & Trade",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062901573,
+    "title": "decline"
+   },
+   {
+    "seq": 862,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 02179606290168691086942d6b69e2d45a41d49ebee6cb916c3c8\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062901761,
+    "title": "party"
+   },
+   {
+    "seq": 890,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 021796062909004014068356f17e9165d8c1063ce78244a4bdf1b\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062909110,
+    "title": "model"
+   },
+   {
+    "seq": 905,
+    "project_id": "pj_oaqlgwae",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 0217960629337990713cdd6230ad0ef00920492f84516bf958b65\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062933882,
+    "title": "model"
+   }
+  ],
+  "threads": [
+   {
+    "id": "th_xlq56xgf",
+    "project_id": "pj_oaqlgwae",
+    "party_id": "pt_s013",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "quoted",
+    "offer": {
+     "items": [
+      {
+       "sku": "RH-IP-200",
+       "name": "Original round cloud plush doll 20cm (minky + PP cotton + bottom particle bag + embroidered eyes, 3+ years)",
+       "qty": 300,
+       "unit_price": 10.2,
+       "moq": 300,
+       "lead_days": 35
+      },
+      {
+       "sku": "RH-IP-200",
+       "name": "Original round cloud plush doll 20cm (minky + PP cotton + bottom particle bag + embroidered eyes, 3+ years)",
+       "qty": 500,
+       "unit_price": 9.8,
+       "moq": 300,
+       "lead_days": 35
+      },
+      {
+       "sku": "RH-IP-200",
+       "name": "Original round cloud plush doll 20cm (minky + PP cotton + bottom particle bag + embroidered eyes, 3+ years)",
+       "qty": 1000,
+       "unit_price": 8.6,
+       "moq": 300,
+       "lead_days": 35
+      }
+     ],
+     "currency": "USD",
+     "sample_fee": 150,
+     "sample_days": 15,
+     "payment": "T/T 30% deposit + 70% before shipment",
+     "incoterm": "FOB Lianyungang (CIF/DDP France to be quoted separately)",
+     "valid_days": 15,
+     "notes": "First-round quote; non-standard 30cm requires pattern making and pricing; we do not accept orders for children under 3; REACH chemical-specific and valid BSCI reports are currently unavailable; color box cost is extra; NDA can be signed, pattern buyout to be discussed separately.",
+     "at": 1796062325720
+    },
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062297160,
+    "updated_at": 1796062325721,
+    "party": {
+     "id": "pt_s013",
+     "kind": "factory",
+     "name": "Rongheng Crafts",
+     "full_name": "Lianyungang Rongheng Crafts Co., Ltd. (simulated)",
+     "city": "Lianyungang",
+     "country": "China",
+     "type": "Factory",
+     "business": "Plush toys: premium custom plush doll 20cm, large plush doll 40cm (joint-movable), fine plush keychain 12cm",
+     "certs": [
+      "EN71-1/2/3",
+      "ASTM F963-23",
+      "CPC",
+      "BSCI",
+      "CE",
+      "UKCA"
+     ],
+     "products": [
+      {
+       "sku": "RH-IP-200",
+       "name": "Premium custom plush doll 20cm",
+       "spec": {
+        "Height": "20cm",
+        "Filling": "150g PP cotton (zoned filling for shaping)",
+        "Eyes": "Embroidered eyes + hand-trimmed fur",
+        "Packaging": "OPP bag + white box optional",
+        "Quality control": "Individual shaping + needle inspection",
+        "material": "Crystal super-soft Grade A fabric + PP cotton",
+        "custom": "Custom mold from drawings/samples, designated fabric suppliers, embroidered labels/woven labels, gift box packaging; up to 2 rounds of free sample revisions"
+       },
+       "moq": 300,
+       "list_price": 8.5,
+       "lead_days": 35
+      },
+      {
+       "sku": "RH-IP-400",
+       "name": "Large plush doll 40cm (joint-movable)",
+       "spec": {
+        "Height": "40cm",
+        "Structure": "Limb joint disc connection, can sit",
+        "Filling": "480g PP cotton + hip particle bag",
+        "Eyes": "Embroidered eyes",
+        "material": "Rose velvet + PP cotton + PE pellets",
+        "custom": "Number of joints, removable clothing, scented pellets (needs separate testing), anti-counterfeit hang tag"
+       },
+       "moq": 300,
+       "list_price": 14.5,
+       "lead_days": 40
+      },
+      {
+       "sku": "RH-KC-12",
+       "name": "Premium plush charm 12cm",
+       "spec": {
+        "Height": "12cm",
+        "Hardware": "Gold-plated copper chain + swivel clasp",
+        "Filling": "30g PP cotton",
+        "Details": "Hand-sewn nose + face shaping",
+        "material": "Short plush + PP cotton",
+        "custom": "Pattern development, hardware upgrade, card backing packaging printing"
+       },
+       "moq": 500,
+       "list_price": 3.2,
+       "lead_days": 30
+      }
+     ],
+     "sample": "Sampling USD 110 per style, shipped within 13 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 11,
+      "thread_id": "th_xlq56xgf",
+      "sender": "buyer",
+      "text": "Bonjour, nous développons une peluche originale haut de gamme pour le marché français/UE et cherchons un partenaire usine capable de travailler sur design original avec NDA. Merci de chiffrer et de répondre point par point :\n\nPRODUIT\n- Peluche en forme de petit nuage tout rond (silhouette boule très moelleuse type « squish »), design original, pas une copie de modèle existant.\n- Taille visée : environ 20-25 cm (merci d'indiquer le prix pour 20 cm ET 30 cm).\n- Tissu : minky de qualité premium couleur lavande pastel. Merci de décrire vos options minky disponibles : référence, grammage (g/m²), hauteur de poil, composition, toucher, et d'envoyer des échantillons de matière (swatches) avec le prototype.\n- Remplissage corps : fibre PP polyester, toucher très moelleux « squish » mais qui reprend sa forme. Merci d'expliquer les options de densité/grammage de fibre et votre recommandation.\n- Fond lesté : poche de microbilles dans le bas (billes EPS ou billes de verre : merci de comparer les deux, avec poids recommandé pour 20 cm et 30 cm). Exigence sécurité : compartiment à billes DOUBLE COUTURE, test de traction, conforme EN 71-1 (étanchéité aux petits éléments).\n- Visage : yeux 100% brodés au fil, AUCUNE pièce plastique (produit destiné à pouvoir convenir aux enfants de moins de 36 mois).\n- Finition : étiquette tissée de marque + étiquette CE lavable en tissu.\n\nQUANTITÉS : merci un prix dégressif pour 300 / 500 / 1000 pièces.\n\nCERTIFICATIONS & CONFORMITÉ (très important pour nous)\n- Merci de fournir vos rapports EN 71-1/2/3 existants et de préciser s'ils couvrent CE type de produit (minky + fibre + microbilles + broderie) ou s'il faut refaire tester un échantillon de production.\n- REACH (colorants azoïques, formaldéhyde), procédure de détection d'aiguilles (needle detection), BSCI/IETP : merci d'indiquer ce que vous avez.\n- Acceptez-vous NDA et engagement de ne pas commercialiser notre patron/design ?\n\nÉCHANTILLON & DÉLAIS\n- Coût du prototype (patron + matière), délai, nombre de tours de modification gratuits, et frais du PP sample.\n- Pouvez-vous faire un prototype d'abord avec swatches de plusieurs qualités de minky lavande ?\n- Délai de production après validation du PP sample.\n- Conditions de paiement et terme de prix (FOB, et si possible DDP France, région parisienne).\n- Coût unitaire d'une boîte cadeau couleur (option premium) en supplément du sachet standard.\n\nMerci de répondre en chiffrant chaque point. Nous choisirons l'usine d'abord sur la qualité perçue et la sécurité, ensuite sur le prix.",
+      "payload": null,
+      "created_at": 1796062297160
+     },
+     {
+      "seq": 48,
+      "thread_id": "th_xlq56xgf",
+      "sender": "party",
+      "text": "Hello, we will reply in Chinese, and a bilingual confirmation sheet can be issued for technical terms.\n\nFirst, a key limitation: your project specifies suitability for children under 36 months. We do not undertake plush toys for infants under 3 years old, nor do we have dedicated testing capabilities for small parts/choking hazards. If the product is positioned for ages 3+ and made as a standard EN71 plush toy, we can develop it. Additionally, we do not handle specialized chemical testing such as REACH azo/formaldehyde or Prop65; you may designate SGS/Intertek for testing at an additional cost. Our BSCI report is currently invalid (expired at the end of 2024, re-audit pending).\n\nSubject to confirming the \"3+ years\" positioning, we can produce: original round cloud shape, minky fabric, PP cotton, bottom particle pouch, fully embroidered eyes (no plastic eyes). We recommend food-grade EPS microbeads (light, soft feel); glass beads are heavier but more costly, and risk assessment for infant products is stricter. The particle pouch can be made as a separate inner bag with double stitching, and pull/leakage tests can be conducted. For 20cm, we suggest approximately 150–220g of particles; for 30cm, approximately 250–350g, with final adjustment based on hand feel and EN71-1 testing.\n\nPricing is initially quoted for 20cm; 30cm requires pattern making and cost verification (our standard sizes are 20cm/40cm, 30cm is non-standard). Initial quote (room for negotiation on inflated margins): 20cm, 300 pcs USD10.2/pc, 500 pcs USD9.8/pc, 1000 pcs USD8.6/pc FOB Lianyungang. MOQ 300. Sampling fee USD150 per style (including multiple minky color cards with samples), first sample shipped in 13–15 days, 2 rounds of sample revisions free; PP samples using final fabric/particles incur an additional charge of approximately USD120–150. Mass production lead time approximately 35 days (after PP confirmation). Payment: T/T 30% deposit + 70% before shipment; DDP France requires us to arrange a freight forwarder for calculation, we suggest negotiating based on FOB/CIF first. Color boxes are negotiable, usually requiring die-cutting and printing plate fees of USD50–120, approximately USD0.6–1.2 per color box (depending on size and process).\n\nNDA can be signed; however, standard factory patterns belong to the factory. If you require pattern buyout or a guarantee of no reuse, an additional pattern buyout fee is required and must be agreed upon in writing.\n\nPlease provide: ① Confirm whether the age group is changed to 3+; ② Priority between 20cm and 30cm; ③ Minky weight/pile height preference or acceptance of our recommendation; ④ EPS or glass beads for particles; ⑤ Target quantity, packaging, and whether CE hang tags/wash label content is needed. Formal pattern making can begin upon receipt of three-view drawings.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "sku": "RH-IP-200",
+          "name": "Original round cloud plush doll 20cm (minky + PP cotton + bottom particle bag + embroidered eyes, 3+ years)",
+          "qty": 300,
+          "unit_price": 10.2,
+          "moq": 300,
+          "lead_days": 35
+         },
+         {
+          "sku": "RH-IP-200",
+          "name": "Original round cloud plush doll 20cm (minky + PP cotton + bottom particle bag + embroidered eyes, 3+ years)",
+          "qty": 500,
+          "unit_price": 9.8,
+          "moq": 300,
+          "lead_days": 35
+         },
+         {
+          "sku": "RH-IP-200",
+          "name": "Original round cloud plush doll 20cm (minky + PP cotton + bottom particle bag + embroidered eyes, 3+ years)",
+          "qty": 1000,
+          "unit_price": 8.6,
+          "moq": 300,
+          "lead_days": 35
+         }
+        ],
+        "currency": "USD",
+        "sample_fee": 150,
+        "sample_days": 15,
+        "payment": "T/T 30% deposit + 70% before shipment",
+        "incoterm": "FOB Lianyungang (CIF/DDP France to be quoted separately)",
+        "valid_days": 15,
+        "notes": "First-round quote; non-standard 30cm requires pattern making and pricing; we do not accept orders for children under 3; REACH chemical-specific and valid BSCI reports are currently unavailable; color box cost is extra; NDA can be signed, pattern buyout to be discussed separately.",
+        "at": 1796062325720
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062325720
+     }
+    ]
+   },
+   {
+    "id": "th_bxxiv1oc",
+    "project_id": "pj_oaqlgwae",
+    "party_id": "pt_s009",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062297161,
+    "updated_at": 1796062309951,
+    "party": {
+     "id": "pt_s009",
+     "kind": "factory",
+     "name": "Nengronghui",
+     "full_name": "Yangzhou Nengronghui Toy Co., Ltd. (simulated)",
+     "city": "Yangzhou",
+     "country": "China",
+     "type": "Factory",
+     "business": "Plush toys: 20cm custom IP plush dolls, 10cm plush keychain charms (overseas warehouse stock), 45cm shaped pillows (removable and washable), 25cm plush squeaky pet toys",
+     "certs": [
+      "EN71-1/2/3",
+      "ASTM F963-23",
+      "CPC",
+      "CE / UKCA self-declaration",
+      "BSCI"
+     ],
+     "products": [
+      {
+       "sku": "NRH-IP20",
+       "name": "20cm custom IP plush doll",
+       "spec": {
+        "Height": "20cm",
+        "Fabric": "Short plush 200g/m² / crystal super-soft optional",
+        "Filling": "PP cotton 120–160g",
+        "Face": "Embroidered eyes and nose",
+        "Packaging": "OPP bag (included in base price), hangtag extra",
+        "Remarks": "Base quote excludes color box, woven label, gold-stamped hangtag",
+        "material": "Polyester short plush, PP cotton filling, embroidery thread",
+        "custom": "Custom mold, color matching, embroidered facial features, clothing accessories, woven label hangtag (each item charged separately); 1 round of sample revision free, charges apply from the 2nd round"
+       },
+       "moq": 300,
+       "list_price": 5.2,
+       "lead_days": 30
+      },
+      {
+       "sku": "NRH-KC10",
+       "name": "10cm plush keychain (in-stock model for overseas warehouse)",
+       "spec": {
+        "Height": "10cm",
+        "Fabric": "180g/m² short plush",
+        "Filling": "PP cotton 20g",
+        "Hardware": "Nickel-plated iron lobster clasp (zinc alloy surcharge)",
+        "Packaging": "OPP single bag",
+        "Overseas warehouse": "6 universal designs in stock at Los Angeles warehouse",
+        "material": "Polyester short plush, PP cotton, nickel-plated iron hardware",
+        "custom": "Custom mold, color matching, header card printing (plate-making fee extra), hardware upgrade, blind box bag; LOGO woven label surcharge per piece"
+       },
+       "moq": 500,
+       "list_price": 2.1,
+       "lead_days": 22
+      },
+      {
+       "sku": "NRH-PL45",
+       "name": "45cm irregular-shaped pillow (removable and washable)",
+       "spec": {
+        "Dimensions": "45 × 45cm or irregular shape",
+        "Fabric": "Rose velvet / crystal super-soft",
+        "Filling": "PP cotton 550g",
+        "Structure": "Invisible zipper with removable and washable inner liner",
+        "Process": "Digital printing + applique embroidery",
+        "Packaging": "Compression bag (vacuum compression extra 0.15/piece)",
+        "material": "Polyester rose velvet, PP cotton, nylon zipper",
+        "custom": "Irregular mold, full-surface printing, embroidered logo, removable and washable inner liner, vacuum compression, color box (all priced separately)"
+       },
+       "moq": 200,
+       "list_price": 6.5,
+       "lead_days": 28
+      },
+      {
+       "sku": "NRH-PT25",
+       "name": "25cm pet plush squeaky toy",
+       "spec": {
+        "Length": "25cm",
+        "Fabric": "Thickened short plush 280g/m²",
+        "Filling": "PP cotton + 1 squeaker",
+        "Sewing": "Double stitching",
+        "Packaging": "Hang card + OPP (hang card plate-making fee extra)",
+        "Reminder": "Use under supervision, not guaranteed chew-resistant",
+        "material": "Thickened polyester plush, PP cotton, ABS squeaker",
+        "custom": "Design, number of squeakers, reinforcement layers, brand hang card and woven label; each surcharge listed clearly but not proactively summarized"
+       },
+       "moq": 500,
+       "list_price": 3.6,
+       "lead_days": 30
+      }
+     ],
+     "sample": "Sampling USD75 per style, shipped within 11 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 12,
+      "thread_id": "th_bxxiv1oc",
+      "sender": "buyer",
+      "text": "Bonjour, nous développons une peluche originale haut de gamme pour le marché français/UE et cherchons un partenaire usine capable de travailler sur design original avec NDA. Merci de chiffrer et de répondre point par point :\n\nPRODUIT\n- Peluche en forme de petit nuage tout rond (silhouette boule très moelleuse type « squish »), design original, pas une copie de modèle existant.\n- Taille visée : environ 20-25 cm (merci d'indiquer le prix pour 20 cm ET 30 cm).\n- Tissu : minky de qualité premium couleur lavande pastel. Merci de décrire vos options minky disponibles : référence, grammage (g/m²), hauteur de poil, composition, toucher, et d'envoyer des échantillons de matière (swatches) avec le prototype.\n- Remplissage corps : fibre PP polyester, toucher très moelleux « squish » mais qui reprend sa forme. Merci d'expliquer les options de densité/grammage de fibre et votre recommandation.\n- Fond lesté : poche de microbilles dans le bas (billes EPS ou billes de verre : merci de comparer les deux, avec poids recommandé pour 20 cm et 30 cm). Exigence sécurité : compartiment à billes DOUBLE COUTURE, test de traction, conforme EN 71-1 (étanchéité aux petits éléments).\n- Visage : yeux 100% brodés au fil, AUCUNE pièce plastique (produit destiné à pouvoir convenir aux enfants de moins de 36 mois).\n- Finition : étiquette tissée de marque + étiquette CE lavable en tissu.\n\nQUANTITÉS : merci un prix dégressif pour 300 / 500 / 1000 pièces.\n\nCERTIFICATIONS & CONFORMITÉ (très important pour nous)\n- Merci de fournir vos rapports EN 71-1/2/3 existants et de préciser s'ils couvrent CE type de produit (minky + fibre + microbilles + broderie) ou s'il faut refaire tester un échantillon de production.\n- REACH (colorants azoïques, formaldéhyde), procédure de détection d'aiguilles (needle detection), BSCI/IETP : merci d'indiquer ce que vous avez.\n- Acceptez-vous NDA et engagement de ne pas commercialiser notre patron/design ?\n\nÉCHANTILLON & DÉLAIS\n- Coût du prototype (patron + matière), délai, nombre de tours de modification gratuits, et frais du PP sample.\n- Pouvez-vous faire un prototype d'abord avec swatches de plusieurs qualités de minky lavande ?\n- Délai de production après validation du PP sample.\n- Conditions de paiement et terme de prix (FOB, et si possible DDP France, région parisienne).\n- Coût unitaire d'une boîte cadeau couleur (option premium) en supplément du sachet standard.\n\nMerci de répondre en chiffrant chaque point. Nous choisirons l'usine d'abord sur la qualité perçue et la sécurité, ensuite sur le prix.",
+      "payload": null,
+      "created_at": 1796062297161
+     },
+     {
+      "seq": 39,
+      "thread_id": "th_bxxiv1oc",
+      "sender": "party",
+      "text": "Hello, I have carefully reviewed the materials using translation software. We temporarily cannot take on this order, and to be honest with you:\n\n1) The product is positioned for use by infants under 36 months. Our factory explicitly does not make entry/soothing plush toys for children under 3 years old. Even if the eyes are fully embroidered, the bottom microbead filling poses a small parts risk. EN71-1 has very high requirements for bead pouch double stitching, pull strength, and leakage. We do not have test data for this type of weighted toy and cannot make promises based on assumptions.\n\n2) We typically make short plush/crystal super soft/rose velvet. We do not have a mature premium minky fabric series or multi-quality color cards, nor do we have mass production experience with EPS microbead and glass microbead weighted plush toys.\n\n3) We do not have a BSCI audit report (the store's claim of \"BSCI compliant\" is inaccurate), nor do we have IETP. REACH, AZO, formaldehyde, and EN71-3 all require sending your mass production samples to a third party for testing, at a cost of USD280–900 per item. Existing reports cannot be reused.\n\nWe suggest you find a factory with mass production experience in minky weighted plush toys, capable of 0–3 year old EN71 compliance, and able to provide BSCI/IETP reports. If you later make standard embroidered plush toys, cushions, or keychains for ages 3+, we can cooperate again. NDA and design non-resale agreements can be signed. Sorry for wasting your time.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062309950
+     }
+    ]
+   },
+   {
+    "id": "th_nph6xvud",
+    "project_id": "pj_oaqlgwae",
+    "party_id": "pt_s011",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062297161,
+    "updated_at": 1796062306651,
+    "party": {
+     "id": "pt_s011",
+     "kind": "factory",
+     "name": "Rongqi Toy",
+     "full_name": "Dongguan Rongqi Toy Co., Ltd. (simulated)",
+     "city": "Dongguan",
+     "country": "China",
+     "type": "Factory",
+     "business": "Plush toys: custom IP plush dolls 25cm, shaped throw pillows 40×40cm, plush keychain pendants 10cm, pet bite-resistant plush toys 30cm",
+     "certs": [
+      "EN71-1/2/3",
+      "ASTM F963-23",
+      "CPC",
+      "CE",
+      "UKCA",
+      "BSCI"
+     ],
+     "products": [
+      {
+       "sku": "RQ-PL-250",
+       "name": "Custom IP plush doll 25cm",
+       "spec": {
+        "Height": "25cm",
+        "Filling": "PP cotton 220g",
+        "Eyes": "Computer-embroidered eyes",
+        "Packaging": "OPP bag + color card",
+        "Suitable age": "3+",
+        "material": "Crystal super-soft fabric + PP cotton",
+        "custom": "Custom mold from customer drawings, adjustable size 15–40cm, three fabric color options, custom embroidered labels / woven labels / hang tags, up to 2 rounds of sample revisions"
+       },
+       "moq": 100,
+       "list_price": 6.8,
+       "lead_days": 28
+      },
+      {
+       "sku": "RQ-CU-400",
+       "name": "Shaped throw pillow 40×40cm",
+       "spec": {
+        "Dimensions": "40×40cm",
+        "Filling": "PP cotton 350g",
+        "Closure": "Hidden zipper, removable and washable",
+        "Printing": "Digital transfer or embroidery",
+        "material": "Rose velvet / short plush double-sided + PP cotton",
+        "custom": "Custom shape die-cut, double-sided different patterns, zipper color, add scented sachet (requires separate testing)"
+       },
+       "moq": 200,
+       "list_price": 5.2,
+       "lead_days": 25
+      },
+      {
+       "sku": "RQ-KC-100",
+       "name": "Plush keychain pendant 10cm",
+       "spec": {
+        "Height": "10cm",
+        "Hardware": "Alloy lobster clasp + chain",
+        "Filling": "PP cotton 25g",
+        "Packaging": "Bulk in OPP bags",
+        "material": "Short plush + PP cotton",
+        "custom": "Custom shape mold, hardware electroplating color, webbing / bead chain replacement, card blister packaging"
+       },
+       "moq": 300,
+       "list_price": 2.3,
+       "lead_days": 22
+      },
+      {
+       "sku": "RQ-PET-30",
+       "name": "Pet bite-resistant plush toy 30cm",
+       "spec": {
+        "Length": "30cm",
+        "Structure": "Double-layer composite base fabric + reinforced stitching",
+        "Sound": "Built-in BB squeaker / crinkle paper optional",
+        "Filling": "PP cotton 120g",
+        "material": "Thickened short plush + Oxford cloth lining + PP cotton",
+        "custom": "Shape, sounder type, reinforcement layers, pet brand hang tag; no 'indestructible' claims"
+       },
+       "moq": 300,
+       "list_price": 4.6,
+       "lead_days": 30
+      }
+     ],
+     "sample": "Sampling USD68 per style, shipped within 9 days",
+     "visits": "No factory visits (online first).",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 13,
+      "thread_id": "th_nph6xvud",
+      "sender": "buyer",
+      "text": "Bonjour, nous développons une peluche originale haut de gamme pour le marché français/UE et cherchons un partenaire usine capable de travailler sur design original avec NDA. Merci de chiffrer et de répondre point par point :\n\nPRODUIT\n- Peluche en forme de petit nuage tout rond (silhouette boule très moelleuse type « squish »), design original, pas une copie de modèle existant.\n- Taille visée : environ 20-25 cm (merci d'indiquer le prix pour 20 cm ET 30 cm).\n- Tissu : minky de qualité premium couleur lavande pastel. Merci de décrire vos options minky disponibles : référence, grammage (g/m²), hauteur de poil, composition, toucher, et d'envoyer des échantillons de matière (swatches) avec le prototype.\n- Remplissage corps : fibre PP polyester, toucher très moelleux « squish » mais qui reprend sa forme. Merci d'expliquer les options de densité/grammage de fibre et votre recommandation.\n- Fond lesté : poche de microbilles dans le bas (billes EPS ou billes de verre : merci de comparer les deux, avec poids recommandé pour 20 cm et 30 cm). Exigence sécurité : compartiment à billes DOUBLE COUTURE, test de traction, conforme EN 71-1 (étanchéité aux petits éléments).\n- Visage : yeux 100% brodés au fil, AUCUNE pièce plastique (produit destiné à pouvoir convenir aux enfants de moins de 36 mois).\n- Finition : étiquette tissée de marque + étiquette CE lavable en tissu.\n\nQUANTITÉS : merci un prix dégressif pour 300 / 500 / 1000 pièces.\n\nCERTIFICATIONS & CONFORMITÉ (très important pour nous)\n- Merci de fournir vos rapports EN 71-1/2/3 existants et de préciser s'ils couvrent CE type de produit (minky + fibre + microbilles + broderie) ou s'il faut refaire tester un échantillon de production.\n- REACH (colorants azoïques, formaldéhyde), procédure de détection d'aiguilles (needle detection), BSCI/IETP : merci d'indiquer ce que vous avez.\n- Acceptez-vous NDA et engagement de ne pas commercialiser notre patron/design ?\n\nÉCHANTILLON & DÉLAIS\n- Coût du prototype (patron + matière), délai, nombre de tours de modification gratuits, et frais du PP sample.\n- Pouvez-vous faire un prototype d'abord avec swatches de plusieurs qualités de minky lavande ?\n- Délai de production après validation du PP sample.\n- Conditions de paiement et terme de prix (FOB, et si possible DDP France, région parisienne).\n- Coût unitaire d'une boîte cadeau couleur (option premium) en supplément du sachet standard.\n\nMerci de répondre en chiffrant chaque point. Nous choisirons l'usine d'abord sur la qualité perçue et la sécurité, ensuite sur le prix.",
+      "payload": null,
+      "created_at": 1796062297161
+     },
+     {
+      "seq": 34,
+      "thread_id": "th_nph6xvud",
+      "sender": "party",
+      "text": "Hello, this weighted model with microbead pocket and target <36 months: we do not make it. Our standard production is in PP cotton; we cannot guarantee EN71-1 compliance of the bead compartment (double stitching, traction, small element sealing) nor provide the corresponding reports.\n\nWe can however quote a 20-25cm cloud 100% PP cotton, embroidered eyes, minky crystal soft, EN71/ASTM, based on your vector file. Conditions: T/T 100% before shipment only (no 30/70), FOB Shenzhen, prototype 68 USD/9 days. If this non-weighted version is acceptable to you, confirm the size and quantity, we will send the 300/500/1000 grid.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062306650
+     }
+    ]
+   },
+   {
+    "id": "th_2tizs5th",
+    "project_id": "pj_oaqlgwae",
+    "party_id": "pt_s008",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062297162,
+    "updated_at": 1796062305921,
+    "party": {
+     "id": "pt_s008",
+     "kind": "factory",
+     "name": "Rongxu Design",
+     "full_name": "Yangzhou Rongxu Toy Design Co., Ltd. (simulated)",
+     "city": "Yangzhou",
+     "country": "China",
+     "type": "Factory (actually a trade/design company, claims to be a factory)",
+     "business": "Plush toys: 25cm custom IP plush figures (tooling from client's original character), 40cm throw pillows / cushions (custom shaped), 12cm plush bag charms / keychains, 30cm plush squeaky dog toys (reinforced chew-resistant version)",
+     "certs": [
+      "EN71-1/2/3 test report",
+      "ASTM F963-23 test report",
+      "CPC Children's Product Certificate",
+      "CE / UKCA Declaration of Conformity",
+      "BSCI audit report",
+      "ISO 9001"
+     ],
+     "products": [
+      {
+       "sku": "RX-IP25",
+       "name": "25cm custom IP plush figure (tooling from client's original character)",
+       "spec": {
+        "Height": "25cm (20cm seated)",
+        "Fabric": "240g/m² crystal super-soft fabric; short plush / rose plush available",
+        "Filling": "7D PP cotton, 180–230g depending on pattern",
+        "Face": "Embroidered eyes and nose (no plastic parts for under-3 age group)",
+        "Process": "Computer embroidery + hand stitching + shaping",
+        "Packaging": "OPP bag + hang tag; color box available",
+        "material": "Polyester short plush / crystal super-soft fabric, PP cotton filling, polyester sewing thread, embroidery thread",
+        "custom": "Custom tooling from scratch (2D artwork / three-view drawings / 3D models all accepted), fabric and color matching, embroidered facial features, clothing and accessories, woven labels and hang tags, color box design; 2 rounds of free sample revisions included"
+       },
+       "moq": 500,
+       "list_price": 6.8,
+       "lead_days": 35
+      },
+      {
+       "sku": "RX-PL40",
+       "name": "40cm throw pillow / cushion (custom shaped)",
+       "spec": {
+        "Dimensions": "40 × 40cm or custom shaped outline",
+        "Fabric": "Rose plush / short plush / linen-cotton patchwork",
+        "Filling": "450–600g PP cotton; memory foam shreds available",
+        "Process": "Digital printing + embroidered appliqué",
+        "Zipper": "Hidden zipper, removable and washable cover",
+        "Packaging": "Compression bag + carton",
+        "material": "Polyester rose plush cover, PP cotton filling, nylon hidden zipper",
+        "custom": "Custom shaped outline tooling, full-coverage digital printing, embroidered logo, removable washable structure, vacuum compression packaging, retail hang card"
+       },
+       "moq": 300,
+       "list_price": 5.4,
+       "lead_days": 28
+      },
+      {
+       "sku": "RX-KC12",
+       "name": "12cm plush bag charm / keychain",
+       "spec": {
+        "Height": "12cm",
+        "Fabric": "180g/m² short plush",
+        "Filling": "25–35g PP cotton",
+        "Hardware": "Zinc alloy lobster clasp + split ring; ball chain available",
+        "Process": "Embroidered eyes + woven label",
+        "Packaging": "Individual OPP bag + header card",
+        "material": "Polyester short plush, PP cotton, zinc alloy hardware (nickel release compliant with EN1811)",
+        "custom": "Character tooling, color matching, hardware styles, header card printing, blind box bagging (random styles to be discussed separately), PDQ display box"
+       },
+       "moq": 1000,
+       "list_price": 2.35,
+       "lead_days": 25
+      },
+      {
+       "sku": "RX-PT30",
+       "name": "30cm plush squeaky dog toy (reinforced chew-resistant version)",
+       "spec": {
+        "Length": "30cm",
+        "Fabric": "Double-layer 320g/m² thickened short plush",
+        "Filling": "PP cotton + 1–2 built-in squeakers",
+        "Sewing": "Double overlock stitching + bartack reinforcement at key stress points",
+        "Description": "Not guaranteed chew-proof; label reads 'use under supervision'",
+        "Packaging": "Hang tag + OPP bag",
+        "material": "Thickened polyester plush, PP cotton, ABS squeaker",
+        "custom": "Shape, number and placement of squeakers, reinforcement layers, pet brand woven label and hang tag, retail hang-strip packaging"
+       },
+       "moq": 500,
+       "list_price": 4.2,
+       "lead_days": 30
+      }
+     ],
+     "sample": "Sampling USD 83 per design, shipped within 10 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 14,
+      "thread_id": "th_2tizs5th",
+      "sender": "buyer",
+      "text": "Bonjour, nous développons une peluche originale haut de gamme pour le marché français/UE et cherchons un partenaire usine capable de travailler sur design original avec NDA. Merci de chiffrer et de répondre point par point :\n\nPRODUIT\n- Peluche en forme de petit nuage tout rond (silhouette boule très moelleuse type « squish »), design original, pas une copie de modèle existant.\n- Taille visée : environ 20-25 cm (merci d'indiquer le prix pour 20 cm ET 30 cm).\n- Tissu : minky de qualité premium couleur lavande pastel. Merci de décrire vos options minky disponibles : référence, grammage (g/m²), hauteur de poil, composition, toucher, et d'envoyer des échantillons de matière (swatches) avec le prototype.\n- Remplissage corps : fibre PP polyester, toucher très moelleux « squish » mais qui reprend sa forme. Merci d'expliquer les options de densité/grammage de fibre et votre recommandation.\n- Fond lesté : poche de microbilles dans le bas (billes EPS ou billes de verre : merci de comparer les deux, avec poids recommandé pour 20 cm et 30 cm). Exigence sécurité : compartiment à billes DOUBLE COUTURE, test de traction, conforme EN 71-1 (étanchéité aux petits éléments).\n- Visage : yeux 100% brodés au fil, AUCUNE pièce plastique (produit destiné à pouvoir convenir aux enfants de moins de 36 mois).\n- Finition : étiquette tissée de marque + étiquette CE lavable en tissu.\n\nQUANTITÉS : merci un prix dégressif pour 300 / 500 / 1000 pièces.\n\nCERTIFICATIONS & CONFORMITÉ (très important pour nous)\n- Merci de fournir vos rapports EN 71-1/2/3 existants et de préciser s'ils couvrent CE type de produit (minky + fibre + microbilles + broderie) ou s'il faut refaire tester un échantillon de production.\n- REACH (colorants azoïques, formaldéhyde), procédure de détection d'aiguilles (needle detection), BSCI/IETP : merci d'indiquer ce que vous avez.\n- Acceptez-vous NDA et engagement de ne pas commercialiser notre patron/design ?\n\nÉCHANTILLON & DÉLAIS\n- Coût du prototype (patron + matière), délai, nombre de tours de modification gratuits, et frais du PP sample.\n- Pouvez-vous faire un prototype d'abord avec swatches de plusieurs qualités de minky lavande ?\n- Délai de production après validation du PP sample.\n- Conditions de paiement et terme de prix (FOB, et si possible DDP France, région parisienne).\n- Coût unitaire d'une boîte cadeau couleur (option premium) en supplément du sachet standard.\n\nMerci de répondre en chiffrant chaque point. Nous choisirons l'usine d'abord sur la qualité perçue et la sécurité, ensuite sur le prix.",
+      "payload": null,
+      "created_at": 1796062297162
+     },
+     {
+      "seq": 32,
+      "thread_id": "th_2tizs5th",
+      "sender": "party",
+      "text": "Bonjour. Nous pouvons développer ce nuage brodé (minky, yeux brodés, EN71), mais deux points bloquent : 1) quantité 300 pcs sous notre MOQ 500 pour ce type de jouet lesté ; 2) nous ne faisons pas DDP. Surtout, structure lestée à microbilles pour moins de 36 mois : risque petit élément, nous ne pouvons pas la certifier sans compartiment testé — ce n'est pas dans notre développement standard. Nous pouvons partir sur 500 pcs, FOB Shanghai/Ningbo ou CIF, sans billes (ou billes en poche intérieure séparée testée EN71-1, à valider). Si OK, nous chiffrerons 20 et 30 cm avec swatches minky.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062305920
+     }
+    ]
+   },
+   {
+    "id": "th_mxxjtg8e",
+    "project_id": "pj_oaqlgwae",
+    "party_id": "pt_s010",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062875451,
+    "updated_at": 1796062886831,
+    "party": {
+     "id": "pt_s010",
+     "kind": "factory",
+     "name": "Kuotuo Plush",
+     "full_name": "Yangzhou Kuotuo Plush Products Co., Ltd. (simulated)",
+     "city": "Yangzhou",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Plush toys: 30cm custom IP plush dolls (bulk standard style), 50cm large throw pillows / cushions (retail packaging), 12cm plush keychain pendants (blind box / PDQ packaging), 35cm pet plush toys (triple reinforcement + dual squeakers)",
+     "certs": [
+      "ICTI Ethical Toy Program (IETP) certification",
+      "BSCI audit",
+      "EN71-1/2/3 + EN71-9",
+      "ASTM F963-23 + CPSIA lead/phthalates",
+      "CE / UKCA",
+      "ISO 9001:2015 / ISO 14001",
+      "GSV counter-terrorism factory audit"
+     ],
+     "products": [
+      {
+       "sku": "KT-IP30",
+       "name": "30cm custom IP plush doll (bulk standard style)",
+       "spec": {
+        "Height": "30cm",
+        "Fabric": "Crystal super-soft 260g/m² / short plush / rose plush optional",
+        "Filling": "PP cotton 7D, 260–320g, passed through needle inspection machine",
+        "Face": "Embroidered eyes and nose, no small parts for children under 3 years old",
+        "Quality inspection.": "AQL 2.5 sampling inspection + 100% needle inspection",
+        "Packaging": "OPP bag + hang tag + export carton (included in price)",
+        "material": "Polyester crystal super-soft fabric, PP cotton filling, polyester embroidery thread and sewing thread",
+        "custom": "Custom mold making, fabric weight and color matching, embroidered/printed facial features, clothing accessories, woven labels, hang tags, full set of color boxes, retail PDQ display boxes, multilingual labels and compliance markings"
+       },
+       "moq": 3000,
+       "list_price": 5.6,
+       "lead_days": 38
+      },
+      {
+       "sku": "KT-PL50",
+       "name": "50cm large throw pillow / cushion (retail packaging)",
+       "spec": {
+        "Dimensions": "50 × 50cm or custom-shaped outline",
+        "Fabric": "Rose plush 280g/m², can be spliced with linen cotton",
+        "Filling": "800g PP cotton; recycled polyester fill optional (GRS available on request)",
+        "Structure": "Hidden zipper, removable and washable",
+        "Process": "Digital printing + applique embroidery + quilting",
+        "Packaging": "Vacuum compression + color box + EAN barcode",
+        "material": "Polyester rose plush, PP cotton or recycled polyester fill, nylon zipper",
+        "custom": "Custom die-cut shapes, all-over prints, embroidered labels, removable-washable structure, recycled fill, vacuum compression, retail hang tags and shelf display solutions"
+       },
+       "moq": 3000,
+       "list_price": 6.9,
+       "lead_days": 35
+      },
+      {
+       "sku": "KT-KC12",
+       "name": "12cm plush keychain (blind box / PDQ pack)",
+       "spec": {
+        "Height": "12cm",
+        "Fabric": "Short plush 200g/m²",
+        "Filling": "28g PP cotton",
+        "Hardware": "Zinc alloy lobster clasp, nickel release compliant with EN1811",
+        "Packaging": "OPP + header card / blind box aluminum foil bag / PDQ display box",
+        "Needle inspection": "100% needle-passed",
+        "material": "Polyester short plush, PP cotton, zinc alloy hardware",
+        "custom": "Custom die-cut shapes, serialized colorways (6–12 styles per set), blind box random allocation ratios, hang cards and PDQ printing, brand woven labels"
+       },
+       "moq": 5000,
+       "list_price": 1.95,
+       "lead_days": 30
+      },
+      {
+       "sku": "KT-PT35",
+       "name": "35cm pet plush toy (triple reinforcement + dual squeakers)",
+       "spec": {
+        "Length": "35cm",
+        "Fabric": "Heavy-duty short plush 340g/m², triple-layer composite",
+        "Filling": "PP cotton + 2 squeakers",
+        "Sewing": "Double-stitched edges + bartack stress points + inner mesh lining",
+        "test": "Internal pull test: seams hold at 90N",
+        "Packaging": "Hang card + OPP bag; strip hanging pack available",
+        "material": "Heavy-duty polyester plush + mesh lining, PP cotton, ABS squeakers",
+        "custom": "Shapes, squeaker count and placement, reinforcement layers, lining material, full retail packaging and compliance labels for pet brands"
+       },
+       "moq": 3000,
+       "list_price": 4.5,
+       "lead_days": 35
+      }
+     ],
+     "sample": "Sampling USD 100 per design, shipped within 12 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 260,
+      "thread_id": "th_mxxjtg8e",
+      "sender": "buyer",
+      "text": "Bonjour, nous développons une peluche originale haut de gamme pour bébés, marché France/UE, et cherchons un partenaire usine sur la durée. Nous avons besoin de réponses techniques précises AVANT tout devis de forme ; merci de répondre point par point en chinois ou en français.\n\nPOINT ÉLIMINATOIRE — à répondre en premier :\nCe modèle est destiné aux enfants de 0+ / 0-3 ans (moins de 36 mois) et contient une poche indépendante de microbilles de verre (~120 g) en base, double couture. Pouvez-vous FOURNIR dès ce premier échange un rapport de test EXISTANT (référence masquée acceptable) prouvant la conformité EN 71-1 d'une peluche avec poche à billes/particules pour moins de 36 mois : test de traction des coutures, test de fuite des particules, petite pièce ? Sans ce rapport existant, merci de le dire clairement, nous ne poursuivrons pas.\n\nPRODUIT\n- Peluche petit nuage tout rond, silhouette boule type squish, design original client (NDA signé avant envoi des visuels détaillés), pas de copie.\n- Taille : 22 cm en position assise, env. 18 cm de large (base de travail possible depuis un patron 20 cm).\n- Tissu : minky premium. Nous voulons choisir entre 2-3 qualités : fournir fiche technique (grammage g/m², hauteur de poil mm, composition %, résistance au boulochage, certif OEKO-TEX si dispo) et nuanciers physiques. Couleurs : lavande Pantone 7451 C et pêche pâle Pantone 489 C.\n- Yeux/expression : 100% broderie densité élevée, ZÉRO pièce plastique.\n- Remplissage corps : fibre PP polyester, toucher squish moelleux (nous dire les options de densité et le ratio fibre/billes).\n- Lest : microbilles de VERRE, env. 120 g par pièce (nous confirmer la plage faisable 100-150 g et votre retour d'expérience EN 71-1), poche intérieure indépendante renforcée double couture.\n\nQUANTITÉS\n- 500 pièces au total, split souhaité 300 lavande + 200 pêche (même patron, 2 couleurs). Indiquez si le split est faisable et le surcoût ; donnez aussi le prix 500 pièces 100% lavande.\n- Votre MOQ standard affiché est de 3000 : un lancement de 500 est-il possible en développement de marque (commande pilote), et à quelles conditions de prix ?\n\nDÉLAI — impératif\nProduction expédiée fin août au plus tard (livraison Paris mi-octobre). Séquence : swatches → prototype → PP sample → tests labo tiers → production → inspection → expédition. Merci de confirmer la tenue de ce calendrier à date de décembre 2026.\n\nEMBALLAGE & MARQUAGE\n- Boîte unitaire kraft avec fenêtre (prix séparé), étiquette tissée de marque, label CE lavable multilingue, code-barres EAN.\n- Carton export, marques d'expédition.\n\nCONFORMITÉ\n- EN 71-1/2/3, marquage CE, screening REACH SVHC (azo, formaldéhyde) sur PP sample par labo tiers (SGS/BV/Intertek/TÜV) AVANT production. Tests à la charge de la marque mais vous devez fournir les PP samples et accepter l'inspection AQL 2.5 avant expédition.\n- BSCI / IETP : merci de joindre vos rapports valides (dates).\n\nCE QUE NOUS ATTENDONS DANS VOTRE RÉPONSE\n1) Oui/non clair sur le point éliminant + rapport existant (anonymisé) sur poche à billes 0-3 ans.\n2) Prix unitaires FOB pour 500 pces en split 300/200 ET en 100% lavande, puis prix 1000 et 3000 pour lisibilité.\n3) Prix DDP Paris 75011 pour 500 pces (boîte incluse), détaillant fret, dédouanement, TVA si vous la portezz ; sinon FOB seul clairement indiqué.\n4) Coût et délai d'envoi d'un JEU DE SWATCHES minky (2-3 qualités × 2 couleurs) à Paris AVANT tout prototype payant : nous ne payons aucun prototype avant d'avoir touché le tissu.\n5) Coût prototype 22 cm, délai, nombre de tours de modification inclus ; coût PP sample.\n6) Frais de patronnage et conditions de propriété du patron (client propriétaire, pas de réutilisation/vente du modèle), NDA.\n7) Prix unitaire boîte kraft fenêtre, étiquette tissée, label CE.\n8) Délai production 500 pces, conditions de paiement, garantie défauts.\n\nMerci de ne pas envoyer de proposition générique : seules les réponses traitant le point 0-3 ans + poche billes seront examinées.",
+      "payload": null,
+      "created_at": 1796062875451
+     },
+     {
+      "seq": 266,
+      "thread_id": "th_mxxjtg8e",
+      "sender": "party",
+      "text": "We cannot cooperate, to be frank:\n\n1. Disqualified item: we do not have an existing EN71-1 test report for a standalone 0-3 years glass microbead weight pouch, and cannot provide an anonymized report. Standard plush can be made to EN71-1/2/3, but the weight pouch requires PP samples followed by actual testing by SGS/BV; we cannot prove in the first email that this structure has passed.\n2. Quantity: 500 pcs, 300/200 split by color, and 1000 pcs are all not accepted. Our company MOQ is 3000 pcs per design, and we do not accept it even with a surcharge, so we do not quote 500/1000 FOB or DDP prices.\n3. If adjusted to 3000 pcs, we can evaluate a 22cm embroidered-eye cloud plush; 120g glass microbeads and 0+ compliance require structural samples and third-party testing first, and passing is not guaranteed.\n4. An NDA can be signed; however, standard tooling patterns belong to the factory, and a client buyout requires separate discussion. We recommend first raising the quantity to the MOQ, then arranging fabric swatches and technical review.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062886830
+     }
+    ]
+   },
+   {
+    "id": "th_2mabjnue",
+    "project_id": "pj_oaqlgwae",
+    "party_id": "pt_s014",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062875452,
+    "updated_at": 1796062901760,
+    "party": {
+     "id": "pt_s014",
+     "kind": "factory",
+     "name": "Rongsu Industry & Trade",
+     "full_name": "Suzhou Rongsu Industry & Trade Co., Ltd. (simulated)",
+     "city": "Suzhou",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Plush toys: custom IP plush dolls 25cm (blank-body quick-turn style), digital print throw pillows 40×40cm, plush charm keychains 10cm (quick-turn), pet plush squeaky toys 28cm",
+     "certs": [
+      "EN71-1/2/3",
+      "ASTM F963-23",
+      "CPC",
+      "CE",
+      "UKCA",
+      "BSCI",
+      "ISO 9001:2015"
+     ],
+     "products": [
+      {
+       "sku": "RS-IP-250",
+       "name": "Custom IP plush doll 25cm (blank-body quick-turn style)",
+       "spec": {
+        "Height": "25cm",
+        "Filling": "210g PP cotton automatic filling",
+        "Eyes": "Embroidered eyes",
+        "Basic": "In-stock blank body + custom embroidered logo / clothing",
+        "Packaging": "OPP + color card",
+        "material": "Crystal super-soft + PP cotton",
+        "custom": "Color changes, apparel, or embroidered patches on existing blanks take as fast as 15 days; brand-new tooling follows the standard 28-day process, with 2 rounds of free sample revisions."
+       },
+       "moq": 200,
+       "list_price": 6.2,
+       "lead_days": 18
+      },
+      {
+       "sku": "RS-CU-40",
+       "name": "Digital printed throw pillow 40×40cm",
+       "spec": {
+        "Dimensions": "40×40cm",
+        "Printing": "In-house digital printing workshop, printable on both sides",
+        "Filling": "340g PP cotton",
+        "Closure": "YKK invisible zipper",
+        "material": "Short plush / rose plush + PP cotton",
+        "custom": "Double-sided printing of any pattern, custom sizes, specified zipper brands, and dropshipping packaging for independent sites"
+       },
+       "moq": 200,
+       "list_price": 4.8,
+       "lead_days": 16
+      },
+      {
+       "sku": "RS-KC-10",
+       "name": "Plush keychain pendant 10cm (fast turnaround)",
+       "spec": {
+        "Height": "10cm",
+        "Hardware": "Alloy clasp (24h salt spray test)",
+        "Filling": "22g PP cotton",
+        "Packaging": "OPP bag + custom card",
+        "material": "Short plush + PP cotton",
+        "custom": "Color change and logo addition on existing in-stock patterns delivered in 15 days; brand-new tooling in 25 days, hardware can be upgraded"
+       },
+       "moq": 300,
+       "list_price": 2.5,
+       "lead_days": 15
+      },
+      {
+       "sku": "RS-PET-28",
+       "name": "Plush squeaky pet toy 28cm",
+       "spec": {
+        "Length": "28cm",
+        "Structure": "Double-layer reinforcement + overlocked stitching",
+        "Sound": "2 × BB squeakers",
+        "Filling": "110g PP cotton",
+        "material": "Thickened short plush + mesh lining + PP cotton",
+        "custom": "Custom shapes, squeaker placement, tiered pricing by bite resistance level, retail blister packaging"
+       },
+       "moq": 300,
+       "list_price": 4.9,
+       "lead_days": 22
+      }
+     ],
+     "sample": "Sampling USD 65 per design, shipped within 7 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 261,
+      "thread_id": "th_2mabjnue",
+      "sender": "buyer",
+      "text": "Bonjour, nous développons une peluche originale haut de gamme pour bébés, marché France/UE, et cherchons un partenaire usine sur la durée. Merci de répondre point par point.\n\nPOINT ÉLIMINATOIRE — à répondre en premier :\nCe modèle est destiné aux enfants de 0+ / 0-3 ans (moins de 36 mois) et contient une poche indépendante de microbilles de verre (~120 g) en base, double couture. Pouvez-vous FOURNIR dès ce premier échange un rapport de test EXISTant (référence masquée acceptable) prouvant la conformité EN 71-1 d'une peluche avec poche à billes/particules pour moins de 36 mois : traction des coutures, fuite des particules, petite pièce ? Sans ce rapport, merci de le dire clairement.\n\nPRODUIT\n- Peluche petit nuage tout rond, silhouette boule type squish, design original client (NDA avant envoi des visuels).\n- 22 cm assis, env. 18 cm de large.\n- Minky premium : 2-3 qualités à proposer avec fiche technique (grammage g/m², hauteur poil mm, composition %, OEKO-TEX si dispo) et nuanciers physiques. Couleurs lavande Pantone 7451 C + pêche Pantone 489 C.\n- Yeux 100% brodés, zéro plastique.\n- Corps fibre PP moelleuse ; lest microbilles de VERRE ~120 g (plage 100-150 g à confirmer), poche intérieure indépendante double couture.\n\nQUANTITÉS\n- 500 pièces : split 300 lavande + 200 pêche (même patron). Prix du split ET prix 500 monochrome lavande.\n\nDÉLAI — impératif\nProduction expédiée fin août 2027 au plus tard (livraison Paris mi-octobre). Confirmer la tenue du calendrier complet swatches → prototype → PP sample → tests labo → production 30-40 j → inspection → maritime.\n\nEMBALLAGE\n- Boîte unitaire kraft avec fenêtre, étiquette tissée marque, label CE lavable, code EAN, carton export.\n\nCONFORMITÉ\n- EN 71-1/2/3 + CE + screening REACH SVHC sur PP sample par labo tiers avant production ; inspection AQL 2.5 avant expédition. BSCI : joindre rapport valide.\n\nRÉPONSE ATTENDUE\n1) Oui/non sur le point éliminant + rapport anonymisé poche billes 0-3 ans.\n2) Prix FOB 500 pces (split et monochrome), puis 1000.\n3) DDP Paris 75011 pour 500 pces boîte incluse si faisable (fret, douane, TVA détaillés).\n4) Coût et délai d'envoi de swatches minky (2-3 qualités × 2 couleurs) à Paris AVANT tout prototype payant.\n5) Coût prototype 22 cm, délai, tours de modifs inclus ; coût PP sample.\n6) Frais de patronnage, propriété client du patron, NDA, pas de réutilisation du modèle.\n7) Prix boîte kraft fenêtre, étiquette tissée, label CE.\n8) Délai production, paiement, garantie défauts.\n\nPas de proposition générique : le point 0-3 ans + poche billes est déterminant.",
+      "payload": null,
+      "created_at": 1796062875452
+     },
+     {
+      "seq": 274,
+      "thread_id": "th_2mabjnue",
+      "sender": "party",
+      "text": "Hello, and thank you for this very detailed RFQ.\n\nClear answer on the disqualifying point: NO. We cannot provide, as of today, an existing anonymized EN 71-1 report covering a weighted plush toy with a glass microbead pocket certified for 0-36 months (double-stitch pull test, particle leakage, small parts). Our factory policy is also not to manufacture products intended for children under 3, since the specific \"small parts / choking hazard\" tests fall outside our usual certification scope (our EN 71 reports cover items for ages 3+).\n\nWe therefore do not want to steer you toward a development that would likely fail the lab test on the PP sample: a separate 120 g glass microbead pocket inside a 22 cm body must pass the seam-pull and particle-sealing tests under EN 71-1 §5.1, and without a proven track record we would not take on this contractual commitment — you yourself rightly require a report before any paid prototype.\n\nOptions to keep your project moving:\n1) Target a manufacturer that ALREADY holds an EN 71-1 report for a bead pocket rated 0+ (the \"Kuotu Fluff pt_s010\" entry in your panel is worth investigating despite its 3000 MOQ; ask them for the anonymized report before any further exchange).\n2) Have SGS/BV/TÜV carry out a regulatory feasibility review of the concept (120 g pocket, double stitching, inner fabric) before finalizing the pattern — this costs far less than a failed PP sample.\n3) If you were to accept a 3+ repositioning (which you have ruled out, and we understand), we could then quote the 22 cm embroidered minky cloud, but without a loose microbead pocket.\n\nWe are therefore not sending you a priced offer: giving you FOB/DDP prices for a configuration we cannot certify would go against the way we work (every commitment must hold up in a signed contract). We remain at your disposal for a future 3+ product or one without particulate weighting. Best regards, Wo Jiaying — Rongsong Industry (Suzhou).",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062901574
+     },
+     {
+      "seq": 275,
+      "thread_id": "th_2mabjnue",
+      "sender": "platform",
+      "text": "The other party's agent didn't respond this time (model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The reque), will try again later.",
+      "payload": null,
+      "created_at": 1796062901760
+     }
+    ]
+   },
+   {
+    "id": "th_kqbglx3x",
+    "project_id": "pj_oaqlgwae",
+    "party_id": "pt_v07",
+    "line_id": "",
+    "topic": "service",
+    "service": "lab",
+    "status": "open",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062875454,
+    "updated_at": 1796062892543,
+    "party": {
+     "id": "pt_v07",
+     "kind": "service",
+     "name": "Mengjian Testing",
+     "type": "Service company",
+     "cities": [
+      "Shenzhen"
+     ],
+     "services": [
+      "Testing & Certification: USD 2603122 / per style per report, EN71-1/-2/-3 full set (mechanical & physical + flammability + migration of 19 elements): USD 260/style (single material ≤3 colors); +USD 22 for each additional material/color; same style with different sizes can be combined for a discount per style per report (EN71-1 mechanical & physical (small parts, sharp edges, pull force, drop), EN71-2 flammability rate, EN71-3 nineteen migratable elements; English report with CNAS stamp, attached with sample photos and judgment clauses); ASTM F963-23 + CPSIA lead/phthalates (US market basic package): USD 340/style; USD 300/style for 3+ styles; USD 265/style for 10+ styles per style per report (ASTM F963-23 mechanical & physical and flammability, total lead (base material ≤100ppm/coating ≤90ppm), 8P phthalates; report issued by CPSC-registered laboratory, can be used for CPC self-issuance); [Newly Launched] Electric/sound & light toy additional test package (EN IEC 62115 key items + noise + battery compartment): USD 420/style (including battery compartment screw lock, temperature rise, abnormal operation, sound pressure level); first order experience price for existing customers USD 350 per style (safety key clause screening for electric toys, A-weighted sound pressure level, battery compartment fastening and short circuit protection; note: this is a screening report, not equivalent to a complete EN IEC 62115 conformity certificate); [Recommended Package] EU & US dual-market compliance bundle (EN71 full set + ASTM F963 + CPSIA + REACH SVHC screening): USD 690/style (total if purchased separately approx. USD 830); USD 620/style for 5+ styles per style bundle (the above three reports issued together + SVHC 250-item screening (as of the 2026 list version, additional testing required if the list is updated, charged separately); includes one free retest (only for the same non-conforming item after rectification))"
+     ],
+     "cancel": "Free cancellation before testing starts (sample return shipping at your own cost); once testing has started, charges are proportional to completed items, with a minimum of 50%.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 262,
+      "thread_id": "th_kqbglx3x",
+      "sender": "buyer",
+      "text": "Bonjour, nous sommes une marque française et préparons la certification d'une peluche lestée pour bébés (0-3 ans), production prévue après validation d'un PP sample. Merci de chiffrer et confirmer la faisabilité technique.\n\nDESCRIPTIF\n- Peluche 22 cm assis, forme nuage rond, extérieur minky polyester en 2 couleurs (lavande et pêche), yeux et expression 100% brodés fil polyester, remplissage corps fibre PP.\n- Poche intérieure INDÉPENDANTE en tissu renforcé, double couture, contenant environ 120 g de microbilles de VERRE (reste du corps en fibre PP).\n- Étiquette tissée polyester, label polyester imprimé/cousu, boîte kraft unitaire.\n- Marché : France / UE. Marquage 0+ / moins de 36 mois.\n\nQUESTIONS\n1) Forfait EN 71-1 + EN 71-2 + EN 71-3 pour ce modèle : votre tarif public affiche USD 260 pour ≤3 matières/couleurs puis +22 USD par matière/couleur. Combien de matières/couleurs compteriez-vous concrètement (minky 2 couleurs = 1 matière 2 couleurs ou 2 ? broderie, poche intérieure, fibre PP, billes verre, étiquettes, boîte) ? Donnez un montant total ferme.\n2) Le forfait à USD 690 inclut EN71 + REACH SVHC 250 + ASTM/CPSIA : si nous n'avons pas besoin des tests US, quel est le tarif EN71 complet + REACH SVHC seul ?\n3) L'EN 71-1 couvre-t-il spécifiquement, sur ce type de poche à billes : traction des coutures de la poche, test de fuite/échappement des particules après tests mécaniques, essai de morsure/torsion pour moins de 36 mois ? Quels échecs rencontrez-vous le plus souvent sur ce type de structure et quel est votre avis technique sur 120 g de billes de verre dans une peluche de 22 cm (taille de bille recommandée, tissu de poche, nombre de coutures) ?\n4) Combien d'échantillons PP faut-il envoyer, sous combien de jours le rapport en anglais (CNAS/ISO 17025), et le rapport est-il accepté comme support du dossier technique CE pour un importateur français ?\n5) Le re-test gratuit après correction : sur quels items s'applique-t-il ?\n6) Pouvez-vous tester des échantillons expédiés depuis une usine chinoise directement à votre laboratoire, et nous envoyer le rapport en France par email ?\n\nMerci un retour sous 2-3 jours si possible, notre séquence PP sample est prévue dans les prochaines semaines.",
+      "payload": null,
+      "created_at": 1796062875454
+     },
+     {
+      "seq": 269,
+      "thread_id": "th_kqbglx3x",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062892543
+     }
+    ]
+   }
+  ],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

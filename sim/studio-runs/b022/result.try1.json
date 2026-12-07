@@ -1,0 +1,28 @@
+{
+ "id": "b022",
+ "form": "hardware",
+ "stage": "Idea",
+ "product": "Desktop electric milk frother (hot/cold dual mode, with heating base), small-batch trial production for the first run",
+ "steps": [
+  {
+   "step": "render",
+   "error": "fetch failed",
+   "secs": 15
+  },
+  {
+   "step": "exploded",
+   "error": "fetch failed",
+   "secs": 999
+  },
+  {
+   "step": "3d",
+   "error": "Can generate 3D if no images are available",
+   "secs": 0
+  },
+  {
+   "step": "spec",
+   "error": "fetch failed",
+   "secs": 372
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+FERNHILL BOTANICALS — LAUNCH BOM v7   |   Owner: Priya R.   |   Last saved: 2026-03-02 23:47 AEDT
+NOTE (cell A1): 'draft - please dont send to suppliers yet'
+
+===== TAB 1: SERUM_30ML =====
+| # | Phase | Ingredient (as typed) | % w/w | Function | Supplier / notes | Cost target |
+| 1 | A | Aqua | 61.3 | solvent | DI | |
+| 2 | A | Glycerin | 4.0 | humectant | | |
+| 3 | A | Propanediol | 6.0 | solvent | Zemea | |
+| 4 | A | Ethoxydiglycol | 5.0 | solubiliser | | |
+| 5 | A | Xanthan Gum (Keltrol CG-SFT) | 0.3 | thickener | CP Kelco | |
+| 6 | A | Sodium Hyaluronate | 0.1 | humectant | | |
+| 7 | B | 3-O-Ethyl Ascorbic Acid | 15.0 | active | 'the vitamin C one' | |
+| 8 | B | Ferulic Acid | 2.0 | antioxidant | | |
+| 9 | C | Tocopherol | 1.0 | antioxidant | DSM | |
+| 10 | C | Polysorbate 20 | 1.5 | solubiliser | | |
+| 11 | D | Symwhite 377 | 0.5 | brightening | Symrise | |
+| 12 | D | Euxyl K903 | 1.0 | preservative | Schülke | |
+| 13 | E | Citric Acid | q.s. | pH to 3.4-3.8 | | |
+| | | TOTAL | 97.4 | | | AUD 4.20 / unit?? maybe 5.50 |
+Target pH: 3.4-3.8   |   Fill: 30 mL   |   Pack: amber glass airless OR dropper (TBC)
+
+===== TAB 2: MOISTURISER_50ML =====
+| # | Phase | Ingredient (as typed) | % w/w | Function | Supplier / notes | Cost target |
+| 1 | A | Aqua | 68.9 | solvent | | |
+| 2 | A | Glycerin | 5.0 | humectant | | |
+| 3 | A | Niacinamide | 3.0 | active | | |
+| 4 | A | Panthenol | 1.0 | soothing | | |
+| 5 | A | Allantoin | 0.3 | soothing | | |
+| 6 | B | Squalane | 5.0 | emollient | 'olive or sugarcane? check vegan' | |
+| 7 | B | Olivem 1000 | 4.0 | emulsifier | Hallstar | |
+| 8 | B | Montanov 68 | 2.0 | co-emulsifier | Seppic | |
+| 9 | B | Cetearyl Alcohol | 2.0 | consistency | | |
+| 10 | B | Schercemol NGDO | 2.0 | emollient | Lubrizol | |
+| 11 | C | Ceramide blend (NP/AP/EOP) | 2.0 | barrier | 'the ceramide mix from the 1688 guy' | |
+| 12 | C | Sepiwhite MSH | 0.5 | brightening | Seppic | |
+| 13 | D | Euxyl K903 | 1.0 | preservative | | |
+| 14 | D | Sodium Phytate | 0.1 | chelator | | |
+| 15 | E | Citric Acid / NaOH | q.s. | pH 5.0-5.5 | | |
+| | | TOTAL | 96.8 | | | USD 3.10 |
+Fragrance: NONE (fragrance-free claim)   |   Pack: frosted glass jar + alu lid OR tube (TBC)
+
+===== TAB 3: CLEANSER_100ML =====
+| # | Phase | Ingredient (as typed) | % w/w | Function | Supplier / notes | Cost target |
+| 1 | A | Aqua | 71.4 | solvent | | |
+| 2 | A | Glycerin | 4.0 | humectant | | |
+| 3 | A | Amisoft CS-11 | 12.0 | primary surfactant | Ajinomoto | |
+| 4 | A | Coco-Betaine | 6.0 | co-surfactant | | |
+| 5 | A | Sodium Chloride | 1.2 | thickener | | |
+| 6 | B | PEG-150 Distearate | 1.5 | thickener | | |
+| 7 | B | Panthenol | 0.5 | conditioning | | |
+| 8 | C | Euxyl K903 | 1.0 | preservative | | |
+| 9 | C | Sodium Phytate | 0.1 | chelator | | |
+| 10 | D | Citric Acid | q.s. | pH 5.5 | | |
+| | | TOTAL | 97.7 | | | AUD 2.80 |
+Pack: 100 mL PCR PET pump bottle, min 30% PCR (brand requirement)
+
+===== TAB 4 (hidden, named 'packaging') =====
+| Item | Spec | Supplier (1688 nickname) | Unit price | MOQ |
+| Serum bottle | 30ml amber glass airless | Glass Fairy’s Shop | CNY 6.80 | 1000 |
+| Serum alt | 30ml amber dropper | Ah May Packaging Wholesale | CNY 2.10 | 500 |
+| Moisturiser jar | 50ml frosted glass + alu lid | Guangzhou Xinxin Glass Products | CNY 4.50 | 3000 |
+| Cleanser bottle | 100ml PCR PET pump | Eco Plastic Xiao Wang | CNY 2.35 | 5000 |
+| Custom collar | per FH_AirlessCollar_Rev4 | (no supplier yet) | ? | ? |
+| Carton | 350gsm FSC, 4C + matt lam | Shenzhen Color Box Printing Lao Chen | CNY 1.15 | 3000 |
+| Bamboo lid (OLD ORDER) | 20/410 | Bamboo Craft Workshop Flagship Store | CNY 3.20 | 2000 |
+NOTE: 'bamboo lids came 30% cracked - DO NOT USE THIS SHOP AGAIN'
+
+===== GLOBAL NOTES (bottom of tab 1) =====
+- No parabens. Phenoxyethanol max 0.8%.
+- Vegan. No animal testing (need doc for retailers).
+- Shelf life 24M unopened / 12M PAO.
+- Must pass 3-month accelerated stability at 40C/75%RH before signing.
+- Silk screen Pantone 5535C on bottles. FSC carton.
+- Qty 3000 each to start (or 5000 if price better?)
+- Budget AUD 68,000 total, ~55k of that goods.
+- Need stock in Melbourne 20 Sept, campaign 14 Oct.

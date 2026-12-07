@@ -1,0 +1,4919 @@
+{
+ "id": "b047",
+ "tag": "r3n",
+ "project_id": "pj_vspnyecr",
+ "token": "IfyL7oC3y-PWX5S6AT47ID_s-1STh8rU",
+ "buyer": {
+  "name": "Nattapong Srisombat",
+  "type": "Bringing specifications",
+  "role": "Hardware startup team",
+  "country": "Thailand",
+  "lang": "en",
+  "form": "hardware",
+  "stage": "Concept finalized",
+  "category": "audio"
+ },
+ "secs": 1203,
+ "first_reply_secs": 115,
+ "owner_turns": 4,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 143,
+   "where": "Chat / brief panel",
+   "what": "He immediately says my target is tight and $9.80 is close before showing any offer — feels like anchoring me up, not helping.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 143,
+   "where": "Brief readiness panel",
+   "what": "Says 3/100 and lots of 'AI draft' steps but I already sent a full spec PDF — feels like I'll be re-answering my own document.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 581,
+   "where": "Question card 1",
+   "what": "Saying 'within 120 days' while agent warns tooling takes 3–6 months — no indication whether my date is even feasible, feels like picking blind.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 581,
+   "where": "Brief board",
+   "what": "29 items all unconfirmed and readiness only 57/100 even though I uploaded a full spec PDF — feels like duplicate data entry.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 581,
+   "where": "Brief board line items",
+   "what": "l1 and l3 both look like 'private tooling/NRE' — duplicated line, confusing.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 887,
+   "where": "Brief board / items broken out for purchase",
+   "what": "l1 and l3 are both Private tooling/NRE, clearly duplicated; l2 says 1000 pcs but l1/l3 say 1 pc — I can't tell how to request a quote",
+   "severity": "Awkward"
+  },
+  {
+   "t": 887,
+   "where": "Conversation timeline",
+   "what": "The agent says Jan 25 2026 has already passed, but it's still 2025 on my end — there's something wrong with the system date or its understanding, and it almost made me change the delivery date",
+   "severity": "Stuck"
+  },
+  {
+   "t": 887,
+   "where": "Brief dashboard",
+   "what": "34 items to check off one by one, much of which is already in the PDF — the confirmation workload is heavy; there's no 'confirm all per PDF' button",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 1183,
+   "where": "Negotiation panel / factory replies",
+   "what": "Factory messages state today is 2026-12-01 while the conversation is set in Nov 2025 and deadline Jan 25 2026 — date inconsistency makes the declines look possibly based on a wrong RFQ date, confusing and undermines trust.",
+   "severity": "Stuck"
+  },
+  {
+   "t": 1183,
+   "where": "Decision card",
+   "what": "Card says 'less exclusive' for modified shell but doesn't explain how different it can still look or whether my logo/ID can be protected — I'm asked to decide without knowing what I'm giving up.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 1183,
+   "where": "Brief board",
+   "what": "Board still shows timeline '120-day accelerated plan' and tooling 'new private mold' as confirmed even though agent said it changed the RFQ to modified shell / fastest plan — stale fields conflict with the new decision.",
+   "severity": "Minor issue"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "type": "start",
+   "text": "Nattapong Srisombat (bringing specs · hardware startup team · Thailand) project pj_vspnyecr, with 1 material attached"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "SW-SP20_Spec_v1.2.pdf"
+  },
+  {
+   "t": 0,
+   "type": "owner",
+   "text": "Hi, I want make bluetooth speaker 20W IPX7, private mold, my own brand. Spec file ready, can send now.\n\nFirst order 1000pcs. My target 8.2 USD FOB Shenzhen. Please give me your best price straight, I already talk 4 suppliers this week, one give me 9.8 but I think can lower.\n\nCan you do 8.2?"
+  },
+  {
+   "t": 115,
+   "type": "agent",
+   "text": "Got your spec SW-SP20 — 20W IPX7 cylindrical speaker, Ø82×195mm, 5000mAh, RGB, 3 colors, Sonicwave brand, 1,000 pcs, FOB Shenzhen, target $8.2. Quick honest note: at 1,000 pcs with private tooling, $8.20 is tight — the $9.80 quote may actually be close; tooling and certs are usually quoted separately. I'll pull real offers so you can compare instead of guessing. Before I go to factories, I need 3 quick answers below."
+  },
+  {
+   "t": 143,
+   "type": "ux",
+   "text": "Minor issue | Chat / brief panel | He immediately says my target is tight and $9.80 is close before showing any offer — feels like anchoring me up, not helping."
+  },
+  {
+   "t": 143,
+   "type": "ux",
+   "text": "Awkward | Brief readiness panel | Says 3/100 and lots of 'AI draft' steps but I already sent a full spec PDF — feels like I'll be re-answering my own document."
+  },
+  {
+   "t": 143,
+   "type": "think",
+   "text": "He says $9.80 might be close — already pushing back before even quoting. I'll wait for his 3 questions, but make clear tooling must be in unit price and I need real BOM.",
+   "mood": 3
+  },
+  {
+   "t": 143,
+   "type": "owner",
+   "text": "Send the 3 questions. But understand: tooling must be amortized in unit price, no separate big tooling bill. And I need transparent BOM + real battery test video. My friend got similar 20W IPX7 under $9 FOB. Give me best price first time."
+  },
+  {
+   "t": 327,
+   "type": "error",
+   "text": "fetch failed"
+  },
+  {
+   "t": 549,
+   "type": "agent",
+   "text": "Understood: tooling/NRE must be amortized into the FOB unit price, with transparent BOM and real battery-capacity test video. I’ve logged the SW-SP20 spec and your $8.20 target. Please answer the 3 cards so I can send factories a complete RFQ and get sharp first-pass prices."
+  },
+  {
+   "t": 581,
+   "type": "ux",
+   "text": "Awkward | Question card 1 | It says 'within 120 days' while the agent warns that tooling takes 3–6 months — there is no indication whether my date is even feasible, it feels like picking blind."
+  },
+  {
+   "t": 581,
+   "type": "ux",
+   "text": "Awkward | Brief board | All 29 items are unconfirmed and readiness is only 57/100 even though I uploaded a full spec PDF — it feels like duplicate data entry."
+  },
+  {
+   "t": 581,
+   "type": "ux",
+   "text": "Minor issue | Brief board line items | l1 and l3 both look like 'private tooling/NRE' — duplicated line, confusing."
+  },
+  {
+   "t": 581,
+   "type": "think",
+   "text": "Three cards — deadline is Jan 25 ship so 120 days from now is tight but that's the real date; split is fixed 333/333/334; certs — I don't know this stuff, let him advise but I want real reports not fake ones.",
+   "mood": 3
+  },
+  {
+   "t": 581,
+   "type": "owner",
+   "text": "When must the first 1,000 pcs be ready at Shenzhen port? Private tooling plus EVT/DVT/PVT usually takes 3–6 months. → Within 120 days",
+   "via": "ask"
+  },
+  {
+   "t": 581,
+   "type": "owner",
+   "text": "For 1,000 pcs across 3 colors, how should we ask factories to quote first? → Equal split 3 SKUs",
+   "via": "ask"
+  },
+  {
+   "t": 581,
+   "type": "owner",
+   "text": "If compliance/testing is quoted separately from the speaker price, which path do you prefer for Thailand/Laos/Cambodia? → You help me decide",
+   "via": "ask"
+  },
+  {
+   "t": 581,
+   "type": "owner",
+   "text": "Need goods at Shenzhen before 25 Jan 2026 — Songkran season, cannot miss. Split 333/333/334 black/army green/coral. On certs: NBTC I do myself in Thailand, but I need real IPX7 3rd-party report, UN38.3, IEC62133, Bluetooth SIG QDID from factory — testing cost should be inside unit price, not separate bill. No fake reports, last batch burned me."
+  },
+  {
+   "t": 854,
+   "type": "agent",
+   "text": "Received your final decisions: 1,000 pcs split 333/333/334, cargo ready in Shenzhen by Jan 25, and factory must include genuine IPX7, UN38.3, IEC62133 and Bluetooth QDID evidence in the FOB price. I’ll treat NBTC as your own Thailand filing and require verifiable reports, not in-house papers. One major issue: that date is already past today’s date and conflicts with the normal 120-day private-tooling schedule, so I’ll ask factories to confirm the fastest realistic plan and any stage cuts. Next I’ll prepare the RFQ for suitable waterproof-speaker factories."
+  },
+  {
+   "t": 887,
+   "type": "ux",
+   "text": "Awkward | Brief board / items to buy | l1 and l3 are both Private tooling/NRE, clearly duplicated; l2 is 1000 pcs but l1/l3 say 1 pc, I can't tell how to request a quote"
+  },
+  {
+   "t": 887,
+   "type": "ux",
+   "text": "Blocked | Conversation timeline | The agent says Jan 25 2026 has already passed, but it's still 2025 on my side, there's something wrong with the system date or understanding, it almost made me change the delivery date"
+  },
+  {
+   "t": 887,
+   "type": "ux",
+   "text": "Minor issue | Brief board | 34 items to tick one by one, much of the content is already in the PDF, the confirmation workload is heavy; there's no 'confirm all per PDF' button"
+  },
+  {
+   "t": 887,
+   "type": "think",
+   "text": "The date issue needs clarification — today's system time seems off, but what I actually want is Jan 25, 2026, there's still time; first batch-tick the items on the board that are clearly correct, the duplicated tooling line is annoying.",
+   "mood": 3
+  },
+  {
+   "t": 887,
+   "type": "owner",
+   "text": "Wait — today is still 2025, right? Jan 25 2026 is about 2.5 months away, not past. 120 days is too long, I need it faster — ask factories what's the real fastest: can existing similar housing be modified to cut tooling time? Don't kill the date yet."
+  },
+  {
+   "t": 887,
+   "type": "owner",
+   "text": "Tick: quantity, target_price, incoterm, pcba, logo, samples, payment, hs_code, purpose, market, style, size, function, performance, battery, power, firmware, tooling, certs, packaging, carton, labels, supplier_req, product, material, color, enclosure, deadline, qc, timeline, ship_to, reliability l2, l4",
+   "via": "confirm",
+   "n": 34
+  },
+  {
+   "t": 887,
+   "type": "error",
+   "text": "edit failed: /api/projects/pj_vspnyecr/field 400 {\"error\":\"bad_value\",\"message\":\"Only select standard options (separated by commas), do not write sentences; put explanations in why\"}"
+  },
+  {
+   "t": 887,
+   "type": "error",
+   "text": "edit failed: /api/projects/pj_vspnyecr/field 400 {\"error\":\"bad_value\",\"message\":\"Write only one word or phrase (within 24 characters, no commas or periods), e.g. 'character figure', 'Shenzhen warehouse'; put explanations in why\"}"
+  },
+  {
+   "t": 887,
+   "type": "error",
+   "text": "edit failed: /api/projects/pj_vspnyecr/field 400 {\"error\":\"bad_value\",\"message\":\"Only select standard options (separated by commas), do not write sentences; put explanations in why\"}"
+  },
+  {
+   "t": 1056,
+   "type": "thread",
+   "text": "Start negotiation: Mingkuo Acoustics (Shenzhen)"
+  },
+  {
+   "t": 1056,
+   "type": "thread",
+   "text": "Start negotiation: Yanli Intelligent (Shenzhen)"
+  },
+  {
+   "t": 1056,
+   "type": "thread",
+   "text": "Start negotiation: Ruishengda Electronics (Shenzhen)"
+  },
+  {
+   "t": 1061,
+   "type": "agent",
+   "text": "You’re right — I won’t treat Jan 25 as dead. I changed the RFQ to ask factories for the real fastest plan and specifically whether a proven similar IPX7 housing can be modified to cut tooling time. I’ve sent it to 3 speaker factories; now waiting for their dated schedules and Path A/B quotes."
+  },
+  {
+   "t": 1144,
+   "type": "approval",
+   "text": "New decision card 'How should we keep the Jan 25 target alive?' [0]Modify proven shell [1]Cut to 1 color [2]Relax date/test scope [3]Pause sourcing"
+  },
+  {
+   "t": 1148,
+   "type": "agent",
+   "text": "All 3 factories declined: full private tooling/tests can’t fit Jan 25, and one rejects the 1,000 pcs / 3-color split. I kept the date and updated the brief to prioritize a modified proven IPX7 shell. Please pick the trade-off on the card so I can re-source with a realistic path."
+  },
+  {
+   "t": 1183,
+   "type": "ux",
+   "text": "Blocked | Negotiation panel / factory replies | Factory messages state today is 2026-12-01 while the conversation is set in Nov 2025 and deadline Jan 25 2026 — the date inconsistency makes the declines look possibly based on a wrong RFQ date, confusing and undermines trust."
+  },
+  {
+   "t": 1183,
+   "type": "ux",
+   "text": "Awkward | Decision card | The card says 'less exclusive' for the modified shell but doesn't explain how different it can still look or whether my logo/ID can be protected — I'm asked to decide without knowing what I'm giving up."
+  },
+  {
+   "t": 1183,
+   "type": "ux",
+   "text": "Minor issue | Brief board | Board still shows timeline '120-day accelerated plan' and tooling 'new private mold' as confirmed even though agent said it changed the RFQ to modified shell / fastest plan — stale fields conflict with the new decision."
+  },
+  {
+   "t": 1183,
+   "type": "think",
+   "text": "Three factories all say impossible for Jan 25 — but wait, the factory messages say today is 2026-12-01, which would make Jan 25 2026 already past. That contradicts what I said earlier. Something is off with the dates here. Regardless, I can't kill Songkran — I'll take modified proven shell, keep 1,000 pcs, keep 3 colors if possible, and push them to find a factory that can actually do it. Cutting to 1 color hurts the TikTok launch.",
+   "mood": 2
+  },
+  {
+   "t": 1183,
+   "type": "owner",
+   "text": "Decision: ap_pknbzzm2 chose [0] OK to modify a proven IPX7 shell — but it must still look different from market, not obvious public mold. Keep 1,000 pcs and 3 colors 333/333/334. Keep Jan 25 cargo ready. Real 3rd-party IPX7 report and battery test video still mandatory, no fakes. Tooling/NRE still amortized in unit price, no 100% upfront.",
+   "via": "approval",
+   "result": "\"\""
+  },
+  {
+   "t": 1183,
+   "type": "owner",
+   "text": "Wait — your factories say today is 2026-12-01? That can't be right, we were in Nov 2025. Please check the date in the RFQ, if factories got a wrong current date they'll all decline for nothing. Confirm what date you actually sent them.\n\nI pick Path A: modify a proven IPX7 shell, cosmetic changes so it doesn't look like Chinatown stock. Keep 1,000 pcs and all 3 colors. Don't cut colors, Songkran display needs all 3. Go re-source now, and tell factories: BOM transparency and real test video decide who wins, not just price."
+  },
+  {
+   "t": 1183,
+   "type": "approval",
+   "text": "Decision card answered \"How should we keep the Jan 25 target alive?\" [0]Modify proven shell [1]Cut to 1 color [2]Relax date/test scope [3]Pause sourcing"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_vspnyecr",
+   "user_id": "u_nyaeimn",
+   "title": "Sonicwave SW-SP20 speaker",
+   "category": "electronics",
+   "mode": "make",
+   "summary": "20W IPX7 cylindrical outdoor Bluetooth speaker, Sonicwave private label, first order 1,000 pcs split 333 black / 333 army green / 334 coral, FOB Shenzhen, cargo-ready target 25 Jan 2026, target US$8.20 with tooling/NRE and required factory ",
+   "fields": {
+    "quantity": {
+     "key": "quantity",
+     "label": "Quantity",
+     "group": "qty",
+     "value": "1,000 pcs",
+     "v": {
+      "n": 1000,
+      "unit": "pcs"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before formal quotat",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Split 333/333/334 black/army green/coral",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Total remains 1,000 across three equal SKUs",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [
+      {
+       "label": "Black Pantone 6C",
+       "value": "333 pcs",
+       "v": {
+        "n": 333,
+        "unit": "pcs"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "said",
+          "quote": "333/333/334 black/army green/coral",
+          "item": "",
+          "ok": true,
+          "text": ""
+         },
+         {
+          "from": "look",
+          "quote": "Black Pantone 6C",
+          "item": "it_wmb6mjh",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "Owner confirmed SKU split and spec gives color",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": true,
+        "text": false,
+        "look": true,
+        "party": false
+       },
+       "confirmed": true
+      },
+      {
+       "label": "Army Green Pantone 5",
+       "value": "333 pcs",
+       "v": {
+        "n": 333,
+        "unit": "pcs"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "said",
+          "quote": "333/333/334 black/army green/coral",
+          "item": "",
+          "ok": true,
+          "text": ""
+         },
+         {
+          "from": "look",
+          "quote": "Army Green 5743C",
+          "item": "it_wmb6mjh",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "Owner confirmed SKU split and spec gives color",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": true,
+        "text": false,
+        "look": true,
+        "party": false
+       },
+       "confirmed": true
+      },
+      {
+       "label": "Coral Orange Pantone",
+       "value": "334 pcs",
+       "v": {
+        "n": 334,
+        "unit": "pcs"
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "said",
+          "quote": "333/333/334 black/army green/coral",
+          "item": "",
+          "ok": true,
+          "text": ""
+         },
+         {
+          "from": "look",
+          "quote": "Coral Orange 171C",
+          "item": "it_wmb6mjh",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "Owner confirmed SKU split and spec gives color",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": true,
+        "text": false,
+        "look": true,
+        "party": false
+       },
+       "confirmed": true
+      }
+     ],
+     "private": false,
+     "at": 1796138582037,
+     "confirmed": true,
+     "locked": true
+    },
+    "target_price": {
+     "key": "target_price",
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "value": "US$8.20",
+     "v": {
+      "text": "US$8.20"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "target 8.2 USD FOB Shenzhen",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "under $9 FOB",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Use as negotiation benchmark, not sent as required price",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": true,
+     "at": 1796138395451,
+     "confirmed": true,
+     "locked": true
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "FOB (loaded at Chinese port)",
+     "v": {
+      "codes": [
+       "FOB"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "FOB Shenzhen",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395451,
+     "confirmed": true,
+     "locked": true
+    },
+    "pcba": {
+     "key": "pcba",
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "value": "Transparent BOM and PCBA",
+     "v": {
+      "text": "Transparent BOM and PCBA"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "before sample order",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "transparent BOM",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Acceptable platforms",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Factory must disclose major PCBA components",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395451,
+     "confirmed": true,
+     "locked": true
+    },
+    "logo": {
+     "key": "logo",
+     "label": "Logo / customization",
+     "group": "item",
+     "value": "Other: silkscreen logo",
+     "v": {
+      "codes": [],
+      "other": [
+       "Silkscreen logo"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "brand logo silkscreen + regulatory nameplate (Thai language)",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395449,
+     "confirmed": true,
+     "locked": true
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "3 pcs",
+     "v": {
+      "n": 3,
+      "unit": "pcs"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "sample quotation",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "real battery test video",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "template",
+        "quote": "EVT / DVT / PVT",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "One stage each for EVT, DVT and PVT",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395451,
+     "confirmed": true,
+     "locked": true
+    },
+    "dev_stages": {
+     "key": "dev_stages",
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "value": "EVT→DVT→PVT",
+     "v": {
+      "text": "EVT→DVT→PVT"
+     },
+     "state": "handoff",
+     "src": "agent",
+     "to": "factory",
+     "by": "project plan",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "Development stage (prototype / EVT / DVT / PVT)",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Standard for custom wireless electronics",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395452,
+     "confirmed": false
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment method",
+     "group": "qty",
+     "value": "Other: no large mold deposit",
+     "v": {
+      "codes": [],
+      "other": [
+       "No large mold deposit"
+      ],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before order",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "no separate big tooling bill",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Tooling deposit restriction is clear; overall payment terms still need proposal",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138629183,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Other: fees amortized into unit price",
+      "v": {
+       "codes": [],
+       "other": [
+        "Fees amortized into unit price"
+       ],
+       "detail": ""
+      },
+      "state": "handoff",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "no separate big tooling bill",
+         "item": "",
+         "ok": true,
+         "text": ""
+        },
+        {
+         "from": "said",
+         "quote": "testing cost should be inside unit price",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Require amortized breakdown, not lump-sum deposit.",
+       "assume": [],
+       "alt": [],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [],
+      "at": 1796139015804
+     }
+    },
+    "hs_code": {
+     "key": "hs_code",
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "value": "8518.22",
+     "v": {
+      "text": "851822"
+     },
+     "state": "handoff",
+     "src": "agent",
+     "to": "service",
+     "by": "before shipment",
+     "why": {
+      "basis": [
+       {
+        "from": "template",
+        "quote": "HS code (for customs declaration)",
+        "item": "",
+        "ok": false,
+        "text": ""
+       }
+      ],
+      "logic": "Loudspeaker classification likely; customs broker must confirm",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138347924,
+     "confirmed": true,
+     "locked": true
+    },
+    "purpose": {
+     "key": "purpose",
+     "label": "Use and sales channel",
+     "group": "use",
+     "value": "Other: brand retail",
+     "v": {
+      "codes": [],
+      "other": [
+       "Brand retail"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Brand: Sonicwave",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Target Market: Thailand (primary), Laos & Cambodia (secondary)",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395447,
+     "confirmed": true,
+     "locked": true
+    },
+    "market": {
+     "key": "market",
+     "label": "Where it's sold to",
+     "group": "use",
+     "value": "Southeast Asia",
+     "v": {
+      "codes": [
+       "SEA"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "for Thailand/Laos/Cambodia",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "Songkran season",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Owner clarified destination markets and Thailand sales season",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138629182,
+     "confirmed": true,
+     "locked": true
+    },
+    "style": {
+     "key": "style",
+     "label": "Style / design",
+     "group": "item",
+     "value": "Based on SW-SP20_Spec_v1.2.pdf",
+     "v": {
+      "items": [
+       "it_wmb6mjh"
+      ]
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Form Factor: Cylindrical",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Private mold required — no public housing accepted.",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "RGB LED ring surrounding driver grille",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395448,
+     "confirmed": true,
+     "locked": true
+    },
+    "size": {
+     "key": "size",
+     "label": "Dimensions",
+     "group": "item",
+     "value": "82 × 195 mm",
+     "v": {
+      "l": 82,
+      "h": 195
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Ø82 mm × 195 mm (H)",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [
+      {
+       "label": "Weight",
+       "value": "Height 620 mm",
+       "v": {
+        "h": 620
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "file",
+          "quote": "Net Weight Target: ≤620 g",
+          "item": "it_wmb6mjh",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": false,
+        "text": true,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      },
+      {
+       "label": "Tolerance",
+       "value": "Height 0.5 mm",
+       "v": {
+        "h": 0.5
+       },
+       "why": {
+        "basis": [
+         {
+          "from": "file",
+          "quote": "Tolerance: ±0.5 mm",
+          "item": "it_wmb6mjh",
+          "ok": true,
+          "text": ""
+         }
+        ],
+        "logic": "",
+        "assume": [],
+        "alt": [],
+        "confidence": "high",
+        "said": false,
+        "text": true,
+        "look": false,
+        "party": false
+       },
+       "confirmed": true
+      }
+     ],
+     "private": false,
+     "at": 1796138395449,
+     "confirmed": true,
+     "locked": true
+    },
+    "function": {
+     "key": "function",
+     "label": "Function and Performance",
+     "group": "item",
+     "value": "20W IPX7 TWS RGB speaker",
+     "v": {
+      "text": "20W IPX7 TWS RGB speaker"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "20W (2×10W)",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "look",
+        "quote": "IPX7",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395450,
+     "confirmed": true,
+     "locked": true
+    },
+    "performance": {
+     "key": "performance",
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "value": "20W ≥88dB THD<1%",
+     "v": {
+      "text": "20W ≥88dB THD<1%"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "2× 45mm full-range drivers, 4Ω, 10W rated each",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Max SPL: ≥88 dB @ 1m",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "THD: <1% @ 1kHz",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395450,
+     "confirmed": true,
+     "locked": true
+    },
+    "battery": {
+     "key": "battery",
+     "label": "Battery",
+     "group": "item",
+     "value": "5,000 mAh",
+     "v": {
+      "n": 5000,
+      "unit": "mAh"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before sample approv",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "3.7 V 5000 mAh LiPo",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "look",
+        "quote": "measured ≥4800 mAh",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "real battery test video",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "3.7V LiPo certified cell and measured-capacity evidence are required",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138629184,
+     "confirmed": true,
+     "locked": true
+    },
+    "power": {
+     "key": "power",
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "value": "USB-C 5V/2A",
+     "v": {
+      "text": "USB-C 5V/2A"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "USB Type-C (charging only, 5V/2A)",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395451,
+     "confirmed": true,
+     "locked": true
+    },
+    "firmware": {
+     "key": "firmware",
+     "label": "Firmware / App",
+     "group": "item",
+     "value": "TWS RGB TF AUX firmware",
+     "v": {
+      "text": "TWS RGB TF AUX firmware"
+     },
+     "state": "handoff",
+     "src": "file",
+     "to": "factory",
+     "by": "DVT",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "6 lighting modes",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "TWS pairing",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Spec defines behavior; factory must implement and verify",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395451,
+     "confirmed": true,
+     "locked": true
+    },
+    "tooling": {
+     "key": "tooling",
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "value": "New tooling",
+     "v": {
+      "codes": [
+       "new"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before quotation and",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "tooling must be amortized in unit price",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "no separate big tooling bill",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Private tooling required, but cost must be amortized in FOB unit price",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138629183,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Factory recommendation needed",
+      "v": {
+       "codes": [
+        "unsure"
+       ],
+       "other": [],
+       "detail": ""
+      },
+      "state": "handoff",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "can existing similar housing be modified",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Compare modified housing against new tooling speed.",
+       "assume": [],
+       "alt": [
+        "Full new private mold",
+        "Use stock housing with logo only"
+       ],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [],
+      "at": 1796139015801
+     }
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certifications and testing",
+     "group": "comply",
+     "value": "Other: IPX7/UN38.3",
+     "v": {
+      "codes": [],
+      "other": [
+       "IPX7/UN38.3"
+      ],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before sample approv",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "real IPX7 3rd-party report, UN38.3, IEC62133, Bluetooth SIG QDID from factory",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Factory supplies listed evidence; buyer handles Thailand NBTC",
+      "assume": [
+       "Laos and Cambodia market access checked separately before shipment",
+       "Factory may use accredited lab reports rather than in-house reports"
+      ],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138724289,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Other: IPX7/UN38.3 etc.",
+      "v": {
+       "codes": [],
+       "other": [
+        "IPX7/UN38.3 etc."
+       ],
+       "detail": ""
+      },
+      "state": "handoff",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "real IPX7 3rd-party report, UN38.3, IEC62133, Bluetooth SIG QDID",
+         "item": "",
+         "ok": true,
+         "text": ""
+        },
+        {
+         "from": "said",
+         "quote": "NBTC I do myself in Thailand",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Factory supplies verifiable evidence; buyer handles NBTC.",
+       "assume": [],
+       "alt": [],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [],
+      "at": 1796139015803
+     }
+    },
+    "packaging": {
+     "key": "packaging",
+     "label": "Individual package",
+     "group": "pack",
+     "value": "Other: brand color box",
+     "v": {
+      "codes": [],
+      "other": [
+       "Brand color box"
+      ],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "file",
+     "to": "factory",
+     "by": "DVT",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Brand: Sonicwave",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Spec confirms brand but not final retail packaging design",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395452,
+     "confirmed": true,
+     "locked": true
+    },
+    "carton": {
+     "key": "carton",
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "value": "20 pcs/carton",
+     "v": {
+      "text": "20 pcs/carton"
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "20 pcs/carton",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Export carton quantity taken directly from spec",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395452,
+     "confirmed": true,
+     "locked": true
+    },
+    "labels": {
+     "key": "labels",
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "value": "Manual, Other: Thai and Korean compliance nameplate",
+     "v": {
+      "codes": [
+       "manual"
+      ],
+      "other": [
+       "Thai and Korean compliance nameplate"
+      ],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "file",
+     "to": "factory",
+     "by": "PVT",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "regulatory nameplate (Thai language)",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395453,
+     "confirmed": true,
+     "locked": true
+    },
+    "supplier_req": {
+     "key": "supplier_req",
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "value": "Other: private mold waterproof speaker factory",
+     "v": {
+      "codes": [],
+      "other": [
+       "Private mold waterproof speaker factory"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "private mold",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "transparent BOM + real battery test video",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395453,
+     "confirmed": true,
+     "locked": true
+    },
+    "ownership": {
+     "key": "ownership",
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "value": "Other: brand and mold ownership",
+     "v": {
+      "codes": [],
+      "other": [
+       "Brand and mold ownership"
+      ],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "tooling release",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "my own brand",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Private mold required",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Private brand tooling should have ownership and non-use terms",
+      "assume": [],
+      "alt": [],
+      "confidence": "mid",
+      "said": true,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138395453,
+     "confirmed": false
+    },
+    "product": {
+     "key": "product",
+     "label": "What is it",
+     "group": "item",
+     "value": "Speaker",
+     "v": {
+      "text": "Speaker"
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Portable Outdoor Bluetooth Speaker",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138416894,
+     "confirmed": true,
+     "locked": true
+    },
+    "material": {
+     "key": "material",
+     "label": "Material",
+     "group": "item",
+     "value": "ABS, silicone, Other: PC/PTFE",
+     "v": {
+      "codes": [
+       "abs",
+       "silicone"
+      ],
+      "other": [
+       "PC/PTFE"
+      ],
+      "detail": ""
+     },
+     "state": "known",
+     "src": "file",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "ABS+PC blend",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "file",
+        "quote": "Silicone overmold, Shore 50A",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "look",
+        "quote": "PTFE waterproof grille membrane",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138416897,
+     "confirmed": true,
+     "locked": true
+    },
+    "color": {
+     "key": "color",
+     "label": "Color",
+     "group": "item",
+     "value": "Pantone color code",
+     "v": {
+      "codes": [
+       "pantone"
+      ],
+      "other": [],
+      "detail": ""
+     },
+     "state": "infer",
+     "src": "look",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "Black Pantone 6C, Army Green 5743C, Coral Orange 171C",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Three SKUs are specified by Pantone references",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138416899,
+     "confirmed": true,
+     "locked": true
+    },
+    "enclosure": {
+     "key": "enclosure",
+     "label": "Housing and Structure",
+     "group": "item",
+     "value": "IPX7 private housing",
+     "v": {
+      "text": "IPX7 private housing"
+     },
+     "state": "handoff",
+     "src": "file",
+     "to": "factory",
+     "by": "tooling release",
+     "why": {
+      "basis": [
+       {
+        "from": "file",
+        "quote": "Private mold required",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "look",
+        "quote": "IPX7",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Tooling and sealing design need factory DFM/engineering confirmation",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": false,
+      "text": true,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138416901,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Proven IPX7 shell",
+      "v": {
+       "text": "Proven IPX7 shell"
+      },
+      "state": "handoff",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "existing similar housing be modified",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Ask factory to modify proven shell for speed.",
+       "assume": [],
+       "alt": [
+        "New private housing"
+       ],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [],
+      "at": 1796139023649
+     }
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Need-by / listing date",
+     "group": "time",
+     "value": "2026-01-25",
+     "v": {
+      "date": "2026-01-25"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Need goods at Shenzhen before 25 Jan 2026",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Hard cargo-ready deadline for Songkran season",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138582035,
+     "confirmed": true,
+     "locked": true
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection standard",
+     "group": "quality",
+     "value": "Other: report + video + inspection",
+     "v": {
+      "codes": [],
+      "other": [
+       "Report + video + inspection"
+      ],
+      "detail": ""
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before mass shipment",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "real battery test video",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "No fake reports, last batch burned me",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Prior bad batch requires verifiable evidence and pre-shipment checks",
+      "assume": [
+       "Final AQL inspection to be confirmed before order"
+      ],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138629183,
+     "confirmed": true,
+     "locked": true
+    },
+    "timeline": {
+     "key": "timeline",
+     "label": "Timeline",
+     "group": "time",
+     "value": "120-day accelerated plan",
+     "v": {
+      "text": "120-day accelerated plan"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "With first quotation",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Within 120 days",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "before 25 Jan 2026",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Factory must confirm feasibility against hard date",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138724290,
+     "confirmed": true,
+     "locked": true,
+     "proposal": {
+      "value": "Fastest modified housing",
+      "v": {
+       "text": "Fastest modified housing"
+      },
+      "state": "handoff",
+      "src": "user",
+      "why": {
+       "basis": [
+        {
+         "from": "said",
+         "quote": "120 days is too long, I need it faster",
+         "item": "",
+         "ok": true,
+         "text": ""
+        },
+        {
+         "from": "said",
+         "quote": "existing similar housing be modified",
+         "item": "",
+         "ok": true,
+         "text": ""
+        }
+       ],
+       "logic": "Ask factories for dated accelerated schedule.",
+       "assume": [],
+       "alt": [
+        "New private tooling",
+        "Reduce scope or SKUs"
+       ],
+       "confidence": "high",
+       "said": true,
+       "text": false,
+       "look": false,
+       "party": false
+      },
+      "details": [],
+      "at": 1796139015800
+     }
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "value": "Shenzhen port",
+     "v": {
+      "text": "Shenzhen port"
+     },
+     "state": "known",
+     "src": "user",
+     "to": "",
+     "by": "",
+     "why": {
+      "basis": [
+       {
+        "from": "said",
+        "quote": "Need goods at Shenzhen",
+        "item": "",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "FOB Shenzhen",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Delivery location is Shenzhen under FOB terms",
+      "assume": [],
+      "alt": [],
+      "confidence": "high",
+      "said": true,
+      "text": false,
+      "look": false,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138724290,
+     "confirmed": true,
+     "locked": true
+    },
+    "reliability": {
+     "key": "reliability",
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "value": "Required",
+     "v": {
+      "text": "Required"
+     },
+     "state": "handoff",
+     "src": "user",
+     "to": "factory",
+     "by": "Before PVT signoff",
+     "why": {
+      "basis": [
+       {
+        "from": "look",
+        "quote": "IPX7",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "look",
+        "quote": "measured ≥4800 mAh",
+        "item": "it_wmb6mjh",
+        "ok": true,
+        "text": ""
+       },
+       {
+        "from": "said",
+        "quote": "No fake reports",
+        "item": "",
+        "ok": true,
+        "text": ""
+       }
+      ],
+      "logic": "Outdoor waterproof speaker needs reliability evidence before PVT",
+      "assume": [
+       "Detailed test limits to be reviewed by engineer/lab"
+      ],
+      "alt": [
+       "Use accredited third-party lab for full reliability test plan"
+      ],
+      "confidence": "mid",
+      "said": true,
+      "text": false,
+      "look": true,
+      "party": false
+     },
+     "details": [],
+     "private": false,
+     "at": 1796138734774,
+     "confirmed": true,
+     "locked": true
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "Private mold tooling and NRE",
+     "qty": 1,
+     "unit": "pcs",
+     "kind": "service",
+     "why": "Private housing required",
+     "status": "proposed"
+    },
+    {
+     "id": "l2",
+     "title": "SW-SP20 private-mold speaker",
+     "qty": 1000,
+     "unit": "pcs",
+     "kind": "goods",
+     "why": "First order across 3 colors, FOB Shenzhen, tooling amortized into unit price",
+     "status": "confirmed"
+    },
+    {
+     "id": "l3",
+     "title": "Private tooling/NRE",
+     "qty": 1,
+     "unit": "pcs",
+     "kind": "service",
+     "why": "Must be amortized in unit price with no separate large bill",
+     "status": "proposed"
+    },
+    {
+     "id": "l4",
+     "title": "EVT/DVT/PVT samples",
+     "qty": 3,
+     "unit": "pcs",
+     "kind": "sample",
+     "why": "One sample stage each for engineering, design verification and production verification",
+     "status": "confirmed"
+    }
+   ],
+   "estimate": {
+    "unit": "Target US$8.20 FOB Shenzhen/pc; benchmark under US$9; tooling/NRE and required factory testing amortized",
+    "one_time": "No separate large tooling or testing bill; factory must disclose amortized per-unit amount",
+    "timeline": "Required cargo-ready in Shenzhen by 2026-01-25; owner asks within 120 days, factory must confirm feasibility",
+    "basis": "Owner target, deadline and SW-SP20 spec; not a supplier quote"
+   },
+   "risks": [
+    "Three factories declined: two say the Jan 25 cargo-ready date is not feasible with full private tooling and testing; one rejects the 1,000 pcs / 333-per-color M",
+    "Modified proven housing may be the only realistic speed path, but it may reduce exclusivity and still require tooling, sealing validation and certification tran",
+    "At 1,000 pcs, requiring IPX7, 5000mAh, RGB, three colors and genuine reports inside a US$8.20 FOB price with amortized NRE remains commercially aggressive.",
+    "Compressing EVT/DVT/PVT can hide waterproofing, battery and production-yield failures until mass production."
+   ],
+   "conflicts": [
+    {
+     "what": "Jan 25 date conflicts with normal custom tooling and certification schedule",
+     "options": [
+      "Modify proven existing housing and overlap stages",
+      "Use existing tooling with logo/color customization only",
+      "Keep full private mold and accept later delivery"
+     ]
+    },
+    {
+     "what": "Private exclusivity conflicts with reusing a factory housing",
+     "options": [
+      "Own exclusive cosmetic inserts and sign non-use terms",
+      "Buy/own complete housing mold",
+      "Accept shared housing for first batch only"
+     ]
+    }
+   ],
+   "asks": [],
+   "plan": [
+    {
+     "text": "Extract SW-SP20 spec and owner constraints",
+     "status": "done"
+    },
+    {
+     "text": "Correct schedule and add modified-housing fast path",
+     "status": "done"
+    },
+    {
+     "text": "Find 3–4 suitable IPX7 speaker factories",
+     "status": "done"
+    },
+    {
+     "text": "Review factory declines and feasibility blockers",
+     "status": "doing"
+    },
+    {
+     "text": "Ask owner to choose a realistic trade-off",
+     "status": "todo"
+    },
+    {
+     "text": "Re-source under approved relaxed conditions",
+     "status": "todo"
+    }
+   ],
+   "status": "active",
+   "busy": "think",
+   "version": 137,
+   "runs": 5,
+   "auto_runs": 0,
+   "images_used": 0,
+   "created_at": 1796137891463,
+   "updated_at": 1796139074362,
+   "lang": "en",
+   "answered": [
+    {
+     "q": "When must the first 1,000 pcs be ready at Shenzhen port? Private tooling plus EVT/DVT/PVT usually takes 3–6 months.",
+     "a": "Within 120 days"
+    },
+    {
+     "q": "For 1,000 pcs across 3 colors, how should we ask factories to quote first?",
+     "a": "Equal split 3 SKUs"
+    },
+    {
+     "q": "If compliance/testing is quoted separately from the speaker price, which path do you prefer for Thailand/Laos/Cambodia?",
+     "a": "You help me decide"
+    }
+   ],
+   "fails": 0,
+   "currency": "USD",
+   "vat": "",
+   "cur_lock": 0,
+   "signoff": null,
+   "sim_gate": "off",
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 3,
+     "missing": []
+    },
+    "rfq": {
+     "total": 10,
+     "done": 10,
+     "missing": []
+    },
+    "sample": {
+     "total": 14,
+     "done": 14,
+     "missing": []
+    },
+    "order": {
+     "total": 17,
+     "done": 17,
+     "missing": []
+    }
+   },
+   "score": {
+    "score": 78,
+    "gates": {
+     "estimate": {
+      "zh": "Rough estimate",
+      "min": 30,
+      "ok": true,
+      "unconfirmed": [],
+      "missing": []
+     },
+     "rfq": {
+      "zh": "Request a quote",
+      "min": 70,
+      "ok": true,
+      "unconfirmed": [],
+      "missing": []
+     },
+     "sample": {
+      "zh": "Sampling",
+      "min": 85,
+      "ok": false,
+      "unconfirmed": [],
+      "missing": [
+       {
+        "key": "dev_stages",
+        "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+        "who": "ai",
+        "how": "Agent to schedule development phases and NRE milestones"
+       }
+      ]
+     },
+     "order": {
+      "zh": "Place an order",
+      "min": 95,
+      "ok": false,
+      "unconfirmed": [],
+      "missing": [
+       {
+        "key": "ownership",
+        "label": "Confidentiality, design and tooling ownership",
+        "who": "ai",
+        "how": "The agent drafts confidentiality and mold ownership terms"
+       }
+      ]
+     }
+    },
+    "next": "sample",
+    "todo": [
+     {
+      "key": "dev_stages",
+      "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+      "who": "ai",
+      "how": "Agent to schedule development phases and NRE milestones"
+     },
+     {
+      "key": "certs",
+      "label": "Certifications and testing",
+      "credit": 0.6,
+      "who": "ai",
+      "how": "The agent lists the certifications needed; the testing itself is done by a lab",
+      "weight": 3
+     },
+     {
+      "key": "quantity",
+      "label": "Quantity",
+      "credit": 0.6,
+      "who": "owner",
+      "how": "How many for the first order",
+      "weight": 3
+     },
+     {
+      "key": "enclosure",
+      "label": "Housing and Structure",
+      "credit": 0.6,
+      "who": "ai",
+      "how": "The agent creates appearance renders and 3D; a structural engineer finalizes the structure",
+      "weight": 3
+     },
+     {
+      "key": "ownership",
+      "label": "Confidentiality, design and tooling ownership",
+      "credit": 0.4,
+      "who": "ai",
+      "how": "The agent drafts confidentiality and mold ownership terms",
+      "weight": 2
+     },
+     {
+      "key": "samples",
+      "label": "Samples",
+      "credit": 0.6,
+      "who": "owner",
+      "how": "How many samples are needed, and in how many rounds?",
+      "weight": 2
+     },
+     {
+      "key": "reliability",
+      "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+      "credit": 0.6,
+      "who": "ai",
+      "how": "Agent to list test items; testing must be done in a lab",
+      "weight": 2
+     },
+     {
+      "key": "ip",
+      "label": "IP / licensing",
+      "credit": 0,
+      "who": "owner",
+      "how": "Clarify whether the design is yours and whether there is authorization",
+      "weight": 1
+     }
+    ],
+    "spec": false,
+    "model3d": false,
+    "design": true
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "hs_code": {
+     "label": "HS code (for customs declaration)",
+     "group": "deliver",
+     "private": false
+    },
+    "barcode": {
+     "label": "Barcode number (GTIN)",
+     "group": "pack",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   },
+   "schema": {
+    "purpose": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "inside",
+       "zh": "For own use / internal sampling",
+       "en": "Own use / internal sample",
+       "ru": "For personal use / internal sample"
+      },
+      {
+       "code": "merch",
+       "zh": "Fan merchandise",
+       "en": "Fan merch",
+       "ru": "Fan merchandise"
+      },
+      {
+       "code": "retail",
+       "zh": "Retail stores",
+       "en": "Retail stores",
+       "ru": "Retail"
+      },
+      {
+       "code": "ecom",
+       "zh": "E-commerce",
+       "en": "E-commerce",
+       "ru": "Online store"
+      },
+      {
+       "code": "wholesale",
+       "zh": "Wholesale",
+       "en": "Wholesale",
+       "ru": "Wholesale"
+      },
+      {
+       "code": "corporate",
+       "zh": "Corporate gifts / custom",
+       "en": "Corporate gifts",
+       "ru": "Corporate gifts"
+      },
+      {
+       "code": "crowd",
+       "zh": "Crowdfunding",
+       "en": "Crowdfunding",
+       "ru": "Crowdfunding"
+      },
+      {
+       "code": "gift",
+       "zh": "Gift giving",
+       "en": "Gifts",
+       "ru": "Gifts"
+      }
+     ],
+     "l": {
+      "en": "Purpose & channel",
+      "ru": "Purpose and channel"
+     }
+    },
+    "market": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not for sale (own use / internal)",
+       "en": "Not for sale",
+       "ru": "Not for sale"
+      },
+      {
+       "code": "CN",
+       "zh": "China",
+       "en": "China",
+       "ru": "China"
+      },
+      {
+       "code": "US",
+       "zh": "United States",
+       "en": "USA",
+       "ru": "USA"
+      },
+      {
+       "code": "EU",
+       "zh": "European Union",
+       "en": "EU",
+       "ru": "EU"
+      },
+      {
+       "code": "UK",
+       "zh": "United Kingdom",
+       "en": "UK",
+       "ru": "UK"
+      },
+      {
+       "code": "JP",
+       "zh": "Japan",
+       "en": "Japan",
+       "ru": "Japan"
+      },
+      {
+       "code": "KR",
+       "zh": "South Korea",
+       "en": "Korea",
+       "ru": "Korea"
+      },
+      {
+       "code": "SEA",
+       "zh": "Southeast Asia",
+       "en": "Southeast Asia",
+       "ru": "Southeast Asia"
+      },
+      {
+       "code": "ME",
+       "zh": "Middle East",
+       "en": "Middle East",
+       "ru": "Middle East"
+      },
+      {
+       "code": "EAEU",
+       "zh": "Kazakhstan / Russia, etc. (Eurasian Economic Union)",
+       "en": "Kazakhstan / Russia (EAEU)",
+       "ru": "Kazakhstan / Russia (EAEU)"
+      },
+      {
+       "code": "AU",
+       "zh": "Australia / New Zealand",
+       "en": "Australia / NZ",
+       "ru": "Australia / NZ"
+      },
+      {
+       "code": "LATAM",
+       "zh": "Latin America",
+       "en": "Latin America",
+       "ru": "Latin America"
+      },
+      {
+       "code": "AF",
+       "zh": "Africa",
+       "en": "Africa",
+       "ru": "Africa"
+      }
+     ],
+     "l": {
+      "en": "Markets",
+      "ru": "Markets"
+     }
+    },
+    "product": {
+     "type": "text",
+     "max": 16,
+     "options": null,
+     "l": {
+      "en": "Product",
+      "ru": "Product"
+     }
+    },
+    "style": {
+     "type": "ref",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Design reference",
+      "ru": "Design sample"
+     }
+    },
+    "size": {
+     "type": "dims",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Size",
+      "ru": "Size"
+     }
+    },
+    "material": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "resin",
+       "zh": "resin",
+       "en": "Resin",
+       "ru": "Resin"
+      },
+      {
+       "code": "pu",
+       "zh": "PU (polyurethane)",
+       "en": "PU",
+       "ru": "PU"
+      },
+      {
+       "code": "pvc",
+       "zh": "PVC",
+       "en": "PVC",
+       "ru": "PVC"
+      },
+      {
+       "code": "abs",
+       "zh": "ABS",
+       "en": "ABS",
+       "ru": "ABS"
+      },
+      {
+       "code": "pp",
+       "zh": "PP",
+       "en": "PP",
+       "ru": "PP"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone",
+       "en": "Silicone",
+       "ru": "Silicone"
+      },
+      {
+       "code": "ss304",
+       "zh": "Stainless steel 304",
+       "en": "Stainless 304",
+       "ru": "304 stainless steel"
+      },
+      {
+       "code": "al",
+       "zh": "Aluminum",
+       "en": "Aluminium",
+       "ru": "Aluminum"
+      },
+      {
+       "code": "zinc",
+       "zh": "Zinc alloy",
+       "en": "Zinc alloy",
+       "ru": "Zinc alloy"
+      },
+      {
+       "code": "wood",
+       "zh": "Wood",
+       "en": "Wood",
+       "ru": "Wood"
+      },
+      {
+       "code": "bamboo",
+       "zh": "Bamboo",
+       "en": "Bamboo",
+       "ru": "Bamboo"
+      },
+      {
+       "code": "ceramic",
+       "zh": "Ceramic",
+       "en": "Ceramic",
+       "ru": "Ceramics"
+      },
+      {
+       "code": "glass",
+       "zh": "Glass",
+       "en": "Glass",
+       "ru": "Glass"
+      },
+      {
+       "code": "plush",
+       "zh": "Plush",
+       "en": "Plush",
+       "ru": "Plush"
+      },
+      {
+       "code": "cotton",
+       "zh": "Cotton",
+       "en": "Cotton",
+       "ru": "Cotton"
+      },
+      {
+       "code": "polyester",
+       "zh": "Polyester",
+       "en": "Polyester",
+       "ru": "Polyester"
+      },
+      {
+       "code": "leather",
+       "zh": "Leather",
+       "en": "Leather",
+       "ru": "Leather"
+      },
+      {
+       "code": "paper",
+       "zh": "Paper",
+       "en": "Paper",
+       "ru": "Paper"
+      }
+     ],
+     "l": {
+      "en": "Material",
+      "ru": "Material"
+     }
+    },
+    "color": {
+     "type": "enum",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "as_ref",
+       "zh": "Colors per reference image",
+       "en": "As in the reference",
+       "ru": "As per sample"
+      },
+      {
+       "code": "pantone",
+       "zh": "Pantone color code",
+       "en": "Pantone numbers",
+       "ru": "Per Pantone"
+      },
+      {
+       "code": "multi",
+       "zh": "Provide several color options",
+       "en": "Several colourways",
+       "ru": "Multiple colors"
+      },
+      {
+       "code": "tbd",
+       "zh": "TBD",
+       "en": "To be decided",
+       "ru": "Undecided"
+      }
+     ],
+     "l": {
+      "en": "Colour",
+      "ru": "Color"
+     }
+    },
+    "logo": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "None"
+      },
+      {
+       "code": "print",
+       "zh": "Silk screen / pad printing",
+       "en": "Screen / pad print",
+       "ru": "Silk screen / pad printing"
+      },
+      {
+       "code": "emb",
+       "zh": "Embroidery",
+       "en": "Embroidery",
+       "ru": "Embroidery"
+      },
+      {
+       "code": "laser",
+       "zh": "Laser",
+       "en": "Laser",
+       "ru": "Laser"
+      },
+      {
+       "code": "foil",
+       "zh": "Hot Stamping",
+       "en": "Foil",
+       "ru": "Embossing / debossing"
+      },
+      {
+       "code": "label",
+       "zh": "Woven label / tag",
+       "en": "Woven label",
+       "ru": "Woven label"
+      },
+      {
+       "code": "pack",
+       "zh": "Print on packaging only",
+       "en": "Packaging only",
+       "ru": "On packaging only"
+      }
+     ],
+     "l": {
+      "en": "Logo / branding",
+      "ru": "Logo"
+     }
+    },
+    "packaging": {
+     "type": "multi",
+     "max": 20,
+     "detail": 60,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No packaging",
+       "en": "None",
+       "ru": "No packaging"
+      },
+      {
+       "code": "opp",
+       "zh": "Clear bag",
+       "en": "Clear bag",
+       "ru": "Clear bag"
+      },
+      {
+       "code": "header",
+       "zh": "Hang tag",
+       "en": "Header card",
+       "ru": "Hang card"
+      },
+      {
+       "code": "color_box",
+       "zh": "Color Box",
+       "en": "Printed box",
+       "ru": "Color box"
+      },
+      {
+       "code": "window_box",
+       "zh": "Window box",
+       "en": "Window box",
+       "ru": "Window box"
+      },
+      {
+       "code": "kraft",
+       "zh": "Kraft paper box",
+       "en": "Kraft box",
+       "ru": "Kraft box"
+      },
+      {
+       "code": "gift_box",
+       "zh": "gift box",
+       "en": "Gift box",
+       "ru": "Gift box"
+      },
+      {
+       "code": "mailer",
+       "zh": "Mailer box",
+       "en": "Mailer box",
+       "ru": "Mailer box"
+      }
+     ],
+     "l": {
+      "en": "Retail packaging",
+      "ru": "Packaging"
+     }
+    },
+    "carton": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Carton & marks",
+      "ru": "Carton & shipping marks"
+     }
+    },
+    "labels": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "barcode",
+       "zh": "Barcode (UPC / EAN)",
+       "en": "Barcode (UPC/EAN)",
+       "ru": "Barcode"
+      },
+      {
+       "code": "care",
+       "zh": "Wash label",
+       "en": "Care label",
+       "ru": "Care label"
+      },
+      {
+       "code": "warning",
+       "zh": "Warning label",
+       "en": "Warning label",
+       "ru": "Warning"
+      },
+      {
+       "code": "origin",
+       "zh": "Country of origin label",
+       "en": "Country of origin",
+       "ru": "Country of origin"
+      },
+      {
+       "code": "manual",
+       "zh": "User Manual",
+       "en": "Manual",
+       "ru": "Instruction"
+      },
+      {
+       "code": "tracking",
+       "zh": "Tracking label (CPSIA)",
+       "en": "Tracking label (CPSIA)",
+       "ru": "CPSIA marking"
+      }
+     ],
+     "l": {
+      "en": "Labels / barcode",
+      "ru": "Labels / barcode"
+     }
+    },
+    "certs": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "Not required",
+       "en": "None",
+       "ru": "Not needed"
+      },
+      {
+       "code": "cpc",
+       "zh": "CPC / CPSIA",
+       "en": "CPC / CPSIA",
+       "ru": "CPC / CPSIA"
+      },
+      {
+       "code": "astm",
+       "zh": "ASTM F963",
+       "en": "ASTM F963",
+       "ru": "ASTM F963"
+      },
+      {
+       "code": "en71",
+       "zh": "EN71",
+       "en": "EN71",
+       "ru": "EN71"
+      },
+      {
+       "code": "ce",
+       "zh": "CE",
+       "en": "CE",
+       "ru": "CE"
+      },
+      {
+       "code": "ukca",
+       "zh": "UKCA",
+       "en": "UKCA",
+       "ru": "UKCA"
+      },
+      {
+       "code": "fcc",
+       "zh": "FCC",
+       "en": "FCC",
+       "ru": "FCC"
+      },
+      {
+       "code": "rohs",
+       "zh": "RoHS",
+       "en": "RoHS",
+       "ru": "RoHS"
+      },
+      {
+       "code": "reach",
+       "zh": "REACH",
+       "en": "REACH",
+       "ru": "REACH"
+      },
+      {
+       "code": "fda",
+       "zh": "FDA food contact",
+       "en": "FDA food contact",
+       "ru": "FDA food contact"
+      },
+      {
+       "code": "lfgb",
+       "zh": "LFGB",
+       "en": "LFGB",
+       "ru": "LFGB"
+      },
+      {
+       "code": "eac",
+       "zh": "EAC",
+       "en": "EAC",
+       "ru": "EAC"
+      },
+      {
+       "code": "ccc",
+       "zh": "CCC",
+       "en": "CCC",
+       "ru": "CCC"
+      },
+      {
+       "code": "pse",
+       "zh": "PSE",
+       "en": "PSE",
+       "ru": "PSE"
+      },
+      {
+       "code": "kc",
+       "zh": "KC",
+       "en": "KC",
+       "ru": "KC"
+      },
+      {
+       "code": "un383",
+       "zh": "UN38.3",
+       "en": "UN38.3",
+       "ru": "UN38.3"
+      },
+      {
+       "code": "msds",
+       "zh": "MSDS",
+       "en": "MSDS",
+       "ru": "MSDS"
+      },
+      {
+       "code": "prop65",
+       "zh": "California Prop 65",
+       "en": "Prop 65",
+       "ru": "Prop 65"
+      }
+     ],
+     "l": {
+      "en": "Certifications",
+      "ru": "Certifications"
+     }
+    },
+    "ip": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "own",
+       "zh": "My own design",
+       "en": "My own design",
+       "ru": "My own design"
+      },
+      {
+       "code": "licensed",
+       "zh": "Authorized",
+       "en": "Licensed",
+       "ru": "Licensed"
+      },
+      {
+       "code": "unsure",
+       "zh": "Not sure",
+       "en": "Not sure",
+       "ru": "Not sure"
+      },
+      {
+       "code": "na",
+       "zh": "Not applicable",
+       "en": "Not applicable",
+       "ru": "Not applicable"
+      }
+     ],
+     "l": {
+      "en": "IP / licence",
+      "ru": "Rights / license"
+     }
+    },
+    "samples": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Samples",
+      "ru": "Samples"
+     }
+    },
+    "qc": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "aql",
+       "zh": "Third-party inspection (AQL 2.5 / 4.0)",
+       "en": "Third-party inspection (AQL 2.5/4.0)",
+       "ru": "Inspection (AQL 2.5/4.0)"
+      },
+      {
+       "code": "factory",
+       "zh": "Factory self-inspection",
+       "en": "Factory self-check",
+       "ru": "Factory self-inspection"
+      },
+      {
+       "code": "photo",
+       "zh": "Acceptance based on photos / videos",
+       "en": "Photo / video check",
+       "ru": "Photo/video inspection"
+      },
+      {
+       "code": "none",
+       "zh": "No inspection",
+       "en": "No inspection",
+       "ru": "No inspection"
+      }
+     ],
+     "l": {
+      "en": "Quality check",
+      "ru": "Quality control"
+     }
+    },
+    "quantity": {
+     "type": "number",
+     "unit": "pcs",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Quantity",
+      "ru": "Quantity"
+     }
+    },
+    "target_price": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Target price / budget",
+      "ru": "Target price / budget"
+     }
+    },
+    "payment": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "escrow_30_70",
+       "zh": "Platform escrow: 30% deposit, 70% balance payment",
+       "en": "Escrow: 30% deposit, 70% balance",
+       "ru": "Escrow: 30% / 70%"
+      },
+      {
+       "code": "escrow_full",
+       "zh": "Platform escrow: full payment, released after delivery",
+       "en": "Escrow: full, released on delivery",
+       "ru": "Escrow: 100% after delivery"
+      },
+      {
+       "code": "other",
+       "zh": "Other",
+       "en": "Other",
+       "ru": "Other"
+      }
+     ],
+     "l": {
+      "en": "Payment",
+      "ru": "Payment"
+     }
+    },
+    "tooling": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "none",
+       "zh": "No tooling needed",
+       "en": "No tooling",
+       "ru": "No tooling"
+      },
+      {
+       "code": "existing",
+       "zh": "Use existing / off-the-shelf mold",
+       "en": "Existing mould",
+       "ru": "Existing mold"
+      },
+      {
+       "code": "new",
+       "zh": "New tooling",
+       "en": "New mould",
+       "ru": "New mold"
+      },
+      {
+       "code": "silicone",
+       "zh": "Silicone mold casting",
+       "en": "Silicone mould",
+       "ru": "Silicone mold"
+      },
+      {
+       "code": "unsure",
+       "zh": "Factory recommendation needed",
+       "en": "Factory to advise",
+       "ru": "As advised by the factory"
+      }
+     ],
+     "l": {
+      "en": "Tooling",
+      "ru": "Tooling"
+     }
+    },
+    "deadline": {
+     "type": "date",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Needed by",
+      "ru": "Lead time"
+     }
+    },
+    "timeline": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Timeline",
+      "ru": "Schedule"
+     }
+    },
+    "ship_to": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Deliver to",
+      "ru": "Where to deliver"
+     }
+    },
+    "incoterm": {
+     "type": "enum",
+     "max": 20,
+     "options": [
+      {
+       "code": "EXW",
+       "zh": "EXW (Ex Works)",
+       "en": "EXW",
+       "ru": "EXW"
+      },
+      {
+       "code": "FOB",
+       "zh": "FOB (loaded at Chinese port)",
+       "en": "FOB",
+       "ru": "FOB"
+      },
+      {
+       "code": "CIF",
+       "zh": "CIF (to destination port)",
+       "en": "CIF",
+       "ru": "CIF"
+      },
+      {
+       "code": "DAP",
+       "zh": "DAP (delivered to door, tax excluded)",
+       "en": "DAP",
+       "ru": "DAP"
+      },
+      {
+       "code": "DDP",
+       "zh": "DDP (delivered to door, tax included)",
+       "en": "DDP",
+       "ru": "DDP"
+      }
+     ],
+     "l": {
+      "en": "Incoterm",
+      "ru": "Incoterms"
+     }
+    },
+    "shipping": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "sea",
+       "zh": "Ocean freight",
+       "en": "Sea",
+       "ru": "By sea"
+      },
+      {
+       "code": "air",
+       "zh": "Air freight",
+       "en": "Air",
+       "ru": "By air"
+      },
+      {
+       "code": "express",
+       "zh": "Express",
+       "en": "Express",
+       "ru": "By express"
+      },
+      {
+       "code": "rail",
+       "zh": "Rail freight",
+       "en": "Rail",
+       "ru": "By rail"
+      },
+      {
+       "code": "pickup",
+       "zh": "Self-pickup",
+       "en": "Pick-up",
+       "ru": "Self-pickup"
+      }
+     ],
+     "l": {
+      "en": "Shipping",
+      "ru": "Delivery"
+     }
+    },
+    "hs_code": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "barcode": {
+     "type": "text",
+     "max": 14,
+     "options": null,
+     "l": {}
+    },
+    "supplier_req": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "direct",
+       "zh": "Direct from factory",
+       "en": "Direct factory",
+       "ru": "Direct factory"
+      },
+      {
+       "code": "export",
+       "zh": "Export experience",
+       "en": "Export experience",
+       "ru": "Export experience"
+      },
+      {
+       "code": "certs",
+       "zh": "Relevant certifications",
+       "en": "Has the certifications",
+       "ru": "Certifications available"
+      },
+      {
+       "code": "small",
+       "zh": "Accepts small orders",
+       "en": "Accepts small orders",
+       "ru": "Small batches"
+      },
+      {
+       "code": "oem",
+       "zh": "Customization / OEM available",
+       "en": "Custom / OEM",
+       "ru": "Custom / OEM"
+      }
+     ],
+     "l": {
+      "en": "Supplier requirements",
+      "ru": "Factory requirements"
+     }
+    },
+    "known_supplier": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Named supplier",
+      "ru": "Specific factory"
+     }
+    },
+    "defects": {
+     "type": "text",
+     "max": 24,
+     "options": null,
+     "l": {
+      "en": "Defects",
+      "ru": "Defects"
+     }
+    },
+    "ownership": {
+     "type": "multi",
+     "max": 20,
+     "options": [
+      {
+       "code": "nda",
+       "zh": "Signs NDA",
+       "en": "NDA",
+       "ru": "NDA"
+      },
+      {
+       "code": "design",
+       "zh": "Design belongs to me",
+       "en": "Design is mine",
+       "ru": "My design"
+      },
+      {
+       "code": "mould",
+       "zh": "Mold belongs to me",
+       "en": "Mould is mine",
+       "ru": "My mold"
+      },
+      {
+       "code": "exclusive",
+       "zh": "Exclusivity",
+       "en": "Exclusive",
+       "ru": "Exclusive rights"
+      }
+     ],
+     "l": {
+      "en": "NDA & ownership",
+      "ru": "NDA and IP rights"
+     }
+    },
+    "decider": {
+     "type": "text",
+     "max": 40,
+     "options": null,
+     "l": {
+      "en": "Decision maker",
+      "ru": "Who makes the decision"
+     }
+    },
+    "function": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "pcba": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "battery": {
+     "type": "number",
+     "unit": "mAh",
+     "max": 20,
+     "options": null,
+     "l": {
+      "en": "Battery",
+      "ru": "Battery"
+     }
+    },
+    "firmware": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "enclosure": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "performance": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "power": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "reliability": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    },
+    "dev_stages": {
+     "type": "text",
+     "max": 20,
+     "options": null,
+     "l": {}
+    }
+   },
+   "brief": {
+    "total": 34,
+    "confirmed": 32,
+    "todo": [
+     "dev_stages",
+     "ownership"
+    ],
+    "proposals": [
+     "payment",
+     "tooling",
+     "certs",
+     "enclosure",
+     "timeline"
+    ],
+    "lines_todo": [
+     "l1",
+     "l3"
+    ],
+    "can_signoff": false,
+    "signoff": null
+   }
+  },
+  "items": [
+   {
+    "id": "it_wmb6mjh",
+    "kind": "pdf",
+    "author": "owner",
+    "name": "SW-SP20_Spec_v1.2.pdf",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "Material type: Product specification PDF (text pages) plus a described competitor teardown reference photo; no actual product photo/design drawing is visible.\n- Product: Sonicwave SW-SP20 portable outdoor Bluetooth speaker; private mold required.\n- Structure: cylindrical; Ø82 × 195 mm H; tolerance ±0.5 mm; weight ≤620 g.\n- Materials: textured ABS+PC housing (VDI 27), Shore 50A silicone overmold bumper; PTFE waterproof grille membrane.\n- Colors/SKUs: Black Pantone 6C, Army Green 5743C, Coral Orange 171C.\n- Features: RGB ring, 5 keys, USB-C 5V/2A, AUX, TF up to 128 GB; 2×45 mm drivers, 2×Ø50 mm radiators, 20 W, ≥88 dB.\n- Battery: 3.7 V 5000 mAh LiPo, measured ≥4800 mAh; IPX7.\n- Docs/logos: Sonicwave; Thai/English labels; competitor PCB markings blurred/unclear.\n- Packaging: 20 pcs/carton; certifications listed.\n\nText layer (excerpt): S ONICWAVE AUDIO (THAILAND) CO., LTD. Product Specification — SW-SP20 Portable Bluetooth Speaker\nDocument No.: SW-SP20-SPEC-001 | Rev: 1.2 | Date: 2025-11-08\nPrepared by: Nattapong Srisombat, Founder\n--- PAGE 1: OVERVIEW ---\nModel: SW-SP20\nCategory: Portable Outdoor Bluetooth Speaker Target Market: Thailand (primary), Laos & Cambodia (secondary) Brand: Sonicwave\nPrivate mold required — no public housing accepted.\n--- PAGE 2: MECHANICAL / ID ---\nForm Factor: Cylindrical Overall Dimensions: Ø82 mm × 195 mm (H)\nTolerance: ±0.5 mm on outer dimensions\nNet Weight Target: ≤620 g (incl. battery) Three-view drawing attached (front / side / top) with dimension callouts. [NOTE: Three-view is 2D line drawing only; no 3D STEP/IGES file provided.]\nHousing Material: ABS+PC blend, textured finish (VDI 27 or equivalent) Bumper: Silicone overmold, Shore 50A Colors (3 SKUs):\n- Black (ref. Pantone Black 6C)\n- Army Green (ref. Pantone 5743C) - Coral Orange (ref. Pantone 171C)\nTop face: RGB LED ring surrounding driver grille, 6 lighting modes Bottom face: Label area for brand logo silkscreen + regulatory nameplate (Thai language)\nButtons (top panel, 5 keys): | Key | Short Press | Long Press (3s) | Double Press | |-----|------------|-----------------|--------------|\n| Power | — | Power ON/OFF | — |\n| Vol+ | Volume up | Next track | — | | Vol− | Volume down | Prev track | — |\n| Play/Pause | Play/Pause | — | TWS pairing | | Light | Cycle RGB mode | RGB OFF | — |\nPorts (bottom, recessed with silicone plugs): - USB Type-C (charging only, 5V/2A) - 3.5mm AUX input - MicroSD (TF) card slot, max 128GB\n--- PAGE 3: ACOUSTICS ---\nDriver Configuration: 2× 45mm full-range drivers, 4Ω, 10W rated each\nPassive Radiators: 2× Ø50mm passive bass diaphragms Total Output Power: 20W (2×10W)\nMax SPL: ≥88 dB @ 1m (pink noise, A-weighted) THD: <1% @ 1kHz at rated output Tuning Target: Bass boost +4 dB @ 80 Hz relative to flat response [Handwritten note on competitor teardown photo: arrow pointing to passive radiator with text \"bass like this one\"]\nFrequency Response: Not specified in this document. SNR: Not specified.\n--- PAGE 4: BLUETOOTH & CONNECTIVITY ---\nBluetooth Version: 5.3\nChipset: Acceptable platforms — Jieli (Jerry) AC6956 series or Bluetrum AB56xx series or equivalent Profiles: A2DP 1.3, AVRCP 1.6, HFP 1.7\nCodec: SBC, AAC TWS: Yes — two SW-SP20 units pair for stereo L/R\nRange: ≥10m open field",
+    "meta": {
+     "draft": false,
+     "stl": false,
+     "preview": false,
+     "pages": 3,
+     "frames": 0,
+     "previews": 3
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 16,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "Hi, I want make bluetooth speaker 20W IPX7, private mold, my own brand. Spec file ready, can send now.\n\nFirst order 1000pcs. My target 8.2 USD FOB Shenzhen. Please give me your best price straight, I already talk 4 suppliers this week, one give me 9.8 but I think can lower.\n\nCan you do 8.2?",
+    "meta": {},
+    "created_at": 1796137891472
+   },
+   {
+    "seq": 26,
+    "project_id": "pj_vspnyecr",
+    "role": "agent",
+    "text": "Got your spec SW-SP20 — 20W IPX7 cylindrical speaker, Ø82×195mm, 5000mAh, RGB, 3 colors, Sonicwave brand, 1,000 pcs, FOB Shenzhen, target $8.2. Quick honest note: at 1,000 pcs with private tooling, $8.20 is tight — the $9.80 quote may actually be close; tooling and certs are usually quoted separately. I'll pull real offers so you can compare instead of guessing. Before I go to factories, I need 3 quick answers below.",
+    "meta": {},
+    "created_at": 1796138006599
+   },
+   {
+    "seq": 27,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "Send the 3 questions. But understand: tooling must be amortized in unit price, no separate big tooling bill. And I need transparent BOM + real battery test video. My friend got similar 20W IPX7 under $9 FOB. Give me best price first time.",
+    "meta": {},
+    "created_at": 1796138034882
+   },
+   {
+    "seq": 51,
+    "project_id": "pj_vspnyecr",
+    "role": "agent",
+    "text": "Understood: tooling/NRE must be amortized into the FOB unit price, with transparent BOM and real battery-capacity test video. I’ve logged the SW-SP20 spec and your $8.20 target. Please answer the 3 cards so I can send factories a complete RFQ and get sharp first-pass prices.",
+    "meta": {},
+    "created_at": 1796138440225
+   },
+   {
+    "seq": 55,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "When must the first 1,000 pcs be ready at Shenzhen port? Private tooling plus EVT/DVT/PVT usually takes 3–6 months. → Within 120 days",
+    "meta": {},
+    "created_at": 1796138472854
+   },
+   {
+    "seq": 56,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "For 1,000 pcs across 3 colors, how should we ask factories to quote first? → Equal split 3 SKUs",
+    "meta": {},
+    "created_at": 1796138472863
+   },
+   {
+    "seq": 57,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "If compliance/testing is quoted separately from the speaker price, which path do you prefer for Thailand/Laos/Cambodia? → You help me decide",
+    "meta": {},
+    "created_at": 1796138472867
+   },
+   {
+    "seq": 58,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "Need goods at Shenzhen before 25 Jan 2026 — Songkran season, cannot miss. Split 333/333/334 black/army green/coral. On certs: NBTC I do myself in Thailand, but I need real IPX7 3rd-party report, UN38.3, IEC62133, Bluetooth SIG QDID from factory — testing cost should be inside unit price, not separate bill. No fake reports, last batch burned me.",
+    "meta": {},
+    "created_at": 1796138472871
+   },
+   {
+    "seq": 85,
+    "project_id": "pj_vspnyecr",
+    "role": "agent",
+    "text": "Received your final decisions: 1,000 pcs split 333/333/334, cargo ready in Shenzhen by Jan 25, and factory must include genuine IPX7, UN38.3, IEC62133 and Bluetooth QDID evidence in the FOB price. I’ll treat NBTC as your own Thailand filing and require verifiable reports, not in-house papers. One major issue: that date is already past today’s date and conflicts with the normal 120-day private-tooling schedule, so I’ll ask factories to confirm the fastest realistic plan and any stage cuts. Next I’ll prepare the RFQ for suitable waterproof-speaker factories.",
+    "meta": {},
+    "created_at": 1796138744785
+   },
+   {
+    "seq": 92,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "Wait — today is still 2025, right? Jan 25 2026 is about 2.5 months away, not past. 120 days is too long, I need it faster — ask factories what's the real fastest: can existing similar housing be modified to cut tooling time? Don't kill the date yet.",
+    "meta": {},
+    "created_at": 1796138778271
+   },
+   {
+    "seq": 113,
+    "project_id": "pj_vspnyecr",
+    "role": "agent",
+    "text": "You’re right — I won’t treat Jan 25 as dead. I changed the RFQ to ask factories for the real fastest plan and specifically whether a proven similar IPX7 housing can be modified to cut tooling time. I’ve sent it to 3 speaker factories; now waiting for their dated schedules and Path A/B quotes.",
+    "meta": {},
+    "created_at": 1796138952313
+   },
+   {
+    "seq": 125,
+    "project_id": "pj_vspnyecr",
+    "role": "agent",
+    "text": "All 3 factories declined: full private tooling/tests can’t fit Jan 25, and one rejects the 1,000 pcs / 3-color split. I kept the date and updated the brief to prioritize a modified proven IPX7 shell. Please pick the trade-off on the card so I can re-source with a realistic path.",
+    "meta": {},
+    "created_at": 1796139039086
+   },
+   {
+    "seq": 131,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "Decision: How should we keep the Jan 25 target alive? → Modify proven shell (OK to modify a proven IPX7 shell — but it must still look different from market, not obvious public mold. Keep 1,000 pcs and 3 colors 333/333/334. Keep Jan 25 cargo ready. Real 3rd-party IPX7 report and battery test video still mandatory, no fakes. Tooling/NRE still amortized in unit price, no 100% upfront.)",
+    "meta": {
+     "approval": "ap_pknbzzm2"
+    },
+    "created_at": 1796139074053
+   },
+   {
+    "seq": 132,
+    "project_id": "pj_vspnyecr",
+    "role": "owner",
+    "text": "Wait — your factories say today is 2026-12-01? That can't be right, we were in Nov 2025. Please check the date in the RFQ, if factories got a wrong current date they'll all decline for nothing. Confirm what date you actually sent them.\n\nI pick Path A: modify a proven IPX7 shell, cosmetic changes so it doesn't look like Chinatown stock. Keep 1,000 pcs and all 3 colors. Don't cut colors, Songkran display needs all 3. Go re-source now, and tell factories: BOM transparency and real test video decide who wins, not just price.",
+    "meta": {},
+    "created_at": 1796139074057
+   }
+  ],
+  "trace": [
+   {
+    "seq": 22,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796137905352,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 29,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796137907853,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 48,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 private-mold Bluetooth speaker\", 20 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796137948340,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 59,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 speaker\", 20 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796138001256,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 60,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "update_brief",
+    "text": "Not done: the boss uses English (or whatever Latin-script language he uses); these are in Chinese. Rewrite them in his language and adjust again (factory names and model numbers may stay as-is): product.value, function.value, enclosure.value, pcba.value",
+    "created_at": 1796138001257,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 71,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 private-mold Bluetooth speaker\", 26 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796138097719,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 78,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 speaker\", 26 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796138152233,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 79,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "error",
+    "name": "update_brief",
+    "text": "Not done: the boss uses English (or whatever Latin-script language he uses); these are in Chinese. Rewrite them in his language and adjust again (factory names and model numbers may stay as-is): product.value, pcba.value, enclosure.value, reliability.value, firmware.value, defects.value, risks[0], risks[1], risks[2], risks[3]",
+    "created_at": 1796138152234,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 86,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 speaker\", 26 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796138200120,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 87,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796138224429,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 91,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138283186,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 103,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 speaker\", 30 items, 2 purchase items, rough estimate, risk",
+    "created_at": 1796138347917,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 109,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"Sonicwave SW-SP20 speaker\", 28 items, 2 purchase items, rough estimate, risk",
+    "created_at": 1796138395446,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 111,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "5 items, 2 purchase items",
+    "created_at": 1796138405881,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 114,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "5 items, 2 purchase items",
+    "created_at": 1796138416890,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 115,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796138420950,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 117,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796138423707,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 119,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "When must the first 1,000 pcs be ready at Shenzhen port? Private tooling plus EVT/DVT/PVT usually takes 3–6 months. / For 1,000 pcs across 3 colors, how should we ask factories to quote first? / If compliance/testing is quoted separately from the speaker price, which path do you prefer for Thailand/Laos/Cambodia?",
+    "created_at": 1796138431967,
+    "title": "Ask you"
+   },
+   {
+    "seq": 121,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Extract SW-SP20 spec and owner constraints → Confirm deadline, color split and compliance path → Find 3–4 suitable IPX7 private-mold speaker factories → Send RFQ requiring amortized tooling, transparent BOM and battery/IPX7 evidence → Compare quotes and negotiate best first offer → Prepare approval card after at least two valid quotes",
+    "created_at": 1796138436383,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 129,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Extract SW-SP20 spec and owner constraints → Update deadline, SKU split and compliance requirements → Find 3–4 suitable IPX7 private-mold speaker factories → Send RFQ with 25 Jan deadline and evidence requirements → Compare quotes and negotiate best first offer → Prepare approval card after at least two valid quotes",
+    "created_at": 1796138477519,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 137,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138523177,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 149,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "11 items, rough estimate, risk",
+    "created_at": 1796138582033,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 158,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "9 items, rough estimate, risk",
+    "created_at": 1796138629180,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 162,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138644911,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 168,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138667694,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 174,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138680652,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 182,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138700646,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 185,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "4 items, rough estimate, risk",
+    "created_at": 1796138724286,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 186,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796138728663,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 188,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796138734769,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 192,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold IPX7 waterproof outdoor Bluetooth speaker 20W 5000mAh RGB factory Shenzhen Guangdong EVT DVT PVT UN38.3 IEC62133 Bluetooth SIG QDID",
+    "created_at": 1796138739208,
+    "title": "Search the network"
+   },
+   {
+    "seq": 207,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "4 items, risk",
+    "created_at": 1796138807458,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 212,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138829151,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 216,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138845820,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 219,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "",
+    "created_at": 1796138866581,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 224,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, risk",
+    "created_at": 1796138883135,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 229,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "3 items, risk",
+    "created_at": 1796138897835,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 234,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "2 items",
+    "created_at": 1796138905410,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 240,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796138912158,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 243,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Extract SW-SP20 spec and owner constraints → Correct schedule and add modified-housing fast path → Find 3–4 suitable IPX7 speaker factories → Send RFQ asking fastest realistic schedule → Compare quotes and feasibility plans → Prepare approval card after valid replies",
+    "created_at": 1796138917635,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 244,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · IPX7 portable Bluetooth speaker factory private mold modified existing housing 20W 5000mAh RGB UN38.3 IEC62133 Bluetooth QDID FOB Shenzhen",
+    "created_at": 1796138917638,
+    "title": "Search the network"
+   },
+   {
+    "seq": 247,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · factory IPX7 waterproof portable Bluetooth speaker 20W private tooling existing housing modification 5000mAh RGB FOB Shenzhen",
+    "created_at": 1796138921450,
+    "title": "Search the network"
+   },
+   {
+    "seq": 254,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "3 suppliers: [RFQ: 20W IPX7 portable Bluetooth speaker, first order 1,000 pcs, priority on modifying an existing mature housing to hit the lead time] We have a spec sheet \"SW-SP20_Spec_v1.2\"; the main requirements are as follows,",
+    "created_at": 1796138946992,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 256,
+    "project_id": "pj_vspnyecr",
+    "actor": "Yanli Intelligent",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796138956818,
+    "title": "decline"
+   },
+   {
+    "seq": 257,
+    "project_id": "pj_vspnyecr",
+    "actor": "Ruishengda Electronics",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796138959230,
+    "title": "decline"
+   },
+   {
+    "seq": 258,
+    "project_id": "pj_vspnyecr",
+    "actor": "Mingkuo Acoustic",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796138965084,
+    "title": "decline"
+   },
+   {
+    "seq": 266,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "6 items, risk",
+    "created_at": 1796139000513,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 272,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "6 items, risk",
+    "created_at": 1796139015796,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 273,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139019363,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 275,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "1 item",
+    "created_at": 1796139023646,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 279,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Extract SW-SP20 spec and owner constraints → Correct schedule and add modified-housing fast path → Find 3–4 suitable IPX7 speaker factories → Review factory declines and feasibility blockers → Ask owner to choose a realistic trade-off → Re-source under approved relaxed conditions",
+    "created_at": 1796139027619,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 281,
+    "project_id": "pj_vspnyecr",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "request_approval",
+    "text": "How should we keep the Jan 25 target alive?",
+    "created_at": 1796139035537,
+    "title": "Please make the call"
+   }
+  ],
+  "threads": [
+   {
+    "id": "th_5ng4cuvk",
+    "project_id": "pj_vspnyecr",
+    "party_id": "pt_s064",
+    "line_id": "l2",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796138946995,
+    "updated_at": 1796138965086,
+    "party": {
+     "id": "pt_s064",
+     "kind": "factory",
+     "name": "Mingkuo Acoustic",
+     "full_name": "Shenzhen Mingkuo Acoustic Technology Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Factory (actually a trading company, uniformly claims to be an own factory externally)",
+     "business": "Bluetooth speakers / headphones: 20W portable Bluetooth speaker (IPX6, modified appearance from public mold), ANC active noise cancellation TWS earbuds (in-ear), 40mm over-ear Bluetooth headphone (foldable), 60W karaoke speaker (with dual wireless microphones).",
+     "certs": [
+      "FCC Part 15C",
+      "CE (RED Directive)",
+      "RoHS",
+      "BQB (Bluetooth Certification)",
+      "UN38.3 + MSDS"
+     ],
+     "products": [
+      {
+       "sku": "MK-BT20-SPK",
+       "name": "20W portable Bluetooth speaker (IPX6, modified appearance from public mold)",
+       "spec": {
+        "output": "20W (2×10W)",
+        "bt": "5.3 (JieLi AC6956 solution)",
+        "battery": "3600mAh / approx. 10h playback",
+        "waterproof": "IPX6",
+        "features": "TWS pairing / TF card / AUX / RGB lighting effects",
+        "size": "195×78×78mm",
+        "material": "ABS + fabric grille + silicone buttons + lithium polymer battery",
+        "custom": "Grille fabric color and weave, shell silk screen/UV logo, lighting modes, power-on prompt sound, color box and manual; private mold requires mold opening $9000 + NRE $3000."
+       },
+       "moq": 1000,
+       "list_price": 11.8,
+       "lead_days": 30
+      },
+      {
+       "sku": "MK-TWS-ANC30",
+       "name": "ANC active noise cancellation TWS earbuds (in-ear)",
+       "spec": {
+        "anc": "Hybrid ANC -30dB",
+        "bt": "5.4 (using Bluetrum AB5656)",
+        "driver": "10mm composite diaphragm",
+        "battery": "Earbuds 40mAh x 2 + case 350mAh",
+        "playtime": "6h per charge / 28h total",
+        "waterproof": "IPX4",
+        "material": "PC+ABS shell + silicone ear tips + Li-polymer cell",
+        "custom": "Shell color and spray finish, ear tip size options, APP pairing (NRE $4500 required), packaging; custom tooling from $15000"
+       },
+       "moq": 2000,
+       "list_price": 9.6,
+       "lead_days": 35
+      },
+      {
+       "sku": "MK-HP40-OVER",
+       "name": "40mm over-ear Bluetooth headset (foldable)",
+       "spec": {
+        "driver": "40mm dynamic driver",
+        "bt": "5.3",
+        "battery": "600mAh / 35h playback",
+        "anc": "None (ENC call noise reduction)",
+        "fold": "Foldable + carry pouch",
+        "weight": "228g",
+        "material": "ABS headband + protein leather ear cushions + memory foam + steel adjustment arms",
+        "custom": "Cushion material and color, headband silkscreen, metal part plating color, pouch/color box; headband structure changes require new tooling"
+       },
+       "moq": 1000,
+       "list_price": 8.4,
+       "lead_days": 32
+      },
+      {
+       "sku": "MK-KS60-MIC",
+       "name": "60W karaoke speaker (with dual wireless mics)",
+       "spec": {
+        "output": "60W RMS",
+        "bt": "5.3",
+        "battery": "7.4V 4000mAh / approx. 6h",
+        "mic": "UHF dual wireless mics",
+        "features": "Reverb / voice changer / guitar input / trolley wheels",
+        "size": "320×260×560mm",
+        "material": "Wooden cabinet + ABS panel + metal grille + Li-ion battery pack",
+        "custom": "Panel logo, mic color, lighting effects, wood cabinet veneer, color box; power and cabinet structure changes require re-evaluation"
+       },
+       "moq": 500,
+       "list_price": 44,
+       "lead_days": 50
+      }
+     ],
+     "sample": "Sampling $61 per model, shipped within 10 days.",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh",
+     "min_score": 70,
+     "accept_rough": true
+    },
+    "msgs": [
+     {
+      "seq": 1,
+      "thread_id": "th_5ng4cuvk",
+      "sender": "buyer",
+      "text": "[RFQ: 20W IPX7 portable Bluetooth speaker, first order 1,000 pcs, priority on modifying an existing mature enclosure to meet the delivery date]\n\nWe have the spec sheet \"SW-SP20_Spec_v1.2\". Key requirements are below. Please quote separately for the two paths and give the real fastest lead time — do not just give a generic 120 days.\n\n1. Product requirements\n1. 20W cylindrical outdoor portable Bluetooth speaker, target size approx. Ø82 × 195 mm, ABS/silicone/PC/PTFE etc., IPX7.\n2. Bluetooth, TWS, RGB lighting, TF, AUX, USB-C 5V/2A.\n3. Battery 3.7V 5,000mAh; real capacity test video/report required, plus UN38.3, MSDS, IEC/EN 62133 evidence; cell brand and capacity must be transparent.\n4. Performance: 20W, SPL ≥88dB, THD<1% (per spec sheet).\n5. Sonicwave brand silkscreen logo; first order 1,000 pcs, evenly split across three colors: black 333, army green 333, coral orange 334, per Pantone color codes.\n6. Branded color box, user manual, Thai/English compliance nameplate; export carton 20 pcs/ctn (please advise if unsuitable).\n7. FOB Shenzhen, target goods at Shenzhen port before 2026-01-25. Please confirm whether this date is achievable; if not, give the earliest achievable date and the bottleneck.\n\n2. Key timeline questions (main focus this round)\nPlease quote separately:\nA. Modify your existing similar mature waterproof enclosure/structure: which cosmetic parts can be changed (color, logo, grille, buttons, decorative parts, packaging, etc.), which structure must remain unchanged; whether IPX7 can be achieved; fastest schedule.\nB. Brand-new custom mold: real mold opening, T0/T1 samples, EVT/DVT/PVT, testing, mass production, warehousing time.\nPlease break down by days: ID/structure confirmation, mold or mold modification, prototype/engineering samples, EVT, DVT, PVT, third-party testing, mass production, inspection, Shenzhen delivery. Please state which work can run in parallel and which cannot be compressed.\n\n3. Compliance and quality evidence (must be real, verifiable; self-made fake reports are not accepted)\nPlease state whether your existing platform already has: third-party IPX7 report, UN38.3, IEC/EN 62133, BQB / Bluetooth SIG QDID, FCC/CE/RoHS, etc. If the enclosure is modified, battery or main control changed, whether retesting is required, and how the cycle and cost are handled. Thailand NBTC is applied by the buyer.\n\n4. Commercial quote\nPlease reply:\n1. FOB Shenzhen USD unit price for paths A and B, based on 1,000 pcs; please also give tiered pricing if 3,000/5,000 pcs.\n2. How mold/NRE/testing costs are amortized into the unit price; the buyer does not accept a separate large mold-opening bill, please give the amortization method and subsequent refund conditions.\n3. Whether there are color-change fees/pigment fees/minimum quantity per color for the three colors.\n4. Sample cost, sample lead time, sample quantity per stage.\n5. Payment terms, lead time, warranty, defective product handling.\n6. Transparent BOM: brand/model/spec of speaker, passive radiator, main control/Bluetooth chip, amplifier, battery cell, charging IC, waterproof parts, etc.\n7. Mass production inspection plan: IPX7 sampling, actual battery capacity test, Bluetooth/audio/RGB/TWS testing, drop/high-low temperature/aging, etc.; whether third-party inspection is accepted and test video provided.\n8. Terms on ownership of molds/cosmetic parts, confidentiality, and no reuse of the same appearance for other customers.\n\nPlease state directly: if goods must arrive in Shenzhen before 2026-01-25, which path do you recommend, and what are the prerequisites and risks. If not achievable, please also clearly state the infeasible points — do not take the order first and then delay.",
+      "payload": null,
+      "created_at": 1796138946996,
+      "tr": "[Inquiry: 20W IPX7 Portable Bluetooth Speaker, Initial Order 1,000 pcs, Priority on Modifying Existing Mature Housing to Secure Lead Time]\n\nOur company has the specification document “SW-SP20_Spec_v1.2”. The main requirements are as follows. Please quote separately for the two paths and provide the actual fastest lead time; do not merely give a general 120-day estimate:\n\nI. Product Requirements\n1. 20W cylindrical outdoor portable Bluetooth speaker, target dimensions approximately Ø82 × 195 mm, materials such as ABS/silicone/PC/PTFE, IPX7.\n2. Bluetooth, TWS, RGB lighting effects, TF, AUX, USB-C 5V/2A.\n3. Battery 3.7V 5,000mAh; genuine capacity test video/report and evidence for UN38.3, MSDS, and IEC/EN 62133 are required; the cell brand and capacity must be transparent.\n4. Performance: 20W, sound pressure ≥88dB, THD<1% (subject to the specification document).\n5. Sonicwave brand silk-screened logo; initial order 1,000 pcs, evenly split among three colors: black 333, military green 333, coral orange 334, according to Pantone color codes.\n6. Branded color box, user manual, Thai-English compliance nameplate; export carton 20 pcs/carton (please advise if this is not suitable).\n7. FOB Shenzhen, with the target of goods arriving at Shenzhen Port before 2026-01-25. Please clearly state whether this date can be met; if it cannot, please provide the earliest feasible date and the bottlenecks.\n\nII. Key Timing Issue (Focus of This Round)\nPlease quote separately:\nA. Modifying your existing similar mature waterproof housing/structure: which appearance parts can be modified (color, logo, grille, buttons, decorative parts, packaging, etc.), and which structural parts must remain unchanged; whether IPX7 can be achieved; and the fastest schedule.\nB. Brand-new custom tooling: actual timing for tooling development, T0/T1 samples, EVT/DVT/PVT, testing, mass production, and warehouse receipt.\nPlease provide a day-by-day breakdown for: ID/structural confirmation, tooling or tooling modification, prototype/engineering samples, EVT, DVT, PVT, third-party testing, mass production, inspection, and delivery in Shenzhen. Please specify which tasks can run in parallel and which cannot be compressed.\n\nIII. Compliance and Quality Evidence (Must Be Genuine and Verifiable; Self-Prepared Fake Reports Are Not Acceptable)\nPlease state whether the existing platform already has: third-party IPX7 report, UN38.3, IEC/EN 62133, BQB / Bluetooth SIG QDID, FCC/CE/RoHS, etc. If the housing is modified, the battery is replaced, or the main control chip is changed, please state whether retesting is required and how the timeline and costs will be handled. Thailand NBTC will be applied for by the buyer.\n\nIV. Commercial Quotation\nPlease reply with:\n1. USD unit prices under FOB Shenzhen for Paths A and B, based on 1,000 pcs; if tiered prices are available for 3,000/5,000 pcs, please also provide them.\n2. How tooling/NRE/testing costs will be amortized into the unit price; the buyer does not accept a separate large tooling invoice. Please provide the amortization method and conditions for subsequent rebates.\n3. Whether there are color-change fees/colorant fees/minimum color quantities for the three colors.\n4. Sample fees, sample lead time, and sample quantity at each stage.\n5. Payment terms, lead time, warranty, and handling of defective products.\n6. Transparent BOM: brand/model/specifications for the speaker, passive radiator, main control/Bluetooth chip, amplifier, battery cell, charging IC, waterproof parts, etc.\n7. Mass-production inspection plan: IPX7 sampling inspection, actual battery-capacity testing, Bluetooth/audio/RGB/TWS testing, drop/high-low temperature/aging tests, etc.; whether third-party inspection is accepted and test videos can be provided.\n8. Ownership of tooling/appearance parts, confidentiality, and clauses prohibiting reuse of the same appearance for other customers.\n\nPlease state directly: if delivery must reach Shenzhen before 2026-01-25, which path you ",
+      "tr_wait": false
+     },
+     {
+      "seq": 6,
+      "thread_id": "th_5ng4cuvk",
+      "sender": "party",
+      "text": "Xi Yunhao: Straight to the point — arriving at Shenzhen Port by 2026-01-25 is not achievable via either path A or B. Today is 2026-12-01, leaving only 55 days, and the specs have hard conflicts with our existing MK-BT20 platform, so we cannot take the order first and delay later.\n\nWhy it is not feasible:\n1) The existing MK-BT20 is IPX6, 3600mAh, 195×78×78 square column, 20W (2×10W). Modifying the appearance of the public mold can only change the color of the mesh cloth, UV-printed logo, lighting effects, prompt sounds, and color box; the structure, waterproofing, and battery compartment cannot be altered. Both IPX7 and 5000mAh involve housing/sealing/structural changes, so path A does not work. A hard modification is equivalent to a small mold opening, which still takes 30–40 days.\n2) Path B, a completely new private mold: mold opening $9000 + NRE $3000, EVT→DVT→PVT realistically takes 60–85 days, plus 30 days for third-party IPX7/UN38.3/62133 testing and mass production. The earliest the goods can arrive at Shenzhen Port is around late 2026-04. Moreover, our company's policy for NRE/mold opening fees is 100% prepayment upon signing; we do not accept amortization into the unit price, no large deposit, mold ownership registered under the partner factory, or milestone penalty clauses — which directly conflicts with your company's requirements.\n3) The target price of $8.20 is below any price we can accept, especially for 1,000 pcs of a private mold.\n4) Our company does not have its own laboratory; IPX7/62133 must be sent to a third party, with costs borne by the customer. BQB can only use the chip supplier's QDID for End Product declaration; compliance risks for your own brand are borne by your company. We do not provide raw test data/curves, only a one-page spec sheet. A transparent BOM can be provided at the specification level, but supplier names will not be disclosed.\n\nSuggestion: If the delivery date is a hard deadline, switch to our MK-BT20 in-stock public mold (IPX6/3600mAh), only modifying the three-color silk-screen logo + color box. 1,000 pcs FOB Shenzhen $11.8/pc, deliverable in 30 days, samples $61/model in 10 days; 3,000 pcs $10.9. If you insist on IPX7/5000mAh/private mold, please move the launch date to after 2026-04 and accept prepaid mold opening fees, and I will then provide a day-by-day schedule.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796138965085,
+      "tr": "Xi Yunhao: Let me state the conclusion directly — for arrival at Shenzhen Port by 2026-01-25, neither route A nor route B can be done; today is 2026-12-01, with only 55 days left, and the specifications directly conflict with our ready-made MK-BT20 platform, so we cannot accept the order first and then postpone.\n\nInfeasible points:\n1) The ready-made MK-BT20 is IPX6, 3600mAh, a 195×78×78 square column, 20W (2×10W); standard-mould cosmetic modification can only change the grille fabric colour/silkscreen UV logo/lighting effects/prompt tones/colour box; the structure, waterproofing and battery compartment cannot be altered; both IPX7 and 5000mAh involve housing/sealing/structural changes, so route A does not work — forced modification is equivalent to a minor mould opening and would still require 30–40 days.\n2) Route B, a completely new private mould: mould opening $9000 + NRE $3000, with a real EVT→DVT→PVT timeline of 60–85 days, plus third-party IPX7/UN38.3/62133 testing and 30 days for mass production; the earliest goods would arrive at Shenzhen Port around late 2026-04; moreover, our policy is 100% prepayment of NRE/mould-opening fees upon contract signing; we do not accept amortization into the unit price, do not accept proceeding without a substantial deposit, the mould ownership is registered under the partner factory, and we will not sign milestone penalty clauses — this directly conflicts with your requirements.\n3) The target price of $8.20 is below any price at which we can close, and a private-mould order of 1,000 pcs is even more impossible.\n4) Our company has no in-house laboratory; IPX7/62133 must be sent to a third party, with the costs borne by the customer; BQB can only use the chip vendor's QDID for an End Product declaration, with your company bearing the own-brand compliance risk; we do not provide raw test data/curves, only a one-page specification sheet; a transparent BOM can be provided at specification level but supplier names will not be disclosed.\n\nSuggestion: if the delivery date is a hard deadline, switch to our off-the-shelf MK-BT20 standard mould (IPX6/3600mAh), modifying only the three-colour silkscreen logo + colour box; 1,000 pcs FOB Shenzhen at $11.8/unit, deliverable in 30 days; samples $61/model in 10 days; 3,000 units at $10.9. If you insist on IPX7/5000mAh/private mould, please move the launch date to after 2026-04 and accept prepayment of mould-opening fees, and I will then produce a day-by-day schedule.",
+      "tr_wait": false
+     }
+    ]
+   },
+   {
+    "id": "th_6cpisffr",
+    "project_id": "pj_vspnyecr",
+    "party_id": "pt_s065",
+    "line_id": "l2",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796138946999,
+    "updated_at": 1796138956819,
+    "party": {
+     "id": "pt_s065",
+     "kind": "factory",
+     "name": "Yanli Intelligent",
+     "full_name": "Shenzhen Yanli Intelligent Technology Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Factory",
+     "business": "Bluetooth speakers / headphones: bone conduction sports headphones (IP67, modified from public mold), 10W mini Bluetooth speaker (interchangeable grille design), open-ear clip-on TWS (non-in-ear), 30W desktop karaoke speaker (single wireless mic)",
+     "certs": [
+      "FCC Part 15C",
+      "CE (RED)",
+      "RoHS",
+      "BQB",
+      "UN38.3"
+     ],
+     "products": [
+      {
+       "sku": "YL-BC01-BONE",
+       "name": "Bone conduction sports headphones (IP67, modified from public mold)",
+       "spec": {
+        "driver": "Bone conduction transducers ×2",
+        "bt": "5.3 (Jieli solution)",
+        "battery": "180mAh / 8h playback",
+        "waterproof": "IP67",
+        "weight": "29g",
+        "memory": "Optional 8GB local playback",
+        "material": "Titanium alloy memory neckband + liquid silicone coating + PC transducer shell",
+        "custom": "Neckband curvature and clamping force tuning, silicone color options, transducer acoustic parameters, firmware button logic, packaging; custom mold $11000 + NRE $4000"
+       },
+       "moq": 500,
+       "list_price": 16.5,
+       "lead_days": 40
+      },
+      {
+       "sku": "YL-SP10-MINI",
+       "name": "10W mini Bluetooth speaker (interchangeable grille design)",
+       "spec": {
+        "output": "10W",
+        "bt": "5.3 (BES solution)",
+        "battery": "2000mAh / approx. 12h",
+        "waterproof": "IPX5",
+        "feature": "Magnetic interchangeable grille / TWS pairing",
+        "size": "92×92×42mm",
+        "material": "ABS + washable fabric grille + aluminum alloy decorative ring",
+        "custom": "Grille pattern and material, decorative ring anodized color, lighting effects, prompt sounds, color box; custom mold $8000 + NRE $2500"
+       },
+       "moq": 500,
+       "list_price": 7.2,
+       "lead_days": 35
+      },
+      {
+       "sku": "YL-TWS-OPEN",
+       "name": "Open-ear clip-on TWS (non-in-ear)",
+       "spec": {
+        "driver": "12mm directional sound field driver",
+        "bt": "5.4",
+        "battery": "Earbuds 50mAh×2 + case 400mAh",
+        "playtime": "7h per charge / 30h total",
+        "waterproof": "IPX5",
+        "latency": "60ms game mode",
+        "material": "PC shell + silicone clip arm + nickel-titanium memory wire",
+        "custom": "Clip arm clamping force, shell coating, acoustic leakage suppression tuning, APP (NRE $5000), packaging; custom mold from $16000"
+       },
+       "moq": 1000,
+       "list_price": 12.8,
+       "lead_days": 45
+      },
+      {
+       "sku": "YL-KS30-CUBE",
+       "name": "30W desktop karaoke speaker (single wireless mic)",
+       "spec": {
+        "output": "30W",
+        "bt": "5.3",
+        "battery": "5000mAh / approx. 5h",
+        "mic": "2.4G wireless mic ×1",
+        "feature": "Reverb DSP / ambient lighting / AUX",
+        "size": "180×160×220mm",
+        "material": "Wooden cabinet + fabric wrapping + ABS top cover",
+        "custom": "Fabric on the enclosure, top lighting effects, DSP reverb curve, microphone color, color box; structural changes require mold opening"
+       },
+       "moq": 500,
+       "list_price": 26,
+       "lead_days": 50
+      }
+     ],
+     "sample": "Sampling USD 80 per model, shipped within 10 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh",
+     "min_score": 70,
+     "accept_rough": true
+    },
+    "msgs": [
+     {
+      "seq": 2,
+      "thread_id": "th_6cpisffr",
+      "sender": "buyer",
+      "text": "[RFQ: 20W IPX7 portable Bluetooth speaker, first order 1,000 pcs, priority on modifying an existing mature enclosure to meet the delivery date]\n\nWe have the spec sheet \"SW-SP20_Spec_v1.2\". Key requirements are below. Please quote separately for the two paths and give the real fastest lead time — do not just give a generic 120 days.\n\n1. Product requirements\n1. 20W cylindrical outdoor portable Bluetooth speaker, target size approx. Ø82 × 195 mm, ABS/silicone/PC/PTFE etc., IPX7.\n2. Bluetooth, TWS, RGB lighting, TF, AUX, USB-C 5V/2A.\n3. Battery 3.7V 5,000mAh; real capacity test video/report required, plus UN38.3, MSDS, IEC/EN 62133 evidence; cell brand and capacity must be transparent.\n4. Performance: 20W, SPL ≥88dB, THD<1% (per spec sheet).\n5. Sonicwave brand silkscreen logo; first order 1,000 pcs, evenly split across three colors: black 333, army green 333, coral orange 334, per Pantone color codes.\n6. Branded color box, user manual, Thai/English compliance nameplate; export carton 20 pcs/ctn (please advise if unsuitable).\n7. FOB Shenzhen, target goods at Shenzhen port before 2026-01-25. Please confirm whether this date is achievable; if not, give the earliest achievable date and the bottleneck.\n\n2. Key timeline questions (main focus this round)\nPlease quote separately:\nA. Modify your existing similar mature waterproof enclosure/structure: which cosmetic parts can be changed (color, logo, grille, buttons, decorative parts, packaging, etc.), which structure must remain unchanged; whether IPX7 can be achieved; fastest schedule.\nB. Brand-new custom mold: real mold opening, T0/T1 samples, EVT/DVT/PVT, testing, mass production, warehousing time.\nPlease break down by days: ID/structure confirmation, mold or mold modification, prototype/engineering samples, EVT, DVT, PVT, third-party testing, mass production, inspection, Shenzhen delivery. Please state which work can run in parallel and which cannot be compressed.\n\n3. Compliance and quality evidence (must be real, verifiable; self-made fake reports are not accepted)\nPlease state whether your existing platform already has: third-party IPX7 report, UN38.3, IEC/EN 62133, BQB / Bluetooth SIG QDID, FCC/CE/RoHS, etc. If the enclosure is modified, battery or main control changed, whether retesting is required, and how the cycle and cost are handled. Thailand NBTC is applied by the buyer.\n\n4. Commercial quote\nPlease reply:\n1. FOB Shenzhen USD unit price for paths A and B, based on 1,000 pcs; please also give tiered pricing if 3,000/5,000 pcs.\n2. How mold/NRE/testing costs are amortized into the unit price; the buyer does not accept a separate large mold-opening bill, please give the amortization method and subsequent refund conditions.\n3. Whether there are color-change fees/pigment fees/minimum quantity per color for the three colors.\n4. Sample cost, sample lead time, sample quantity per stage.\n5. Payment terms, lead time, warranty, defective product handling.\n6. Transparent BOM: brand/model/spec of speaker, passive radiator, main control/Bluetooth chip, amplifier, battery cell, charging IC, waterproof parts, etc.\n7. Mass production inspection plan: IPX7 sampling, actual battery capacity test, Bluetooth/audio/RGB/TWS testing, drop/high-low temperature/aging, etc.; whether third-party inspection is accepted and test video provided.\n8. Terms on ownership of molds/cosmetic parts, confidentiality, and no reuse of the same appearance for other customers.\n\nPlease state directly: if goods must arrive in Shenzhen before 2026-01-25, which path do you recommend, and what are the prerequisites and risks. If not achievable, please also clearly state the infeasible points — do not take the order first and then delay.",
+      "payload": null,
+      "created_at": 1796138946999,
+      "tr": "[Inquiry: 20W IPX7 Portable Bluetooth Speaker, Initial Order 1,000 pcs, Priority on Modifying Existing Mature Housing to Secure Lead Time]\n\nOur company has the specification document “SW-SP20_Spec_v1.2”. The main requirements are as follows. Please quote separately for the two paths and provide the actual fastest lead time; do not merely give a general 120-day estimate:\n\nI. Product Requirements\n1. 20W cylindrical outdoor portable Bluetooth speaker, target dimensions approximately Ø82 × 195 mm, materials such as ABS/silicone/PC/PTFE, IPX7.\n2. Bluetooth, TWS, RGB lighting effects, TF, AUX, USB-C 5V/2A.\n3. Battery 3.7V 5,000mAh; genuine capacity test video/report and evidence for UN38.3, MSDS, and IEC/EN 62133 are required; the cell brand and capacity must be transparent.\n4. Performance: 20W, sound pressure ≥88dB, THD<1% (subject to the specification document).\n5. Sonicwave brand silk-screened logo; initial order 1,000 pcs, evenly split among three colors: black 333, military green 333, coral orange 334, according to Pantone color codes.\n6. Branded color box, user manual, Thai-English compliance nameplate; export carton 20 pcs/carton (please advise if this is not suitable).\n7. FOB Shenzhen, with the target of goods arriving at Shenzhen Port before 2026-01-25. Please clearly state whether this date can be met; if it cannot, please provide the earliest feasible date and the bottlenecks.\n\nII. Key Timing Issue (Focus of This Round)\nPlease quote separately:\nA. Modifying your existing similar mature waterproof housing/structure: which appearance parts can be modified (color, logo, grille, buttons, decorative parts, packaging, etc.), and which structural parts must remain unchanged; whether IPX7 can be achieved; and the fastest schedule.\nB. Brand-new custom tooling: actual timing for tooling development, T0/T1 samples, EVT/DVT/PVT, testing, mass production, and warehouse receipt.\nPlease provide a day-by-day breakdown for: ID/structural confirmation, tooling or tooling modification, prototype/engineering samples, EVT, DVT, PVT, third-party testing, mass production, inspection, and delivery in Shenzhen. Please specify which tasks can run in parallel and which cannot be compressed.\n\nIII. Compliance and Quality Evidence (Must Be Genuine and Verifiable; Self-Prepared Fake Reports Are Not Acceptable)\nPlease state whether the existing platform already has: third-party IPX7 report, UN38.3, IEC/EN 62133, BQB / Bluetooth SIG QDID, FCC/CE/RoHS, etc. If the housing is modified, the battery is replaced, or the main control chip is changed, please state whether retesting is required and how the timeline and costs will be handled. Thailand NBTC will be applied for by the buyer.\n\nIV. Commercial Quotation\nPlease reply with:\n1. USD unit prices under FOB Shenzhen for Paths A and B, based on 1,000 pcs; if tiered prices are available for 3,000/5,000 pcs, please also provide them.\n2. How tooling/NRE/testing costs will be amortized into the unit price; the buyer does not accept a separate large tooling invoice. Please provide the amortization method and conditions for subsequent rebates.\n3. Whether there are color-change fees/colorant fees/minimum color quantities for the three colors.\n4. Sample fees, sample lead time, and sample quantity at each stage.\n5. Payment terms, lead time, warranty, and handling of defective products.\n6. Transparent BOM: brand/model/specifications for the speaker, passive radiator, main control/Bluetooth chip, amplifier, battery cell, charging IC, waterproof parts, etc.\n7. Mass-production inspection plan: IPX7 sampling inspection, actual battery-capacity testing, Bluetooth/audio/RGB/TWS testing, drop/high-low temperature/aging tests, etc.; whether third-party inspection is accepted and test videos can be provided.\n8. Ownership of tooling/appearance parts, confidentiality, and clauses prohibiting reuse of the same appearance for other customers.\n\nPlease state directly: if delivery must reach Shenzhen before 2026-01-25, which path you ",
+      "tr_wait": false
+     },
+     {
+      "seq": 4,
+      "thread_id": "th_6cpisffr",
+      "sender": "party",
+      "text": "This 20W/IPX7/5000mAh/RGB/TF/AUX cylindrical private mold speaker does not match our existing 10W IPX5 mini speaker platform; a completely new private mold includes EVT/DVT/PVT, third-party UN38.3/62133, and IPX7 testing, with a typical mass production delivery time of 55–80 days, making arrival at Shenzhen Port by 2026-01-25 infeasible. Additionally, our company does not accept no large mold opening deposit; mold fees/NRE must be 100% prepaid; transparent BOM and structural details require signing an NDA and sample development agreement first. We suggest switching to our mature 10W IPX5 public mold with color/mesh modifications, with a 35-day delivery; or extending the target to after March 2026 before reassessing the 20W private mold.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796138956819,
+      "tr": "This 20W/IPX7/5000mAh/RGB/TF/AUX cylindrical private-mould speaker does not match our existing 10W IPX5 mini-speaker platform; for a completely new private mould, including EVT/DVT/PVT, third-party UN38.3/62133 and IPX7 testing, mass-production lead time is normally 55–80 days, so arrival at Shenzhen Port by 2026-01-25 is not feasible. In addition, our company does not accept proceeding without a substantial mould-opening deposit; tooling fees/NRE must be 100% prepaid; a transparent BOM and structural details require an NDA and sample development agreement to be signed first. We suggest instead using our mature 10W IPX5 standard mould with colour/grille changes, with a 35-day lead time; or postponing the target until after March 2026 and reassessing the 20W private mould.",
+      "tr_wait": false
+     }
+    ]
+   },
+   {
+    "id": "th_y4ss06bq",
+    "project_id": "pj_vspnyecr",
+    "party_id": "pt_s066",
+    "line_id": "l2",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796138947001,
+    "updated_at": 1796138959231,
+    "party": {
+     "id": "pt_s066",
+     "kind": "factory",
+     "name": "Ruishengda Electronics",
+     "full_name": "Shenzhen Ruishengda Electronic Technology Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Bluetooth speakers / headphones: portable Bluetooth speaker 10W, TWS true wireless earbuds, karaoke Bluetooth speaker 50W (with wireless mic), bone conduction sports headphones",
+     "certs": [
+      "FCC",
+      "CE",
+      "RoHS",
+      "BQB",
+      "UN38.3"
+     ],
+     "products": [
+      {
+       "sku": "RSD-BT10",
+       "name": "Portable Bluetooth Speaker 10W",
+       "spec": {
+        "Power": "10W",
+        "Bluetooth version": "5.3",
+        "Battery": "2000mAh",
+        "Waterproof": "IPX5",
+        "Chip solution": "Jieli AC6956C",
+        "Dimensions": "180×72×72mm",
+        "material": "ABS + silicone edge trim + metal mesh cover",
+        "custom": "Customizable shell color, silk-screened logo, and packaging; custom tooling requires a mold fee of $3000–$8000 plus NRE"
+       },
+       "moq": 1000,
+       "list_price": 8.5,
+       "lead_days": 35
+      },
+      {
+       "sku": "RSD-TWS20",
+       "name": "TWS true wireless earbuds",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Driver unit": "10mm",
+        "Battery life": "5h + 20h (charging case)",
+        "Noise cancellation": "ENC call noise reduction",
+        "Chip solution": "Bestechnic AB5656C",
+        "Charging port": "Type-C",
+        "material": "PC + ABS earphone shell, silicone ear tips",
+        "custom": "Customizable color scheme, laser-engraved logo, and charging case appearance; custom tooling quoted separately"
+       },
+       "moq": 2000,
+       "list_price": 5.8,
+       "lead_days": 30
+      },
+      {
+       "sku": "RSD-KS50",
+       "name": "50W karaoke Bluetooth speaker (includes wireless mics)",
+       "spec": {
+        "Power": "50W",
+        "Bluetooth version": "5.3",
+        "Battery": "6000mAh",
+        "Microphone": "UHF wireless dual mics",
+        "Chip solution": "Jieli AC6965E",
+        "Lighting": "RGB ambient lighting",
+        "material": "Wooden cabinet + ABS panel + metal handle",
+        "custom": "Customizable cabinet wood grain veneer, panel silk-screening, microphone color, and color box design; custom tooling required for private molds"
+       },
+       "moq": 500,
+       "list_price": 42,
+       "lead_days": 45
+      },
+      {
+       "sku": "RSD-BC30",
+       "name": "Bone conduction sports earphones",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Waterproof": "IP67",
+        "Battery life": "8h",
+        "Weight": "28g",
+        "Chip solution": "Qualcomm QCC3072 (available for large volume) / Jieli AC6983D",
+        "Charging": "Magnetic charging",
+        "material": "Titanium alloy memory frame + silicone coating",
+        "custom": "Customizable silicone color, logo printing, and packaging box; minor adjustments to frame curvature require tooling"
+       },
+       "moq": 1000,
+       "list_price": 15,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling $48 per model, shipped within 9 days.",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh",
+     "min_score": 70,
+     "accept_rough": true
+    },
+    "msgs": [
+     {
+      "seq": 3,
+      "thread_id": "th_y4ss06bq",
+      "sender": "buyer",
+      "text": "[RFQ: 20W IPX7 portable Bluetooth speaker, first order 1,000 pcs, priority on modifying an existing mature enclosure to meet the delivery date]\n\nWe have the spec sheet \"SW-SP20_Spec_v1.2\". Key requirements are below. Please quote separately for the two paths and give the real fastest lead time — do not just give a generic 120 days.\n\n1. Product requirements\n1. 20W cylindrical outdoor portable Bluetooth speaker, target size approx. Ø82 × 195 mm, ABS/silicone/PC/PTFE etc., IPX7.\n2. Bluetooth, TWS, RGB lighting, TF, AUX, USB-C 5V/2A.\n3. Battery 3.7V 5,000mAh; real capacity test video/report required, plus UN38.3, MSDS, IEC/EN 62133 evidence; cell brand and capacity must be transparent.\n4. Performance: 20W, SPL ≥88dB, THD<1% (per spec sheet).\n5. Sonicwave brand silkscreen logo; first order 1,000 pcs, evenly split across three colors: black 333, army green 333, coral orange 334, per Pantone color codes.\n6. Branded color box, user manual, Thai/English compliance nameplate; export carton 20 pcs/ctn (please advise if unsuitable).\n7. FOB Shenzhen, target goods at Shenzhen port before 2026-01-25. Please confirm whether this date is achievable; if not, give the earliest achievable date and the bottleneck.\n\n2. Key timeline questions (main focus this round)\nPlease quote separately:\nA. Modify your existing similar mature waterproof enclosure/structure: which cosmetic parts can be changed (color, logo, grille, buttons, decorative parts, packaging, etc.), which structure must remain unchanged; whether IPX7 can be achieved; fastest schedule.\nB. Brand-new custom mold: real mold opening, T0/T1 samples, EVT/DVT/PVT, testing, mass production, warehousing time.\nPlease break down by days: ID/structure confirmation, mold or mold modification, prototype/engineering samples, EVT, DVT, PVT, third-party testing, mass production, inspection, Shenzhen delivery. Please state which work can run in parallel and which cannot be compressed.\n\n3. Compliance and quality evidence (must be real, verifiable; self-made fake reports are not accepted)\nPlease state whether your existing platform already has: third-party IPX7 report, UN38.3, IEC/EN 62133, BQB / Bluetooth SIG QDID, FCC/CE/RoHS, etc. If the enclosure is modified, battery or main control changed, whether retesting is required, and how the cycle and cost are handled. Thailand NBTC is applied by the buyer.\n\n4. Commercial quote\nPlease reply:\n1. FOB Shenzhen USD unit price for paths A and B, based on 1,000 pcs; please also give tiered pricing if 3,000/5,000 pcs.\n2. How mold/NRE/testing costs are amortized into the unit price; the buyer does not accept a separate large mold-opening bill, please give the amortization method and subsequent refund conditions.\n3. Whether there are color-change fees/pigment fees/minimum quantity per color for the three colors.\n4. Sample cost, sample lead time, sample quantity per stage.\n5. Payment terms, lead time, warranty, defective product handling.\n6. Transparent BOM: brand/model/spec of speaker, passive radiator, main control/Bluetooth chip, amplifier, battery cell, charging IC, waterproof parts, etc.\n7. Mass production inspection plan: IPX7 sampling, actual battery capacity test, Bluetooth/audio/RGB/TWS testing, drop/high-low temperature/aging, etc.; whether third-party inspection is accepted and test video provided.\n8. Terms on ownership of molds/cosmetic parts, confidentiality, and no reuse of the same appearance for other customers.\n\nPlease state directly: if goods must arrive in Shenzhen before 2026-01-25, which path do you recommend, and what are the prerequisites and risks. If not achievable, please also clearly state the infeasible points — do not take the order first and then delay.",
+      "payload": null,
+      "created_at": 1796138947001,
+      "tr": "[Inquiry: 20W IPX7 Portable Bluetooth Speaker, Initial Order 1,000 pcs, Priority on Modifying Existing Mature Housing to Secure Lead Time]\n\nOur company has the specification document “SW-SP20_Spec_v1.2”. The main requirements are as follows. Please quote separately for the two paths and provide the actual fastest lead time; do not merely give a general 120-day estimate:\n\nI. Product Requirements\n1. 20W cylindrical outdoor portable Bluetooth speaker, target dimensions approximately Ø82 × 195 mm, materials such as ABS/silicone/PC/PTFE, IPX7.\n2. Bluetooth, TWS, RGB lighting effects, TF, AUX, USB-C 5V/2A.\n3. Battery 3.7V 5,000mAh; genuine capacity test video/report and evidence for UN38.3, MSDS, and IEC/EN 62133 are required; the cell brand and capacity must be transparent.\n4. Performance: 20W, sound pressure ≥88dB, THD<1% (subject to the specification document).\n5. Sonicwave brand silk-screened logo; initial order 1,000 pcs, evenly split among three colors: black 333, military green 333, coral orange 334, according to Pantone color codes.\n6. Branded color box, user manual, Thai-English compliance nameplate; export carton 20 pcs/carton (please advise if this is not suitable).\n7. FOB Shenzhen, with the target of goods arriving at Shenzhen Port before 2026-01-25. Please clearly state whether this date can be met; if it cannot, please provide the earliest feasible date and the bottlenecks.\n\nII. Key Timing Issue (Focus of This Round)\nPlease quote separately:\nA. Modifying your existing similar mature waterproof housing/structure: which appearance parts can be modified (color, logo, grille, buttons, decorative parts, packaging, etc.), and which structural parts must remain unchanged; whether IPX7 can be achieved; and the fastest schedule.\nB. Brand-new custom tooling: actual timing for tooling development, T0/T1 samples, EVT/DVT/PVT, testing, mass production, and warehouse receipt.\nPlease provide a day-by-day breakdown for: ID/structural confirmation, tooling or tooling modification, prototype/engineering samples, EVT, DVT, PVT, third-party testing, mass production, inspection, and delivery in Shenzhen. Please specify which tasks can run in parallel and which cannot be compressed.\n\nIII. Compliance and Quality Evidence (Must Be Genuine and Verifiable; Self-Prepared Fake Reports Are Not Acceptable)\nPlease state whether the existing platform already has: third-party IPX7 report, UN38.3, IEC/EN 62133, BQB / Bluetooth SIG QDID, FCC/CE/RoHS, etc. If the housing is modified, the battery is replaced, or the main control chip is changed, please state whether retesting is required and how the timeline and costs will be handled. Thailand NBTC will be applied for by the buyer.\n\nIV. Commercial Quotation\nPlease reply with:\n1. USD unit prices under FOB Shenzhen for Paths A and B, based on 1,000 pcs; if tiered prices are available for 3,000/5,000 pcs, please also provide them.\n2. How tooling/NRE/testing costs will be amortized into the unit price; the buyer does not accept a separate large tooling invoice. Please provide the amortization method and conditions for subsequent rebates.\n3. Whether there are color-change fees/colorant fees/minimum color quantities for the three colors.\n4. Sample fees, sample lead time, and sample quantity at each stage.\n5. Payment terms, lead time, warranty, and handling of defective products.\n6. Transparent BOM: brand/model/specifications for the speaker, passive radiator, main control/Bluetooth chip, amplifier, battery cell, charging IC, waterproof parts, etc.\n7. Mass-production inspection plan: IPX7 sampling inspection, actual battery-capacity testing, Bluetooth/audio/RGB/TWS testing, drop/high-low temperature/aging tests, etc.; whether third-party inspection is accepted and test videos can be provided.\n8. Ownership of tooling/appearance parts, confidentiality, and clauses prohibiting reuse of the same appearance for other customers.\n\nPlease state directly: if delivery must reach Shenzhen before 2026-01-25, which path you ",
+      "tr_wait": false
+     },
+     {
+      "seq": 5,
+      "thread_id": "th_y4ss06bq",
+      "sender": "party",
+      "text": "Sorry, our company cannot take on this project: the first order of 1,000 pcs is below our hard MOQ of 3,000 units/model for public mold appearance modifications and 5,000 units/model for private molds, and splitting into three colors of approximately 333 pcs each also cannot be scheduled for production; our company does not accept trial orders, combined orders to meet quantity, or production below MOQ with a surcharge.\n\nTwo other points also cannot be met:\n1) A completely new private mold includes mold opening, EVT/DVT/PVT, IPX7/UN38.3 and other testing, with a realistic cycle of 45–65 days minimum, making arrival at Shenzhen Port by 2026-01-25 infeasible; our company's policy for mold fees and NRE is 100% prepayment, and we do not accept amortization into the unit price or refund after mass production.\n2) The existing RSD-BT10 is a 10W, IPX5, 2000mAh platform, which does not match the 20W/IPX7/5000mAh specs, and modifying the existing housing will not meet the spec sheet requirements.\n\nSuggested adjustments: increase the first order to ≥3,000 units/model for public mold appearance modifications (single color or rounded up to MOQ), or ≥5,000 units/model for private molds and accept a 45–65 day development cycle and prepaid mold fees/NRE; if acceptable, our company will then quote the FOB Shenzhen price and detailed schedule based on the spec sheet.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796138959230,
+      "tr": "Sorry, our company cannot take on this project: the first order of 1,000 pcs is below our mandatory MOQ of 3,000 units per model for standard-mould cosmetic modifications and 5,000 units per model for private moulds, and splitting the three colours into roughly 333 pcs each also cannot be scheduled; our company does not accept trial orders, pooled orders to make up volume, or below-MOQ production at a higher price.\n\nTwo further points also cannot be met:\n1) For a completely new private mould, including mould opening, EVT/DVT/PVT and IPX7/UN38.3 testing, the real timeline starts at 45–65 days, so arrival at Shenzhen Port by 2026-01-25 is not feasible; our policy is 100% prepayment of tooling fees and NRE, and we do not accept amortization into the unit price or refund after mass production.\n2) The existing RSD-BT10 is a 10W, IPX5, 2000mAh platform, which does not match the 20W/IPX7/5000mAh specifications, and modifying the existing housing would still not meet the specification-sheet requirements.\n\nSuggested adjustments: raise the first order to ≥3,000 units per model for standard-mould cosmetic modification (single colour or rounded up to the MOQ), or ≥5,000 units per model for a private mould and accept the 45–65-day development cycle plus prepayment of tooling fees/NRE; if this is acceptable, we will then quote an FOB Shenzhen price and a detailed schedule according to the specification sheet.",
+      "tr_wait": false
+     }
+    ]
+   }
+  ],
+  "approvals": [
+   {
+    "id": "ap_pknbzzm2",
+    "project_id": "pj_vspnyecr",
+    "kind": "choose",
+    "title": "How should we keep the Jan 25 target alive?",
+    "body": "All 3 factories declined. Blockers are the 55-day timeline versus tooling/tests, platform mismatch, and 1,000 pcs / 3-color MOQ. Choose the trade-off you can accept; I’ll then re-source with that exact path.",
+    "options": [
+     {
+      "label": "Modify proven shell",
+      "detail": "Use a factory-proven IPX7 shell with cosmetic changes; fastest path, less exclusive. Keep 1,000 pcs and ask for the date."
+     },
+     {
+      "label": "Cut to 1 color",
+      "detail": "Run 1,000 pcs in one color first to improve MOQ and scheduling; add other colors after Songkran."
+     },
+     {
+      "label": "Relax date/test scope",
+      "detail": "Allow staged evidence or later cargo date; lowers risk of fake reports and failed waterproofing."
+     },
+     {
+      "label": "Pause sourcing",
+      "detail": "Do not re-source yet; revise product, budget or launch plan first."
+     }
+    ],
+    "recommended": 0,
+    "action": null,
+    "status": "answered",
+    "answer": "Modify proven shell",
+    "note": "OK to modify a proven IPX7 shell — but it must still look different from market, not obvious public mold. Keep 1,000 pcs and 3 colors 333/333/334. Keep Jan 25 cargo ready. Real 3rd-party IPX7 report and battery test video still mandatory, no fakes. Tooling/NRE still amortized in unit price, no 100% ",
+    "created_at": 1796139035539,
+    "answered_at": 1796139074053
+   }
+  ],
+  "orders": [],
+  "escrow": [],
+  "tickets": [],
+  "roles": {
+   "designer": {
+    "zh": "Designer",
+    "en": "Designer",
+    "ru": "Designer",
+    "does": "Finalize shape and appearance, packaging and logo design, figurine sculpt refinement"
+   },
+   "engineer": {
+    "zh": "Structural engineer",
+    "en": "Mechanical engineer",
+    "ru": "Mechanical Design Engineer",
+    "does": "Finalize structure, part splitting and mold parting, STEP engineering drawings, DFM"
+   },
+   "sourcing": {
+    "zh": "Sourcing consultant",
+    "en": "Sourcing advisor",
+    "ru": "Procurement Consultant",
+    "does": "Finding factories and materials outside the network, negotiation strategy, factory visit arrangements"
+   },
+   "qc": {
+    "zh": "Quality inspection and compliance",
+    "en": "QC & compliance",
+    "ru": "Quality & Certification",
+    "does": "Certification path, testing plan, inspection standards"
+   },
+   "support": {
+    "zh": "Customer service",
+    "en": "Support",
+    "ru": "Support",
+    "does": "Account, escrow, payment, platform usage"
+   }
+  },
+  "can_draw": true,
+  "image_limit": 12,
+  "fx": {
+   "cur": "USD",
+   "date": "2026-12-01",
+   "rates": {},
+   "symbols": {
+    "USD": "$",
+    "CNY": "¥",
+    "EUR": "€",
+    "GBP": "£",
+    "KZT": "₸",
+    "RUB": "₽",
+    "AED": "AED ",
+    "THB": "฿",
+    "KRW": "₩",
+    "JPY": "JP¥",
+    "AUD": "A$",
+    "MXN": "MX$",
+    "BRL": "R$",
+    "INR": "₹",
+    "VND": "₫",
+    "IDR": "Rp ",
+    "TRY": "₺",
+    "SAR": "SAR "
+   },
+   "vat_cn": 0.13
+  },
+  "currencies": [
+   "USD",
+   "CNY",
+   "EUR",
+   "GBP",
+   "KZT",
+   "RUB",
+   "AED",
+   "THB",
+   "KRW",
+   "JPY",
+   "AUD",
+   "MXN",
+   "BRL",
+   "INR",
+   "VND",
+   "IDR",
+   "TRY",
+   "SAR"
+  ]
+ }
+}

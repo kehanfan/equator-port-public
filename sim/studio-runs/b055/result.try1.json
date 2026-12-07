@@ -1,0 +1,152 @@
+{
+ "id": "b055",
+ "form": "furniture",
+ "stage": "Concept finalized",
+ "product": "Collezione di 2 tavolini d'accento + 1 sedia lounge: struttura in metallo verniciato, piano in legno massello curvato, seduta imbottita con tessuto bouclé",
+ "steps": [
+  {
+   "step": "colorways",
+   "error": "Image generation failed: fetch failed",
+   "secs": 50
+  },
+  {
+   "step": "spec",
+   "item": "it_tt5v7pa",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_qtz0v1t1/spec_x4a7jvdv/spec sheet-v1.pdf",
+   "pages": 8,
+   "gaps": [
+    {
+     "what": "Production-ready 2D three-view drawings, hole position drawings, welding drawings, tube bending radius, and detailed component drawings",
+     "who": "ai+human",
+     "note": "AI can produce drafts based on existing STEP files/screenshots, but the final version must be confirmed by the client/structural engineer."
+    },
+    {
+     "what": "SL78 overall depth, seat depth, diagonal seat dimension \"4?0\", backrest angle, seat angle, and armrest/armless boundaries",
+     "who": "owner",
+     "note": "Existing information is missing, affecting modeling, sampling, and packaging."
+    },
+    {
+     "what": "All steel tube wall thickness, material grade, tube bending radius, leg angle, and foot pad connection structure",
+     "who": "ai+human",
+     "note": "AI can provide recommendations based on standard furniture practice, but structural strength and mass-production processes must be finalized by an engineer."
+    },
+    {
+     "what": "TA45 base lower ring dimension text \"Ø38\" is incomplete",
+     "who": "owner",
+     "note": "Based on context it may be Ø380, but this cannot be assumed."
+    },
+    {
+     "what": "Assembly relationship between the 3 mounting feet at the bottom of the SL78 and the 4 legs, and the connecting plate/screw structure",
+     "who": "ai+human",
+     "note": "Structural exploded views and load-bearing solutions are needed."
+    },
+    {
+     "what": "Official 3D production files (not visualization STL); STEP content is truncated and screenshots are explicitly not suitable for CNC",
+     "who": "human",
+     "note": "The customer or engineer must provide a complete, manufacturable CAD, and the factory must conduct a DFM review."
+    },
+    {
+     "what": "Initial DFM check: bent plywood springback, welding deformation, wooden tabletop deformation, soft-pack assembly",
+     "who": "ai+human",
+     "note": "AI can organize a risk list, but the factory engineer must confirm it through sampling."
+    },
+    {
+     "what": "Finalize the structure, open/split the mold, and design the hot-pressing mold",
+     "who": "human",
+     "note": "The SL78 bent shell requires a mold or fixture; the cost, lead time, and lifespan must be quoted."
+    },
+    {
+     "what": "Ash finger-jointed panel grain grade, color difference range, allowable finger-joint line length/density, edge oil-sealing method",
+     "who": "owner",
+     "note": "The customer must sign off on the solid wood material selection sample."
+    },
+    {
+     "what": "TB38 walnut veneer color code, veneer grade, parquetry method, edge banding material, and grain direction",
+     "who": "ai+human",
+     "note": "AI can create a layout plan, but the customer must confirm the veneer sample."
+    },
+    {
+     "what": "OL-CERA 2024 actual chemicals/MSDS/supply method and constructability at Chinese factories",
+     "who": "source",
+     "note": "The formula cannot be changed; it must be confirmed whether the customer supplies the material, purchases from a designated supplier, or sources compliantly in China."
+    },
+    {
+     "what": "OL-CERA VOC is approximately 415 g/L, which is inconsistent with the formula figures in the brief, such as 42% polymerized linseed oil.",
+     "who": "owner",
+     "note": "The customer's confidential official FT Rev. document shall prevail; the factory must not modify the formula on its own."
+    },
+    {
+     "what": "RAL1013 powder color swatch, gloss panel, and film thickness process sample",
+     "who": "ai+human",
+     "note": "AI can provide color descriptions, but the actual color powder and spray samples must be produced by the supplier/factory and confirmed by the customer."
+    },
+    {
+     "what": "bouclé NCS S 1002-Y physical color card, batch sample, and composition/abrasion resistance/grammage test report",
+     "who": "source",
+     "note": "Must be provided by the fabric supplier and confirmed by the customer."
+    },
+    {
+     "what": "EN 1021-1/-2 and BS 5852 Crib 5 flame-retardant certificates",
+     "who": "source",
+     "note": "Requires fabric + foam combination or finished soft-pack testing; certificate numbers are missing."
+    },
+    {
+     "what": "Foam flame-retardant grade and compliance documents for flame retardancy, VOC, and formaldehyde in glue/auxiliary materials",
+     "who": "owner",
+     "note": "The customer only provided density and thickness, not the flame-retardant grade; this must be clarified for the contract channel."
+    },
+    {
+     "what": "E1 glue/panel EN 13986 test report, FSC, and EUDR plot coordinate files",
+     "who": "source",
+     "note": "FSC 100% and EUDR are explicit requirements; traceability documents must be provided by the wood supplier."
+    },
+    {
+     "what": "Official EAN barcode, shipping mark, brand logo vector, and label layout",
+     "who": "owner",
+     "note": "The current EAN is a placeholder and cannot be used for mass production printing."
+    },
+    {
+     "what": "IT/EN/DE copy for the installation manual, QR code link, and installation video",
+     "who": "ai+human",
+     "note": "AI can produce a first draft of the trilingual copy and illustrations, but the customer must review the technical content and video."
+    },
+    {
+     "what": "Lead time, packaging method, per-set matching, spare parts ratio, and factory/warehouse delivery route for the Polish hardware kit",
+     "who": "human",
+     "note": "This part is not sourced in China, but it affects assembly and packaging throughput."
+    },
+    {
+     "what": "Matching dimensions of felt pads and metal legs, whether they are pre-installed, and adhesive method",
+     "who": "human",
+     "note": "The hardware kit includes 4× feltro Ø20, but TA45/TB38/SL78 have different numbers of legs, so the allocation rule is unclear."
+    },
+    {
+     "what": "Packaging structure, carton dimensions, single/double carton packing, protective materials, and drop test standards",
+     "who": "ai+human",
+     "note": "AI can provide packaging renderings and structural suggestions, but the factory must produce packaging samples and conduct tests."
+    },
+    {
+     "what": "AQL standards for first-order inspection, third-party inspection agency, test items, and non-conformance handling rules",
+     "who": "owner",
+     "note": "The second order is conditional on the third-party inspection photo report, but the first-order standards are not clear."
+    },
+    {
+     "what": "Stability, strength, and durability test standards required for home and hotel contract channels",
+     "who": "source",
+     "note": "It is recommended to evaluate according to EN 12521 for tables and EN 12520 for chairs, but the customer must decide whether to implement them."
+    },
+    {
+     "what": "Budget, target FOB/EXW cost, launch time, sampling batch, and lead time",
+     "who": "owner",
+     "note": "Required for quoting and production scheduling."
+    },
+    {
+     "what": "Packaging quantity, spare parts ratio, shipping port/trade terms for the first order of 320 pcs",
+     "who": "owner",
+     "note": "Affects the quote and logistics plan."
+    }
+   ],
+   "secs": 185
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>
+  // The same page works under /v2 and at /: every asset is relative to this base
+  (function () { var v2 = location.pathname.indexOf('/v2') === 0; var b = document.createElement('base'); b.href = v2 ? '/v2/' : '/'; document.head.appendChild(b); window.__ROOT = v2 ? '/v2' : ''; ['assets/obj/robot-sketch.jpg', 'assets/obj/robot-real.jpg'].forEach(function (u) { new Image().src = u; }); })();
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F3F2EE">
+<title>Equator Port · Your agent for the physical world</title>
+<meta name="description" content="AI writes software from one sentence; Equator makes physical products from one. Say it, sketch it or drop a drawing: your agent breaks it down, searches factories worldwide and negotiates. You only decide, and the money sits in escrow.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="flow.css">
+<link rel="stylesheet" href="account.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="land2.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.min.js" } }</script>
+</head>
+<body class="pg-land">
+<div id="app"></div>
+<div id="drop" class="drop" hidden><div><b>Drop it here</b><span>Images, sketches, PDFs, drawings, videos and spreadsheets all work. They wait in the input box until you press send</span></div></div>
+<div id="modal"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script>var s = document.createElement('script'); s.type = 'module'; s.src = 'src/main.js'; document.body.appendChild(s);</script>
+<!-- Friction sensing (local 127.0.0.1:4599; records actions, never typed text; fails silently when the collector is not running): friction/README.md
+     Loaded only when the page is opened on this machine, so nobody else's browser tries to reach their own 127.0.0.1. -->
+<script>(function () { if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) return; var f = document.createElement('script'); f.src = 'http://127.0.0.1:4599/friction.js'; f.async = true; f.dataset.app = 'equator-agent'; f.dataset.controls = 'abbr.gl,[data-road],[data-go],[data-item],[data-apv],[data-thread],[data-thr],[data-doc]'; f.dataset.regions = '#msgs,#apvs,#live,#waitu,#road,#pst,#pbody,.cmp,.top,.mtabs,#modal,.thing,#spick,#dapv,#dres'; f.dataset.errors = '#toast.bad.show'; document.body.appendChild(f); })();</script>
+</body>
+</html>

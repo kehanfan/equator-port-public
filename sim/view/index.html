@@ -1,0 +1,491 @@
+<title>Equator simulates both suppliers and buyers</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: Equator’s off-white paper background with a black top band. The top shows the distribution — at a glance, how the 400 roles are arranged. Below is a filterable roster; click any row to open a full profile. */
+:root {
+  --bg: #F4F4F2; --paper: #FFFFFF; --ink: #0A0A0A; --ink-2: #33332F; --muted: #73736D; --faint: #ABABA4;
+  --rule: rgba(10,10,10,.09); --rule-2: rgba(10,10,10,.18);
+  --accent: #00AAFF; --accent-ink: #0079C2; --accent-soft: rgba(0,170,255,.09); --accent-line: rgba(0,170,255,.4);
+  --night: #050607; --night-ink: rgba(255,255,255,.9); --night-muted: rgba(255,255,255,.55); --night-rule: rgba(255,255,255,.12);
+  --warn: #A15C07; --warn-soft: #FFF4E0; --bad: #B4410C; --bad-soft: #FDEFE8; --ok: #2F7D4F; --ok-soft: #EAF5EE;
+  --serif: 'EB Garamond', 'Songti SC', 'Noto Serif SC', STSong, Georgia, serif;
+  --sans: 'Inter', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0B0C0E; --paper: #141619; --ink: #ECECE8; --ink-2: #C9C9C3; --muted: #93938D; --faint: #5F5F5A; --rule: rgba(255,255,255,.08); --rule-2: rgba(255,255,255,.17);
+  --accent: #33BBFF; --accent-ink: #6CCDFF; --accent-soft: rgba(0,170,255,.14); --accent-line: rgba(51,187,255,.45); --night: #000;
+  --warn: #E4A855; --warn-soft: rgba(228,168,85,.14); --bad: #F08A5D; --bad-soft: rgba(240,138,93,.14); --ok: #74C795; --ok-soft: rgba(116,199,149,.14); color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0B0C0E; --paper: #141619; --ink: #ECECE8; --ink-2: #C9C9C3; --muted: #93938D; --faint: #5F5F5A; --rule: rgba(255,255,255,.08); --rule-2: rgba(255,255,255,.17);
+  --accent: #33BBFF; --accent-ink: #6CCDFF; --accent-soft: rgba(0,170,255,.14); --accent-line: rgba(51,187,255,.45); --night: #000;
+  --warn: #E4A855; --warn-soft: rgba(228,168,85,.14); --bad: #F08A5D; --bad-soft: rgba(240,138,93,.14); --ok: #74C795; --ok-soft: rgba(116,199,149,.14); color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 14px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--night); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.w { max-width: 1180px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eb { font: 500 10.5px/1.4 var(--mono); letter-spacing: .15em; text-transform: uppercase; color: var(--muted); }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); }
+.c { display: inline-flex; align-items: center; gap: 4px; font: 500 10.5px/1 var(--mono); letter-spacing: .03em; padding: 4px 6px; border: 1px solid var(--rule-2); border-radius: 2px; color: var(--ink-2); background: var(--paper); white-space: nowrap; }
+.c.ac { color: var(--accent-ink); border-color: var(--accent-line); background: var(--accent-soft); }
+.c.warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 35%, transparent); background: var(--warn-soft); }
+.c.bad { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 35%, transparent); background: var(--bad-soft); }
+.c.ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 35%, transparent); background: var(--ok-soft); }
+
+.hero { background: var(--night); color: var(--night-ink); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 44px); padding-bottom: 36px; }
+.hero .eb { color: var(--night-muted); }
+.hero h1 { font: 400 clamp(36px, 5.6vw, 64px)/1.04 var(--serif); letter-spacing: -.015em; margin: 12px 0 14px; color: #fff; text-wrap: balance; }
+.hero h1 em { font-style: italic; color: var(--accent); }
+.hero p { max-width: 70ch; color: var(--night-ink); opacity: .85; margin: 0 0 8px; font-size: 15px; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-top: 26px; border: 1px solid var(--night-rule); border-radius: 2px; }
+.kpis > div { padding: 14px 16px; border-left: 1px solid var(--night-rule); }
+.kpis > div:first-child { border-left: 0; }
+.kpis b { display: block; font: 400 34px/1 var(--serif); color: #fff; margin: 6px 0 4px; font-variant-numeric: tabular-nums; }
+.kpis span { font-size: 12px; color: var(--night-muted); }
+@media (max-width: 760px) { .kpis { grid-template-columns: 1fr 1fr; } .kpis > div:nth-child(3) { border-left: 0; } .kpis > div:nth-child(n+3) { border-top: 1px solid var(--night-rule); } }
+
+section.s { padding-block: 34px; border-bottom: 1px solid var(--rule); }
+section.s h2 { font: 400 clamp(26px, 3.4vw, 34px)/1.12 var(--serif); margin: 6px 0 8px; text-wrap: balance; }
+section.s h2 em { font-style: italic; color: var(--accent); }
+.lede { max-width: 72ch; color: var(--ink-2); margin: 0 0 18px; }
+.dist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 860px) { .dist { grid-template-columns: 1fr; } }
+.panel { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 16px 18px; min-width: 0; }
+.panel h3 { font: 600 14px/1.4 var(--sans); margin: 0 0 10px; display: flex; justify-content: space-between; gap: 8px; }
+.panel h3 span { font: 500 11px/1.6 var(--mono); color: var(--muted); }
+.bars { display: grid; gap: 4px; }
+.bar { display: grid; grid-template-columns: minmax(0, 11em) minmax(0, 1fr) 2.6em; gap: 10px; align-items: center; font-size: 12.5px; }
+.bar .l { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink-2); }
+.bar .t { height: 8px; background: var(--rule); border-radius: 1px; overflow: hidden; }
+.bar .t i { display: block; height: 100%; background: var(--accent); }
+.bar .n { font: 500 11px/1 var(--mono); text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar.alt .t i { background: var(--ink-2); }
+.bar button.l { text-align: left; background: none; border: 0; padding: 0; }
+.bar button.l:hover { color: var(--accent-ink); text-decoration: underline; }
+.two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 14px; }
+@media (max-width: 600px) { .two { grid-template-columns: 1fr; } }
+
+.tabs { display: flex; gap: 0; border-bottom: 1px solid var(--rule-2); margin-bottom: 14px; }
+.tabs button { padding: 12px 16px 10px; border: 0; background: none; font: 500 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); border-bottom: 2px solid transparent; }
+.tabs button.on { color: var(--ink); border-bottom-color: var(--ink); }
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.filters input, .filters select { border: 1px solid var(--rule-2); border-radius: 2px; padding: 7px 10px; background: var(--paper); font-size: 13px; max-width: 100%; }
+.filters input { flex: 1 1 220px; min-width: 0; }
+.filters .cnt { font: 500 11px/1 var(--mono); color: var(--muted); margin-left: auto; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+.card { text-align: left; background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 13px 14px 12px; display: grid; gap: 6px; align-content: start; min-width: 0; transition: border-color .15s, transform .15s; }
+.card:hover { border-color: var(--ink); transform: translateY(-1px); }
+.card .tp { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.card b { font: 400 19px/1.2 var(--serif); }
+.card .id { font: 500 10px/1 var(--mono); color: var(--faint); }
+.card .sub { font-size: 12px; color: var(--muted); }
+.card .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.card .px { font: 500 12px/1.3 var(--mono); color: var(--ink-2); }
+.card q { font: 400 14px/1.45 var(--serif); color: var(--ink-2); quotes: '“' '”'; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.card.flag { border-color: var(--bad); box-shadow: inset 3px 0 0 var(--bad); }
+.more { display: flex; justify-content: center; margin-top: 14px; }
+.btn { border: 1px solid var(--ink); background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 2px; font-size: 13px; }
+.btn.gh { background: transparent; color: var(--ink); border-color: var(--rule-2); }
+
+.dr { position: fixed; inset: 0; z-index: 40; background: rgba(5,6,7,.5); display: flex; justify-content: flex-end; }
+.dr .pn { width: min(760px, 100%); height: 100%; background: var(--bg); overflow-y: auto; padding: calc(env(safe-area-inset-top, 0px) + 18px) max(16px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 40px) 22px; box-shadow: -20px 0 60px -30px rgba(0,0,0,.6); }
+.dr .x { float: right; border: 0; background: none; font-size: 24px; color: var(--muted); width: 36px; height: 36px; }
+.dr h2 { font: 400 30px/1.12 var(--serif); margin: 6px 0 6px; }
+.dr .en { color: var(--muted); font-size: 13px; }
+.blk { margin-top: 18px; }
+.blk > .eb { margin-bottom: 6px; display: block; }
+.kv { display: grid; grid-template-columns: 7.5em minmax(0, 1fr); gap: 5px 12px; font-size: 13.5px; }
+.kv dt { color: var(--muted); font-size: 12.5px; }
+.kv dd { margin: 0; min-width: 0; word-break: break-word; }
+.prod { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 12px 14px; margin-bottom: 8px; }
+.prod b { font-weight: 600; }
+.prod .spec { font-size: 12.5px; color: var(--ink-2); margin: 6px 0; }
+.tiers { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 6px; }
+.tiers th, .tiers td { text-align: left; padding: 5px 8px; border-bottom: 1px solid var(--rule); }
+.tiers th { font: 500 10px/1.3 var(--mono); letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
+.tiers td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+ul.li { margin: 0; padding-left: 1.1em; font-size: 13.5px; }
+ul.li li { margin: 3px 0; }
+.open { background: var(--paper); border: 1px solid var(--rule); border-left: 3px solid var(--accent); padding: 12px 14px; font: 400 17px/1.5 var(--serif); white-space: pre-wrap; }
+.fb { margin-top: 22px; padding: 14px; border: 1px dashed var(--rule-2); border-radius: 2px; display: grid; gap: 8px; }
+.fb .row { display: flex; gap: 8px; flex-wrap: wrap; }
+.fb textarea { width: 100%; min-height: 60px; border: 1px solid var(--rule-2); border-radius: 2px; padding: 8px 10px; background: var(--paper); resize: vertical; }
+.fb button.on { background: var(--bad); border-color: var(--bad); color: #fff; }
+.fb button.on.ok { background: var(--ok); border-color: var(--ok); }
+.note { font-size: 12.5px; color: var(--muted); }
+.next { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 760px) { .next { grid-template-columns: 1fr; } }
+.next > div { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 14px 16px; }
+.next b { font: 400 20px/1.2 var(--serif); display: block; margin-bottom: 6px; }
+.next p { margin: 0; font-size: 13px; color: var(--ink-2); }
+.gen { width: 100%; min-height: 80px; border: 1px solid var(--rule-2); border-radius: 2px; padding: 10px 12px; background: var(--paper); }
+footer { padding-block: 26px 50px; font-size: 12px; color: var(--muted); }
+/* Where the information is: brought / open / Only says when asked / He doesn’t know / To decide */
+:root { --s-bring: #00AAFF; --s-open: #4A4A45; --s-ask: #2F7D4F; --s-unk: #C98A12; --s-dec: #7A5BC7; --s-na: #BDBDB6; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --s-bring: #33BBFF; --s-open: #C9C9C3; --s-ask: #74C795; --s-unk: #E4A855; --s-dec: #A897E8; --s-na: #4A4A46; } }
+:root[data-theme="dark"] { --s-bring: #33BBFF; --s-open: #C9C9C3; --s-ask: #74C795; --s-unk: #E4A855; --s-dec: #A897E8; --s-na: #4A4A46; }
+.srcbar { display: flex; height: 6px; border-radius: 1px; overflow: hidden; background: var(--rule); min-width: 0; }
+.srcbar i { display: block; height: 100%; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--ink-2); }
+.legend i { display: inline-block; width: 9px; height: 9px; border-radius: 1px; margin-right: 6px; vertical-align: -1px; }
+.legend span.d { color: var(--muted); }
+.mx { width: 100%; border-collapse: collapse; font-size: 13px; }
+.mx th, .mx td { padding: 7px 6px; border-bottom: 1px solid var(--rule); text-align: right; white-space: nowrap; }
+.mx th { font: 500 10px/1.3 var(--mono); letter-spacing: .06em; color: var(--muted); }
+.mx th:first-child, .mx td:first-child { text-align: left; }
+.mx td button { background: none; border: 0; padding: 3px 6px; font: 500 12.5px/1 var(--mono); color: var(--accent-ink); }
+.mx td button:hover { text-decoration: underline; }
+.mx td.z { color: var(--faint); font-family: var(--mono); font-size: 12px; padding-right: 12px; }
+.mx td.tot { font-family: var(--mono); color: var(--muted); }
+@media (max-width: 480px) { .mx th, .mx td { padding: 7px 2px; } .mx td button { padding: 3px 4px; } .mx td.z { padding-right: 6px; } .panel { padding: 14px 12px; } }
+.srow { display: grid; grid-template-columns: minmax(0, 7.5em) minmax(0, 1fr) 3.4em; gap: 10px; align-items: center; font-size: 12.5px; margin: 6px 0; }
+.srow .n { font: 500 11px/1 var(--mono); color: var(--muted); text-align: right; }
+.forms { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; margin-top: 16px; }
+.forms details { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 12px 14px; min-width: 0; }
+.forms summary { cursor: pointer; list-style: none; display: grid; gap: 3px; }
+.forms summary::-webkit-details-marker { display: none; }
+.forms summary b { font: 400 20px/1.2 var(--serif); }
+.forms summary span { font-size: 12.5px; color: var(--ink-2); }
+.forms summary em { font: 500 10.5px/1.4 var(--mono); font-style: normal; color: var(--accent-ink); }
+.forms ol { margin: 10px 0 0; padding-left: 1.4em; font-size: 12.5px; color: var(--ink-2); }
+.forms ol li { margin: 5px 0; }
+.forms ol li b { font-weight: 600; color: var(--ink); }
+.sec { margin-bottom: 10px; background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; }
+.sec h4 { margin: 0; padding: 9px 12px; font: 600 13px/1.4 var(--sans); border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 8px; }
+.sec h4 span { font: 500 10.5px/1.6 var(--mono); color: var(--muted); }
+.it { display: grid; grid-template-columns: 5.4em minmax(0, 9em) minmax(0, 1fr); gap: 4px 10px; padding: 7px 12px; border-bottom: 1px solid var(--rule); font-size: 13px; }
+.it:last-child { border-bottom: 0; }
+.it .k { color: var(--ink); font-weight: 500; min-width: 0; word-break: break-word; }
+.it .v { color: var(--ink-2); min-width: 0; word-break: break-word; }
+@media (max-width: 600px) { .it { grid-template-columns: 5.4em minmax(0, 1fr); } .it .v { grid-column: 1 / -1; } }
+.st { --c: var(--s-na); font: 500 10.5px/1.5 var(--mono); padding: 1px 5px; border-radius: 2px; white-space: nowrap; justify-self: start; align-self: start; color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 45%, transparent); background: color-mix(in srgb, var(--c) 11%, transparent); }
+.doc { margin-bottom: 10px; background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; min-width: 0; }
+.doc summary { padding: 10px 12px; cursor: pointer; font-size: 13px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.doc summary b { font-weight: 600; word-break: break-all; }
+.doc pre { margin: 0; padding: 12px; border-top: 1px solid var(--rule); font: 11.5px/1.6 var(--mono); white-space: pre-wrap; word-break: break-word; max-height: 460px; overflow: auto; background: var(--bg); color: var(--ink-2); }
+.doc .fl { padding: 8px 12px 10px; border-top: 1px solid var(--rule); }
+.doc .fl ul { color: var(--bad); }
+.card .meta { display: flex; justify-content: space-between; gap: 8px; font: 500 10.5px/1 var(--mono); color: var(--muted); }
+.nre { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.nre th, .nre td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.nre th { font: 500 10px/1.3 var(--mono); letter-spacing: .08em; color: var(--muted); text-transform: uppercase; }
+.loading-note { font: 500 11px/1.4 var(--mono); color: var(--muted); }
+.empty { color: var(--muted); padding: 20px 0; }
+</style>
+
+<header class="hero"><div class="w">
+  <div class="eb">Equator Agent · Test roles · 2026-11-30</div>
+  <h1>200 suppliers, 200 buyers,<em>All fictional people, all real business</em></h1>
+  <p>All names are fictional (marked simulated) and do not impersonate any real company or person. Everything else follows the real market conditions of 2026: industrial clusters, processes and equipment, price tiers, MOQs, lead times, certifications, payment terms; buyers’ countries, roles, business scale, sales channels, budgets, and way of speaking.</p>
+  <p>The distribution is pre-set (7 suppliers per 25 categories + 25 service providers; buyers grouped by nine entry paths). Each role also comes with a quirk or complication, designed to test where the platform gets stuck.</p>
+  <p>Each buyer also brings a complete set of materials: an answer sheet written for their brief type (hardware, soft goods, tooling, furniture, crafts, formulas, packaging, service-only) — every item that must be decided to actually close this order, where each item stands now, plus the full text of every document they brought and the errors inside it. Each factory has its development capability, what information it needs from the buyer to quote, and the cost of tooling and sampling.</p>
+  <div class="kpis" id="kpis"><div><span class="eb">Supplier</span><b>—</b><span>Loading</span></div><div><span class="eb">Buyer</span><b>—</b><span></span></div><div><span class="eb">Countries and regions</span><b>—</b><span></span></div><div><span class="eb">You flagged</span><b id="kFlag">0</b><span>as unrealistic</span></div></div>
+</div></header>
+
+<main>
+<section class="s"><div class="w">
+  <div class="eb">How they are distributed</div>
+  <h2>Suppliers by<em>industrial cluster</em>, buyers by<em>entry path</em></h2>
+  <p class="lede">Click any row, and the roster below will show only that category.</p>
+  <div class="dist">
+    <div class="panel"><h3>Suppliers · Category <span id="dSellerN"></span></h3><div class="bars" id="dCat"></div></div>
+    <div class="panel"><h3>Buyers · Entry path <span id="dBuyerN"></span></h3><div class="bars" id="dType"></div>
+      <div class="two"><div><h3>Country</h3><div class="bars" id="dCountry"></div></div><div><h3>Spoken language</h3><div class="bars" id="dLang"></div></div></div></div>
+  </div>
+  <div class="dist" style="margin-top:16px">
+    <div class="panel"><h3>Supplier · quirks (for testing only)</h3><div class="bars" id="dQuirk"></div>
+      <div class="two"><div><h3>Type</h3><div class="bars" id="dSType"></div></div><div><h3>Cities (top 14)</h3><div class="bars" id="dCity"></div></div></div></div>
+    <div class="panel"><h3>Buyer · quirks (for testing only)</h3><div class="bars" id="dTwist"></div>
+      <div class="two"><div><h3>Role</h3><div class="bars" id="dRole"></div></div><div><h3>Experience</h3><div class="bars" id="dExp"></div></div></div></div>
+  </div>
+</div></section>
+
+<section class="s" id="packs"><div class="w">
+  <div class="eb">A complete set</div>
+  <h2>Some people come with<em>an idea</em>, others come with<em>a PRD</em></h2>
+  <p class="lede">Each buyer filled out an answer sheet based on their own brief format: every item that needs to be decided to actually close this deal, and where that item stands now. During testing, count how many items marked ‘unknown’ or ‘to be decided’ the platform turns into settled items, and whether it catches the errors in the materials provided.</p>
+  <div class="legend" id="legend"></div>
+  <div class="dist" style="margin-top:14px">
+    <div class="panel"><h3>Format × Stage <span>Click a number to see the people in that cell</span></h3><div style="overflow-x:auto" id="mxw"><div class="loading-note">Loading spec pack…</div></div></div>
+    <div class="panel"><h3>Where each format’s information lives <span>Average items per person</span></h3><div id="dSrc"><div class="loading-note">Loading spec pack…</div></div></div>
+  </div>
+  <div class="forms" id="forms"></div>
+</div></section>
+
+<section class="s" id="roster"><div class="w">
+  <div class="eb">Roster</div>
+  <h2>View one by one</h2>
+  <p class="lede">Click to open the full profile. If it doesn’t look real, click ‘Not real’ at the bottom of the profile and leave a note; I’ll use your flags when making changes.</p>
+  <div class="tabs"><button id="tS" class="on">Supplier</button><button id="tB">Buyer</button></div>
+  <div class="filters">
+    <input id="q" placeholder="Search by ID, name, city, product, country, opening line…" autocomplete="off">
+    <select id="f1"></select><select id="f2"></select><select id="f3"></select><select id="f4"></select><select id="f5"></select>
+    <span class="cnt" id="cnt"></span>
+  </div>
+  <div class="grid" id="grid"><div class="empty">Loading 400 profiles…</div></div>
+  <div class="more"><button class="btn gh" id="more" hidden>Show 60 more</button></div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">How to test next</div>
+  <h2>Let them<em>actually use it</em>, and see where they get stuck</h2>
+  <div class="next">
+    <div><b>Buyers played by AI</b><p>One simulator per buyer: starts with their opening line, only reveals hidden details when asked, responds, negotiates, and decides according to their personality, in their own language.</p></div>
+    <div><b>Seller onboarding</b><p>200 sellers replace the current 38, each bringing their own price list, floor prices, authorization limits and quirks, and replying in A2A sessions in their own style.</p></div>
+    <div><b>Scored against the answer key</b><p>For every deal, log: how much of the brief was filled in, how many material errors were spotted, where it got stuck, how many rounds of questions were asked, where it went in circles, and what features are missing. At the end, roll up into three lists: features to add, flows to simplify, flows to fill in.</p></div>
+  </div>
+  <div class="blk"><span class="eb">Your overall feedback on this batch of personas (I can read it)</span><textarea class="gen" id="gen" placeholder="For example: more Central Asian wholesalers needed; prices for a certain category are too low; buyers’ opening lines are too long..."></textarea><div class="note" id="genSt"></div></div>
+</div></section>
+</main>
+<footer><div class="w">Data files: sellers.json, buyers.json, packs.json (buyer briefs), caps.json (factory development capabilities), forms.json (checklists for the eight formats) (equator-agent/sim/) · Generated by: Qwen qwen4-max, filling in details within the market range given in sim/slots.mjs · Validation: sim/check.mjs</div></footer>
+<div id="drawer"></div>
+
+<script>
+(() => {
+'use strict';
+const $ = (s, el = document) => el.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const LANG = { en: 'English', de: 'German', fr: 'French', es: 'Spanish', pt: 'Portuguese', it: 'Italian', ru: 'Russian', ja: 'Japanese', ko: 'Korean', zh: 'Chinese' };
+let SEL = [], BUY = [], tab = 'S', shown = 60, flags = {}, db = null, preset = null;
+let PACK = {}, CAP = {}, FM = null;   // Buyer briefs, factory development capabilities, checklists for the eight formats (loaded later)
+const SRC_ORDER = ['Bring', 'open', 'Only says when asked', 'He doesn’t know', 'To decide'];
+const SRC_C = { 'Bring': 'var(--s-bring)', 'open': 'var(--s-open)', 'Only says when asked': 'var(--s-ask)', 'He doesn’t know': 'var(--s-unk)', 'To decide': 'var(--s-dec)', 'N/A': 'var(--s-na)' };
+const formZh = (k) => FM?.forms?.[k]?.zh || '';
+const bForm = (b) => formZh(PACK[b.id]?.form);
+const bStage = (b) => PACK[b.id]?.stage || '';
+const sForm = (s) => formZh(CAP[s.id]?.form);
+const srcCount = (p) => { const m = {}; for (const s of p?.complete || []) for (const i of s.items || []) m[i.src] = (m[i.src] || 0) + 1; return m; };
+const srcBar = (m) => { const tot = SRC_ORDER.reduce((a, k) => a + (m[k] || 0), 0) || 1; return `<span class="srcbar" title="${esc(SRC_ORDER.filter(k => m[k]).map(k => `${k} ${m[k]}`).join(' · '))}">${SRC_ORDER.map(k => m[k] ? `<i style="width:${m[k] / tot * 100}%;background:${SRC_C[k]}"></i>` : '').join('')}</span>`; };
+const stTag = (s) => `<span class="st" style="--c:${SRC_C[s] || 'var(--s-na)'}">${esc(s)}</span>`;
+
+const count = (arr, f) => { const m = new Map(); for (const x of arr) { const k = f(x); if (k) m.set(k, (m.get(k) || 0) + 1); } return [...m.entries()].sort((a, b) => b[1] - a[1]); };
+function bars(el, rows, onPick, alt = false, limit = 99) {
+  const max = Math.max(1, ...rows.map(r => r[1]));
+  el.innerHTML = rows.slice(0, limit).map(([k, n]) => `<div class="bar ${alt ? 'alt' : ''}">${onPick ? `<button class="l" data-k="${esc(k)}" title="${esc(k)}">${esc(k)}</button>` : `<span class="l" title="${esc(k)}">${esc(k)}</span>`}<span class="t"><i style="width:${n / max * 100}%"></i></span><span class="n">${n}</span></div>`).join('');
+  if (onPick) el.querySelectorAll('button.l').forEach(b => b.addEventListener('click', () => onPick(b.dataset.k)));
+}
+const catOf = (s) => s.kind === 'service' ? 'Service:' + (s.service_zh || '').split('(')[0] : s.category_zh;
+const priceRange = (s) => { const ps = (s.products || []).flatMap(p => (p.tiers || []).map(t => t[1])); return ps.length ? `$${Math.min(...ps)}–${Math.max(...ps)}` : ''; };
+const moqRange = (s) => { const ms = (s.products || []).map(p => p.moq).filter(Boolean); return ms.length ? `MOQ ${Math.min(...ms)}${Math.max(...ms) !== Math.min(...ms) ? '–' + Math.max(...ms) : ''}` : ''; };
+
+function overview() {
+  const countries = new Set([...SEL.map(s => s.country), ...BUY.map(b => b.country)]);
+  $('#kpis').innerHTML = `<div><span class="eb">Supplier</span><b>${SEL.length}</b><span>${SEL.filter(s => s.kind !== 'service').length} suppliers · ${SEL.filter(s => s.kind === 'service').length} service providers</span></div>
+    <div><span class="eb">Buyer</span><b>${BUY.length}</b><span>9 ways to get in</span></div>
+    <div><span class="eb">Countries and regions</span><b>${countries.size}</b><span>supplier ${new Set(SEL.map(s => s.country)).size} · buyer ${new Set(BUY.map(b => b.country)).size}</span></div>
+    <div><span class="eb">You flagged</span><b id="kFlag">${Object.values(flags).filter(f => f.v === 'unreal').length}</b><span>as unrealistic</span></div>`;
+  $('#dSellerN').textContent = SEL.length + ' supplier(s)'; $('#dBuyerN').textContent = BUY.length + ' items';
+  const goS = (k, key) => { preset = { tab: 'S', key, v: k }; openRoster(); };
+  const goB = (k, key) => { preset = { tab: 'B', key, v: k }; openRoster(); };
+  bars($('#dCat'), count(SEL, catOf), k => goS(k, 'cat'));
+  bars($('#dType'), count(BUY, b => b.type_zh), k => goB(k, 'type'));
+  bars($('#dCountry'), count(BUY, b => b.country), k => goB(k, 'country'), true, 12);
+  bars($('#dLang'), count(BUY, b => LANG[b.lang] || b.lang), null, true);
+  bars($('#dQuirk'), count(SEL, s => s.quirk), k => goS(k, 'quirk'));
+  bars($('#dSType'), count(SEL, s => s.kind === 'service' ? 'Service provider' : /trading/.test(s.type) ? 'trading company' : /industry and trade/.test(s.type) ? 'integrated industry and trade' : 'Factory'), null, true);
+  bars($('#dCity'), count(SEL, s => s.city), k => goS(k, 'city'), true, 14);
+  bars($('#dTwist'), count(BUY, b => b.twist), k => goB(k, 'twist'));
+  bars($('#dRole'), count(BUY, b => b.role), null, true, 12);
+  bars($('#dExp'), count(BUY, b => b.experience), null, true);
+}
+
+// ───── The full set: format × stage, where the information lives, checklists for each format ─────
+function packSection() {
+  if (!FM) return;
+  const have = BUY.filter(b => PACK[b.id]);
+  $('#legend').innerHTML = [...SRC_ORDER, 'N/A'].map(k => `<span><i style="background:${SRC_C[k]}"></i>${k} <span class="d">${esc((FM.sources.find(s => s[0] === k) || [])[1] || '')}</span></span>`).join('');
+  const forms = Object.keys(FM.forms), stages = FM.stages;
+  const cell = (f, s) => have.filter(b => PACK[b.id].form === f && PACK[b.id].stage === s).length;
+  $('#mxw').innerHTML = have.length ? `<table class="mx"><thead><tr><th>Format</th>${stages.map(s => `<th>${esc(s)}</th>`).join('')}<th>Total</th></tr></thead><tbody>${forms.map(f => `<tr><td>${esc(FM.forms[f].zh)}</td>${stages.map(s => { const n = cell(f, s); return n ? `<td><button data-f="${f}" data-s="${esc(s)}">${n}</button></td>` : '<td class="z">·</td>'; }).join('')}<td class="tot">${have.filter(b => PACK[b.id].form === f).length}</td></tr>`).join('')}</tbody></table>
+    <p class="note">Briefs written for ${have.length} / ${BUY.length} buyers${have.length < BUY.length ? ', the rest are still being generated' : ''}.</p>` : '<div class="loading-note">Briefs are still being generated</div>';
+  $('#mxw').querySelectorAll('button[data-f]').forEach(b => b.addEventListener('click', () => { preset = { tab: 'B', key: 'formstage', v: formZh(b.dataset.f), s: b.dataset.s }; openRoster(); }));
+  $('#dSrc').innerHTML = forms.map(f => {
+    const xs = have.filter(b => PACK[b.id].form === f); if (!xs.length) return '';
+    const m = {}; let tot = 0; for (const b of xs) for (const [k, n] of Object.entries(srcCount(PACK[b.id]))) { m[k] = (m[k] || 0) + n; if (k !== 'N/A') tot += n; }
+    const avg = Object.fromEntries(Object.entries(m).map(([k, n]) => [k, n / xs.length]));
+    return `<div class="srow"><span class="l" title="${esc(FM.forms[f].zh)}">${esc(FM.forms[f].zh)}</span>${srcBar(avg)}<span class="n">${Math.round(tot / xs.length)} items</span></div>`;
+  }).join('') || '<div class="loading-note">Briefs are still being generated</div>';
+  $('#forms').innerHTML = forms.map(f => { const F = FM.forms[f]; const n = have.filter(b => PACK[b.id].form === f).length; const ns = SEL.filter(s => CAP[s.id]?.form === f).length;
+    return `<details><summary><b>${esc(F.zh)}</b><span>${esc(F.what)}</span><em>${F.secs.length} sections · ${n} buyers · ${ns} suppliers</em></summary><ol>${F.secs.map(([s, d]) => `<li><b>${esc(s)}</b> — ${esc(d)}</li>`).join('')}</ol></details>`; }).join('');
+}
+
+// ───── Roster ─────
+function opts(el, label, rows, val) { el.innerHTML = `<option value="">${label}</option>` + rows.map(([k, n]) => `<option value="${esc(k)}" ${k === val ? 'selected' : ''}>${esc(k)}(${n})</option>`).join(''); }
+function setupFilters(keep) {
+  const cur = keep ? ['#f1', '#f2', '#f3', '#f4', '#f5'].map(s => $(s).value) : [];
+  const pv = (key, i) => preset?.key === key ? preset.v : (cur[i] || '');
+  if (tab === 'S') {
+    opts($('#f1'), 'All categories', count(SEL, catOf), pv('cat', 0));
+    opts($('#f2'), 'All cities / Country', count(SEL, s => s.country === 'China' ? s.city : s.country), pv('city', 1));
+    opts($('#f3'), 'All issues', count(SEL, s => s.quirk), pv('quirk', 2));
+    opts($('#f4'), 'All formats', count(SEL, sForm), pv('form', 3)); $('#f4').hidden = !FM;
+    $('#f5').hidden = true; $('#f5').innerHTML = '<option value=""></option>';
+  } else {
+    opts($('#f1'), 'All entry methods', count(BUY, b => b.type_zh), pv('type', 0));
+    opts($('#f2'), 'All countries', count(BUY, b => b.country), pv('country', 1));
+    opts($('#f3'), 'All problems', count(BUY, b => b.twist), pv('twist', 2));
+    opts($('#f4'), 'All formats', count(BUY, bForm), preset?.key === 'formstage' ? preset.v : (cur[3] || '')); $('#f4').hidden = !FM;
+    opts($('#f5'), 'All stages', count(BUY, bStage), preset?.key === 'formstage' ? preset.s : (cur[4] || '')); $('#f5').hidden = !FM;
+  }
+  preset = null;
+}
+function openRoster() {
+  tab = preset?.tab || tab; $('#tS').classList.toggle('on', tab === 'S'); $('#tB').classList.toggle('on', tab === 'B');
+  setupFilters(); shown = 60; render();
+  $('#roster').scrollIntoView({ behavior: 'smooth' });
+}
+function list() {
+  const q = $('#q').value.trim().toLowerCase(), a = $('#f1').value, b = $('#f2').value, c = $('#f3').value, d = $('#f4').value, e = $('#f5').value;
+  if (tab === 'S') return SEL.filter(s => (!a || catOf(s) === a) && (!b || (s.country === 'China' ? s.city : s.country) === b) && (!c || s.quirk === c) && (!d || sForm(s) === d) && (!q || JSON.stringify([s.id, s.name, s.short, s.en_name, s.city, s.intro, (s.products || []).map(p => p.name), (s.services || []).map(p => p.name), s.contact?.name]).toLowerCase().includes(q)));
+  return BUY.filter(x => (!a || x.type_zh === a) && (!b || x.country === b) && (!c || x.twist === c) && (!d || bForm(x) === d) && (!e || bStage(x) === e) && (!q || JSON.stringify([x.id, x.person?.name, x.company?.name, x.country, x.city, x.role, x.need?.product, x.opening]).toLowerCase().includes(q)));
+}
+function render() {
+  const rows = list();
+  $('#cnt').textContent = `${rows.length} items`;
+  $('#grid').innerHTML = rows.slice(0, shown).map(tab === 'S' ? sCard : bCard).join('') || '<div class="empty">Nothing under this filter.</div>';
+  $('#more').hidden = rows.length <= shown;
+  $('#grid').querySelectorAll('[data-id]').forEach(el => el.addEventListener('click', () => detail(el.dataset.id)));
+}
+function sCard(s) {
+  const f = flags[s.id]?.v === 'unreal';
+  const svc = s.kind === 'service';
+  return `<button class="card ${f ? 'flag' : ''}" data-id="${s.id}"><span class="tp"><b>${esc(s.short || s.name)}</b><span class="id">${s.id}</span></span>
+    <span class="sub">${esc(s.city)}${s.country !== 'China' ? ' · ' + esc(s.country) : ''} · ${esc(s.type)}${s.staff ? ' · ' + esc(String(s.staff).split(/[((, ,]/)[0]) : ''}</span>
+    <span class="chips"><span class="c ac">${esc(catOf(s))}</span>${sForm(s) ? `<span class="c">${esc(sForm(s))}</span>` : ''}${s.quirk ? `<span class="c warn">${esc(s.quirk)}</span>` : ''}</span>
+    ${svc ? `<span class="px">${esc((s.services || []).slice(0, 2).map(x => `${x.name} ${x.price ? '$' + x.price + (x.unit ? '/' + x.unit : '') : ''}`).join(' · '))}</span>`
+      : `<span class="px">${esc((s.products || []).slice(0, 2).map(p => p.name).join(' / '))}</span><span class="px">${priceRange(s)} · ${moqRange(s)}</span>`}</button>`;
+}
+function bCard(b) {
+  const f = flags[b.id]?.v === 'unreal';
+  const p = PACK[b.id], m = p ? srcCount(p) : null, n = m ? SRC_ORDER.reduce((a, k) => a + (m[k] || 0), 0) : 0;
+  return `<button class="card ${f ? 'flag' : ''}" data-id="${b.id}"><span class="tp"><b>${esc(b.person?.name || '')}</b><span class="id">${b.id}</span></span>
+    <span class="sub">${esc(b.role)} · ${esc(b.city)}, ${esc(b.country)}${b.company?.name ? ' · ' + esc(b.company.name) : ''}</span>
+    <span class="chips"><span class="c ac">${esc(b.type_zh)}</span>${p ? `<span class="c">${esc(formZh(p.form))} · ${esc(p.stage)}</span>` : ''}<span class="c warn">${esc(b.twist)}</span></span>
+    <q>${esc(b.opening)}</q>
+    ${p ? `${srcBar(m)}<span class="meta"><span>Answer sheet ${n} Item · Material ${p.brings.length} copy</span><span>He doesn’t know ${m['He doesn’t know'] || 0} · To decide ${m['To decide'] || 0}</span></span>` : ''}</button>`;
+}
+
+// ───── Archive ─────
+function packBlocks(x) {
+  const p = PACK[x.id];
+  const plain = `<div class="blk"><span class="eb">Materials to be submitted</span><ul class="li">${(x.materials || []).map(m => `<li><b>${esc(m.kind || m)}</b>${m.desc ? ':' + esc(m.desc) : ''}</li>`).join('')}</ul>${FM ? '<span class="loading-note">Briefs are still being generated</span>' : ''}</div>`;
+  if (!p) return plain;
+  const m = srcCount(p), n = SRC_ORDER.reduce((a, k) => a + (m[k] || 0), 0);
+  const ul = (a) => `<ul class="li">${(a || []).map(w => `<li>${esc(w)}</li>`).join('')}</ul>`;
+  return `<div class="blk"><span class="eb">Materials he submitted (body, ${p.brings.length} copies)</span>
+      ${p.brings.map((d, i) => `<details class="doc" ${i === 0 ? 'open' : ''}><summary><span class="c">${esc(d.kind)}</span><b>${esc(d.name)}</b>${d.flaws?.length ? `<span class="c bad">${d.flaws.length} Errors and omissions</span>` : ''}</summary><pre>${esc(d.content)}</pre>${d.flaws?.length ? `<div class="fl"><span class="eb">Errors and omissions in this material (see if the platform can spot them)</span>${ul(d.flaws)}</div>` : ''}</details>`).join('')}</div>
+    <div class="blk"><span class="eb">A complete set · ${esc(formZh(p.form))} · ${esc(p.stage)} · ${n} items</span>
+      ${srcBar(m)}<p class="note">${SRC_ORDER.filter(k => m[k]).map(k => `${stTag(k)} ${m[k]}`).join(' · ')}</p>
+      ${p.complete.map(s => `<div class="sec"><h4>${esc(s.sec)}<span>${(s.items || []).length}</span></h4>${(s.items || []).map(i => `<div class="it">${stTag(i.src)}<span class="k">${esc(i.k)}</span><span class="v">${esc(i.v)}</span></div>`).join('')}</div>`).join('')}</div>
+    <div class="blk"><span class="eb">What is still missing</span><dl class="kv"><dt>Request a quote</dt><dd>${ul(p.gaps?.quote)}</dd><dt>Request a sample</dt><dd>${ul(p.gaps?.sample)}</dd><dt>Place the bulk order</dt><dd>${ul(p.gaps?.order)}</dd></dl></div>
+    ${p.traps?.length ? `<div class="blk"><span class="eb">Pitfalls in this order</span>${ul(p.traps)}</div>` : ''}`;
+}
+const val = (x) => typeof x === 'object' && x !== null ? (Array.isArray(x) ? x.join(', ') : Object.entries(x).map(([k, v]) => `${k}: ${v}`).join(';')) : String(x ?? '');
+function detail(id) {
+  const x = (tab === 'S' ? SEL : BUY).find(r => r.id === id) || SEL.find(r => r.id === id) || BUY.find(r => r.id === id);
+  if (!x) return;
+  const isS = !!x.kind;
+  let h = `<div class="dr" id="dr"><div class="pn"><button class="x" id="dx" aria-label="Close">×</button><span class="eb">${esc(x.id)} · ${isS ? (x.kind === 'service' ? 'Service provider' : 'Supplier') : 'Buyer'} · simulated</span>`;
+  if (isS) {
+    h += `<h2>${esc(x.name)}</h2><div class="en">${esc(x.en_name || '')}</div>
+      <div class="blk"><span class="eb">Overview</span><dl class="kv">
+        <dt>Location</dt><dd>${esc([x.city, x.region, x.country].filter((v, i, a) => v && a.indexOf(v) === i).join(','))}</dd><dt>Type</dt><dd>${esc(x.type)} · ${esc(x.size || '')}</dd>
+        ${x.founded ? `<dt>Founded</dt><dd>${esc(x.founded)}</dd>` : ''}${x.staff ? `<dt>Headcount</dt><dd>${esc(x.staff)}</dd>` : ''}${x.capacity ? `<dt>capacity</dt><dd>${esc(x.capacity)}</dd>` : ''}
+        ${x.export_share ? `<dt>Exports</dt><dd>${esc(x.export_share)}</dd>` : ''}${x.main_markets ? `<dt>Main markets</dt><dd>${esc(val(x.main_markets))}</dd>` : ''}
+        <dt>Strengths</dt><dd>${esc(x.strength || val(x.strengths))}</dd><dt>Weak spots</dt><dd><span class="c warn">${esc(x.quirk)}</span></dd><dt>Negotiation style</dt><dd>${esc(x.negotiation || x.style)}</dd>
+        ${x.response_time ? `<dt>Response time</dt><dd>${esc(x.response_time)}</dd>` : ''}</dl></div>
+      ${x.intro ? `<div class="blk"><span class="eb">About</span><div>${esc(x.intro)}</div></div>` : ''}
+      <div class="blk"><span class="eb">Contact</span><dl class="kv"><dt>Name</dt><dd>${esc(x.contact?.name)} · ${esc(x.contact?.title)}${x.contact?.age ? ' · ' + esc(x.contact.age) + ' years old' : ''}</dd><dt>Languages</dt><dd>${esc(val(x.contact?.languages || x.languages))}</dd><dt>Speaks</dt><dd>${esc(x.contact?.style)}</dd></dl></div>`;
+    if (x.products?.length) h += `<div class="blk"><span class="eb">Products (USD FOB, tiered pricing)</span>${x.products.map(p => `<div class="prod"><b>${esc(p.name)}</b> <span class="mono muted">${esc(p.sku)}</span>
+      <div class="spec">${esc(val(p.spec))}${p.material ? '; material ' + esc(p.material) : ''}</div>
+      <div style="overflow-x:auto"><table class="tiers"><thead><tr><th>Quantity</th>${p.tiers.map(t => `<th>${t[0]}+</th>`).join('')}<th>Floor price (only it knows)</th></tr></thead><tbody><tr><td>Unit price</td>${p.tiers.map(t => `<td class="n">$${t[1]}</td>`).join('')}<td class="n">$${esc(x.floor?.[p.sku] ?? '—')}</td></tr></tbody></table></div>
+      <div class="spec">Lead time ${esc(p.lead_days ?? '—')} days · sample $${esc(p.sample_fee ?? 0)}, ${esc(p.sample_days ?? '—')} days · custom: ${esc(p.custom || '—')}${p.certs?.length ? ' · Certifications ' + esc(val(p.certs)) : ''}</div></div>`).join('')}</div>`;
+    if (x.services?.length) h += `<div class="blk"><span class="eb">Services and pricing</span>${x.services.map(p => `<div class="prod"><b>${esc(p.name)}</b> · <span class="mono">${p.price ? '$' + esc(p.price) : 'per order'}${p.unit ? ' / ' + esc(p.unit) : ''}</span><div class="spec">${esc(p.covers || '')}${p.days ? ' · ' + esc(p.days) + ' days' : ''}${p.cancel ? ' · Cancel:' + esc(p.cancel) : ''}</div></div>`).join('')}</div>`;
+    const cp = CAP[x.id];
+    if (cp) {
+      const ul = (a) => `<ul class="li">${(a || []).map(w => `<li>${esc(typeof w === 'string' ? w : val(w))}</li>`).join('')}</ul>`;
+      h += `${cp.asks_first ? `<div class="blk"><span class="eb">First thing they ask</span><div class="open">${esc(cp.asks_first)}</div></div>` : ''}
+        <div class="blk"><span class="eb">Development capability (${esc(formZh(cp.form))})</span><dl class="kv">${Object.entries(cp.dev || {}).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(val(v))}</dd>`).join('')}</dl></div>
+        <div class="blk"><span class="eb">To get a quote, the buyer must provide</span>${ul(cp.quote_needs)}</div>
+        ${cp.sample_needs?.length ? `<div class="blk"><span class="eb">Sampling also requires</span>${ul(cp.sample_needs)}</div>` : ''}
+        ${cp.order_needs?.length ? `<div class="blk"><span class="eb">Must be locked in before bulk production</span>${ul(cp.order_needs)}</div>` : ''}
+        ${cp.nre?.length ? `<div class="blk"><span class="eb">Development and one-time fees</span><div style="overflow-x:auto"><table class="nre"><thead><tr><th>Item</th><th>Fee</th><th>Days</th><th>who owns it</th></tr></thead><tbody>${cp.nre.map(r => `<tr><td>${esc(r.item)}</td><td class="mono">${esc(r.price)}</td><td class="mono">${esc(r.days)}</td><td>${esc(r.owner)}</td></tr>`).join('')}</tbody></table></div></div>` : ''}
+        ${cp.cannot?.length ? `<div class="blk"><span class="eb">can’t do it / won’t do it</span>${ul(cp.cannot)}</div>` : ''}`;
+    } else if (FM) h += `<div class="blk"><span class="loading-note">sourcing capability is still being generated</span></div>`;
+    h += `<div class="blk"><span class="eb">Certifications</span><ul class="li">${(x.certs || []).map(c => `<li>${esc(typeof c === 'string' ? c : c.name)}${c.note ? ` <span class="muted">— ${esc(c.note)}</span>` : ''}</li>`).join('') || '<li class="muted">none</li>'}</ul></div>
+      <div class="blk"><span class="eb">conditions</span><dl class="kv"><dt>Payment</dt><dd>${esc(val(x.payment))}</dd><dt>terminology</dt><dd>${esc(val(x.incoterms))}</dd><dt>make a sample</dt><dd>${esc(x.sample_policy || '')}</dd><dt>Factory visit</dt><dd>${esc(x.visit_policy || '')}</dd></dl></div>
+      ${x.weaknesses?.length ? `<div class="blk"><span class="eb">weak spots</span><ul class="li">${x.weaknesses.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
+      ${x.red_flags?.length ? `<div class="blk"><span class="eb">risk points (for platform QA testing)</span><ul class="li">${x.red_flags.map(w => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
+      ${x.test_notes ? `<div class="blk"><span class="eb">what it’s good for testing</span><div>${esc(x.test_notes)}</div></div>` : ''}`;
+  } else {
+    const p = x.person || {}, c = x.company || {}, n = x.need || {};
+    h += `<h2>${esc(p.name)}</h2><div class="en">${esc(p.title || '')}${p.age ? ' · ' + esc(p.age) + ' years old' : ''} · ${esc(x.city)}, ${esc(x.country)}</div>
+      <div class="blk"><span class="eb">first line (${esc(LANG[x.lang] || x.lang)})</span><div class="open">${esc(x.opening)}</div></div>
+      <div class="blk"><span class="eb">who they are</span><dl class="kv"><dt>entry path</dt><dd><span class="c ac">${esc(x.type_zh)}</span> ${esc(x.role)}</dd><dt>Company</dt><dd>${esc(c.name || 'Individual')} · ${esc(c.kind || '')}${c.size ? ' · ' + esc(c.size) : ''}</dd>
+        ${c.channels?.length ? `<dt>sales channels</dt><dd>${esc(val(c.channels))}</dd>` : ''}${c.about ? `<dt>background</dt><dd>${esc(c.about)}</dd>` : ''}
+        <dt>Speaks</dt><dd>${esc(p.style || x.persona)}</dd><dt>Experience</dt><dd>${esc(x.experience)}</dd><dt>Languages</dt><dd>${esc(val(p.languages))}</dd><dt>troubles</dt><dd><span class="c warn">${esc(x.twist)}</span></dd></dl></div>
+      <div class="blk"><span class="eb">what they want</span><dl class="kv"><dt>items</dt><dd>${esc(n.product)}</dd><dt>details</dt><dd><ul class="li">${(n.details || []).map(d => `<li>${esc(d)}</li>`).join('')}</ul></dd>
+        <dt>Quantity</dt><dd>${esc(n.quantity)}</dd><dt>target price</dt><dd>${esc(n.target_price)}</dd><dt>total budget</dt><dd>${esc(n.budget_total)}</dd><dt>order quantity</dt><dd>${esc(n.deadline)}</dd><dt>delivery</dt><dd>${esc(n.ship_to)}${n.incoterm ? ' · ' + esc(n.incoterm) : ''}</dd>
+        <dt>Compliance</dt><dd>${esc(val(n.compliance))}</dd></dl></div>
+      ${packBlocks(x)}
+      <div class="blk"><span class="eb">known but only mentioned when asked</span><ul class="li">${(x.hidden || []).map(m => `<li>${esc(m)}</li>`).join('')}</ul></div>
+      <div class="blk"><span class="eb">how decisions are made</span><div>${esc(x.decision)}</div></div>
+      ${x.pain_points?.length ? `<div class="blk"><span class="eb">pain points</span><ul class="li">${x.pain_points.map(m => `<li>${esc(m)}</li>`).join('')}</ul></div>` : ''}
+      <div class="blk"><span class="eb">what to test them on</span><div>${(x.tests || []).map(t => `<span class="c">${esc(t)}</span>`).join(' ')}</div>${x.expected_friction ? `<p class="note">most likely stuck at: ${esc(x.expected_friction)}</p>` : ''}</div>`;
+  }
+  const f = flags[x.id] || {};
+  h += `<div class="fb"><span class="eb">your judgment (I can read it)</span><div class="row"><button class="btn gh ${f.v === 'unreal' ? 'on' : ''}" data-v="unreal">doesn’t look real</button><button class="btn gh ${f.v === 'ok' ? 'on ok' : ''}" data-v="ok">looks quite real</button></div>
+    <textarea id="fbn" placeholder="What’s off? For example: this category wouldn’t have such a low MOQ; this kind of buyer wouldn’t talk like that">${esc(f.note || '')}</textarea><span class="note" id="fbs">${db ? '' : 'Save service not connected: the note only lives in this browser'}</span></div></div></div>`;
+  $('#drawer').innerHTML = h;
+  const close = () => { $('#drawer').innerHTML = ''; };
+  $('#dx').addEventListener('click', close);
+  $('#dr').addEventListener('click', e => { if (e.target.id === 'dr') close(); });
+  $('#dr').querySelectorAll('[data-v]').forEach(b => b.addEventListener('click', () => { const cur = flags[x.id] || {}; saveFlag(x.id, { v: cur.v === b.dataset.v ? '' : b.dataset.v, note: $('#fbn').value }); detail(x.id); }));
+  let t; $('#fbn').addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => saveFlag(x.id, { v: (flags[x.id] || {}).v || '', note: $('#fbn').value }), 700); });
+}
+window.addEventListener('keydown', e => { if (e.key === 'Escape') $('#drawer').innerHTML = ''; });
+
+// ───── Note: saved to the db (I can read it); if it can’t connect, it’s saved in this browser ─────
+function saveFlag(id, d) {
+  flags[id] = { ...d, at: Date.now() };
+  if (db) db.doc('flags/' + id).set(flags[id]).catch(() => { const s = $('#fbs'); if (s) s.textContent = 'Not saved, try again later'; });
+  else { try { localStorage.setItem('eq-sim-flags', JSON.stringify(flags)); } catch {} }
+  const k = $('#kFlag'); if (k) k.textContent = Object.values(flags).filter(f => f.v === 'unreal').length;
+  render();
+}
+
+$('#tS').addEventListener('click', () => { tab = 'S'; preset = null; $('#tS').classList.add('on'); $('#tB').classList.remove('on'); setupFilters(); shown = 60; render(); });
+$('#tB').addEventListener('click', () => { tab = 'B'; preset = null; $('#tB').classList.add('on'); $('#tS').classList.remove('on'); setupFilters(); shown = 60; render(); });
+['#q', '#f1', '#f2', '#f3'].forEach(s => $(s).addEventListener(s === '#q' ? 'input' : 'change', () => { shown = 60; render(); }));
+$('#more').addEventListener('click', () => { shown += 60; render(); });
+
+Promise.all([fetch('sellers.json').then(r => r.json()), fetch('buyers.json').then(r => r.json())]).then(([s, b]) => {
+  SEL = s; BUY = b; overview(); setupFilters(); render();
+  // The answer sheet and development capabilities are larger; the roster loads first, then they load
+  const get = (f) => fetch(f).then(r => r.ok ? r.json() : null).catch(() => null);
+  return Promise.all([get('forms.json'), get('packs.json'), get('caps.json')]).then(([f, p, c]) => {
+    FM = f; PACK = p || {}; CAP = c || {};
+    if (!FM) { $('#mxw').innerHTML = $('#dSrc').innerHTML = '<div class="loading-note">The spec pack didn’t load, refresh it.</div>'; return; }
+    packSection(); setupFilters(true); render();
+  });
+}).catch(() => { $('#grid').innerHTML = '<div class="empty">The profile didn’t load, refresh it.</div>'; });
+
+(async () => {
+  try { const s = JSON.parse(localStorage.getItem('eq-sim-flags') || '{}'); Object.assign(flags, s); } catch {}
+  let to = setTimeout(() => {}, 0);
+  try { db = window.claude?.use ? await window.claude.use('db') : null; } catch { db = null; }
+  clearTimeout(to);
+  if (!db) { $('#genSt').textContent = 'Save service not connected: the feedback only lives in this browser'; return; }
+  db.collection('flags').onSnapshot(snap => { for (const d of snap.docs) flags[d.id] = d.data(); if (SEL.length) { const k = $('#kFlag'); if (k) k.textContent = Object.values(flags).filter(f => f.v === 'unreal').length; render(); } }, () => {});
+  db.doc('notes/general').onSnapshot(d => { const g = $('#gen'); if (document.activeElement !== g && d.exists) g.value = d.data().text || ''; }, () => {});
+  let t; $('#gen').addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { db.doc('notes/general').set({ text: $('#gen').value, at: Date.now() }).then(() => { $('#genSt').textContent = 'Saved'; }).catch(() => { $('#genSt').textContent = 'Not saved'; }); }, 800); });
+})();
+})();
+</script>

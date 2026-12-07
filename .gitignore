@@ -1,0 +1,30 @@
+# Runtime data: database, uploaded files, generated images, accounts, staff desk token (each machine has its own; never committed).
+data/
+.acct-data/
+.local-data/
+.cache/
+*.db
+*.db-wal
+*.db-shm
+desk.token
+
+# Keys: never committed (they live only in ~/.config/equator-agent/).
+*.env
+*.key
+*.pem
+
+# Temporary databases and logs from the simulation runs (anything in sim/ starting with a dot).
+sim/.*
+
+# Original design files (287 MB of PNGs; the pages use the compressed copies in web2/assets/obj/).
+web2/assets/src/
+
+node_modules/
+.DS_Store
+*.tmp
+*.bak
+
+# HQChip crawler: the raw data is very large; only the compressed brands.jsonl.gz is committed (written after a crawl). Logs are not committed.
+sim/hqchip/brands.jsonl
+sim/hqchip/*.log
+sim/hqchip/run.out

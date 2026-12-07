@@ -1,0 +1,7 @@
+Turn this object from the reference image into a product exploded view.
+Use the same viewing angle, same lighting, and same hyper-realistic product photography texture, with the exact same object, colors, and materials as the reference image.
+Pull its main components evenly apart along a diagonal axis and arrange them floating, with clear spacing between parts so each component’s shape and assembly relationship is visible, while the overall arrangement preserves the original object’s silhouette and directional flow.
+Components include: plush outer skin (front and back pieces), a cluster of PP cotton filling, a removable voice module (white casing, small speaker, main circuit board, battery), and a zipper.
+Center the whole composition, occupying about 80% of the frame, with blank space around it; no component may touch the image edges; each component has a very faint, soft shadow beneath it.
+The background is a completely flat, uniform warm-white seamless backdrop in color #F2F0EB, with no glow, gradient, or vignetting.
+No text, numbers, leader lines, annotations, logos, or watermarks.

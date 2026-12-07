@@ -1,0 +1,162 @@
+{
+ "id": "b052",
+ "form": "formula",
+ "stage": "Concept finalized",
+ "product": "OEM/private-label 3-SKU skincare launch: 30ml vitamin C serum, 50ml ceramide moisturiser, 100ml gel cleanser — custom formulations plus primary packaging",
+ "steps": [
+  {
+   "step": "packaging",
+   "error": "Image generation failed: fetch failed",
+   "secs": 59
+  },
+  {
+   "step": "spec",
+   "item": "it_z4c1cvrt",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_v2yqehxk/spec_vvhpsyln/specification-v1.pdf",
+   "pages": 8,
+   "gaps": [
+    {
+     "what": "Complete 100.0% w/w formula, INCI, CAS, function, and dual-column list of supplier brand names",
+     "who": "ai+human",
+     "note": "AI can first organize a standardized table based on the BOM, but the factory formulator must supplement, correct, and sign off on it."
+    },
+    {
+     "what": "Missing 2.6% formula proportion and complete preservative system for the Serum",
+     "who": "human",
+     "note": "BOM v7 totals 97.4%; cannot assume the remainder is water; formulator confirmation required"
+    },
+    {
+     "what": "2% ferulic acid co-solubilisation / low-water system and anti-crystallisation process",
+     "who": "human",
+     "note": "Formulator design required and must pass stability validation"
+    },
+    {
+     "what": "Definition of 2.0% ceramide: total complex or pure ceramide content",
+     "who": "owner",
+     "note": "Affects cost, efficacy claims, INCI and supplier selection"
+    },
+    {
+     "what": "Ceramide complex supplier, grade and pure ceramide content",
+     "who": "source",
+     "note": "Raw material supplier spec sheet and recommended dosage required"
+    },
+    {
+     "what": "Cleansing gel primary surfactant active content, secondary surfactants, thickening and conditioning system",
+     "who": "human",
+     "note": "Current BOM cannot be used directly for sampling"
+    },
+    {
+     "what": "Complete packaging 3D / dieline / spec sheets for 3 products",
+     "who": "ai+human",
+     "note": "AI can generate renderings and initial white models; structural dimensions and compatibility must be confirmed by the factory / packaging supplier"
+    },
+    {
+     "what": "Detailed drawing, weight, material and tolerances for 30 ml amber glass bottle",
+     "who": "source",
+     "note": "To be provided by packaging supplier"
+    },
+    {
+     "what": "Actuator, pump core, dip tube and gasket model and material",
+     "who": "source",
+     "note": "Pump factory spec sheet, food / cosmetic contact declaration and compatibility testing required"
+    },
+    {
+     "what": "Rev4 collar DFM preliminary review",
+     "who": "ai+human",
+     "note": "AI can list checkpoints; final confirmation by mould / injection engineer required"
+    },
+    {
+     "what": "Collar parting line, gate, ejection, venting and mould structure finalised",
+     "who": "human",
+     "note": "Drawing status is not approved for mould opening; must be completed by mould factory"
+    },
+    {
+     "what": "Mould flow analysis and living hinge solution",
+     "who": "human",
+     "note": "Engineering drawing notes that mould flow analysis has not been done and hinge function is undecided"
+    },
+    {
+     "what": "PANTONE 5535 C colour masterbatch and colour swatch confirmation",
+     "who": "ai+human",
+     "note": "Factory produces colour swatches first; brand owner confirms physical samples"
+    },
+    {
+     "what": "25–40 N retention force measured and assembly life test",
+     "who": "human",
+     "note": "Physical samples and test fixture required"
+    },
+    {
+     "what": "3 rounds of formulation sampling",
+     "who": "human",
+     "note": "Estimated 4–6 weeks; brand owner feedback and confirmation required"
+    },
+    {
+     "what": "12-week accelerated stability, 28-day preservative challenge and microbiological testing",
+     "who": "source",
+     "note": "Can be performed by factory lab or third-party testing organisation"
+    },
+    {
+     "what": "Australian cosmetic compliance label, efficacy claims and responsible person information review",
+     "who": "human",
+     "note": "Confirmation by service provider or responsible person familiar with Australian cosmetic regulations required"
+    },
+    {
+     "what": "Colour box, bottle screen print / label artwork, barcode and batch number area",
+     "who": "ai+human",
+     "note": "AI can generate initial packaging visuals; printing only after brand owner and compliance confirmation"
+    },
+    {
+     "what": "Final SKU range: whether to start with 2 SKUs and delay cleanser",
+     "who": "owner",
+     "note": "Current recommendation: start with serum + moisturiser; cleanser in second batch"
+    },
+    {
+     "what": "First order quantity: 3,000 / SKU or 5,000 / SKU",
+     "who": "owner",
+     "note": "Directly affects unit price, MOQ, packaging inventory and cash tied up"
+    },
+    {
+     "what": "Target price and trade terms: FOB, CIF Melbourne or DDP Tullamarine delivered to door",
+     "who": "owner",
+     "note": "CIF in screenshot is inconsistent with verbal door delivery commitment; written quote required"
+    },
+    {
+     "what": "Budget and acceptable cost range",
+     "who": "owner",
+     "note": "AUD4.20–5.50 per unit for the essence; needs verification based on quantity and configuration"
+    },
+    {
+     "what": "Launch timing decision: full campaign in early December, or a local soft launch of 1,000 units in October",
+     "who": "owner",
+     "note": "Full testing and sea freight lead times do not support goods arriving by September 20 to align with the major campaign on October 14"
+    },
+    {
+     "what": "Local Dandenong soft-launch supplier and 1,000-unit filling resources",
+     "who": "source",
+     "note": "If a soft launch in October is chosen, local filling/labeling service providers must be sourced"
+    },
+    {
+     "what": "Supplier GMP and ISO certificates and audit evidence",
+     "who": "source",
+     "note": "The screenshot only shows verbal/image information; certificate copies must be collected and verified for authenticity"
+    },
+    {
+     "what": "Cruelty-free and vegan-related certifications",
+     "who": "source",
+     "note": "Supply chain declarations for raw materials and finished products are required; verbal supplier promises alone are not sufficient"
+    },
+    {
+     "what": "Payment terms risk review",
+     "who": "owner",
+     "note": "The screenshot shows 50% deposit and 50% balance before shipment; confirmation should be based on factory audits, samples, and contract terms"
+    },
+    {
+     "what": "Outer carton specifications, packing quantity, gross/net weight, shipping marks, and freight calculation",
+     "who": "ai+human",
+     "note": "AI can estimate based on packaging dimensions; final confirmation is provided by the freight forwarder/factory"
+    }
+   ],
+   "secs": 127
+  }
+ ]
+}

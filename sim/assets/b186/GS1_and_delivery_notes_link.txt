@@ -1,0 +1,2 @@
+File name: GS1_and_delivery_notes.txt
+Content: one line of GS1 UK barcode numbers ‘to be assigned by agency before bulk production’; three delivery addresses listed as bullet points: Daventry 3PL, Shoreditch office, Manchester home studio; after the Manchester address, write in parentheses ‘residential, no dock, needs tail lift’; at the end write ‘Please invoice Halcyon Row Talent Ltd once but make packing lists separate. DDP ONLY. No customs/VAT/EORI surprises.’

@@ -1,0 +1,7 @@
+Make this object from the reference image into a product exploded view.
+Use the same viewing angle, the same lighting, and the same hyper-realistic product photography texture; it must be the same object as in the reference image, with the same colors and materials.
+Pull its main components evenly apart along a diagonal axis and arrange them as if floating, with clear spacing between parts, so the shape of each component and their assembly relationships are visible, while the overall arrangement preserves the original object’s contour direction.
+The components include: upper and lower shell halves, battery cell pack (cells arranged in rows), BMS protection board, inverter circuit board, small display screen, output interface panel, and folding handle.
+Center the whole assembly, occupying about 80% of the frame, with blank space around it; no component may touch the edge of the frame; each component has a very faint, soft shadow beneath it.
+The background is a completely flat, uniform warm-white seamless backdrop in color #F2F0EB, with no glow, gradient, or vignetting.
+No text, numbers, leader lines, annotations, logos, or watermarks.

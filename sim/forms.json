@@ -1,0 +1,416 @@
+{
+ "sources": [
+  [
+   "Brought",
+   "Written in the materials he brought (check whether the platform can read it)"
+  ],
+  [
+   "Volunteered",
+   "He said it in his first sentence"
+  ],
+  [
+   "Only when asked",
+   "He knew it but only said it when asked"
+  ],
+  [
+   "He doesn't know",
+   "The factory, engineer, or platform should propose it (v is a reasonable industry recommendation)"
+  ],
+  [
+   "A decision must be made",
+   "There are several options; he needs to make the final call"
+  ],
+  [
+   "Not applicable",
+   "Not needed for this order"
+  ]
+ ],
+ "stages": [
+  "Idea",
+  "Concept finalized",
+  "Has prototype",
+  "Mass production passed"
+ ],
+ "forms": {
+  "hardware": {
+   "zh": "Hardware / Electronics",
+   "what": "A PRD is required: functions, electricals, solution, firmware, certification, and development phase—everything must be defined",
+   "secs": [
+    [
+     "Product definition",
+     "Who uses it, where it is used, which sales channel it goes to, retail price and target ex-factory price, first order quantity and annual volume, launch timing, benchmark competitors"
+    ],
+    [
+     "Feature list",
+     "Must-have, nice-to-have, explicitly excluded; acceptance criteria for each function"
+    ],
+    [
+     "Appearance and structure (ID / MD)",
+     "Dimensions and weight, housing material and CMF (color, material, surface finish), buttons / interfaces / indicators, IP rating for water and dust resistance, renderings or 3D files"
+    ],
+    [
+     "Electrical and battery",
+     "Power supply method, target market voltage and plug, battery chemistry, capacity, cell source, charging protocol and time, power consumption and battery life, protection circuit"
+    ],
+    [
+     "Solution & Core Components",
+     "Main control / Bluetooth / Wi‑Fi chip platform, reference design or custom, key component (speaker, motor, LED, sensor) specifications, who provides the BOM"
+    ],
+    [
+     "Performance Metrics",
+     "By category: audio—frequency response, sensitivity, latency, noise reduction depth; small appliances—power, temperature, noise; lighting—luminous flux, color temperature, color rendering index, dimming; power tools—torque, speed, impact"
+    ],
+    [
+     "Firmware / App / Connectivity",
+     "Who writes the firmware, whether the App uses proprietary or reference platform, OTA, cloud and data compliance (GDPR, etc.)"
+    ],
+    [
+     "Certification and Regulations",
+     "By target market: wireless and electromagnetic (FCC / CE‑RED / UKCA / IC / KC / TELEC / EAC), electrical safety (UL / ETL / CE‑LVD / CB), battery transport (UN38.3 / MSDS / IEC 62133), materials (RoHS / REACH / Prop 65 / WEEE), energy efficiency; which lab, who pays the fees"
+    ],
+    [
+     "Reliability Testing",
+     "Drop test, high/low temperature / damp heat, aging, button and charge/discharge cycle life, waterproof test"
+    ],
+    [
+     "Packaging & Accessories",
+     "Color box and inner tray, manual language, cables / adapters / storage bags, barcodes and FBA labels, transport drop test (ISTA)"
+    ],
+    [
+     "Development & Sampling Phase",
+     "Prototype → EVT → DVT → PVT → mass production; sample quantity, cost, and lead time for each phase; mold opening fee, mold ownership, NRE"
+    ],
+    [
+     "IP & confidentiality",
+     "NDA, design / utility model patents, solution authorization, brand authorization, infringement check"
+    ],
+    [
+     "Quality & Acceptance",
+     "AQL level, first article / pre-production sample confirmation, full inspection or sampling, who conducts outgoing inspection, defect rate limit, warranty and after-sales"
+    ],
+    [
+     "Delivery & Payment",
+     "Trade terms (FOB / CIF / DDP), destination port or warehouse, who arranges the forwarder, payment milestones (mold / sample / deposit / balance payment), escrow, currency"
+    ]
+   ]
+  },
+  "soft": {
+   "zh": "Soft goods / Sewing",
+   "what": "A tech pack is required: artwork, dimensions, fabric, accessories, workmanship, safety—everything must be specified with numbers",
+   "secs": [
+    [
+     "Product definition",
+     "Who uses it, where it is used, which sales channel it goes to, retail price and target ex-factory price, first order quantity and annual volume, launch timing, benchmark competitors"
+    ],
+    [
+     "Style & artwork",
+     "Front and back flat drawings / renderings, character three-view drawings (plush), detail close-ups, reference images"
+    ],
+    [
+     "Dimensions & sizing",
+     "Dimension table for each part, size range and grading, tolerances; height and proportions for plush"
+    ],
+    [
+     "Fabric",
+     "Composition, weight, hand feel / pile length, color (Pantone / color card), color samples"
+    ],
+    [
+     "Accessories",
+     "Zippers, buttons, webbing, filler weight, safety eyes, main labels, care labels, hang tags, packaging bags"
+    ],
+    [
+     "Process",
+     "Stitching, embroidery / printing (process, number of colors, position, size), washing, special processes"
+    ],
+    [
+     "Logo and artwork files",
+     "Vector files, position, size, color code, who provides the artwork"
+    ],
+    [
+     "Safety and compliance",
+     "Children (EN71 / ASTM F963 / CPSIA / CPC / UKCA), small parts and pull force, REACH / OEKO‑TEX, flame retardancy, care label regulations (composition, origin, language)"
+    ],
+    [
+     "Packing ratio and packaging",
+     "Size ratio, color ratio, individual bag packing, quantity per carton, carton marks"
+    ],
+    [
+     "Sampling round",
+     "Initial sample → revised sample → pre-production sample → shipping sample; cost and lead time for each round"
+    ],
+    [
+     "Quality & Acceptance",
+     "AQL level, first article / pre-production sample confirmation, full inspection or sampling, who conducts outgoing inspection, defect rate limit, warranty and after-sales"
+    ],
+    [
+     "Delivery & Payment",
+     "Trade terms (FOB / CIF / DDP), destination port or warehouse, who arranges the forwarder, payment milestones (mold / sample / deposit / balance payment), escrow, currency"
+    ]
+   ]
+  },
+  "hard_goods": {
+   "zh": "Structural parts / Molding",
+   "what": "Drawings, material grade, surface treatment, mold (new or reference, ownership), food contact or safety tests are required",
+   "secs": [
+    [
+     "Product definition",
+     "Who uses it, where it is used, which sales channel it goes to, retail price and target ex-factory price, first order quantity and annual volume, launch timing, benchmark competitors"
+    ],
+    [
+     "Drawings & Documents",
+     "2D engineering drawings (dimensions, tolerances), 3D files (STEP), exploded views and assembly"
+    ],
+    [
+     "Material",
+     "Grade (304 / 316 stainless steel, PP / ABS / Tritan, zinc alloy, TR90…), food-grade or human contact certification"
+    ],
+    [
+     "Surface Treatment",
+     "Spray coating / electroplating / anodizing / silk screen / laser, color code, adhesion and wear resistance requirements"
+    ],
+    [
+     "Performance & Function",
+     "By category: insulation duration, load capacity, sealing, pressure resistance, impact resistance, service life"
+    ],
+    [
+     "Tooling",
+     "New mold or reference mold, steel grade and service life, number of cavities, mold fee and ownership, mold modification"
+    ],
+    [
+     "Compliance",
+     "Food contact (FDA / LFGB / EU 1935/2004), toys (EN71 / ASTM), water systems (NSF / WRAS / ACS), eyewear (ISO 12312 / FDA impact resistance), Prop 65"
+    ],
+    [
+     "test",
+     "Drop test, sealing / leakage, cycle life, salt spray"
+    ],
+    [
+     "Packaging & Accessories",
+     "Individual packaging, color box, manual, barcode"
+    ],
+    [
+     "Sampling",
+     "Prototype (3D printing / CNC) → T1 trial mold → mold adjustment → pre-production sample; cost and lead time for each round"
+    ],
+    [
+     "Quality & Acceptance",
+     "AQL level, first article / pre-production sample confirmation, full inspection or sampling, who conducts outgoing inspection, defect rate limit, warranty and after-sales"
+    ],
+    [
+     "Delivery & Payment",
+     "Trade terms (FOB / CIF / DDP), destination port or warehouse, who arranges the forwarder, payment milestones (mold / sample / deposit / balance payment), escrow, currency"
+    ]
+   ]
+  },
+  "furniture": {
+   "zh": "Furniture / Large Items",
+   "what": "Need dimensional drawings, assembly/disassembly method, board and hardware grade, load-bearing and flame-retardant tests, and container loading capacity",
+   "secs": [
+    [
+     "Product definition",
+     "Who uses it, where it is used, which sales channel it goes to, retail price and target ex-factory price, first order quantity and annual volume, launch timing, benchmark competitors"
+    ],
+    [
+     "Dimensions and Structure",
+     "Dimension drawings, KD or fully assembled, installation instructions, hardware list"
+    ],
+    [
+     "Material",
+     "Wood species / board grade (E0 / E1 / CARB P2), hardware, fabric and sponge density"
+    ],
+    [
+     "Surface",
+     "Paint (PU / NC / water-based), color swatches, gloss level"
+    ],
+    [
+     "Performance test",
+     "Load-bearing, stability, durability (BIFMA / EN 12520 / EN 1335)"
+    ],
+    [
+     "Flame retardancy and chemical compliance",
+     "CA TB117-2013, formaldehyde (CARB / TSCA Title VI), REACH"
+    ],
+    [
+     "Packaging and container loading",
+     "5-layer corrugated, drop test (ISTA 3A), pcs per carton, loading quantity per 40HQ"
+    ],
+    [
+     "Sampling",
+     "Unfinished sample → finished sample → pre-production sample; cost and lead time"
+    ],
+    [
+     "Quality & Acceptance",
+     "AQL level, first article / pre-production sample confirmation, full inspection or sampling, who conducts outgoing inspection, defect rate limit, warranty and after-sales"
+    ],
+    [
+     "Delivery & Payment",
+     "Trade terms (FOB / CIF / DDP), destination port or warehouse, who arranges the forwarder, payment milestones (mold / sample / deposit / balance payment), escrow, currency"
+    ]
+   ]
+  },
+  "craft": {
+   "zh": "Crafts / Materials",
+   "what": "Need design, material, glaze / electroplating process, chemical compliance such as lead, cadmium and nickel release, and acceptable level of handcraft variation",
+   "secs": [
+    [
+     "Product definition",
+     "Who uses it, where it is used, which sales channel it goes to, retail price and target ex-factory price, first order quantity and annual volume, launch timing, benchmark competitors"
+    ],
+    [
+     "Styling",
+     "Artwork / physical reference, dimensions, weight, capacity"
+    ],
+    [
+     "Material",
+     "Pottery / porcelain / bone china, alloy composition / 925 silver, resin, glass"
+    ],
+    [
+     "Process",
+     "Glaze color / decal / hand-painted, electroplating color, thickness and color retention, distressing"
+    ],
+    [
+     "Compliance",
+     "Lead and cadmium release (FDA / Prop 65 / EU 84/500), nickel release (EN 1811), lead content in children's jewelry (CPSIA), string light electrical safety (if applicable)"
+    ],
+    [
+     "Consistency",
+     "Acceptable level of handcraft color variation, definition of defects"
+    ],
+    [
+     "Packaging",
+     "Individual packaging, shatterproof, gift box"
+    ],
+    [
+     "Sampling",
+     "Initial sample → revised sample → pre-production sample; cost and lead time"
+    ],
+    [
+     "Quality & Acceptance",
+     "AQL level, first article / pre-production sample confirmation, full inspection or sampling, who conducts outgoing inspection, defect rate limit, warranty and after-sales"
+    ],
+    [
+     "Delivery & Payment",
+     "Trade terms (FOB / CIF / DDP), destination port or warehouse, who arranges the forwarder, payment milestones (mold / sample / deposit / balance payment), escrow, currency"
+    ]
+   ]
+  },
+  "formula": {
+   "zh": "Formulation / Cosmetics",
+   "what": "Need formulation direction or full ingredient list, efficacy claims, inner packaging materials, registration and filing for each market, stability and efficacy tests",
+   "secs": [
+    [
+     "Product definition",
+     "Who uses it, where it is used, which sales channel it goes to, retail price and target ex-factory price, first order quantity and annual volume, launch timing, benchmark competitors"
+    ],
+    [
+     "Formula",
+     "Reference product or full INCI ingredient list, required / prohibited ingredients, texture, fragrance, color"
+    ],
+    [
+     "Efficacy & Claims",
+     "Desired efficacy, required efficacy tests, whether such claims are permissible"
+    ],
+    [
+     "Primary Packaging",
+     "Material of bottle / pump / tube, capacity, decoration process, custom mold or standard mold, MOQ for packaging materials"
+    ],
+    [
+     "Regulations",
+     "EU CPNP + PIF + Responsible Person, UK SCPN, US MoCRA registration and listing, labeling regulations, vegan / cruelty-free"
+    ],
+    [
+     "test",
+     "Stability, compatibility, preservative challenge, skin irritation (HRIPT)"
+    ],
+    [
+     "Sampling",
+     "Number of sample rounds, adjustments per round, cost and lead time"
+    ],
+    [
+     "Batch & Filling",
+     "Whether formulation MOQ and packaging MOQ align, filling, outer packaging"
+    ],
+    [
+     "Quality & Acceptance",
+     "AQL level, first article / pre-production sample confirmation, full inspection or sampling, who conducts outgoing inspection, defect rate limit, warranty and after-sales"
+    ],
+    [
+     "Delivery & Payment",
+     "Trade terms (FOB / CIF / DDP), destination port or warehouse, who arranges the forwarder, payment milestones (mold / sample / deposit / balance payment), escrow, currency"
+    ]
+   ]
+  },
+  "packaging": {
+   "zh": "Packaging Printing",
+   "what": "Need box dieline, paper type and weight, printing process, bleed files, environmental requirements",
+   "secs": [
+    [
+     "Product definition",
+     "Who uses it, where it is used, which sales channel it goes to, retail price and target ex-factory price, first order quantity and annual volume, launch timing, benchmark competitors"
+    ],
+    [
+     "Structure",
+     "Box style, dieline, inner tray"
+    ],
+    [
+     "Material",
+     "Paper type and weight, corrugated flute type, FSC / recyclable / plastic-free"
+    ],
+    [
+     "Printing",
+     "Color count (CMYK / spot color), hot stamping / UV / embossing / lamination, vector files and bleed"
+    ],
+    [
+     "Quantity and version",
+     "Multiple SKUs on one plate, quantity per style"
+    ],
+    [
+     "Sampling",
+     "White sample → digital proof → printed proof"
+    ],
+    [
+     "Quality & Acceptance",
+     "AQL level, first article / pre-production sample confirmation, full inspection or sampling, who conducts outgoing inspection, defect rate limit, warranty and after-sales"
+    ],
+    [
+     "Delivery & Payment",
+     "Trade terms (FOB / CIF / DDP), destination port or warehouse, who arranges the forwarder, payment milestones (mold / sample / deposit / balance payment), escrow, currency"
+    ]
+   ]
+  },
+  "service": {
+   "zh": "Service Only",
+   "what": "Need service scope, target (which factory, which order), standards, time and location, documents, deliverables",
+   "secs": [
+    [
+     "Required services and scope",
+     "Inspection / factory audit / testing / freight forwarding / overseas warehouse / escrow / interpreter escort... what is included and what is not"
+    ],
+    [
+     "Object",
+     "Factory name, address and contact, order PI / PO, product specs, quantity"
+    ],
+    [
+     "Standard",
+     "Inspection: AQL and inspection items; freight forwarder: product name, HS code, piece count, gross weight, volume, carton dimensions; escrow: amount, milestones, release conditions"
+    ],
+    [
+     "Time and location",
+     "Which day, where, can the date be rescheduled"
+    ],
+    [
+     "Documents and compliance",
+     "Customs declaration documents, certificate of origin, bill of lading type, documents required by the importing country"
+    ],
+    [
+     "Fees & Payment",
+     "Pricing method (person-day / container / cubic meter / percentage), payment, cancellation"
+    ],
+    [
+     "Deliverable",
+     "Reports, photos, videos, who to hand over to"
+    ]
+   ]
+  }
+ }
+}

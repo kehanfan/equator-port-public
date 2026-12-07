@@ -1,0 +1,26 @@
+Moodlab magnetic stand power bank — spec notes v3 (written 12/14, 2 a.m.)
+※ I put this together late at night, so it’s a bit all over the place…
+
+1. Product name (working title): Moodlab MagStand 5K
+2. Capacity: 5,000mAh (pouch cell)
+3. Thickness: 12mm or less ← This is a hard requirement. If it can’t be done, I’d rather not make the product at all.
+4. Weight: 130g or less
+5. Magnet: N52 ring magnet, holding force 1.2kgf or more
+6. Wireless output: 15W (I know iPhones only do 7.5W)
+7. Wired: USB-C PD 20W in / out
+8. Kickstand: built-in, landscape/portrait rotation
+9. Colors: sand beige / deep green / lilac (3 colors)… but would 2 colors be better? Would dropping lilac reduce inventory burden?
+10. Surface finish: 'that same feel as an authentic Apple case' — Would silicone be better, or hard coating? Up until yesterday I was leaning silicone, but today hard coating might be the right call…
+11. Quantity: 1,000 units for the first order (333 per color), plus another 3,000 if the Wadiz campaign succeeds
+12. Target unit price: hoping for $9.5 per unit FOB. Up to $11 max… probably.
+13. Budget: total ₩18,000,000 (about $13,000). I’m assuming this covers development costs/and certification fees.
+14. Timeline: receive samples in early February → Wadiz launch on March 18 (already teased on Instagram) → Delivery by end of May
+15. Shipping: to the 3PL warehouse in Daegot-myeon, Gimpo-si, Gyeonggi-do. 'I’d like it delivered to my door' with shipping included. I’m not really sure about Incoterms.
+16. Payment: I’d like to do 30/70.
+17. Certification: I know KC is required. Battery cell KC 62133, main unit EMC registration. I also heard UN38.3 + MSDS are needed. I don’t know how long it takes.
+18. Packaging: I want to include the word 'MagSafe'Everyone else uses it, but I’m a bit worried about it.
+19. Appearance: see the attached reference images. I’d like to keep the engraving position and chamfer angle exactly the same. Korean consumers already trust that shape.
+20. Firmware: I have an engineering background, so I think I can handle it myself. This is my first time with wireless charging, though.
+
+※ Last year when I imported cables through a proxy buyer, there were some issues… I’ll tell that story later.
+※ I don’t have drawings yet. I plan to ask a designer, but I feel bad changing things every time, so I want to ask everything upfront.

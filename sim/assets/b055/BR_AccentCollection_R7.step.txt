@@ -1,0 +1,46 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('Berengo & Ravasi — Accent Collection R7'),'2;1');
+FILE_NAME('BR_AccentCollection_R7.step','2025-11-18T09:42:00',('L. Berengo'),('Berengo & Ravasi Arredamento S.r.l.'),'CAD internal','SolidWorks 2024','');
+FILE_SCHEMA(('AUTOMOTIVE_DESIGN'));
+ENDSEC;
+
+/* ASSEMBLY TREE */
+BR-AC-COLLECTION_R7
+ ├─ BR-AC-TA45  Tavolino A  (qty 1)
+ │   ├─ TA45-01  Piano frassino massello  Ø450 x 20 mm
+ │   │     bordo a becco di civetta: R_sup 8,0 / R_inf 3,0 / smusso 15°
+ │   │     nota: "essenza frassino, MC 8±2%, finitura OL-CERA vedi PDF"
+ │   ├─ TA45-02  Base tubo acciaio Ø22 mm  h 500 mm  (spessore NON quotato)
+ │   │     anello superiore Ø430, anello inferiore Ø380, 3 montanti
+ │   │     verniciatura a polvere RAL 1013 opaco
+ │   ├─ TA45-03  Piastra attacco 3 mm  Ø120  4 fori Ø6,5
+ │   └─ TA45-04  Piedini antiscivolo  "forniti da terzista PL — vedi distinta separata" (file mancante)
+ ├─ BR-AC-TB38  Tavolino B  (qty 1)
+ │   ├─ TB38-01  Piano 380 x 380 x 18 mm  noce impiallacciato su multistrato betulla
+ │   │     bordo dritto, impiallacciatura 0,6 mm (spessore nel modello: 0,5 mm)
+ │   ├─ TB38-02  Base 3 gambe tubo Ø18 mm  h 462 mm  piastra centrale Ø140 x 4
+ │   └─ TB38-03  Viteria M6 (4x) — non modellata
+ └─ BR-AC-SL78  Sedia lounge  (qty 1)
+     ├─ SL78-01  Scocca multistrato curvato 12 strati  sp. 12 mm
+     │     schienale h 780 mm da terra; seduta h 430 mm (quota assente nel modello)
+     │     raggio curvatura seduta R 350, schienale R 420
+     │     larghezza scocca 600 mm; profondità NON quotata
+     ├─ SL78-02  Imbottitura PU 35 kg/m³ 60 mm + memory 50 mm (volume generico, no sagoma)
+     ├─ SL78-03  Rivestimento bouclé (superficie offset 3 mm, no cuciture)
+     ├─ SL78-04  Base metallo 4 gambe Ø20 mm  h 380 mm  RAL 1013
+     └─ SL78-05  Piastra attacco scocca/base  *** "DA CONFERMARE CON FORNITORE" ***
+           geometria placeholder: piastra piana 200x200x4, 4 fori Ø9
+
+/* NOTE GENERALI (testo nel file) */
+N1: tolleranza accoppiamento base/piano ±0,3 mm
+N2: tutte le superfici legno finitura OL-CERA_2024 (vedi allegato)
+N3: ferramenta e piedini dal terzista polacco, spediamo noi in Cina
+N4: imballo doppia onda, angolari cartone, NO polistirolo
+N5: unità mm, scala 1:1
+
+/* STL export */
+BR_AC_SL78_scocca.stl  — solo scocca, 184.320 triangoli, binario, unità mm
+
+ENDSEC;
+END-ISO-10303-21;

@@ -1,0 +1,7 @@
+Create an exploded view of the object in the reference image.
+Use the same viewing angle, same lighting, and same hyper-realistic product photography texture, with the exact same object, colors, and materials as the reference image.
+Pull its main components evenly apart along a diagonal axis and arrange them floating, with clear spacing between parts so each component’s shape and assembly relationship is visible, while the overall arrangement preserves the original object’s contour direction.
+The components include: launcher housing (two halves), microphone capsule, wireless chip mainboard, small battery, belt clip, furry windscreen, receiver, and charging case.
+Keep the whole composition centered, occupying about 80% of the frame, with empty space around it; no component may touch the image edges; each component has a very faint, soft shadow beneath it.
+The background is a completely flat, uniform warm-white seamless backdrop in color #F2F0EB, with no glow, gradient, or vignetting.
+No text, numbers, leader lines, annotations, logos, or watermarks.

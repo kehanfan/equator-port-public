@@ -1,0 +1,2984 @@
+{
+ "id": "b047",
+ "tag": "r2",
+ "project_id": "pj_sdivms2l",
+ "token": "W2Tw_7gw8afmOZ1lBuuhy9f1CyQ90k2g",
+ "buyer": {
+  "name": "Nattapong Srisombat",
+  "type": "Bringing specifications",
+  "role": "Hardware startup team",
+  "country": "Thailand",
+  "lang": "en",
+  "form": "hardware",
+  "stage": "Concept finalized",
+  "category": "audio"
+ },
+ "secs": 1508,
+ "first_reply_secs": 38,
+ "owner_turns": 3,
+ "stop": {
+  "reason": "timeout"
+ },
+ "notes": [],
+ "ux": [
+  {
+   "t": 64,
+   "where": "Brief Board",
+   "what": "Board shows empty and counters like estimate 0/2, rfq 0/5 — I don't know what these numbers mean or what I'm supposed to do.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 64,
+   "where": "Overall interface",
+   "what": "UI is all Chinese, I can only guess from icons. English buyer like me will struggle.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 397,
+   "where": "Chat/system offline prompt",
+   "what": "Agent keeps saying reconnecting and 'quotes in Negotiation tab' — I had to figure out myself to click the Negotiation tab; no direct link or notification when new quote arrives.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 397,
+   "where": "Brief Board",
+   "what": "Board mixes Chinese internal notes, factory quotes, and my own requirements all in one long text wall — hard to tell what I approved vs what the factory proposed.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 397,
+   "where": "Negotiation page",
+   "what": "Four factories declined and only reasons shown in long Chinese paragraphs; as a Thai/English user I need the key blocker (MOQ 5000, no IPX7, NDA first) summarized in English at a glance.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 628,
+   "where": "Question card options",
+   "what": "All four options are bad paths I don't want — forced to pick 'you decide for me' but I actually have a fifth direction (keep spec, renegotiate mold terms, search more cities). Card should allow free negotiation direction more obviously.",
+   "severity": "Awkward"
+  },
+  {
+   "t": 628,
+   "where": "Negotiation tab",
+   "what": "Five factories all declined but their messages are long Chinese text cut off mid-sentence ('If quotation: ...') — hard to read full content, can't tell what their final offer actually was.",
+   "severity": "Minor issue"
+  },
+  {
+   "t": 628,
+   "where": "Overall wait time",
+   "what": "10 minutes passed and system went offline twice; no clear status of whether RFQs are still being sent or it's stuck.",
+   "severity": "Awkward"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0,
+   "type": "start",
+   "text": "Nattapong Srisombat (with specs · hardware startup team · Thailand) project pj_sdivms2l, with 1 attached document"
+  },
+  {
+   "t": 0,
+   "type": "upload",
+   "text": "SW-SP20_Spec_v1.2.pdf"
+  },
+  {
+   "t": 1,
+   "type": "owner",
+   "text": "Hi, I want make bluetooth speaker 20W IPX7, private mold, my own brand. Spec file ready, can send now.\n\nFirst order 1000pcs. My target 8.2 USD FOB Shenzhen. Please give me your best price straight, I already talk 4 suppliers this week, one give me 9.8 but I think can lower.\n\nCan you do 8.2?"
+  },
+  {
+   "t": 39,
+   "type": "agent",
+   "text": "I'll read the full spec first, then set up the brief and find factories."
+  },
+  {
+   "t": 64,
+   "type": "ux",
+   "text": "Minor issue | Brief board | Board shows empty and counters like estimate 0/2, rfq 0/5 — I don't know what these numbers mean or what I'm supposed to do."
+  },
+  {
+   "t": 64,
+   "type": "ux",
+   "text": "Awkward | Overall interface | UI is all Chinese, I can only guess from icons. English buyer like me will struggle."
+  },
+  {
+   "t": 64,
+   "type": "think",
+   "text": "He said he'll read the spec — I should upload the PDF so he actually has it.",
+   "mood": 3
+  },
+  {
+   "t": 64,
+   "type": "upload",
+   "text": "Upload again: SW-SP20_Spec_v1.2.pdf"
+  },
+  {
+   "t": 64,
+   "type": "owner",
+   "text": "Spec here. Read all, everything in PDF. I also have competitor sample can ship later. Need best price first time, my friend pay much less than Bangkok importer."
+  },
+  {
+   "t": 150,
+   "type": "thread",
+   "text": "Start negotiation: Tuoling Technology (Shenzhen)"
+  },
+  {
+   "t": 150,
+   "type": "thread",
+   "text": "Start negotiation: Ruishengda Electronics (Shenzhen)"
+  },
+  {
+   "t": 150,
+   "type": "thread",
+   "text": "Start negotiation: Mingkuo Acoustics (Shenzhen)"
+  },
+  {
+   "t": 158,
+   "type": "agent",
+   "text": "Spec read cover to cover. I built the brief (20W/IPX7/5000mAh/private mold, 1000pcs, FOB Shenzhen, Thai certs) and sent detailed RFQs to 3 qualified Shenzhen speaker factories, asking unit price tiers, mold cost/NRE, samples, NBTC & other certs, lead time, and terms — without showing your $8.20 target. Waiting on their quotes; I'll compare and negotiate then bring you a pick card. One flag: at 1000pcs with a real private mold, $8.20 will be tight — I'll push hard but we may need to weigh price vs. genuine battery/IPX7."
+  },
+  {
+   "t": 213,
+   "type": "system",
+   "text": "I'm briefly offline. I've saved everything you sent and will pick it up again automatically in a minute — no need to resend."
+  },
+  {
+   "t": 240,
+   "type": "thread",
+   "text": "Start negotiation: Hesheng Precision (Dongguan)"
+  },
+  {
+   "t": 240,
+   "type": "thread",
+   "text": "Start negotiation: Yanli Intelligent (Shenzhen)"
+  },
+  {
+   "t": 362,
+   "type": "system",
+   "text": "Still can't reconnect. Your materials and brief are safe; I'll continue as soon as I'm back. Quotes that already arrived are in the Negotiation tab."
+  },
+  {
+   "t": 397,
+   "type": "ux",
+   "text": "Awkward | Chat/system offline prompt | Agent keeps saying reconnecting and 'quotes in Negotiation tab' — I had to figure out myself to click the Negotiation tab; no direct link or notification when new quote arrives."
+  },
+  {
+   "t": 397,
+   "type": "ux",
+   "text": "Minor issue | Brief board | Board mixes Chinese internal notes, factory quotes, and my own requirements all in one long text wall — hard to tell what I approved vs what the factory proposed."
+  },
+  {
+   "t": 397,
+   "type": "ux",
+   "text": "Awkward | Negotiation page | Four factories declined and only reasons shown in long Chinese paragraphs; as a Thai/English user I need the key blocker (MOQ 5000, no IPX7, NDA first) summarized in English at a glance."
+  },
+  {
+   "t": 397,
+   "type": "think",
+   "text": "Only one factory quoted and it's way off — $13.30 vs my $8.20, mold $12k when my ceiling is $4.5k. Need to push back hard, but the agent is offline reconnecting. I'll leave my reaction so it negotiates when back.",
+   "mood": 2
+  },
+  {
+   "t": 397,
+   "type": "owner",
+   "text": "$13.30 is too expensive. My friend got similar for under $10. And $12,000 mold is crazy — I will not pay that separately, my limit is $4,500 and it should be amortized into first order. Tell them: target is $8.20 FOB, 1000pcs, mold in unit price. Also I want transparent BOM with part numbers and real battery/IPX7 test video. Push them. What about other factories — only one quote? Keep looking."
+  },
+  {
+   "t": 628,
+   "type": "ux",
+   "text": "Awkward | Issue card options | All four options are bad paths I don't want — forced to pick 'you decide for me' but I actually have a fifth direction (keep spec, renegotiate mold terms, search more cities). Card should allow free negotiation direction more obviously."
+  },
+  {
+   "t": 628,
+   "type": "ux",
+   "text": "Minor issue | Negotiation tab | All five factories declined, but their messages are long Chinese text cut off mid-sentence ('If Quote: ...') — hard to read the full content, can't tell what their final offer actually was."
+  },
+  {
+   "t": 628,
+   "type": "ux",
+   "text": "Awkward | Overall waiting | 10 minutes passed and system went offline twice; no clear status of whether RFQs are still being sent or it's stuck."
+  },
+  {
+   "t": 628,
+   "type": "think",
+   "text": "Only one factory and they want $13.30 plus $12k mold — no way. But I won't downgrade IPX7 or battery, that's the whole product for Songkran. 3000pcs first order is too much cash risk. Tell them to keep pushing: keep spec, but renegotiate mold amortization and find more factories, maybe accept a slightly higher unit price under my real ceiling, not $13.30.",
+   "mood": 2
+  },
+  {
+   "t": 628,
+   "type": "owner",
+   "text": "Issue 1: Tuoling ultimately rejected $8.20 and $4,500 mold... Options: 'Downgrade spec to push $9-10: IPX6+3600mAh' 'Raise first order to 3000 units to lower price' 'Accept Tuoling's $13.30 and order hand sample first' 'You decide for me' → You decide for me",
+   "via": "ask"
+  },
+  {
+   "t": 628,
+   "type": "owner",
+   "text": "But listen: NO downgrade. IPX6 and 3600mAh is dead — Thai customers use it at Songkran in water, and I had battery problem before. 3000pcs first order too much cash. $13.30 still too expensive, my Bangkok importer is $9.60. Go back to Tuoling: I can maybe stretch unit price, but mold MUST be amortized into first order, no $12k upfront. Try mold $4,500 split into 1000 units, or 50/50 with refund. And keep searching — 175 factories and only one? Look in Dongguan, Zhongshan too. I want their real BOM and test video before anything. Also ask: can they use Jieli chip instead of QCC — Qualcomm is expensive, my spec says Jieli is fine."
+  },
+  {
+   "t": 747,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 772,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 796,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 821,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 845,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 870,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 894,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 918,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 943,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 968,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 992,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1016,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1041,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1065,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1089,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1114,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1138,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1162,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1187,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1211,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1236,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1260,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1284,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1309,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1333,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1358,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1382,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1407,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1431,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1455,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1480,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  },
+  {
+   "t": 1504,
+   "type": "error",
+   "text": "simulated buyer hasn't decided: model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an ov"
+  }
+ ],
+ "final": {
+  "project": {
+   "id": "pj_sdivms2l",
+   "user_id": "u_fqedwagu",
+   "title": "SW-SP20 private mold portable Bluetooth speaker (20W / IPX7)",
+   "category": "electronics",
+   "mode": "make",
+   "summary": "Produce SW-SP20 cylindrical outdoor Bluetooth speaker with private mold per Sonicwave spec Rev1.2: dual 45mm drivers + dual passive radiators, 20W, Bluetooth 5.3, 5000mAh, IPX7, RGB light ring, 3 colors, first order 1000 pcs, FOB Shenzhen, main market Thailand. Boss's final position: no spec downgrade (IPX7 + true 5000mAh are non-negotiable), no volume increase on first order; unit price can be slightly flexible, but mold fee must be amortized into first order (try $4500 amortized over 1000 units or 50/50 installment + refund), no $12000 upfront; chip switched back to Jieli; require transparent BOM and real measured video; continue searching factories in Dongguan and Zhongshan.",
+   "fields": {
+    "product": {
+     "key": "product",
+     "label": "Product",
+     "group": "item",
+     "value": "SW-SP20 portable outdoor Bluetooth speaker, cylindrical Ø82×195mm, net weight ≤620g, private mold (public mold shell not accepted)",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "style": {
+     "key": "style",
+     "label": "Appearance/structure",
+     "group": "item",
+     "value": "Top RGB light ring + speaker grille + 5 buttons; bottom Type-C (charging only 5V/2A), 3.5mm AUX, TF card slot (≤128G); silicone overmold; ABS+PC textured shell VDI27, Shore 50A silicone, PTFE waterproof mesh; only 2D three-view drawings, no 3D files",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "color": {
+     "key": "color",
+     "label": "Color",
+     "group": "item",
+     "value": "3 colors: Black Pantone Black 6C, Army Green 5743C, Coral Orange 171C",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "material": {
+     "key": "material",
+     "label": "Material",
+     "group": "item",
+     "value": "ABS+PC textured shell (VDI27 or equivalent), Shore 50A silicone overmold, PTFE or equivalent waterproof speaker mesh",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "electronics": {
+     "key": "electronics",
+     "label": "Electronics/acoustics configuration",
+     "group": "item",
+     "value": "2×45mm 4Ω 10W full-range drivers + 2×Ø50mm passive radiators, total 20W; ≥88dB@1m, THD<1%@1kHz, bass +4dB@80Hz; Bluetooth 5.3 (Jieli AC6956 / Bluetrum AB56xx or equivalent), A2DP/AVRCP/HFP, SBC/AAC, TWS, ≥10m; MEMS microphone",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "battery": {
+     "key": "battery",
+     "label": "Battery/waterproof",
+     "group": "item",
+     "value": "3.7V 5000mAh lithium battery (actual measured ≥4800mAh); IPX7; RGB light ring 6 modes",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "quantity": {
+     "key": "quantity",
+     "label": "First order quantity",
+     "group": "qty",
+     "value": "1000 pcs (20 pcs/carton); quantity allocation for 3 colors TBD",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "color_split": {
+     "key": "color_split",
+     "label": "Three-color quantity allocation",
+     "group": "qty",
+     "value": "Pending boss confirmation (default suggestion black/army green/orange = 400/300/300)",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "person",
+     "by": "Before placing the order",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "market": {
+     "key": "market",
+     "label": "Sales market",
+     "group": "use",
+     "value": "Mainly Thailand, supplemented by Laos and Cambodia",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "logo": {
+     "key": "logo",
+     "label": "Brand/Logo",
+     "group": "item",
+     "value": "Sonicwave own brand, bottom silk-screen logo + Thai regulatory nameplate",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "certs": {
+     "key": "certs",
+     "label": "Certification/Testing",
+     "group": "comply",
+     "value": "NBTC, Bluetooth QDID, UN38.3/MSDS, IEC 62133, IPX7 lab report, RoHS 2.0, Thai label",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "labels": {
+     "key": "labels",
+     "label": "Label/packaging language",
+     "group": "pack",
+     "value": "Thai/English labels and packaging",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "carton": {
+     "key": "carton",
+     "label": "Outer carton",
+     "group": "pack",
+     "value": "20 pcs/carton; outer carton shipping mark details TBD",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "accessories": {
+     "key": "accessories",
+     "label": "Accessories",
+     "group": "pack",
+     "value": "The spec sheet lists accessories (full list in the document; typically includes Type-C cable, AUX cable, manual, lanyard). Ask the factory to itemize them in the quote.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "samples": {
+     "key": "samples",
+     "label": "Samples",
+     "group": "quality",
+     "value": "The boss has a teardown sample of a competing product that can be sent later as a bass reference; the factory needs to make a custom-mold prototype/engineering sample for confirmation.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "qc": {
+     "key": "qc",
+     "label": "Inspection standard",
+     "group": "quality",
+     "value": "Third-party inspection before shipment; key checks are actual IPX7, SPL, and battery capacity.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "target_price": {
+     "key": "target_price",
+     "label": "Target price",
+     "group": "qty",
+     "value": "Original target was USD 8.20 FOB Shenzhen; the boss's latest position: unit price can go up moderately (benchmarking against Bangkok importer at USD 9.60), but tooling must be amortized into the first-order unit price; no upfront USD 12,000.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": true,
+     "at": 1796062867736
+    },
+    "incoterm": {
+     "key": "incoterm",
+     "label": "Trade terms",
+     "group": "deliver",
+     "value": "FOB Shenzhen",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "ship_to": {
+     "key": "ship_to",
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "value": "FOB Shenzhen (sea freight to Thailand).",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "deadline": {
+     "key": "deadline",
+     "label": "Required Delivery Time",
+     "group": "time",
+     "value": "Not set; the boss needs to provide the listing/warehouse arrival date.",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "person",
+     "by": "Before asking for a quote",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "tooling": {
+     "key": "tooling",
+     "label": "Mold opening",
+     "group": "qty",
+     "value": "A new custom mold is required; the factory should quote tooling cost and lead time; ownership of the mold must be agreed to belong to the brand.",
+     "state": "known",
+     "src": "file",
+     "item": "it_5shxg7r",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "payment": {
+     "key": "payment",
+     "label": "Payment method",
+     "group": "qty",
+     "value": "TBD (custom molds typically use deposit + balance payment).",
+     "state": "handoff",
+     "src": "user",
+     "item": "",
+     "to": "person",
+     "by": "Before placing the order",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "ip": {
+     "key": "ip",
+     "label": "IP / confidentiality",
+     "group": "comply",
+     "value": "Custom mold; appearance and mold ownership belong to Sonicwave; recommend signing an NDA/NDNDA and prohibiting private resale.",
+     "state": "infer",
+     "src": "template",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062303116
+    },
+    "tooling_quote": {
+     "key": "tooling_quote",
+     "label": "Tooling quote (Tuoling final)",
+     "group": "qty",
+     "value": "USD 12,000: USD 7,000 paid at contract signing for mold opening, USD 5,000 paid upon T0 sample confirmation; USD 3,000 refunded (as credit against goods) after cumulative 8,000 units within one year. Once fully paid, the mold belongs to Sonicwave, can be relocated, and private resale is prohibited; this is written into the contract.",
+     "state": "known",
+     "src": "file",
+     "item": "th_f9sd0pm2",
+     "to": "",
+     "by": "Before placing the order",
+     "note": "Housing/light-ring mold 1-cavity-1 USD 8,000 + silicone overmold 1-cavity-2 USD 4,000; T0 in 35-45 days.",
+     "private": false,
+     "at": 1796062524287
+    },
+    "nre_quote": {
+     "key": "nre_quote",
+     "label": "NRE quote (Tuoling)",
+     "group": "qty",
+     "value": "Structural engineering + ID-to-3D USD 2,500; firmware lighting/TWS/EQ customization USD 2,000; silkscreen and packaging plate-making USD 500; PCBA uses an existing mature off-the-shelf design at no extra charge.",
+     "state": "known",
+     "src": "file",
+     "item": "th_f9sd0pm2",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062454108
+    },
+    "sample_quote": {
+     "key": "sample_quote",
+     "label": "Sample quote (Tuoling)",
+     "group": "quality",
+     "value": "CNC prototypes 3-5 pcs at USD 400/pc, 5-7 days; EVT 15 pcs at USD 120/pc, 15-20 days.",
+     "state": "known",
+     "src": "file",
+     "item": "th_f9sd0pm2",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062454108
+    },
+    "cert_quote": {
+     "key": "cert_quote",
+     "label": "Certification quote (Tuoling)",
+     "group": "comply",
+     "value": "UN38.3 USD 1,800 / 2-3 weeks; IEC62133 USD 3,500 / 4 weeks; RoHS USD 1,000 / 2 weeks; IPX7 third-party report USD 800 / 1-2 weeks (factory advances testing fees, not included in unit price); QDID: recommend using existing QCC3072 listing at USD 0; if insisting on a new Jieli listing, USD 8,000-12,000 / 6-8 weeks; NBTC must be applied for by a Thailand license holder; the factory provides documentation.",
+     "state": "known",
+     "src": "file",
+     "item": "th_f9sd0pm2",
+     "to": "",
+     "by": "Before placing the order",
+     "note": "Chip solution conflicts with the Jieli AC6956 in the spec sheet; pending the boss's decision.",
+     "private": false,
+     "at": 1796062454108
+    },
+    "qc_terms": {
+     "key": "qc_terms",
+     "label": "Inspection / AQL (Tuoling)",
+     "group": "quality",
+     "value": "AQL Level II, Major 2.5 / Minor 4.0 / Critical 0; EVE/ATL 5000mAh actual ≥4800mAh written into the inspection standard; 35 days after mass-production sample confirmation; T/T 30% + 70% or credit insurance.",
+     "state": "known",
+     "src": "file",
+     "item": "th_f9sd0pm2",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062454108
+    },
+    "chip_conflict": {
+     "key": "chip_conflict",
+     "label": "Bluetooth chip solution",
+     "group": "item",
+     "value": "The boss decided to use Jieli (Jieli AC6956 or equivalent), not QCC3072; the factory needs to assess the cost/lead time for an existing Jieli QDID listing (new listing USD 8,000-12,000 / 6-8 weeks) or an available solution-provider listing that can be borrowed.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "The spec sheet originally specified Jieli; Tuoling previously said a new Jieli QDID listing is expensive; needs further negotiation.",
+     "private": false,
+     "at": 1796062867736
+    },
+    "final_offer": {
+     "key": "final_offer",
+     "label": "Tuoling final locked price",
+     "group": "qty",
+     "value": "First order 1,000 pcs at USD 13.30 FOB Shenzhen; repeat order 3,000 pcs at USD 11.80 (price lock for 6 months written into the contract); 35 days after mass-production sample confirmation.",
+     "state": "known",
+     "src": "file",
+     "item": "th_f9sd0pm2",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062524287
+    },
+    "tooling_budget": {
+     "key": "tooling_budget",
+     "label": "Tooling budget and method",
+     "group": "qty",
+     "value": "Option A: USD 4,500 amortized into the first order of 1,000 pcs (+USD 4.5/pc), no separate charge; Option B: 50/50 installments with refund on repeat order. Once fully paid, the mold belongs to Sonicwave, can be relocated, and private resale is prohibited.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062867736
+    },
+    "bom_req": {
+     "key": "bom_req",
+     "label": "Transparent BOM requirement",
+     "group": "quality",
+     "value": "The quote must include a complete BOM: for each item, material name/spec/brand supplier/model part number/quantity/unit price (main IC, amplifier, battery cell, speaker, passive radiator, Type-C port, waterproof mesh, silicone material, housing material, etc.).",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062628675
+    },
+    "test_video": {
+     "key": "test_video",
+     "label": "Actual-test video requirement",
+     "group": "quality",
+     "value": "Require real battery-capacity test videos (tester reading + cell label) and IPX7 immersion videos at 1 meter for 30 minutes (playback and charging-port test after removal); existing production-line or lab videos are acceptable.",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062628675
+    },
+    "non_negotiables": {
+     "key": "non_negotiables",
+     "label": "Non-negotiable specs",
+     "group": "item",
+     "value": "IPX7 (used in water during Songkran), true 5000mAh actual ≥4800 (the boss was burned by battery issues before), dual 45mm + dual passive radiators 20W, custom mold; first order stays at 1,000 pcs (3,000 pcs would be too much capital pressure).",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062867736
+    },
+    "benchmark": {
+     "key": "benchmark",
+     "label": "Market reference price",
+     "group": "qty",
+     "value": "Bangkok importer for the same tier: USD 9.60; friend's deal reference <USD 10 (the boss believes most are off-the-shelf designs / downgraded specs, but still uses it as a price-negotiation anchor).",
+     "state": "known",
+     "src": "user",
+     "item": "",
+     "to": "",
+     "by": "",
+     "note": "",
+     "private": false,
+     "at": 1796062867736
+    }
+   },
+   "lines": [
+    {
+     "id": "l1",
+     "title": "SW-SP20 Bluetooth speaker finished product (custom mold, including complete unit + accessories + packaging, 1000 pcs)",
+     "qty": "1000",
+     "note": "20W / IPX7 / BT5.3 / 5000mAh / RGB, 3 colors, FOB Shenzhen."
+    },
+    {
+     "id": "l2",
+     "title": "One-off custom tooling (housing + silicone overmold)",
+     "qty": "1 set",
+     "note": "Factory to quote tooling cost, cavity count, sampling lead time, and tooling ownership"
+    },
+    {
+     "id": "l3",
+     "title": "Certifications and testing (NBTC/QDID/UN38.3/IEC62133/IPX7/RoHS)",
+     "qty": "1 lot",
+     "note": "Confirm whether done by the factory or a third party, and who bears the cost"
+    }
+   ],
+   "estimate": {
+    "unit": "Rough estimate USD 9–12/pc FOB (custom mold + 5000mAh + IPX7 + RGB; 1000 pcs is a small quantity, USD 8.2 is tight)",
+    "one_time": "Tooling rough estimate USD 3,000–8,000; certifications billed separately",
+    "timeline": "Rapid prototype 2–4 weeks, tooling + T0 4–7 weeks, mass production 25–40 days",
+    "basis": "Market rate for comparable 20W IPX7 custom-mold speakers, not a factory quote"
+   },
+   "risks": [
+    "If JieLi AC6956 requires a new QDID listing (USD 8,000–12,000 / 6–8 weeks), it would actually be more expensive and slower than the existing QCC3072 listing at USD 0, potentially offsetting the chip price difference; the factory should check with JieLi solution providers for an existing listing that can be shared",
+    "Tooling USD 4,500 amortized into the first order vs Tuoling's actual quote of USD 12,000 for two steel molds: even with 50/50 installments, the factory will most likely still demand ownership or a non-transferable clause, which conflicts with the boss's requirement",
+    "Even if new factories in Dongguan or Zhongshan are found, the three barriers of MOQ 3,000–5,000, IPX7 capability, and tooling ownership remain; there is no guarantee of a better quote than Tuoling",
+    "NBTC must be applied for by a Thailand license holder; the boss needs to arrange this on the Thai side, and the factory only provides documents and samples"
+   ],
+   "conflicts": [
+    {
+     "what": "Price conflict: boss target USD 8.20 (tooling amortized) vs Tuoling USD 13.30 + USD 12,000 tooling; based on Tuoling's BOM, the cash cost for 1000 units of true custom mold, true IPX7, and true 5000mAh is about USD 11–13",
+     "options": [
+      "Hold at USD 8.20 and accept downgraded specs (public mold / IPX5 / 3000mAh / cut RGB or ports)",
+      "Accept the USD 11–12 range but push tooling down to USD 4,500–6,000 amortized, paying about USD 3,000–4,000 more on the first order",
+      "Increase the first order to 3,000 units to bring unit price down to USD 10–11 (total cash about USD 30,000+)"
+     ]
+    },
+    {
+     "what": "Tooling payment terms: boss requires a USD 4,500 cap amortized into the unit price with no separate payment vs Tuoling requires USD 12,000 paid separately in two installments",
+     "options": [
+      "Wait for Tuoling's reply on whether USD 4,500 all-in can be amortized (already in discussion, most likely rejected or a volume increase demanded)",
+      "Tooling USD 6,000–8,000, partially amortized into unit price + partially paid at signing (compromise)",
+      "First order of 3,000 units in exchange for full tooling amortization"
+     ]
+    }
+   ],
+   "asks": [
+    {
+     "key": "path",
+     "q": "Tuoling ultimately rejected USD 8.20 and USD 4,500 tooling: for a true 5000mAh + QCC3072 + dual driver + IPX7 custom mold, the hard cost for 1000 units alone exceeds USD 11, and USD 12,000 tooling is the actual price for two steel molds. I ran two more rounds of web scans (175 factories); only Tuoling can do custom-mold IPX7 with MOQ 1000;",
+     "options": [
+      "Downgrade specs to target USD 9–10: IPX6 + 3600mAh",
+      "Increase first order to 3,000 units to push price down",
+      "Accept Tuoling's USD 13.30 and order rapid prototypes first",
+      "You decide for me"
+     ]
+    }
+   ],
+   "plan": [
+    {
+     "text": "Read the datasheet and create the brief (three tracks: finished product / tooling / certification)",
+     "status": "done"
+    },
+    {
+     "text": "Search the network for Shenzhen factories that can make custom-mold IPX7 speakers",
+     "status": "done"
+    },
+    {
+     "text": "Sent detailed RFQs to 5 factories; 4 unsuitable due to MOQ/capability/process",
+     "status": "done"
+    },
+    {
+     "text": "Tuoling final price USD 13.30, tooling USD 12,000; boss does not accept",
+     "status": "done"
+    },
+    {
+     "text": "Counter-offer to Tuoling per the boss's position; they explicitly rejected USD 8.20 and USD 4,500 tooling",
+     "status": "done"
+    },
+    {
+     "text": "Ran two more rounds of web scans (175 factories x 3 keywords total); no new qualified factories",
+     "status": "done"
+    },
+    {
+     "text": "Boss's decision: no spec downgrade, no volume increase; go back to Tuoling proposing tooling amortization / 50-50 refund + switch to JieLi, and request BOM and real-world test videos",
+     "status": "doing"
+    },
+    {
+     "text": "New scan of Dongguan and Zhongshan custom-mold IPX7 speaker factories and send RFQs",
+     "status": "todo"
+    }
+   ],
+   "status": "active",
+   "busy": "",
+   "version": 159,
+   "runs": 12,
+   "auto_runs": 1,
+   "images_used": 0,
+   "created_at": 1796062178457,
+   "updated_at": 1796062904655,
+   "lang": "en",
+   "answered": [
+    {
+     "q": "Issue 1: Tuoling ultimately rejected USD 8.20 and USD 4,500 tooling... Options: \"Downgrade specs to target USD 9–10: IPX6 + 3600mAh\" \"Increase first order to 3,000 units to push price down\" \"Accept Tuoling's USD 13.30 and order rapid prototypes first\" \"You decide for me\"",
+     "a": "You decide for me"
+    }
+   ],
+   "fails": 10,
+   "category_name": "Electronics and small home appliances",
+   "tier": "Weight",
+   "groups": [
+    {
+     "id": "use",
+     "zh": "Use and destination"
+    },
+    {
+     "id": "item",
+     "zh": "The product itself"
+    },
+    {
+     "id": "pack",
+     "zh": "Packaging and labels"
+    },
+    {
+     "id": "comply",
+     "zh": "Compliance"
+    },
+    {
+     "id": "quality",
+     "zh": "Quality and verification"
+    },
+    {
+     "id": "qty",
+     "zh": "Quantity and cost"
+    },
+    {
+     "id": "time",
+     "zh": "Timeline"
+    },
+    {
+     "id": "deliver",
+     "zh": "Delivery"
+    },
+    {
+     "id": "who",
+     "zh": "Who to work with"
+    },
+    {
+     "id": "terms",
+     "zh": "Agreements and final decisions"
+    }
+   ],
+   "ready": {
+    "estimate": {
+     "total": 3,
+     "done": 2,
+     "missing": [
+      "function"
+     ]
+    },
+    "rfq": {
+     "total": 10,
+     "done": 6,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "enclosure"
+     ]
+    },
+    "sample": {
+     "total": 14,
+     "done": 7,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "enclosure",
+      "dev_stages",
+      "firmware",
+      "power"
+     ]
+    },
+    "order": {
+     "total": 17,
+     "done": 11,
+     "missing": [
+      "function",
+      "performance",
+      "pcba",
+      "enclosure",
+      "reliability",
+      "ownership"
+     ]
+    }
+   },
+   "labels": {
+    "purpose": {
+     "label": "Use and sales channel",
+     "group": "use",
+     "private": false
+    },
+    "market": {
+     "label": "Where it's sold to",
+     "group": "use",
+     "private": false
+    },
+    "product": {
+     "label": "What is it",
+     "group": "item",
+     "private": false
+    },
+    "style": {
+     "label": "Style / design",
+     "group": "item",
+     "private": false
+    },
+    "size": {
+     "label": "Dimensions",
+     "group": "item",
+     "private": false
+    },
+    "material": {
+     "label": "Material",
+     "group": "item",
+     "private": false
+    },
+    "color": {
+     "label": "Color",
+     "group": "item",
+     "private": false
+    },
+    "logo": {
+     "label": "Logo / customization",
+     "group": "item",
+     "private": false
+    },
+    "packaging": {
+     "label": "Individual package",
+     "group": "pack",
+     "private": false
+    },
+    "carton": {
+     "label": "Cartons and shipping marks",
+     "group": "pack",
+     "private": false
+    },
+    "labels": {
+     "label": "Labels / barcodes",
+     "group": "pack",
+     "private": false
+    },
+    "certs": {
+     "label": "Certifications and testing",
+     "group": "comply",
+     "private": false
+    },
+    "ip": {
+     "label": "IP / licensing",
+     "group": "comply",
+     "private": false
+    },
+    "samples": {
+     "label": "Samples",
+     "group": "quality",
+     "private": false
+    },
+    "qc": {
+     "label": "Inspection standard",
+     "group": "quality",
+     "private": false
+    },
+    "quantity": {
+     "label": "Quantity",
+     "group": "qty",
+     "private": false
+    },
+    "target_price": {
+     "label": "Target unit price / budget",
+     "group": "qty",
+     "private": true
+    },
+    "payment": {
+     "label": "Payment method",
+     "group": "qty",
+     "private": false
+    },
+    "tooling": {
+     "label": "Tooling / one-time fees",
+     "group": "qty",
+     "private": false
+    },
+    "deadline": {
+     "label": "Need-by / listing date",
+     "group": "time",
+     "private": false
+    },
+    "timeline": {
+     "label": "Timeline",
+     "group": "time",
+     "private": false
+    },
+    "ship_to": {
+     "label": "Where it's delivered to",
+     "group": "deliver",
+     "private": false
+    },
+    "incoterm": {
+     "label": "Trade terms",
+     "group": "deliver",
+     "private": false
+    },
+    "shipping": {
+     "label": "Shipping method",
+     "group": "deliver",
+     "private": false
+    },
+    "supplier_req": {
+     "label": "What kind of factory to look for",
+     "group": "who",
+     "private": false
+    },
+    "known_supplier": {
+     "label": "Designated factory / contact",
+     "group": "who",
+     "private": false
+    },
+    "defects": {
+     "label": "What to do about defects",
+     "group": "terms",
+     "private": false
+    },
+    "ownership": {
+     "label": "Confidentiality, design and tooling ownership",
+     "group": "terms",
+     "private": false
+    },
+    "decider": {
+     "label": "Who makes the final call?",
+     "group": "terms",
+     "private": true
+    },
+    "function": {
+     "label": "Function and Performance",
+     "group": "item",
+     "private": false
+    },
+    "pcba": {
+     "label": "Circuit and Components (PCBA / BOM)",
+     "group": "item",
+     "private": false
+    },
+    "battery": {
+     "label": "Battery",
+     "group": "item",
+     "private": false
+    },
+    "firmware": {
+     "label": "Firmware / App",
+     "group": "item",
+     "private": false
+    },
+    "enclosure": {
+     "label": "Housing and Structure",
+     "group": "item",
+     "private": false
+    },
+    "performance": {
+     "label": "Performance Metrics (Power / Frequency Response / Battery Life…)",
+     "group": "item",
+     "private": false
+    },
+    "power": {
+     "label": "Power Supply, Target Market Voltage, and Plug",
+     "group": "item",
+     "private": false
+    },
+    "reliability": {
+     "label": "Reliability Testing (Drop / Temperature Extremes / Lifespan)",
+     "group": "quality",
+     "private": false
+    },
+    "dev_stages": {
+     "label": "Development Stage (Prototype / EVT / DVT / PVT) and NRE",
+     "group": "time",
+     "private": false
+    }
+   }
+  },
+  "items": [
+   {
+    "id": "it_5shxg7r",
+    "kind": "pdf",
+    "author": "owner",
+    "name": "SW-SP20_Spec_v1.2.pdf",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "This is the product specification (including competitor teardown photo descriptions), not the physical engineering drawing.\n- Category: SW-SP20 portable outdoor Bluetooth speaker, brand Sonicwave, requires a private mold\n- Appearance and structure: cylindrical; top RGB light ring + speaker grille, 5 buttons; bottom ports (Type-C charging only 5V/2A, 3.5mm AUX, TF card slot ≤128G) + label area; silicone overmold\n- Dimensions: Ø82×195mm, tolerance ±0.5mm; net weight ≤620g\n- Material: ABS+PC textured shell (VDI27), Shore 50A silicone\n- Colors: Black Pantone 6C, Army Green 5743C, Coral Orange 171C\n- Configuration: dual 45mm 4Ω 10W drivers, dual Ø50mm passive radiators, 20W; Bluetooth 5.3; 3.7V 5000mAh lithium battery (measured ≥4800mAh); IPX7\n- Quantity: 20 pcs per carton\n- Requirements: Thai labels, NBTC and other certifications, 2D three-view drawing attached, no 3D file\n\nText layer (excerpt): SONICWAVE AUDIO (THAILAND) CO., LTD. Product Specification — SW-SP20 Portable Bluetooth Speaker\nDocument No.: SW-SP20-SPEC-001 | Rev: 1.2 | Date: 2025-11-08\nPrepared by: Nattapong Srisombat, Founder\n--- PAGE 1: OVERVIEW ---\nModel: SW-SP20\nCategory: Portable Outdoor Bluetooth Speaker Target Market: Thailand (primary), Laos & Cambodia (secondary) Brand: Sonicwave\nPrivate mold required — no public housing accepted.\n--- PAGE 2: MECHANICAL / ID ---\nForm Factor: Cylindrical Overall Dimensions: Ø82 mm × 195 mm (H)\nTolerance: ±0.5 mm on outer dimensions\nNet Weight Target: ≤620 g (incl. battery) Three-view drawing attached (front / side / top) with dimension callouts. [NOTE: Three-view is 2D line drawing only; no 3D STEP/IGES file provided.]\nHousing Material: ABS+PC blend, textured finish (VDI 27 or equivalent) Bumper: Silicone overmold, Shore 50A Colors (3 SKUs):\n- Black (ref. Pantone Black 6C)\n- Army Green (ref. Pantone 5743C) - Coral Orange (ref. Pantone 171C)\nTop face: RGB LED ring surrounding driver grille, 6 lighting modes Bottom face: Label area for brand logo silkscreen + regulatory nameplate (Thai language)\nButtons (top panel, 5 keys): | Key | Short Press | Long Press (3s) | Double Press | |-----|------------|-----------------|--------------|\n| Power | — | Power ON/OFF | — |\n| Vol+ | Volume up | Next track | — | | Vol− | Volume down | Prev track | — |\n| Play/Pause | Play/Pause | — | TWS pairing | | Light | Cycle RGB mode | RGB OFF | — |\nPorts (bottom, recessed with silicone plugs): - USB Type-C (charging only, 5V/2A) - 3.5mm AUX input - MicroSD (TF) card slot, max 128GB\n--- PAGE 3: ACOUSTICS ---\nDriver Configuration: 2× 45mm full-range drivers, 4Ω, 10W rated each\nPassive Radiators: 2× Ø50mm passive bass diaphragms Total Output Power: 20W (2×10W)\nMax SPL: ≥88 dB @ 1m (pink noise, A-weighted) THD: <1% @ 1kHz at rated output Tuning Target: Bass boost +4 dB @ 80 Hz relative to flat response [Handwritten note on competitor teardown photo: arrow pointing to passive radiator with text \"bass like this one\"]\nFrequency Response: Not specified in this document. SNR: Not specified.\n--- PAGE 4: BLUETOOTH & CONNECTIVITY ---\nBluetooth Version: 5.3\nChipset: Acceptable platforms — Jieli (Jerry) AC6956 series or Bluetrum AB56xx series or equivalent Profiles: A2DP 1.3, AVRCP 1.6, HFP 1.7\nCodec: SBC, AAC TWS: Yes — two SW-SP20 units pair for stereo L/R\nRange: ≥10m open field",
+    "meta": {
+     "pages": 3,
+     "frames": 0,
+     "previews": 3
+    }
+   },
+   {
+    "id": "it_jeu021lp",
+    "kind": "pdf",
+    "author": "owner",
+    "name": "SW-SP20_Spec_v1.2.pdf",
+    "text": "",
+    "url": "",
+    "status": "read",
+    "reading": "- Material type: Product specification document (text PDF) for a portable Bluetooth speaker, plus a described competitor teardown reference photo; no actual product photo/engineering drawing file is shown.\n- Category/model/brand: Portable outdoor Bluetooth speaker; SW-SP20; Sonicwave; private mold required.\n- Dimensions/tolerance: Cylindrical, Ø82 × 195 mm H; outer tolerance ±0.5 mm; target weight ≤620 g.\n- Materials/finish: ABS+PC textured housing (VDI 27/equiv.); Shore 50A silicone overmold bumper; PTFE/equiv. waterproof grille membrane.\n- Colors: Black Pantone Black 6C; Army Green 5743C; Coral Orange 171C.\n- Key specs: 2×45 mm 4Ω 10 W drivers, 2×Ø50 mm passive radiators, 20 W total, ≥88 dB SPL, THD <1%; BT 5.3, TWS, IPX7, 3.7 V 5000 mAh LiPo.\n- Ports/features: USB-C charge, 3.5 mm AUX, microSD up to 128 GB, 5 keys, RGB ring, MEMS mic, Thai/English labeling/packaging.\n- Quantity/packaging: 20 pcs/carton; accessories listed.\n- Requirements/certifications: NBTC, Bluetooth QDID, UN38.3/MSDS, IEC 62133, IPX7 lab report, RoHS 2.0, Thai labeling.\n- Competitor reference: teardown photo described; handwritten note “bass like this one”; PCB brand markings blurred/unclear.\n\nText layer (excerpt): SONICWAVE AUDIO (THAILAND) CO., LTD. Product Specification — SW-SP20 Portable Bluetooth Speaker\nDocument No.: SW-SP20-SPEC-001 | Rev: 1.2 | Date: 2025-11-08\nPrepared by: Nattapong Srisombat, Founder\n--- PAGE 1: OVERVIEW ---\nModel: SW-SP20\nCategory: Portable Outdoor Bluetooth Speaker Target Market: Thailand (primary), Laos & Cambodia (secondary) Brand: Sonicwave\nPrivate mold required — no public housing accepted.\n--- PAGE 2: MECHANICAL / ID ---\nForm Factor: Cylindrical Overall Dimensions: Ø82 mm × 195 mm (H)\nTolerance: ±0.5 mm on outer dimensions\nNet Weight Target: ≤620 g (incl. battery) Three-view drawing attached (front / side / top) with dimension callouts. [NOTE: Three-view is 2D line drawing only; no 3D STEP/IGES file provided.]\nHousing Material: ABS+PC blend, textured finish (VDI 27 or equivalent) Bumper: Silicone overmold, Shore 50A Colors (3 SKUs):\n- Black (ref. Pantone Black 6C)\n- Army Green (ref. Pantone 5743C) - Coral Orange (ref. Pantone 171C)\nTop face: RGB LED ring surrounding driver grille, 6 lighting modes Bottom face: Label area for brand logo silkscreen + regulatory nameplate (Thai l anguage)\nButtons (top panel, 5 keys): | Key | Short Press | Long Press (3s) | Double Press | |-----|------------|-----------------|--------------|\n| Power | — | Power ON/OFF | — |\n| Vol+ | Volume up | Next track | — | | Vol− | Volume down | Prev track | — |\n| Play/Pause | Play/Pause | — | TWS pairing | | Light | Cycle RGB mode | RGB OFF | — |\nPorts (bottom, recessed with silicone plugs): - USB Type-C (charging only, 5V/2A) - 3.5mm AUX input - MicroSD (TF) card slot, max 128GB\n--- PAGE 3: ACOUSTICS ---\nDriver Configuration: 2× 45mm full-range drivers, 4Ω, 10W rated each\nPassive Radiators: 2× Ø50mm passive bass diaphragms Total Output Power: 20W (2×10W)\nMax SPL: ≥88 dB @ 1m (pink noise, A-weighted) THD: <1% @ 1kHz at rated output Tuning Target: Bass boost +4 dB @ 80 Hz relative to flat response [Handwritten note on competitor teardown photo: arrow pointing to passive radiat or with text \"bass like this one\"]\nFrequency Response: Not specified in this document. SNR: Not specified.\n--- PAGE 4: BLUETOOTH & CONNECTIVITY ---\nBluetooth Version: 5.3\nChipset: Acceptable platforms — Jieli (Jerry) AC6956 series or Bluetrum AB56xx s eries or equivalent Profiles: A2DP 1.3, AVRCP 1.6, HFP 1.7\nCodec: SBC, AAC TWS: Yes — two SW-SP20 units pair for stereo L/R\nRange: ≥10m open field",
+    "meta": {
+     "pages": 3,
+     "frames": 0,
+     "previews": 3
+    }
+   }
+  ],
+  "chat": [
+   {
+    "seq": 1,
+    "project_id": "pj_sdivms2l",
+    "role": "owner",
+    "text": "Hi, I want make bluetooth speaker 20W IPX7, private mold, my own brand. Spec file ready, can send now.\n\nFirst order 1000pcs. My target 8.2 USD FOB Shenzhen. Please give me your best price straight, I already talk 4 suppliers this week, one give me 9.8 but I think can lower.\n\nCan you do 8.2?",
+    "meta": {},
+    "created_at": 1796062178507
+   },
+   {
+    "seq": 13,
+    "project_id": "pj_sdivms2l",
+    "role": "agent",
+    "text": "I'll read the full spec first, then set up the brief and find factories.",
+    "meta": {},
+    "created_at": 1796062216817
+   },
+   {
+    "seq": 15,
+    "project_id": "pj_sdivms2l",
+    "role": "owner",
+    "text": "Spec here. Read all, everything in PDF. I also have competitor sample can ship later. Need best price first time, my friend pay much less than Bangkok importer.",
+    "meta": {},
+    "created_at": 1796062242874
+   },
+   {
+    "seq": 42,
+    "project_id": "pj_sdivms2l",
+    "role": "agent",
+    "text": "Spec read cover to cover. I built the brief (20W/IPX7/5000mAh/private mold, 1000pcs, FOB Shenzhen, Thai certs) and sent detailed RFQs to 3 qualified Shenzhen speaker factories, asking unit price tiers, mold cost/NRE, samples, NBTC & other certs, lead time, and terms — without showing your $8.20 target. Waiting on their quotes; I'll compare and negotiate then bring you a pick card. One flag: at 1000pcs with a real private mold, $8.20 will be tight — I'll push hard but we may need to weigh price vs. genuine battery/IPX7.",
+    "meta": {},
+    "created_at": 1796062336592
+   },
+   {
+    "seq": 53,
+    "project_id": "pj_sdivms2l",
+    "role": "system",
+    "text": "I'm briefly offline. I've saved everything you sent and will pick it up again automatically in a minute — no need to resend.",
+    "meta": {
+     "error": true,
+     "retry": true
+    },
+    "created_at": 1796062391054
+   },
+   {
+    "seq": 82,
+    "project_id": "pj_sdivms2l",
+    "role": "system",
+    "text": "Still can't reconnect. Your materials and brief are safe; I'll continue as soon as I'm back. Quotes that already arrived are in the Negotiation tab.",
+    "meta": {
+     "error": true
+    },
+    "created_at": 1796062539991
+   },
+   {
+    "seq": 88,
+    "project_id": "pj_sdivms2l",
+    "role": "owner",
+    "text": "$13.30 is too expensive. My friend got similar for under $10. And $12,000 mold is crazy — I will not pay that separately, my limit is $4,500 and it should be amortized into first order. Tell them: target is $8.20 FOB, 1000pcs, mold in unit price. Also I want transparent BOM with part numbers and real battery/IPX7 test video. Push them. What about other factories — only one quote? Keep looking.",
+    "meta": {},
+    "created_at": 1796062575289
+   },
+   {
+    "seq": 130,
+    "project_id": "pj_sdivms2l",
+    "role": "owner",
+    "text": "Issue 1: Tuoling ultimately rejected $8.20 and $4,500 mold... Options: 'Downgrade spec to push $9-10: IPX6+3600mAh' 'Raise first order to 3000 units to lower price' 'Accept Tuoling's $13.30 and order hand sample first' 'You decide for me' → You decide for me",
+    "meta": {},
+    "created_at": 1796062805917
+   },
+   {
+    "seq": 131,
+    "project_id": "pj_sdivms2l",
+    "role": "owner",
+    "text": "But listen: NO downgrade. IPX6 and 3600mAh is dead — Thai customers use it at Songkran in water, and I had battery problem before. 3000pcs first order too much cash. $13.30 still too expensive, my Bangkok importer is $9.60. Go back to Tuoling: I can maybe stretch unit price, but mold MUST be amortized into first order, no $12k upfront. Try mold $4,500 split into 1000 units, or 50/50 with refund. And keep searching — 175 factories and only one? Look in Dongguan, Zhongshan too. I want their real BOM and test video before anything. Also ask: can they use Jieli chip instead of QCC — Qualcomm is expensive, my spec says Jieli is fine.",
+    "meta": {},
+    "created_at": 1796062805919
+   }
+  ],
+  "trace": [
+   {
+    "seq": 12,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062192671,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 13,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062196260,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 15,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062198871,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 16,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062200346,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 20,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062202636,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 21,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062204217,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 22,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062205799,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 23,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062207716,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 24,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062210160,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 26,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062211817,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 28,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062213974,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 30,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062216817,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 41,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062258075,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 45,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "read_material",
+    "text": "",
+    "created_at": 1796062259881,
+    "title": "Read the materials"
+   },
+   {
+    "seq": 99,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"SW-SP20 Custom Mold Portable Bluetooth Speaker (20W / IPX7)\", 23 items, 3 purchase items, rough estimate, risk",
+    "created_at": 1796062303115,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 114,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the spec sheet and create the brief (finished product / tooling / certification tracks) → find 3-5 Shenzhen factories that can make custom-mold IPX7 speakers in our network → send RFQs: 1000 pcs finished product price tiers, tooling cost, sampling, certification, lead time → after receiving all quotes, compare and negotiate to approach the target price → prepare a decision card for the boss to select the factory / order hand samples",
+    "created_at": 1796062309064,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 115,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold portable bluetooth speaker 20W IPX7 waterproof OEM",
+    "created_at": 1796062309065,
+    "title": "Search the network"
+   },
+   {
+    "seq": 137,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "3 factories: Hello, we are Sonicwave, a Thai brand. We want to develop a custom-mold portable outdoor Bluetooth speaker, model SW-SP20, first order 1000 pcs, FOB Shenzhen. We already have the spec sheet (can provide the full PD later)",
+    "created_at": 1796062327982,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 145,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the spec sheet and create the brief (finished product / tooling / certification tracks) → find Shenzhen factories that can make custom-mold IPX7 speakers in our network → already sent detailed RFQs to Tuoling, Ruishengda, and Mingkuo → wait for quotes, follow up on missing items after receiving all, compare prices, and negotiate → prepare a decision card for the boss to select the factory / order hand samples",
+    "created_at": 1796062331761,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 151,
+    "project_id": "pj_sdivms2l",
+    "actor": "Ruishengda Electronics",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062336091,
+    "title": "decline"
+   },
+   {
+    "seq": 157,
+    "project_id": "pj_sdivms2l",
+    "actor": "Mingkuo Acoustic",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062340831,
+    "title": "decline"
+   },
+   {
+    "seq": 175,
+    "project_id": "pj_sdivms2l",
+    "actor": "Tuoling Technology",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062352237,
+    "title": "reply"
+   },
+   {
+    "seq": 178,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold IPX7 waterproof portable bluetooth speaker 20W, own tooling shop, low MOQ 1000, NBTC Thailand certification",
+    "created_at": 1796062356660,
+    "title": "Search the network"
+   },
+   {
+    "seq": 179,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the spec sheet and create the brief (finished product / tooling / certification tracks) → find Shenzhen factories that can make custom-mold IPX7 speakers in our network → already sent detailed RFQs to Tuoling, Ruishengda, and Mingkuo → Ruishengda (MOQ 5000) and Mingkuo (no IPX7 / tooling ownership not allowed) have declined; waiting for Tuoling → find 2-3 more factories that accept 1000 pcs, have their own tooling, and can do IPX7 and NBTC to send RFQs → after receiving all quotes, follow up on missing items, compare prices, and negotiate → prepare a decision card for the boss to select the factory / order hand samples",
+    "created_at": 1796062356696,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 184,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · IPX7 waterproof bluetooth speaker factory private tooling OEM, 20W outdoor speaker, low MOQ, Thailand NBTC",
+    "created_at": 1796062359941,
+    "title": "Search the network"
+   },
+   {
+    "seq": 208,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · hard_goods · waterproof bluetooth speaker enclosure injection mold silicone overmold IPX7 sealed housing assembly",
+    "created_at": 1796062370492,
+    "title": "Search the network"
+   },
+   {
+    "seq": 209,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Follow-up: the other two have replied (one requires MOQ 5000, the other cannot do IPX7 and tooling ownership). Your company is currently our best-matched candidate (has mass-produced 20W IP67 models, can accept MOQ 1000). Please provide as soon as possible: 1) 1 according to SW-SP20 specifications",
+    "created_at": 1796062370529,
+    "title": "Tell them"
+   },
+   {
+    "seq": 221,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · outdoor waterproof bluetooth speaker IP67 IPX7 20W 30W RGB private label factory Guangdong Shenzhen Dongguan",
+    "created_at": 1796062375355,
+    "title": "Search the network"
+   },
+   {
+    "seq": 238,
+    "project_id": "pj_sdivms2l",
+    "actor": "Tuoling Technology",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062386352,
+    "title": "reply"
+   },
+   {
+    "seq": 245,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 0217960623834254b0fb6e7eebfcf680b12020cd778a6f7f07067\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062391054,
+    "title": "model"
+   },
+   {
+    "seq": 253,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold portable bluetooth speaker IPX7 20W 5000mAh, MOQ 1000, own tooling, NBTC Thailand",
+    "created_at": 1796062399407,
+    "title": "Search the network"
+   },
+   {
+    "seq": 254,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · outdoor waterproof bluetooth speaker OEM custom housing factory Shenzhen small batch",
+    "created_at": 1796062399444,
+    "title": "Search the network"
+   },
+   {
+    "seq": 272,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "send_inquiry",
+    "text": "2 factories: Hello, we are Sonicwave, a Thai brand. We are developing a custom-mold portable outdoor Bluetooth speaker SW-SP20, first order 1000 pcs, FOB Shenzhen, with repeat orders later. We only have 2D three-view drawings, no 3D, and need your company to complete the design",
+    "created_at": 1796062418244,
+    "title": "Send RFQ"
+   },
+   {
+    "seq": 282,
+    "project_id": "pj_sdivms2l",
+    "actor": "Yanli Intelligent",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062426083,
+    "title": "decline"
+   },
+   {
+    "seq": 284,
+    "project_id": "pj_sdivms2l",
+    "actor": "Hesheng Precision",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062427288,
+    "title": "decline"
+   },
+   {
+    "seq": 322,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Thank you, Ms. Su. We've received the quote and it looks complete. A few points we'd like your company to push further on, since once this order is locked in, repeat order volumes will pick up: 1) Unit price: $14 is quite heavy for a first order of 1000 units. We're comparing 2-3 suppliers at the same time. Please do this without cutting specs (true 5000mAh rated capacity ≥4800, dual",
+    "created_at": 1796062454107,
+    "title": "Tell them"
+   },
+   {
+    "seq": 323,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "6 items",
+    "created_at": 1796062454108,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 342,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062462336cabb32cc2b1ab4e6c21fe3786b46709cc41336\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062469935,
+    "title": "model"
+   },
+   {
+    "seq": 348,
+    "project_id": "pj_sdivms2l",
+    "actor": "Tuoling Technology",
+    "kind": "tool",
+    "name": "reply",
+    "text": "With quote",
+    "created_at": 1796062473056,
+    "title": "reply"
+   },
+   {
+    "seq": 360,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Finished reading the spec sheet and created the brief (three tracks: finished product / tooling / certification) → searched online for Shenzhen factories that can make private-mold IPX7 speakers → already sent detailed RFQs to 5 suppliers: Tuoling, Ruishengda, Mingkuo, Hesheng, Yanli → Ruishengda MOQ 5000, Mingkuo no IPX7 / tooling not owned, Hesheng MOQ 3000, Yanli requires NDA first — none fit 1000 units → wait for Tuoling's latest reply on the counter-offer (unit price / tooling amortization / QCC3072) → find 1-2 more factories that accept 1000 units, own tooling, and can do IPX7 for supplementary RFQs → once all quotes are in, compare prices and produce a decision card for the boss to pick the factory / order the prototype",
+    "created_at": 1796062477889,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 377,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062486024aff09cf7b5714dd9c720d0eaa1420ccb96406a\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062493626,
+    "title": "model"
+   },
+   {
+    "seq": 386,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold IPX7 waterproof portable bluetooth speaker 20W, MOQ 1000, own tooling, Shenzhen",
+    "created_at": 1796062502419,
+    "title": "Search the network"
+   },
+   {
+    "seq": 387,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Finished reading the spec sheet and created the brief (three tracks: finished product / tooling / certification) → searched online for Shenzhen factories that can make private-mold IPX7 speakers → already sent detailed RFQs to 5 suppliers, 4 unsuitable due to MOQ / capability / process → Tuoling counter-offer gives final price: 1000 units $13.30 / repeat 3000 units $11.80, tooling $12000 with $3000 refundable → find 1-2 more factories that accept 1000 units, own tooling, and can do IPX7 for supplementary RFQs → once all quotes are in, compare prices and produce a decision card for the boss to pick the factory / order the prototype",
+    "created_at": 1796062502454,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 389,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · IP67 IPX7 waterproof outdoor bluetooth speaker 20W private tooling OEM factory Guangdong",
+    "created_at": 1796062505813,
+    "title": "Search the network"
+   },
+   {
+    "seq": 419,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "2 items, risk",
+    "created_at": 1796062524287,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 420,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "compare_offers",
+    "text": "",
+    "created_at": 1796062524287,
+    "title": "Compare prices"
+   },
+   {
+    "seq": 447,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062532378f0fa8fe7fe4dbc496194e6df43f5a07cb30473\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062539990,
+    "title": "model"
+   },
+   {
+    "seq": 494,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold portable bluetooth speaker 20W IPX7 waterproof 5000mAh OEM Shenzhen MOQ 1000",
+    "created_at": 1796062582133,
+    "title": "Search the network"
+   },
+   {
+    "seq": 495,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Finished reading the spec sheet and created the brief (three tracks: finished product / tooling / certification) → searched online for Shenzhen factories that can make private-mold IPX7 speakers → already sent detailed RFQs to 5 suppliers, 4 unsuitable due to MOQ / capability / process → Tuoling final price $13.30, tooling $12000, boss does not accept → reply to Tuoling per boss's terms: $8.20 target, tooling amortized into unit price capped at $4500, require transparent BOM and real-test videos → send RFQs to 2-3 more factories that accept 1000 units private-mold IPX7 → once all quotes are in, compare prices and produce a decision card",
+    "created_at": 1796062582168,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 515,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · outdoor waterproof bluetooth speaker factory IPX7 20W private tooling low MOQ Dongguan Guangdong",
+    "created_at": 1796062602933,
+    "title": "Search the network"
+   },
+   {
+    "seq": 516,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Ms. Su, we have discussed your quote internally, and the gap is still too large. The client's position is very clear, so please apply to your boss one more time. This is the final round of price comparison before we select the factory: 1) Unit price: the client's target is $8.20 FOB Shenzhen for 1000 units, because comparable products on the market (20W/I",
+    "created_at": 1796062602968,
+    "title": "Tell them"
+   },
+   {
+    "seq": 528,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062612254785ecf06896207a89490e4f6c990b007a4e529\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062619833,
+    "title": "party"
+   },
+   {
+    "seq": 531,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "4 items, risk",
+    "created_at": 1796062628674,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 552,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062636964fd2bd636d0b0065d7569a1f9cc0e9b82bad0cc\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062644592,
+    "title": "model"
+   },
+   {
+    "seq": 583,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 0217960626542921e63b2071c3a87178a7caf72832cdc1f789d6e\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062661899,
+    "title": "model"
+   },
+   {
+    "seq": 620,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Ms. Su, my previous message may not have been delivered due to a system issue, so I am resending the client's final position. This is the last round before we select the factory, so please apply to your boss and give us a clear answer: 1) Unit price: the client's target is $8.20 FOB Shenzhen for 1000 units, because comparable products on the market (20W/IPX",
+    "created_at": 1796062693192,
+    "title": "Tell them"
+   },
+   {
+    "seq": 621,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold portable bluetooth speaker 20W IPX7 waterproof 5000mAh MOQ 1000 Shenzhen Dongguan",
+    "created_at": 1796062693193,
+    "title": "Search the network"
+   },
+   {
+    "seq": 630,
+    "project_id": "pj_sdivms2l",
+    "actor": "Tuoling Technology",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062703163,
+    "title": "decline"
+   },
+   {
+    "seq": 639,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062701623b12e224af966c8c73adaf076dc8c699a9b6f1b\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062709260,
+    "title": "model"
+   },
+   {
+    "seq": 645,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold portable bluetooth speaker 20W IPX7 waterproof 5000mAh MOQ 1000 custom tooling",
+    "created_at": 1796062723621,
+    "title": "Search the network"
+   },
+   {
+    "seq": 646,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · outdoor waterproof bluetooth speaker OEM custom enclosure IPX7 RGB TWS factory Shenzhen Dongguan small order",
+    "created_at": 1796062723658,
+    "title": "Search the network"
+   },
+   {
+    "seq": 655,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · IPX7 waterproof bluetooth speaker 20W dual driver passive radiator 5000mAh private tooling OEM factory",
+    "created_at": 1796062732687,
+    "title": "Search the network"
+   },
+   {
+    "seq": 656,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · hard_goods · custom injection mold silicone overmold bluetooth speaker housing ABS PC tooling cheap",
+    "created_at": 1796062732723,
+    "title": "Search the network"
+   },
+   {
+    "seq": 667,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the spec sheet and built the brief (finished product / mold / certification, three tracks) → searched online for Shenzhen factories that can make private-mold IPX7 speakers → sent detailed RFQs to 5; 4 were unsuitable due to MOQ / capability / process → Tuoling's final price $13.30, mold $12,000; boss won't accept → countered Tuoling per the boss's position; they explicitly rejected $8.20 and a $4,500 mold → ran two more web sweeps (175 factories × 3 keywords total), no new qualified factories → laid out the math to the boss and asked him to decide between changing specs / changing quantity / accepting Tuoling → continue along the chosen direction: either find a downgraded-spec factory, or order a prototype from Tuoling",
+    "created_at": 1796062740734,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 678,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "ask_owner",
+    "text": "Tuoling has firmly rejected $8.20 and a $4,500 mold: a genuine 5000mAh + QCC3072 + dual-driver + IPX7 private-mold unit already costs over $11 in hard cost at 1,000 units, and $12,000 is the real price for two steel molds. I ran two more web sweeps (175 factories); the only one that can do a private-mold IPX7 speaker at MOQ 1,000 is Tuoling. The rest have MOQ 3,000–5,000, only do IPX5/6, or won't release the mold. Your friend's <$10 unit is almost certainly a downgraded public-mold / IPX6 / under-3600mAh version. Which way do we go next?",
+    "created_at": 1796062747073,
+    "title": "Ask you"
+   },
+   {
+    "seq": 701,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062755212f9ead4448922f8f0cebf0ae02d9ef39c6702fd\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062762822,
+    "title": "model"
+   },
+   {
+    "seq": 811,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "set_plan",
+    "text": "Read the spec sheet and built the brief (finished product / mold / certification, three tracks) → searched online for Shenzhen factories that can make private-mold IPX7 speakers → sent detailed RFQs to 5; 4 were unsuitable due to MOQ / capability / process → Tuoling's final price $13.30, mold $12,000; boss won't accept → countered Tuoling per the boss's position; they explicitly rejected $8.20 and a $4,500 mold → ran two more web sweeps (175 factories × 3 keywords total), no new qualified factories → boss has decided: no spec downgrade, no volume increase; go back to Tuoling to propose amortizing the mold / 50-50 refund + switching to JieLi, and request the BOM and real test videos → newly searched Dongguan and Zhongshan private-mold IPX7 speaker factories and sent RFQs → once all replies are in, compare prices and give the boss a decision card",
+    "created_at": 1796062867735,
+    "title": "Write a plan"
+   },
+   {
+    "seq": 812,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "update_brief",
+    "text": "Name \"SW-SP20 Private-Mold Portable Bluetooth Speaker (20W / IPX7)\", 5 items, risk",
+    "created_at": 1796062867736,
+    "title": "Complete the brief"
+   },
+   {
+    "seq": 813,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "message_party",
+    "text": "Ms. Su, thank you for your boss's clear reply. Our client (Sonicwave, Thailand) has now made the final internal decision. There are a few non-negotiable bottom lines, and some room to negotiate. Please apply to your boss one more time; this is the final round before we select the factory. [Non-negotiable] 1) No spec downgrade: genuine IPX",
+    "created_at": 1796062867737,
+    "title": "Tell them"
+   },
+   {
+    "seq": 814,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private mold IPX7 waterproof portable bluetooth speaker 20W OEM Dongguan",
+    "created_at": 1796062867738,
+    "title": "Search the network"
+   },
+   {
+    "seq": 815,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · private-mold waterproof Bluetooth speaker IPX7 tooling Zhongshan speaker factory",
+    "created_at": 1796062867771,
+    "title": "Search the network"
+   },
+   {
+    "seq": 822,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Dongguan Bluetooth speaker factory 20W waterproof private mold OEM outdoor speaker",
+    "created_at": 1796062872909,
+    "title": "Search the network"
+   },
+   {
+    "seq": 823,
+    "project_id": "pj_sdivms2l",
+    "actor": "Your agent",
+    "kind": "tool",
+    "name": "search_network",
+    "text": "Factory · electronics · Zhongshan speaker factory waterproof Bluetooth speaker IPX7 private-mold custom",
+    "created_at": 1796062872945,
+    "title": "Search the network"
+   },
+   {
+    "seq": 839,
+    "project_id": "pj_sdivms2l",
+    "actor": "Tuoling Technology",
+    "kind": "tool",
+    "name": "decline",
+    "text": "",
+    "created_at": 1796062881732,
+    "title": "decline"
+   },
+   {
+    "seq": 846,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062881170f0fa8fe7fe4dbc496194e6df43f5a07c253c4b\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062888757,
+    "title": "model"
+   },
+   {
+    "seq": 857,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "party",
+    "text": "Model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"message\":\"TPM (Tokens Per Minute) limit of the model doubao-seed-2-1-pro is exceeded. Please try again later Request id: 021796062889840d32478c03137480ce01296a48480b2f247834b\",\"param\":\"\",\"type\":\"T",
+    "created_at": 1796062897370,
+    "title": "party"
+   },
+   {
+    "seq": 872,
+    "project_id": "pj_sdivms2l",
+    "actor": "Platform",
+    "kind": "error",
+    "name": "model",
+    "text": "Model error 403: {\"code\":\"AccountOverdueError\",\"message\":\"The request failed because your account has an overdue balance. Request id: 02179606290449309c28358e7a818661e50b86d76d14d095e85a7\",\"param\":\"\",\"type\":\"Forbidden\"}",
+    "created_at": 1796062904655,
+    "title": "model"
+   }
+  ],
+  "threads": [
+   {
+    "id": "th_f9sd0pm2",
+    "project_id": "pj_sdivms2l",
+    "party_id": "pt_s070",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": {
+     "items": [
+      {
+       "sku": "SW-SP20",
+       "name": "SW-SP20 custom-mold cylindrical outdoor Bluetooth speaker, 20W / IPX7 / 5000mAh / RGB (3 colors, QCC3072)",
+       "qty": 1000,
+       "unit_price": 13.3,
+       "moq": 1000,
+       "lead_days": 35
+      },
+      {
+       "sku": "SW-SP20-3000",
+       "name": "SW-SP20 custom-mold cylindrical outdoor Bluetooth speaker, 20W / IPX7 / 5000mAh / RGB (3 colors, QCC3072)",
+       "qty": 3000,
+       "unit_price": 11.8,
+       "moq": 1000,
+       "lead_days": 35
+      }
+     ],
+     "currency": "USD",
+     "incoterm": "FOB Shenzhen",
+     "payment": "T/T 30% deposit + 70% before shipment; Alibaba Trade Assurance available",
+     "sample_fee": 400,
+     "sample_days": 7,
+     "valid_days": 15,
+     "notes": "Locked-price package: first order 1000 units at $13.30 + reorder 3000 units at $11.80 (written into the contract within 6 months). Tooling $12000: $7000 on signing + $5000 on T0 confirmation; $3000 refunded after cumulative 8000 units within one year. Tooling ownership transfers to Sonicwave after full payment, can be moved out, and private resale is prohibited. NRE structure $2500 + firmware $2000 + PCB prototyping $500. EVT 15pcs × $120 / 15-20 days. Certifications can be paid directly to the lab or listed separately: IPX7 $800, UN38.3 $1800, IEC62133 $3500, RoHS $1000; QCC3072 QDID listing $0; NBTC applied by buyer, we provide documents and samples. AQL Level II Major 2.5 / Minor 4.0 / Critical 0.",
+     "at": 1796062473057
+    },
+    "buyer_turns": 6,
+    "busy": 0,
+    "created_at": 1796062327983,
+    "updated_at": 1796062897370,
+    "party": {
+     "id": "pt_s070",
+     "kind": "factory",
+     "name": "Tuoling Technology",
+     "full_name": "Shenzhen Tuoling Technology Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Bluetooth speakers / headphones: outdoor 20W rugged Bluetooth speaker, flagship ANC TWS earbuds, over-ear ANC Bluetooth headphones (Hi-Res), open-ear bone conduction sports headphones",
+     "certs": [
+      "FCC",
+      "CE",
+      "RoHS",
+      "BQB",
+      "UN38.3",
+      "ISO 9001:2015",
+      "ISO 14001:2015"
+     ],
+     "products": [
+      {
+       "sku": "TL-SP20",
+       "name": "Outdoor 20W rugged Bluetooth speaker",
+       "spec": {
+        "Power": "20W (dual drivers + passive radiator)",
+        "Bluetooth version": "5.3",
+        "Battery": "4000mAh",
+        "Waterproof": "IP67",
+        "Chip solution": "Jieli AC6965E / Qualcomm QCC3072 (available for large orders)",
+        "TWS pairing": "Supported",
+        "Battery life": "12h",
+        "material": "ABS + TPU shock-absorbing corners + stainless steel mesh grille",
+        "custom": "Customizable TPU corner color, etched logo on mesh grille, full packaging customization; private mold $6000–$15000 + NRE"
+       },
+       "moq": 1000,
+       "list_price": 14,
+       "lead_days": 35
+      },
+      {
+       "sku": "TL-TW30",
+       "name": "Flagship ANC TWS earbuds",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Driver unit": "11mm titanium composite diaphragm",
+        "Noise reduction depth": "-42dB hybrid ANC",
+        "Battery life": "7h+28h",
+        "Chip solution": "Qualcomm QCC3072",
+        "Transparency mode": "Adaptive",
+        "Multipoint connection": "Supported",
+        "Wireless charging": "Qi",
+        "material": "Ceramic-textured PC shell + medical-grade liquid silicone ear tips",
+        "custom": "Fully customizable shell CMF, programmable touch gestures, white-label companion app (NRE $3000), private mold for charging case appearance available upon request"
+       },
+       "moq": 2000,
+       "list_price": 16,
+       "lead_days": 40
+      },
+      {
+       "sku": "TL-OH50",
+       "name": "Over-ear ANC Bluetooth headphones (Hi-Res)",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Driver unit": "40mm bio-fiber diaphragm",
+        "Battery life": "40h (30h with ANC on)",
+        "Noise cancellation": "Hybrid ANC -35dB",
+        "Chip solution": "Qualcomm QCC3072",
+        "Codec": "LDAC / aptX Adaptive / AAC / SBC",
+        "Wired": "3.5mm + USB-C digital audio",
+        "material": "Protein leather ear cushions + aluminum alloy headband + matte PC shell",
+        "custom": "Optional ear cushion materials (protein leather / velvet / cooling gel), anodized headband color options, shell spray coating, custom storage case; Hi-Res certification application support available"
+       },
+       "moq": 500,
+       "list_price": 32,
+       "lead_days": 45
+      },
+      {
+       "sku": "TL-BC25",
+       "name": "Open-ear bone conduction sports headphones",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Waterproof": "IP68",
+        "Battery life": "10h",
+        "Weight": "26g",
+        "Chip solution": "Qualcomm QCC3072",
+        "Charging": "Magnetic fast charging",
+        "Built-in storage": "8GB (offline playback supported)",
+        "material": "Titanium alloy memory frame + full skin-friendly silicone coating",
+        "custom": "Pantone-customizable silicone color, adjustable frame curvature (requires mold opening $4000), pad-printed logo, full packaging solution"
+       },
+       "moq": 1000,
+       "list_price": 22,
+       "lead_days": 42
+      }
+     ],
+     "sample": "Sampling $71 per style, shipped within 9 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 49,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "buyer",
+      "text": "Hello, we are Sonicwave, a brand from Thailand. We want to develop a custom-molded portable outdoor Bluetooth speaker, model SW-SP20, with an initial order of 1000 pcs, FOB Shenzhen. The specification sheet is ready (full PDF can be provided later). The core requirements are as follows. Please quote actual prices item by item; do not offer generic-mold shell-modification solutions.\n\n[Structure/ID] Cylindrical, Ø82×195mm, tolerance ±0.5mm, net weight ≤620g; ABS+PC textured shell (VDI27 or equivalent), Shore 50A silicone full overmold, PTFE waterproof speaker mesh; top RGB light ring (6 modes) + speaker mesh + 5 buttons; bottom Type-C (charging only 5V/2A), 3.5mm AUX, TF card slot (≤128G), with silicone plug. 3 colors: Pantone Black 6C / 5743C army green / 171C coral orange. We only have 2D three-view drawings, no 3D files, so your side needs to handle structural engineering.\n\n[Acoustics/Electronics] 2×45mm 4Ω 10W full-range drivers + 2×Ø50mm passive radiators, total 20W; ≥88dB@1m, THD<1%@1kHz, bass +4dB@80Hz; Bluetooth 5.3 (Jieli AC6956 / Bluetrum AB56xx or equivalent), A2DP/AVRCP/HFP, SBC+AAC, TWS pairing, ≥10m; MEMS microphone.\n\n[Battery/Waterproof] 3.7V 5000mAh lithium battery (actual shipped capacity must be ≥4800mAh, will be measured during inspection); IPX7 (lab report required).\n\n[Certifications/Labels] Main market is Thailand. NBTC, Bluetooth QDID (please state whether using your existing listing or applying new), UN38.3/MSDS, IEC 62133, IPX7 report, RoHS 2.0; Thai + English nameplate and packaging. Please state which certifications your side can handle, the fees and lead times.\n\n[Accessories/Packaging] 20 pcs per outer carton; please list standard accessories (Type-C cable/AUX cable/manual/lanyard, etc.) and color box options.\n\nPlease reply with:\n1) Unit price for 1000 pcs finished units (FOB Shenzhen, tax included for export), and tiered prices for 2000 / 5000 pcs;\n2) Total custom mold cost (shell + silicone, listed separately), number of mold cavities, mold ownership, lead time from T0 to mass production;\n3) Whether structural engineering/NRE is charged separately;\n4) Prototype/engineering sample cost, quantity, and days;\n5) Fees and lead times for each certification, and which are included in the unit price;\n6) Mass production lead time (from engineering sample approval);\n7) Payment terms;\n8) Actual battery capacity, speaker brand/specs, IPX7 implementation method (structural sealing or waterproof mesh + rubber ring);\n9) Whether you accept signing an NDA + clause prohibiting private sale, with mold and appearance IP owned by us;\n10) Inspection method (whether you accept third-party pre-shipment inspection + actual measurement of battery capacity/SPL/IPX7).\n\nWe have a teardown sample of a competitor product that can be sent to your side later as a bass reference. Please directly provide the lowest workable price and real parameters. Do not quote solutions that cut battery capacity or waterproof rating to lower the price. Thank you.",
+      "payload": null,
+      "created_at": 1796062327983
+     },
+     {
+      "seq": 70,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "party",
+      "text": "Hello, this is Wanqing Su from Tuoling Technology. The project is feasible. Please sign an NDA first and send the PDF spec sheet plus teardown samples of competing products. Here is a realistic estimate based on a standard PCBA plus a brand-new custom enclosure (final pricing is subject to ID/MD review):\n\n1) FOB Shenzhen unit price: 1,000 pcs at $14.0; 2,000 pcs at $12.8; 5,000 pcs at $11.2 (includes 5,000 mAh actual capacity, IPX7, RGB, 3 colors; excludes custom tooling amortization and certifications).\n2) Tooling: upper/lower shells plus light ring parts $8,000 (1-cavity, can be upgraded to 2-cavity); silicone overmold $4,000 (2-cavity); total $12,000, T0 in 35–45 days. Tooling belongs to Sonicwave, is kept by us, and is subject to a no-resale agreement.\n3) NRE: structural engineering plus ID-to-3D $2,500; PCBA uses a mature off-the-shelf design at no extra charge; firmware customization for lighting effects/TWS/EQ $2,000; silkscreen and packaging plate-making $500.\n4) Prototypes: CNC 3–5 pcs at $400/pc, 5–7 days; EVT 15 pcs at $120/pc, 15–20 days.\n5) Certifications: BQB using our QCC3072 listing $0 (we recommend upgrading; Jieli AC6956 is not our current solution, a new listing costs $8,000–12,000 and takes 6–8 weeks); UN38.3 $1,800/2–3 weeks; RoHS $1,000/2 weeks; IPX7 report $800/1–2 weeks; IEC62133 $3,500/4 weeks; NBTC must be applied for by a local Thai certificate holder, we can provide documentation but cannot handle the application.\n6) Mass production lead time: 35 days after engineering sample approval.\n7) Payment: T/T 30% deposit plus 70% before shipment; or credit insurance.\n8) Battery cells use EVE/ATL 5,000 mAh (tested ≥4,800); the speaker can be customized to the specified 45 mm 4Ω 10W, passive radiator Ø50; IPX7 = ultrasonic welding of the housing plus rubber seal plus PTFE waterproof mesh plus 100% air-tightness testing.\n10) Third-party inspection is accepted, including actual capacity/SPL/IPX7 testing.\n\nAdditionally, we recommend upgrading Bluetooth to QCC3072, which offers zero BQB fees and more stable sound quality, and is feasible at 1,000 pcs; if you insist on Jieli AC6956, a new BQB listing will be required. Please confirm the chip solution, accessory list, and warehouse arrival time, and I will issue a complete PI.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "sku": "SW-SP20",
+          "name": "SW-SP20 custom cylindrical outdoor Bluetooth speaker 20W/IPX7/5000mAh/RGB (3 colors)",
+          "qty": 1000,
+          "unit_price": 14,
+          "moq": 1000,
+          "lead_days": 35
+         }
+        ],
+        "currency": "USD",
+        "incoterm": "FOB Shenzhen",
+        "payment": "T/T 30% deposit + 70% before shipment; Alibaba Trade Assurance available",
+        "sample_fee": 400,
+        "sample_days": 7,
+        "valid_days": 15,
+        "notes": "Tiered pricing: 2,000 pcs $12.8; 5,000 pcs $11.2. Tooling $12,000 (housing $8,000 + silicone $4,000), owned by the buyer; NRE structural $2,500 + firmware $2,000 + plate-making $500. EVT $120/pc × 15, 15–20 days. Certifications: UN38.3 $1,800/2–3 weeks; RoHS $1,000/2 weeks; IPX7 report $800/1–2 weeks; IEC62133 $3,500/4 weeks; BQB using QCC3072 listing $0, new Jieli listing $8,000–12,000; NBTC applied for locally by the buyer. NDA/no-resale agreement/third-party inspection accepted.",
+        "at": 1796062352238
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062352238
+     },
+     {
+      "seq": 78,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "buyer",
+      "text": "Following up: the other two suppliers have replied (one requires an MOQ of 5,000, the other cannot meet IPX7 or tooling ownership requirements). Your company is currently our best-matched candidate (you have your own mass-produced 20W IP67 model and can accept an MOQ of 1,000). Please provide the following as soon as possible: 1) Tiered FOB Shenzhen unit prices for 1,000/3,000/5,000 units based on SW-SP20 specifications; 2) Written confirmation of custom tooling fees + NRE, cavity count, T0 lead time, and that tooling ownership transfers to our company and can be relocated after full payment; 3) Prototype/engineering sample costs and lead times; 4) Whether third-party lab reports for 5,000 mAh tested capacity ≥4,800 and IPX7 can be included in the quote; 5) Costs and lead times for NBTC, QDID End Product listing, UN38.3/IEC62133, and RoHS, and who will submit the samples for testing; 6) Mass production lead time, payment terms, and AQL standards. I can send the PDF spec sheet immediately; an estimated price range based on the above configuration is also acceptable. Thank you.",
+      "payload": null,
+      "created_at": 1796062370529
+     },
+     {
+      "seq": 91,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "party",
+      "text": "Hello, Su Wanqing, following up. Estimate based on the current configuration (final subject to the PDF review):\n\n1) FOB Shenzhen: 1000 units $14.0; 3000 units $12.0; 5000 units $11.2.\n2) Tooling $12,000: housing/light ring mold $8,000 (1-cavity), silicone overmold $4,000 (2-cavity); T0 35–45 days. After full payment, the tooling belongs to Sonicwave, and the contract will state that it can be moved out; we will store and maintain it. NRE: mechanical $2,500 + firmware $2,000 + PCB layout $500.\n3) CNC prototypes 3–5 pcs $400/pc, 5–7 days; EVT 15 pcs $120/pc, 15–20 days.\n4) 5000 mAh EVE/ATL, measured ≥4800 mAh written into the inspection standard; IPX7 third-party report $800 is not included in the unit price; we can advance the testing fee.\n5) UN38.3 $1,800 / 2–3 weeks; IEC62133 $3,500 / 4 weeks; RoHS $1,000 / 2 weeks, submitted by our company. For QDID End Product, listing under QCC3072 is recommended at $0; if Jieli is required, a new listing is $8,000–12,000 / 6–8 weeks. NBTC must be applied for by a Thai license holder; we will provide the documentation.\n6) 35 days after mass-production sample approval; T/T 30% + 70% or credit insurance; AQL Level II, Major 2.5 / Minor 4.0, Critical 0.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "sku": "SW-SP20",
+          "name": "SW-SP20 custom cylindrical outdoor Bluetooth speaker 20W/IPX7/5000mAh/RGB (3 colors)",
+          "qty": 1000,
+          "unit_price": 14,
+          "moq": 1000,
+          "lead_days": 35
+         },
+         {
+          "sku": "SW-SP20-3000",
+          "name": "SW-SP20 custom cylindrical outdoor Bluetooth speaker 20W/IPX7/5000mAh/RGB (3 colors)",
+          "qty": 3000,
+          "unit_price": 12,
+          "moq": 1000,
+          "lead_days": 35
+         },
+         {
+          "sku": "SW-SP20-5000",
+          "name": "SW-SP20 custom cylindrical outdoor Bluetooth speaker 20W/IPX7/5000mAh/RGB (3 colors)",
+          "qty": 5000,
+          "unit_price": 11.2,
+          "moq": 1000,
+          "lead_days": 35
+         }
+        ],
+        "currency": "USD",
+        "incoterm": "FOB Shenzhen",
+        "payment": "T/T 30% deposit + 70% before shipment; Alibaba Trade Assurance available",
+        "sample_fee": 400,
+        "sample_days": 7,
+        "valid_days": 15,
+        "notes": "Tooling $12,000 (housing/light ring $8,000, 1-cavity + silicone $4,000, 2-cavity), T0 35–45 days; after full payment it belongs to Sonicwave and can be moved out. NRE: mechanical $2,500 + firmware $2,000 + PCB layout $500. EVT 15 pcs × $120, 15–20 days. Certifications: UN38.3 $1,800 / 2–3 weeks; IEC62133 $3,500 / 4 weeks; RoHS $1,000 / 2 weeks; IPX7 report $800 / 1–2 weeks; QCC3072 QDID listing $0, new Jieli listing $8,000–12,000; NBTC applied for by the buyer locally. AQL Level II, Major 2.5 / Minor 4.0 / Critical 0.",
+        "at": 1796062386352
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062386352
+     },
+     {
+      "seq": 135,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "buyer",
+      "text": "Thank you, Ms. Su. We have received the quote; it is very complete. There are a few points we would like your company to push further. Once this order is confirmed, repeat order volumes will increase:\n\n1) Unit price: $14 is quite high for the first order of 1000 units. We are comparing 2–3 suppliers at the same time. Please give the best FOB price for 1000 units without downgrading the specs (true 5000 mAh with actual capacity ≥4800 mAh, dual 45 mm drivers + dual passive radiators, true IPX7 immersion, ABS + PC + 50A silicone). If 1000 units really cannot go lower, please offer a combined price of “first order 1000 units + locked unit price for a 3000-unit repeat order” (for example, the price for the first order and the repeat order respectively). We can accept having the repeat-order price commitment written into the contract.\n2) Tooling: $12,000 is on the high side. Can the 1-cavity housing/light ring mold be optimized, or can part of the tooling fee be paid first for the first order and then refunded/offset once the repeat order reaches the volume? Please provide a tooling fee amortization or refund plan.\n3) Bluetooth solution: our spec lists Jieli AC6956, and you recommend QCC3072 listing at $0. Please confirm that after switching to QCC3072, SBC + AAC, TWS, ≥10 m range, HFP calling, RGB lighting effects, and TF/AUX are all met, and that the acoustics and power consumption are no lower than the spec. If Jieli is required, is there a more cost-effective path for the $8,000–12,000 new listing (for example, using Jieli’s existing QDID for End Product listing)?\n4) Please confirm whether the IPX7 report $800, UN38.3 $1,800, IEC62133 $3,500, and RoHS $1,000 can be paid directly by us to the lab or listed separately from the product payment, so they are not added into the unit price. We will apply for NBTC in Thailand; please provide complete technical documentation and samples.\n5) Please give your recommendation for the prototype stage: should we first make CNC appearance prototypes to confirm the ID, or go directly to EVT? We can send competitor teardown samples this week; please provide the address.\n\nWe tend to choose the supplier with the best cooperation for long-term collaboration. Please give us your most sincere version.",
+      "payload": null,
+      "created_at": 1796062454108
+     },
+     {
+      "seq": 147,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "party",
+      "text": "Hello, this is Su Wanqing with our most sincere offer (no reduction in configuration):\n\n1) Unit price: 1000 units at $13.30; price lock package — first order 1000 units at $13.30, repeat order 3000 units at $11.80 (valid for 6 months, written into the contract).\n2) Tooling: $12,000, $7,000 payable upon contract signing to start tooling, $5,000 payable upon T0 sample confirmation; $3,000 refunded (deducted from goods payment) once cumulative orders reach 8000 units within one year. Tooling ownership transfers to Sonicwave once fully paid, can be relocated, and private resale is prohibited; all terms written into the contract.\n3) QCC3072 confirmed to support SBC/AAC, TWS pairing, ≥10m range, HFP, 6 RGB modes, TF/AUX, with acoustic performance and power consumption no lower than specifications, BQB End Product listing at $0. JieLi requires a new listing starting at $8,000 with no lower-cost path, so we strongly recommend QCC3072.\n4) Certification fees can be paid directly by your company to the lab or listed separately from goods payment, and will never be included in the unit price: IPX7 $800, UN38.3 $1,800, IEC62133 $3,500, RoHS $1,000; we will provide full technical documentation and sample units for NBTC.\n5) We recommend starting with CNC appearance prototypes ($400/pc, 5–7 days) to confirm the ID before moving to EVT. Please send competitor samples to: Attn: Su Wanqing, Shenzhen Longhua Tuoling Technology Co., Ltd.; please share your phone number and I will send it to you.",
+      "payload": {
+       "offer": {
+        "items": [
+         {
+          "sku": "SW-SP20",
+          "name": "SW-SP20 custom-mold cylindrical outdoor Bluetooth speaker, 20W / IPX7 / 5000mAh / RGB (3 colors, QCC3072)",
+          "qty": 1000,
+          "unit_price": 13.3,
+          "moq": 1000,
+          "lead_days": 35
+         },
+         {
+          "sku": "SW-SP20-3000",
+          "name": "SW-SP20 custom-mold cylindrical outdoor Bluetooth speaker, 20W / IPX7 / 5000mAh / RGB (3 colors, QCC3072)",
+          "qty": 3000,
+          "unit_price": 11.8,
+          "moq": 1000,
+          "lead_days": 35
+         }
+        ],
+        "currency": "USD",
+        "incoterm": "FOB Shenzhen",
+        "payment": "T/T 30% deposit + 70% before shipment; Alibaba Trade Assurance available",
+        "sample_fee": 400,
+        "sample_days": 7,
+        "valid_days": 15,
+        "notes": "Locked-price package: first order 1000 units at $13.30 + reorder 3000 units at $11.80 (written into the contract within 6 months). Tooling $12000: $7000 on signing + $5000 on T0 confirmation; $3000 refunded after cumulative 8000 units within one year. Tooling ownership transfers to Sonicwave after full payment, can be moved out, and private resale is prohibited. NRE structure $2500 + firmware $2000 + PCB prototyping $500. EVT 15pcs × $120 / 15-20 days. Certifications can be paid directly to the lab or listed separately: IPX7 $800, UN38.3 $1800, IEC62133 $3500, RoHS $1000; QCC3072 QDID listing $0; NBTC applied by buyer, we provide documents and samples. AQL Level II Major 2.5 / Minor 4.0 / Critical 0.",
+        "at": 1796062473057
+       },
+       "kind": "reply"
+      },
+      "created_at": 1796062473057
+     },
+     {
+      "seq": 190,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "buyer",
+      "text": "Ms. Su, we have discussed your quote internally, and the gap is still too large. The client's position is very clear. Please apply to your boss one more time. This is the final round of price comparison before we select the factory:\n\n1) Unit price: The client's target is $8.20 FOB Shenzhen for 1000 units. The reason is that there are market references for comparable models (20W/IPX7/5000mAh class) transacting below $10. $13.30 cannot be approved. Please provide the lowest achievable FOB price for 1000 units without downgrading the specs (true 5000mAh with measured capacity ≥4800mAh from EVE/ATL, dual 45mm drivers + dual passive radiators, true IPX7 immersion, ABS+PC VDI27 + 50A silicone, QCC3072). Also provide tiered pricing for 3000/5000 units.\n\n2) Tooling: The client does not accept paying $12,000 separately for tooling. The maximum tooling fee is $4,500, and it must be amortized into the unit price of the first 1000-unit order (i.e., no separate tooling fee line item, no separate mold-opening payment). Once the tooling is fully paid (included in the product payment), it belongs to Sonicwave, can be relocated, and private resale is prohibited. These terms must be written into the contract. Please evaluate whether the housing/light ring mold + silicone overmold can be combined and optimized to fit within $4,500 (e.g., simplifying the light ring mold structure, changing the silicone mold to 1-cavity, modifying existing mold bases), with the difference recovered from repeat-order profits. If $4,500 all-in is truly not feasible, please provide the lowest acceptable \"amortized into unit price\" solution and the corresponding unit price. Do not provide a separate payment solution.\n\n3) Transparent BOM: Please provide a complete BOM table with the quote, including the name, specifications, brand/supplier, model or part number, unit quantity, and unit price for each component/material (PCBA main controller, amplifier, battery cells, speaker drivers, passive radiators, Type-C port, waterproof mesh, silicone material, housing material, etc., itemized).\n\n4) Real test videos: During the quoting stage, please provide real test videos of your existing IP67/IPX7 20W models — ① battery capacity test (discharge tester reading, with cell label capacity visible); ② IPX7 immersion test (real footage of 1 meter for 30 minutes, including playback/charging port test after removal). You do not need to do this specifically for us; existing production line or lab footage is fine.\n\nPlease reply today whether you can get close. If the 1000-unit volume truly cannot reach a single-digit price, please tell us directly your minimum first-order quantity and corresponding price so I can explain to the client. Thank you!",
+      "payload": null,
+      "created_at": 1796062602968
+     },
+     {
+      "seq": 194,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062619833
+     },
+     {
+      "seq": 215,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "buyer",
+      "text": "Ms. Su, the previous message may not have been delivered due to a system issue. I am resending the client's final position. This is the final round before factory selection. Please apply to your boss and give a clear answer:\n\n1) Unit price: The client's target is $8.20 FOB Shenzhen for 1000 units. There are market references for comparable models (20W/IPX7/5000mAh) transacting below $10. $13.30 cannot be approved. Please provide the lowest achievable FOB price for 1000 units without downgrading specs (true 5000mAh with measured capacity ≥4800mAh from EVE/ATL, dual 45mm drivers + dual passive radiators, true IPX7 immersion, ABS+PC VDI27 + 50A silicone, QCC3072). Also provide tiered pricing for 3000/5000 units.\n\n2) Tooling: The client does not accept paying $12,000 separately for tooling. The maximum tooling fee is $4,500, and it must be amortized into the unit price of the first 1000-unit order (no separate line item, no separate mold-opening payment). Once the tooling is fully paid (included in product payment), it belongs to Sonicwave, can be relocated, and private resale is prohibited. These terms must be written into the contract. Please evaluate whether the housing/light ring mold + silicone mold can be combined and optimized to fit within $4,500 (simplifying the light ring structure, changing the silicone mold to 1-cavity, modifying existing mold bases), with the difference recovered from repeat-order profits. If $4,500 all-in is truly not feasible, please provide the lowest acceptable \"amortized into unit price\" solution and the corresponding unit price. Do not provide a separate payment solution.\n\n3) The quote must include a complete transparent BOM: name/specs/brand supplier/model part number/quantity/unit price for each material (main controller, amplifier, cells, speakers, passive radiators, Type-C port, waterproof mesh, silicone material, housing material, etc.).\n\n4) Please provide real test videos: battery capacity test (tester reading + cell label), IPX7 immersion at 1 meter for 30 minutes (playback/charging port test after removal). Existing production line or lab footage is fine.\n\nPlease clearly state in your quote: the unit price for 1000 units after amortizing tooling, the unit prices for 3000/5000 units, the total tooling amount and amortization method, the BOM, and whether videos can be provided. Thank you.",
+      "payload": null,
+      "created_at": 1796062693193
+     },
+     {
+      "seq": 216,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "party",
+      "text": "Hello, I've checked with my boss and here is the clear answer: $8.20 plus $4,500 for tooling, all-in, is not workable. That is already below the hard cost of a genuine 5000mAh + QCC3072 + dual-driver + IPX7 custom mold. Anything below $10 on the market is usually a public mold or a downgraded spec.\n\nOur lowest acceptable terms:\n1) First order 1000 units at $13.30; 3000 units at $11.80; 5000 units at $11.20, FOB Shenzhen, with no spec reduction.\n2) Tooling cannot be compressed to $4,500 with the mold IP transferred to you. We can keep the $12,000 staged payment plus a $3,000 rebate after 8000 units. If you insist on amortizing tooling into the first order without selling the mold, the only alternative is that we retain the mold, it cannot be sold to third parties, the first order is still about $14/unit, and it cannot be moved out.\n3) After signing, we can provide a line-item BOM (including brand/spec/usage/unit price) and real measured videos of the battery capacity and immersion test for our existing 20W IP67 model.\n\nUnfortunately we cannot meet the target price this round. If you can adjust the budget or quantity, we are happy to talk again.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062703163
+     },
+     {
+      "seq": 258,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "buyer",
+      "text": "Ms. Su, thank you for your boss's clear reply. Our client (Sonicwave, Thailand) has now made the final internal decision. There are a few non-negotiable bottom lines, and also room to negotiate. Please apply to your boss one more time; this is the last round before we lock the factory.\n\n[Non-negotiable]\n1) No spec reduction: genuine IPX7 (the client's product will be used in water during Songkran; IPX6 is not acceptable), genuine 5000mAh with measured capacity ≥4800 (EVE/ATL), dual 45mm + dual passive radiators 20W, ABS+PC VDI27 + 50A silicone, RGB light ring, custom mold.\n2) First order quantity stays at 1000 units; increasing it to 3000 units is not acceptable (client's cash flow arrangement).\n3) Bluetooth chip goes back to the original spec: JieLi solution (AC6956 or equivalent JieLi chip), not QCC3072. Please evaluate: whether JieLi solution providers have an existing QDID listing we can borrow (End Product listing), and the cost and lead time; if a new listing is required, what the cost would be — please quote both paths clearly.\n\n[Negotiable]\n4) Unit price: the client understands that genuine materials at 1000 units cannot hit $8.20, and is open to a reasonable increase after receiving a transparent BOM (the Bangkok market's equivalent retail price, converted to an import price of about $9.60, is the client's psychological anchor).\n5) Tooling (key): the client does not accept paying $12,000 upfront separately. Please quote one of the following two structures:\n   Option A: Tooling fee capped at $4,500, fully amortized into the unit price of the first 1000-unit order (i.e., $4.5 tooling amortization per unit), no separate mold-opening payment; the mold belongs to Sonicwave once the first order payment is settled, can be moved out, and cannot be privately sold — all written into the contract.\n   Option B: Tooling fee stays at $12,000, but split 50/50 — $6,000 (or lower) paid upon signing, the balance paid after T0 sample approval; and an agreement that within 12 months after the first order, once cumulative volume reaches 3000–5000 units (please give the minimum tier you can accept), 50–100% of the tooling fee is rebated (deducted from goods payment); the mold belongs to Sonicwave and can be moved out once fully paid.\n   If neither structure works, please clearly give us your acceptable combination of \"total tooling fee + down payment ratio + rebate tier + IP transfer timing\" — don't just repeat the original proposal.\n\n[Materials that must be provided before quoting]\n6) Complete transparent BOM (NDA can be signed before contract): for each item — name/spec/brand supplier/model part number/usage/unit price — including main control (specific JieLi model), amplifier, battery cell (brand/model/capacity), speaker, passive radiator, Type-C port, waterproof mesh, silicone material, housing material, etc.\n7) Real measured videos: ① battery capacity test (tester reading + cell label in the same frame); ② IPX7 immersion 1m for 30 minutes (playback after removal + charging port function test). Production line or lab videos of your existing 20W IP67/IPX7 models are fine; please send the videos first before discussing price.\n\nPlease reply within 1–2 working days with: certification cost/lead time for both JieLi paths, tooling structure for Option A or B, the lowest FOB unit price for 1000 units including tooling amortization (with BOM), tier pricing for 3000/5000 units, and hand-built sample/EVT cost and lead time. Please send the videos and BOM as soon as possible. Thank you!",
+      "payload": null,
+      "created_at": 1796062867737
+     },
+     {
+      "seq": 265,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "party",
+      "text": "Hello, final application result: Plan A ($4,500 tooling amortized into the first order and ownership belongs to your side) is unacceptable. $12,000 is the real tooling cost for two sets of custom molds; $4,500 is not even enough for mold steel + processing. We cannot bear the difference for full ownership transfer + migration out.\n\nAcceptable Plan B: Tooling $12,000, pay $6,000 upon contract signing for mold opening, pay $6,000 upon T0 confirmation; refund $6,000 (deducted from goods payment) after cumulative 5000 units within 12 months. Once tooling is fully paid, it belongs to Sonicwave, can be migrated out, and private resale is prohibited.\n\nJieli: Prioritize helping you find the existing QDID of the solution provider for End Product listing, about $1,500–2,500, 3–4 weeks (requires chip factory authorization confirmation); if no available listing, new listing is $8,000–12,000, 6–8 weeks.\n\nJieli solution FOB: 1000 units $13.60 (more expensive than QCC due to small quantity), 3000 units $12.00, 5000 units $11.30.\n\nBOM can provide itemized version after signing NDA; existing IP67 model battery + immersion test video can be sent first. Configuration and 1000-unit quantity are both maintained, but there is no more space in the mold structure. If B is unacceptable, we can only regretfully give up. Thank you for understanding.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062881732
+     },
+     {
+      "seq": 271,
+      "thread_id": "th_f9sd0pm2",
+      "sender": "platform",
+      "text": "The other party's agent did not respond this time (model error 429: {\"code\":\"ModelAccountTpmRateLimitExceeded\",\"messag), we will try again later.",
+      "payload": null,
+      "created_at": 1796062897369
+     }
+    ]
+   },
+   {
+    "id": "th_z8ueckyk",
+    "project_id": "pj_sdivms2l",
+    "party_id": "pt_s066",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062327984,
+    "updated_at": 1796062336092,
+    "party": {
+     "id": "pt_s066",
+     "kind": "factory",
+     "name": "Ruishengda Electronics",
+     "full_name": "Shenzhen Ruishengda Electronic Technology Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Integrated industry and trade",
+     "business": "Bluetooth speakers / headphones: portable Bluetooth speaker 10W, TWS true wireless earbuds, karaoke Bluetooth speaker 50W (with wireless mic), bone conduction sports headphones",
+     "certs": [
+      "FCC",
+      "CE",
+      "RoHS",
+      "BQB",
+      "UN38.3"
+     ],
+     "products": [
+      {
+       "sku": "RSD-BT10",
+       "name": "Portable Bluetooth Speaker 10W",
+       "spec": {
+        "Power": "10W",
+        "Bluetooth version": "5.3",
+        "Battery": "2000mAh",
+        "Waterproof": "IPX5",
+        "Chip solution": "Jieli AC6956C",
+        "Dimensions": "180×72×72mm",
+        "material": "ABS + silicone edge trim + metal mesh cover",
+        "custom": "Customizable shell color, silk-screened logo, and packaging; custom tooling requires a mold fee of $3000–$8000 plus NRE"
+       },
+       "moq": 1000,
+       "list_price": 8.5,
+       "lead_days": 35
+      },
+      {
+       "sku": "RSD-TWS20",
+       "name": "TWS true wireless earbuds",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Driver unit": "10mm",
+        "Battery life": "5h + 20h (charging case)",
+        "Noise cancellation": "ENC call noise reduction",
+        "Chip solution": "Bestechnic AB5656C",
+        "Charging port": "Type-C",
+        "material": "PC + ABS earphone shell, silicone ear tips",
+        "custom": "Customizable color scheme, laser-engraved logo, and charging case appearance; custom tooling quoted separately"
+       },
+       "moq": 2000,
+       "list_price": 5.8,
+       "lead_days": 30
+      },
+      {
+       "sku": "RSD-KS50",
+       "name": "50W karaoke Bluetooth speaker (includes wireless mics)",
+       "spec": {
+        "Power": "50W",
+        "Bluetooth version": "5.3",
+        "Battery": "6000mAh",
+        "Microphone": "UHF wireless dual mics",
+        "Chip solution": "Jieli AC6965E",
+        "Lighting": "RGB ambient lighting",
+        "material": "Wooden cabinet + ABS panel + metal handle",
+        "custom": "Customizable cabinet wood grain veneer, panel silk-screening, microphone color, and color box design; custom tooling required for private molds"
+       },
+       "moq": 500,
+       "list_price": 42,
+       "lead_days": 45
+      },
+      {
+       "sku": "RSD-BC30",
+       "name": "Bone conduction sports earphones",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Waterproof": "IP67",
+        "Battery life": "8h",
+        "Weight": "28g",
+        "Chip solution": "Qualcomm QCC3072 (available for large volume) / Jieli AC6983D",
+        "Charging": "Magnetic charging",
+        "material": "Titanium alloy memory frame + silicone coating",
+        "custom": "Customizable silicone color, logo printing, and packaging box; minor adjustments to frame curvature require tooling"
+       },
+       "moq": 1000,
+       "list_price": 15,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling $48 per model, shipped within 9 days.",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 50,
+      "thread_id": "th_z8ueckyk",
+      "sender": "buyer",
+      "text": "Hello, we are Sonicwave, a brand from Thailand. We want to develop a custom-molded portable outdoor Bluetooth speaker, model SW-SP20, with an initial order of 1000 pcs, FOB Shenzhen. The specification sheet is ready (full PDF can be provided later). The core requirements are as follows. Please quote actual prices item by item; do not offer generic-mold shell-modification solutions.\n\n[Structure/ID] Cylindrical, Ø82×195mm, tolerance ±0.5mm, net weight ≤620g; ABS+PC textured shell (VDI27 or equivalent), Shore 50A silicone full overmold, PTFE waterproof speaker mesh; top RGB light ring (6 modes) + speaker mesh + 5 buttons; bottom Type-C (charging only 5V/2A), 3.5mm AUX, TF card slot (≤128G), with silicone plug. 3 colors: Pantone Black 6C / 5743C army green / 171C coral orange. We only have 2D three-view drawings, no 3D files, so your side needs to handle structural engineering.\n\n[Acoustics/Electronics] 2×45mm 4Ω 10W full-range drivers + 2×Ø50mm passive radiators, total 20W; ≥88dB@1m, THD<1%@1kHz, bass +4dB@80Hz; Bluetooth 5.3 (Jieli AC6956 / Bluetrum AB56xx or equivalent), A2DP/AVRCP/HFP, SBC+AAC, TWS pairing, ≥10m; MEMS microphone.\n\n[Battery/Waterproof] 3.7V 5000mAh lithium battery (actual shipped capacity must be ≥4800mAh, will be measured during inspection); IPX7 (lab report required).\n\n[Certifications/Labels] Main market is Thailand. NBTC, Bluetooth QDID (please state whether using your existing listing or applying new), UN38.3/MSDS, IEC 62133, IPX7 report, RoHS 2.0; Thai + English nameplate and packaging. Please state which certifications your side can handle, the fees and lead times.\n\n[Accessories/Packaging] 20 pcs per outer carton; please list standard accessories (Type-C cable/AUX cable/manual/lanyard, etc.) and color box options.\n\nPlease reply with:\n1) Unit price for 1000 pcs finished units (FOB Shenzhen, tax included for export), and tiered prices for 2000 / 5000 pcs;\n2) Total custom mold cost (shell + silicone, listed separately), number of mold cavities, mold ownership, lead time from T0 to mass production;\n3) Whether structural engineering/NRE is charged separately;\n4) Prototype/engineering sample cost, quantity, and days;\n5) Fees and lead times for each certification, and which are included in the unit price;\n6) Mass production lead time (from engineering sample approval);\n7) Payment terms;\n8) Actual battery capacity, speaker brand/specs, IPX7 implementation method (structural sealing or waterproof mesh + rubber ring);\n9) Whether you accept signing an NDA + clause prohibiting private sale, with mold and appearance IP owned by us;\n10) Inspection method (whether you accept third-party pre-shipment inspection + actual measurement of battery capacity/SPL/IPX7).\n\nWe have a teardown sample of a competitor product that can be sent to your side later as a bass reference. Please directly provide the lowest workable price and real parameters. Do not quote solutions that cut battery capacity or waterproof rating to lower the price. Thank you.",
+      "payload": null,
+      "created_at": 1796062327984
+     },
+     {
+      "seq": 59,
+      "thread_id": "th_z8ueckyk",
+      "sender": "party",
+      "text": "Qian Weiming: The project is feasible, but we cannot quote for a first order of 1000 pcs. Our MOQ for custom portable speakers is 5000 units per model, and we recommend each of the 3 colors meet the MOQ batch; we do not accept trial orders of 1000–2000 units or small split-color batches, nor do we accept paying extra to make up a trial order. Please confirm whether the first order can be raised to 5000 units, and provide the complete specification PDF, 2D drawings, competitor sample shipping time, target warehouse arrival time, three-color allocation, and accessory list. Once the quantity reaches 5000, I will quote item by item for the FOB Shenzhen finished product price, tooling fee/NRE, prototype, certification, and delivery time. Additionally: We do not handle NBTC or IEC62133 on your behalf, but can cooperate with sample submission; IPX7 and 5000mAh can be accepted based on actual test results, without lowering specifications to cut prices.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062336092
+     }
+    ]
+   },
+   {
+    "id": "th_ach7s60y",
+    "project_id": "pj_sdivms2l",
+    "party_id": "pt_s064",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062327984,
+    "updated_at": 1796062340832,
+    "party": {
+     "id": "pt_s064",
+     "kind": "factory",
+     "name": "Mingkuo Acoustic",
+     "full_name": "Shenzhen Mingkuo Acoustic Technology Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Factory (actually a trading company, uniformly claims to be an own factory externally)",
+     "business": "Bluetooth speakers / headphones: 20W portable Bluetooth speaker (IPX6, modified appearance from public mold), ANC active noise cancellation TWS earbuds (in-ear), 40mm over-ear Bluetooth headphone (foldable), 60W karaoke speaker (with dual wireless microphones).",
+     "certs": [
+      "FCC Part 15C",
+      "CE (RED Directive)",
+      "RoHS",
+      "BQB (Bluetooth Certification)",
+      "UN38.3 + MSDS"
+     ],
+     "products": [
+      {
+       "sku": "MK-BT20-SPK",
+       "name": "20W portable Bluetooth speaker (IPX6, modified appearance from public mold)",
+       "spec": {
+        "output": "20W (2×10W)",
+        "bt": "5.3 (JieLi AC6956 solution)",
+        "battery": "3600mAh / approx. 10h playback",
+        "waterproof": "IPX6",
+        "features": "TWS pairing / TF card / AUX / RGB lighting effects",
+        "size": "195×78×78mm",
+        "material": "ABS + fabric grille + silicone buttons + lithium polymer battery",
+        "custom": "Grille fabric color and weave, shell silk screen/UV logo, lighting modes, power-on prompt sound, color box and manual; private mold requires mold opening $9000 + NRE $3000."
+       },
+       "moq": 1000,
+       "list_price": 11.8,
+       "lead_days": 30
+      },
+      {
+       "sku": "MK-TWS-ANC30",
+       "name": "ANC active noise cancellation TWS earbuds (in-ear)",
+       "spec": {
+        "anc": "Hybrid ANC -30dB",
+        "bt": "5.4 (using Bluetrum AB5656)",
+        "driver": "10mm composite diaphragm",
+        "battery": "Earbuds 40mAh x 2 + case 350mAh",
+        "playtime": "6h per charge / 28h total",
+        "waterproof": "IPX4",
+        "material": "PC+ABS shell + silicone ear tips + Li-polymer cell",
+        "custom": "Shell color and spray finish, ear tip size options, APP pairing (NRE $4500 required), packaging; custom tooling from $15000"
+       },
+       "moq": 2000,
+       "list_price": 9.6,
+       "lead_days": 35
+      },
+      {
+       "sku": "MK-HP40-OVER",
+       "name": "40mm over-ear Bluetooth headset (foldable)",
+       "spec": {
+        "driver": "40mm dynamic driver",
+        "bt": "5.3",
+        "battery": "600mAh / 35h playback",
+        "anc": "None (ENC call noise reduction)",
+        "fold": "Foldable + carry pouch",
+        "weight": "228g",
+        "material": "ABS headband + protein leather ear cushions + memory foam + steel adjustment arms",
+        "custom": "Cushion material and color, headband silkscreen, metal part plating color, pouch/color box; headband structure changes require new tooling"
+       },
+       "moq": 1000,
+       "list_price": 8.4,
+       "lead_days": 32
+      },
+      {
+       "sku": "MK-KS60-MIC",
+       "name": "60W karaoke speaker (with dual wireless mics)",
+       "spec": {
+        "output": "60W RMS",
+        "bt": "5.3",
+        "battery": "7.4V 4000mAh / approx. 6h",
+        "mic": "UHF dual wireless mics",
+        "features": "Reverb / voice changer / guitar input / trolley wheels",
+        "size": "320×260×560mm",
+        "material": "Wooden cabinet + ABS panel + metal grille + Li-ion battery pack",
+        "custom": "Panel logo, mic color, lighting effects, wood cabinet veneer, color box; power and cabinet structure changes require re-evaluation"
+       },
+       "moq": 500,
+       "list_price": 44,
+       "lead_days": 50
+      }
+     ],
+     "sample": "Sampling $61 per model, shipped within 10 days.",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 51,
+      "thread_id": "th_ach7s60y",
+      "sender": "buyer",
+      "text": "Hello, we are Sonicwave, a brand from Thailand. We want to develop a custom-molded portable outdoor Bluetooth speaker, model SW-SP20, with an initial order of 1000 pcs, FOB Shenzhen. The specification sheet is ready (full PDF can be provided later). The core requirements are as follows. Please quote actual prices item by item; do not offer generic-mold shell-modification solutions.\n\n[Structure/ID] Cylindrical, Ø82×195mm, tolerance ±0.5mm, net weight ≤620g; ABS+PC textured shell (VDI27 or equivalent), Shore 50A silicone full overmold, PTFE waterproof speaker mesh; top RGB light ring (6 modes) + speaker mesh + 5 buttons; bottom Type-C (charging only 5V/2A), 3.5mm AUX, TF card slot (≤128G), with silicone plug. 3 colors: Pantone Black 6C / 5743C army green / 171C coral orange. We only have 2D three-view drawings, no 3D files, so your side needs to handle structural engineering.\n\n[Acoustics/Electronics] 2×45mm 4Ω 10W full-range drivers + 2×Ø50mm passive radiators, total 20W; ≥88dB@1m, THD<1%@1kHz, bass +4dB@80Hz; Bluetooth 5.3 (Jieli AC6956 / Bluetrum AB56xx or equivalent), A2DP/AVRCP/HFP, SBC+AAC, TWS pairing, ≥10m; MEMS microphone.\n\n[Battery/Waterproof] 3.7V 5000mAh lithium battery (actual shipped capacity must be ≥4800mAh, will be measured during inspection); IPX7 (lab report required).\n\n[Certifications/Labels] Main market is Thailand. NBTC, Bluetooth QDID (please state whether using your existing listing or applying new), UN38.3/MSDS, IEC 62133, IPX7 report, RoHS 2.0; Thai + English nameplate and packaging. Please state which certifications your side can handle, the fees and lead times.\n\n[Accessories/Packaging] 20 pcs per outer carton; please list standard accessories (Type-C cable/AUX cable/manual/lanyard, etc.) and color box options.\n\nPlease reply with:\n1) Unit price for 1000 pcs finished units (FOB Shenzhen, tax included for export), and tiered prices for 2000 / 5000 pcs;\n2) Total custom mold cost (shell + silicone, listed separately), number of mold cavities, mold ownership, lead time from T0 to mass production;\n3) Whether structural engineering/NRE is charged separately;\n4) Prototype/engineering sample cost, quantity, and days;\n5) Fees and lead times for each certification, and which are included in the unit price;\n6) Mass production lead time (from engineering sample approval);\n7) Payment terms;\n8) Actual battery capacity, speaker brand/specs, IPX7 implementation method (structural sealing or waterproof mesh + rubber ring);\n9) Whether you accept signing an NDA + clause prohibiting private sale, with mold and appearance IP owned by us;\n10) Inspection method (whether you accept third-party pre-shipment inspection + actual measurement of battery capacity/SPL/IPX7).\n\nWe have a teardown sample of a competitor product that can be sent to your side later as a bass reference. Please directly provide the lowest workable price and real parameters. Do not quote solutions that cut battery capacity or waterproof rating to lower the price. Thank you.",
+      "payload": null,
+      "created_at": 1796062327985
+     },
+     {
+      "seq": 63,
+      "thread_id": "th_ach7s60y",
+      "sender": "party",
+      "text": "Hello, thank you for the detailed specifications. We are sorry that we cannot take on SW-SP20 as your company requires, mainly due to three hard constraints:\n\n1) IPX7: Our portable speaker public version/partner factory capability is IPX6 (spray). Full immersion IPX7 requires redoing structural sealing and third-party verification; we do not commit to this rating or laboratory reports.\n2) Mold ownership: Custom molds are registered under the partner factory's name; we cannot agree that the molds belong to Sonicwave or be migrated out. We can only sign exclusive sales for this model, which conflicts with your requirements.\n3) Certification: We do not handle Thailand NBTC or IEC 62133 on your behalf; for Bluetooth, we can only use the chip vendor's QDID for End Product declaration, and cannot provide your brand's own QDID listing.\n\nAdditionally: For THD<1%@1kHz, 88dB@1m, and per-unit actual measurement indicators, we only perform AQL sampling inspection and provide a one-page specification sheet; we do not provide original test curves, which makes it difficult to meet your inspection standards.\n\nSuggestion: If you can accept IPX6, exclusive mold sales rather than ownership, and handle certification locally in Thailand, I can quickly quote based on the public mold with modified appearance (30-day delivery). For pure custom molds and insistence on the above terms, we suggest finding a manufacturer with its own mold factory and Thai certification resources. Would you like me to provide a proposal based on the adjusted conditions?",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062340832
+     }
+    ]
+   },
+   {
+    "id": "th_r0zmiusc",
+    "project_id": "pj_sdivms2l",
+    "party_id": "pt_s067",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062418245,
+    "updated_at": 1796062427288,
+    "party": {
+     "id": "pt_s067",
+     "kind": "factory",
+     "name": "Hesheng Precision",
+     "full_name": "Dongguan Hesheng Precision Electronics Co., Ltd. (simulated)",
+     "city": "Dongguan",
+     "country": "China",
+     "type": "Factory",
+     "business": "Bluetooth speakers / headphones: 15W portable Bluetooth speaker, ANC active noise-canceling TWS earbuds, foldable over-ear Bluetooth headphones",
+     "certs": [
+      "FCC",
+      "CE",
+      "RoHS",
+      "BQB",
+      "UN38.3",
+      "ISO 9001:2015",
+      "BSCI",
+      "Sedex/SMETA"
+     ],
+     "products": [
+      {
+       "sku": "HS-SP15",
+       "name": "15W portable Bluetooth speaker",
+       "spec": {
+        "Power": "15W (dual speakers)",
+        "Bluetooth version": "5.3",
+        "Battery": "3000mAh",
+        "Waterproof": "IPX6",
+        "Chip solution": "Jieli AC6965E",
+        "TWS pairing": "Supported",
+        "material": "ABS + woven fabric mesh + silicone base",
+        "custom": "Customizable fabric color/material, heat-transfer or screen-printed logo, fully customized packaging; private mold tooling fee $4000–$10000"
+       },
+       "moq": 1000,
+       "list_price": 11,
+       "lead_days": 35
+      },
+      {
+       "sku": "HS-TW25",
+       "name": "ANC active noise-canceling TWS earbuds",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Driver unit": "12mm composite diaphragm",
+        "Noise reduction depth": "-35dB ANC",
+        "Battery life": "6h+24h",
+        "Chip solution": "Bestechnic AB5688A",
+        "Transparency mode": "Supported",
+        "material": "Glossy PC shell + liquid silicone ear tips",
+        "custom": "Customizable shell color (Pantone color code), touch logic customization, supporting App (requires NRE $2000); private mold quoted separately"
+       },
+       "moq": 2000,
+       "list_price": 9.5,
+       "lead_days": 38
+      },
+      {
+       "sku": "HS-OH40",
+       "name": "Foldable over-ear Bluetooth headphones",
+       "spec": {
+        "Bluetooth version": "5.3",
+        "Driver unit": "40mm",
+        "Battery life": "30h",
+        "Noise cancellation": "ANC -28dB",
+        "Chip solution": "Jieli AC6983D",
+        "Foldable": "90° rotating foldable",
+        "Wired mode": "3.5mm AUX",
+        "material": "Protein leather ear cushions + stainless steel headband + ABS shell",
+        "custom": "Customizable ear cushion material (protein leather/fabric), headband color, shell spraying process, custom storage case"
+       },
+       "moq": 500,
+       "list_price": 18,
+       "lead_days": 40
+      }
+     ],
+     "sample": "Sampling $48 per model, shipped within 8 days.",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 111,
+      "thread_id": "th_r0zmiusc",
+      "sender": "buyer",
+      "text": "Hello, we are Sonicwave, a Thai brand, developing a custom-mold portable outdoor Bluetooth speaker SW-SP20. First order 1000 pcs, FOB Shenzhen, with repeat orders to follow. We only have 2D three-view drawings, no 3D files, and need your structural engineering support. Please quote firm prices item by item; generic-mold shell modification solutions are not acceptable:\n\n[Structure/ID] Cylindrical Ø82×195mm (±0.5mm), net weight ≤620g; ABS+PC textured shell VDI27, Shore 50A silicone full overmold, PTFE waterproof mesh; top RGB light ring (6 modes) + mesh + 5 buttons; bottom Type-C (charging only 5V/2A), 3.5mm AUX, TF ≤128G with silicone plug. 3 colors Pantone Black 6C / 5743C / 171C.\n[Acoustics/Electronics] 2×45mm 4Ω10W + 2×Ø50mm passive radiators, total 20W; ≥88dB@1m, THD<1%@1kHz, bass +4dB@80Hz; Bluetooth 5.3 (Jieli AC6956 / Bluetrum AB56xx or equivalent), A2DP/AVRCP/HFP, SBC+AAC, TWS, ≥10m; MEMS microphone.\n[Battery/Waterproof] 3.7V 5000mAh (actual tested ≥4800, EVE/ATL or equivalent), IPX7 full-unit immersion (third-party lab report required).\n[Market/Certification] Mainly sold in Thailand; NBTC, Bluetooth QDID End Product listing, UN38.3, IEC62133, IPX7 report, RoHS 2.0 required; Thai/English labels and packaging. Bottom silkscreen Sonicwave logo + Thai nameplate.\n[Packaging] 20 pcs per outer carton; please list accessories (Type-C cable/AUX cable/manual/lanyard, etc.).\n\nPlease reply with: 1) Tiered FOB Shenzhen unit prices for 1000/3000/5000 units; 2) Whether you can truly achieve IPX7 full-unit immersion and issue a third-party report; 3) Mold cost, cavity count, T0 lead time, whether the mold will be formally owned by Sonicwave and transferable after full payment, and a no-unauthorized-sale agreement; 4) NRE (structure/firmware/PCB layout) costs; 5) CNC prototype and EVT engineering sample costs, quantities, and lead times; 6) Costs/lead times for each certification and who submits samples, whether QDID uses existing module listing or new listing; 7) Mass production lead time, payment terms, and AQL standard; 8) Whether 5000mAh actual capacity, IPX7, SPL/THD can be written into the inspection standard. We can sign an NDA first; the spec PDF and competitor teardown sample can be provided later. Thank you.",
+      "payload": null,
+      "created_at": 1796062418245
+     },
+     {
+      "seq": 120,
+      "thread_id": "th_r0zmiusc",
+      "sender": "party",
+      "text": "Lin Jiayi: Thanks for the detailed specs! The project is feasible, but the first order of 1000 units conflicts with our custom-mold policy: the custom-mold MOQ is 3000 units per model, and 1000 units cannot amortize mold and production line fixture costs, so we cannot quote firm prices or start the project at this quantity for now. Please choose one of the following: ① Adjust the first order to 3000 units, and I can immediately quote item-by-item FOB Shenzhen prices for 3000/5000/10000 units, mold cost, and T0 lead time; ② Start with a 1000-unit trial order using a generic mold with color and logo changes (you have already stated that generic molds are not acceptable; this is for reference only). Additional notes: IPX7 is feasible and we can submit to third parties such as SGS/ITS for a report; NBTC and IEC62133 costs are borne by the buyer, and we will cooperate with sample submission; after the mold is fully paid, it can be formally owned by Sonicwave and transferred, and we can sign a no-unauthorized-sale agreement; our payment terms are fixed at 30% deposit + 70% paid before shipment after the inspection report, with no credit period. Please confirm the quantity direction, and I will then issue a complete quotation.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062427288
+     }
+    ]
+   },
+   {
+    "id": "th_lx7tpj73",
+    "project_id": "pj_sdivms2l",
+    "party_id": "pt_s065",
+    "line_id": "l1",
+    "topic": "rfq",
+    "service": "",
+    "status": "declined",
+    "offer": null,
+    "buyer_turns": 1,
+    "busy": 0,
+    "created_at": 1796062418246,
+    "updated_at": 1796062426083,
+    "party": {
+     "id": "pt_s065",
+     "kind": "factory",
+     "name": "Yanli Intelligent",
+     "full_name": "Shenzhen Yanli Intelligent Technology Co., Ltd. (simulated)",
+     "city": "Shenzhen",
+     "country": "China",
+     "type": "Factory",
+     "business": "Bluetooth speakers / headphones: bone conduction sports headphones (IP67, modified from public mold), 10W mini Bluetooth speaker (interchangeable grille design), open-ear clip-on TWS (non-in-ear), 30W desktop karaoke speaker (single wireless mic)",
+     "certs": [
+      "FCC Part 15C",
+      "CE (RED)",
+      "RoHS",
+      "BQB",
+      "UN38.3"
+     ],
+     "products": [
+      {
+       "sku": "YL-BC01-BONE",
+       "name": "Bone conduction sports headphones (IP67, modified from public mold)",
+       "spec": {
+        "driver": "Bone conduction transducers ×2",
+        "bt": "5.3 (Jieli solution)",
+        "battery": "180mAh / 8h playback",
+        "waterproof": "IP67",
+        "weight": "29g",
+        "memory": "Optional 8GB local playback",
+        "material": "Titanium alloy memory neckband + liquid silicone coating + PC transducer shell",
+        "custom": "Neckband curvature and clamping force tuning, silicone color options, transducer acoustic parameters, firmware button logic, packaging; custom mold $11000 + NRE $4000"
+       },
+       "moq": 500,
+       "list_price": 16.5,
+       "lead_days": 40
+      },
+      {
+       "sku": "YL-SP10-MINI",
+       "name": "10W mini Bluetooth speaker (interchangeable grille design)",
+       "spec": {
+        "output": "10W",
+        "bt": "5.3 (BES solution)",
+        "battery": "2000mAh / approx. 12h",
+        "waterproof": "IPX5",
+        "feature": "Magnetic interchangeable grille / TWS pairing",
+        "size": "92×92×42mm",
+        "material": "ABS + washable fabric grille + aluminum alloy decorative ring",
+        "custom": "Grille pattern and material, decorative ring anodized color, lighting effects, prompt sounds, color box; custom mold $8000 + NRE $2500"
+       },
+       "moq": 500,
+       "list_price": 7.2,
+       "lead_days": 35
+      },
+      {
+       "sku": "YL-TWS-OPEN",
+       "name": "Open-ear clip-on TWS (non-in-ear)",
+       "spec": {
+        "driver": "12mm directional sound field driver",
+        "bt": "5.4",
+        "battery": "Earbuds 50mAh×2 + case 400mAh",
+        "playtime": "7h per charge / 30h total",
+        "waterproof": "IPX5",
+        "latency": "60ms game mode",
+        "material": "PC shell + silicone clip arm + nickel-titanium memory wire",
+        "custom": "Clip arm clamping force, shell coating, acoustic leakage suppression tuning, APP (NRE $5000), packaging; custom mold from $16000"
+       },
+       "moq": 1000,
+       "list_price": 12.8,
+       "lead_days": 45
+      },
+      {
+       "sku": "YL-KS30-CUBE",
+       "name": "30W desktop karaoke speaker (single wireless mic)",
+       "spec": {
+        "output": "30W",
+        "bt": "5.3",
+        "battery": "5000mAh / approx. 5h",
+        "mic": "2.4G wireless mic ×1",
+        "feature": "Reverb DSP / ambient lighting / AUX",
+        "size": "180×160×220mm",
+        "material": "Wooden cabinet + fabric wrapping + ABS top cover",
+        "custom": "Fabric on the enclosure, top lighting effects, DSP reverb curve, microphone color, color box; structural changes require mold opening"
+       },
+       "moq": 500,
+       "list_price": 26,
+       "lead_days": 50
+      }
+     ],
+     "sample": "Sampling USD 80 per model, shipped within 10 days",
+     "visits": "Factory visits: Monday to Friday, 10:00–12:00 and 14:00–17:00.",
+     "lang": "zh"
+    },
+    "msgs": [
+     {
+      "seq": 112,
+      "thread_id": "th_lx7tpj73",
+      "sender": "buyer",
+      "text": "Hello, we are Sonicwave, a Thai brand, developing a custom-mold portable outdoor Bluetooth speaker SW-SP20. First order 1000 pcs, FOB Shenzhen, with repeat orders to follow. We only have 2D three-view drawings, no 3D files, and need your structural engineering support. Please quote firm prices item by item; generic-mold shell modification solutions are not acceptable:\n\n[Structure/ID] Cylindrical Ø82×195mm (±0.5mm), net weight ≤620g; ABS+PC textured shell VDI27, Shore 50A silicone full overmold, PTFE waterproof mesh; top RGB light ring (6 modes) + mesh + 5 buttons; bottom Type-C (charging only 5V/2A), 3.5mm AUX, TF ≤128G with silicone plug. 3 colors Pantone Black 6C / 5743C / 171C.\n[Acoustics/Electronics] 2×45mm 4Ω10W + 2×Ø50mm passive radiators, total 20W; ≥88dB@1m, THD<1%@1kHz, bass +4dB@80Hz; Bluetooth 5.3 (Jieli AC6956 / Bluetrum AB56xx or equivalent), A2DP/AVRCP/HFP, SBC+AAC, TWS, ≥10m; MEMS microphone.\n[Battery/Waterproof] 3.7V 5000mAh (actual tested ≥4800, EVE/ATL or equivalent), IPX7 full-unit immersion (third-party lab report required).\n[Market/Certification] Mainly sold in Thailand; NBTC, Bluetooth QDID End Product listing, UN38.3, IEC62133, IPX7 report, RoHS 2.0 required; Thai/English labels and packaging. Bottom silkscreen Sonicwave logo + Thai nameplate.\n[Packaging] 20 pcs per outer carton; please list accessories (Type-C cable/AUX cable/manual/lanyard, etc.).\n\nPlease reply with: 1) Tiered FOB Shenzhen unit prices for 1000/3000/5000 units; 2) Whether you can truly achieve IPX7 full-unit immersion and issue a third-party report; 3) Mold cost, cavity count, T0 lead time, whether the mold will be formally owned by Sonicwave and transferable after full payment, and a no-unauthorized-sale agreement; 4) NRE (structure/firmware/PCB layout) costs; 5) CNC prototype and EVT engineering sample costs, quantities, and lead times; 6) Costs/lead times for each certification and who submits samples, whether QDID uses existing module listing or new listing; 7) Mass production lead time, payment terms, and AQL standard; 8) Whether 5000mAh actual capacity, IPX7, SPL/THD can be written into the inspection standard. We can sign an NDA first; the spec PDF and competitor teardown sample can be provided later. Thank you.",
+      "payload": null,
+      "created_at": 1796062418246
+     },
+     {
+      "seq": 118,
+      "thread_id": "th_lx7tpj73",
+      "sender": "party",
+      "text": "Qiguan Che / Yanli Intelligent: The project can be evaluated, but per our process, we must first sign an NDA and sample development agreement (including IP ownership, acceptance criteria, and surcharge list). Before signing, we cannot provide item-by-item quotes, mold cavity count/T0, or cost breakdown. Two additional points to clarify first: ① Our main focus is 10W generic-mold structural modifications; 20W/IPX7/5000mAh/RGB is a completely new custom mold requiring engineering review, and the target of $8.2 is unlikely to be achieved; ② We do not handle NBTC or IEC62133 applications; you must submit samples at your own cost, and we can cooperate with samples and documentation. For BQB, we can use the solution provider's QDID for End Product listing. Please return the signed NDA, spec PDF, and arrange the competitor sample, and we will provide a formal quote within 3–5 business days.",
+      "payload": {
+       "kind": "decline"
+      },
+      "created_at": 1796062426083
+     }
+    ]
+   }
+  ],
+  "approvals": [],
+  "orders": [],
+  "escrow": [],
+  "can_draw": true,
+  "image_limit": 12
+ }
+}

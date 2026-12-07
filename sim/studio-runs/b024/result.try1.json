@@ -1,0 +1,28 @@
+{
+ "id": "b024",
+ "form": "hardware",
+ "stage": "Idea",
+ "product": "MagSafe-compatible magnetic stand-integrated 5,000mAh portable charger",
+ "steps": [
+  {
+   "step": "render",
+   "error": "fetch failed",
+   "secs": 15
+  },
+  {
+   "step": "turnaround",
+   "error": "fetch failed",
+   "secs": 15
+  },
+  {
+   "step": "3d",
+   "error": "Can generate 3D if no images are available",
+   "secs": 0
+  },
+  {
+   "step": "spec",
+   "error": "fetch failed",
+   "secs": 15
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "b002",
+ "form": "soft",
+ "stage": "Idea",
+ "product": "Capsule collection — 3 styles: oversized linen-blend shirt, wide-leg trouser, midi wrap skirt",
+ "steps": [
+  {
+   "step": "flat",
+   "error": "Image generation failed: fetch failed",
+   "secs": 42
+  },
+  {
+   "step": "spec",
+   "error": "fetch failed",
+   "secs": 47
+  }
+ ]
+}

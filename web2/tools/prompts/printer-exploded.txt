@@ -1,0 +1,7 @@
+Create an exploded view of the object in the reference image.
+Use the same viewing angle, same lighting, and same hyper-realistic product photography texture; it must be the same object as the reference image, with the same colors and materials.
+Pull its main components evenly apart along a diagonal axis and arrange them floating, with clear spacing between parts so the shape and assembly relationship of each component is visible, while the overall arrangement preserves the original object’s contour and direction.
+Components include: metal frame, transparent side panels and front door, print bed, printhead assembly, XY motion assembly (guide rails, belts, stepper motors), mainboard and power supply, filament holder, and one spool of filament.
+Center the whole composition, occupying about 80% of the frame, with blank space around it; no component may touch the image edges; each component has a very faint, soft shadow beneath it.
+The background is a completely flat, uniform warm-white seamless backdrop in color #F2F0EB, with no glow, gradient, or vignetting.
+No text, numbers, leader lines, annotations, logos, or watermarks.

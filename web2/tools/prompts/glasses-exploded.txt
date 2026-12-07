@@ -1,0 +1,7 @@
+Create an exploded view product illustration of the object in the reference image.
+Same viewing angle, same lighting, same hyper-realistic product photography texture, and the same object with identical colors and materials as in the reference image.
+Pull its main components evenly apart along a diagonal axis, arranged in mid-air, with clear spacing between parts so each component’s shape and assembly relationship are visible, while the overall arrangement preserves the original object’s contour direction.
+Components include: front eyeglass frame, two lenses, small camera module, mainboard, batteries inside both temples, two miniature speakers, and hinges.
+Centered overall, occupying about 82% of the frame, with very faint soft shadows beneath each component.
+The background is a pure warm-white seamless backdrop, color #F2F0EB, uniform and consistent, with no texture, gradient, or vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

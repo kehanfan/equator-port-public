@@ -1,0 +1,7 @@
+Turn this object in the reference image into a product exploded view.
+Use the same three-quarter perspective, same lighting, and same hyper-realistic product photography quality; it must be the same object as in the reference image, with the same colors and materials.
+Pull its main components evenly apart along a diagonal axis and arrange them as if floating, with clear spacing between parts so the shape and assembly relationship of each component is visible, while the overall arrangement preserves the original object’s contour direction.
+The components include: top shell, main body frame, flight controller motherboard, four brushless motors, four propeller blades, four folding arms, intelligent battery, three-axis gimbal camera, and bottom shell.
+The whole assembly is centered and occupies about 80% of the frame, with a very faint soft shadow beneath each component.
+The background is a pure warm-white seamless background, color #F2F0EB, uniform and consistent, with no texture, no gradient, and no vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

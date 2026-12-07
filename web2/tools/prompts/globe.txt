@@ -1,0 +1,6 @@
+An equirectangular world map (longitude -180 to 180, latitude 90 to -90, aspect ratio 2:1), intended to be texture-mapped onto a 3D globe.
+Style: industrial designer’s hand-drawn pen line art, using only deep cobalt blue (#1046C8) fine ink lines on warm white paper (#F2F0EB); draw only the coastline outlines for the continents, with very light, very fine parallel hatching inside the outlines to indicate land; leave the oceans blank.
+The shapes, positions, and proportions of the continents must be accurate (Asia, Europe, Africa, North and South America, Oceania, and Antarctica all in their correct positions).
+Draw the graticule with extremely fine pale blue lines (one line every 30 degrees), with the equator line slightly heavier.
+The left and right edges must meet seamlessly in the middle of the Pacific Ocean (the leftmost column and rightmost column contain identical content).
+Do not include any text, place names, numbers, legends, borders, north arrows, or watermarks.

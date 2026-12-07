@@ -1,0 +1,7 @@
+Turn this object from the reference image into a product exploded view.
+Use the same three-quarter perspective, the same lighting, and the same hyper-realistic product photography texture; it is the same object as in the reference image, with the same colors and materials.
+Pull its main components evenly apart along a diagonal axis and arrange them as if floating, with clear spacing between the parts, so the shape and assembly relationship of every component is visible while the overall arrangement retains the original object’s contour direction.
+The components include: an 18K gold hammer-textured ring band, a four-prong setting, an oval light aquamarine main stone, and two small round diamonds.
+Center the whole composition, occupying about 80% of the frame, with a very faint soft shadow beneath each component.
+The background is a pure warm-white seamless backdrop in color #F2F0EB, uniform and consistent, with no texture, no gradient, and no vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

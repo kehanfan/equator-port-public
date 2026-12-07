@@ -1,0 +1,7 @@
+Turn this object from the reference image into a product exploded view.
+Use the same three-quarter perspective, the same lighting, and the same hyper-realistic product photography quality; it must be the same object as in the reference image, with the same colors and materials.
+Pull its main components evenly apart along a diagonal axis and arrange them as if floating, with clear spacing between parts so each component’s shape and assembly relationship is visible, while the overall arrangement preserves the original object’s silhouette and directional flow.
+The components include: jacket panels: left and right front panels, back panel, two sleeves, corduroy lapel, four pockets with pocket flaps, a row of brass snap buttons, and inner lining fabric.
+Keep the whole composition centered, occupying about 80% of the frame, with a very faint soft shadow beneath each component.
+The background is a pure warm-white seamless background in color #F2F0EB, uniform and consistent, with no texture, no gradient, and no vignetting.
+No text, numbers, leader lines, annotations, or watermarks.

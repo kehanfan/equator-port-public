@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Equator Port · Test console</title>
+<link rel="icon" href="/mark.svg">
+<style>
+:root { --paper: #F3F2EE; --card: #fff; --ink: #0B0B0C; --ink-2: #3A3A37; --muted: #7A7973; --line: rgba(11,11,12,.08); --line-2: rgba(11,11,12,.15); --blue: #00AAFF; --ok: #1E8A57; --ok-soft: #E5F3EB; --warn: #A8650A; --warn-soft: #FFF2DA; --bad: #C2410C; --bad-soft: #FCEBE3; }
+* { box-sizing: border-box; } html, body { margin: 0; }
+body { background: var(--paper); color: var(--ink); font: 14px/1.55 'Inter', 'PingFang SC', 'Noto Sans SC', system-ui, sans-serif; }
+header { position: sticky; top: 0; z-index: 5; background: rgba(243,242,238,.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+header img { height: 22px; } header h1 { font: 500 16px/1 Georgia, 'Songti SC', serif; margin: 0; }
+nav { display: flex; gap: 4px; margin-left: auto; } nav button { font: inherit; border: 1px solid var(--line-2); background: transparent; border-radius: 999px; padding: 6px 14px; cursor: pointer; } nav button.on { background: var(--ink); color: #fff; border-color: var(--ink); }
+main { max-width: 1280px; margin: 0 auto; padding: 18px 20px 60px; }
+.muted { color: var(--muted); } .small { font-size: 12.5px; } .mono { font-family: Menlo, monospace; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+table { width: 100%; border-collapse: collapse; } th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--line); vertical-align: top; } th { font: 500 11px/1.3 Menlo, monospace; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+td.n, th.n { text-align: right; font-family: Menlo, monospace; } tr.pick { cursor: pointer; } tr.pick:hover td { background: #FAFAF8; } tr.on td { background: #EEF7FD; }
+.c { display: inline-block; font-size: 11.5px; padding: 3px 8px; border-radius: 999px; border: 1px solid var(--line-2); } .c.ok { color: var(--ok); background: var(--ok-soft); border-color: transparent; } .c.warn { color: var(--warn); background: var(--warn-soft); border-color: transparent; } .c.bad { color: var(--bad); background: var(--bad-soft); border-color: transparent; } .c.ac { color: #0A6FD6; background: rgba(0,170,255,.1); border-color: transparent; }
+.grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+.panel { padding: 16px; position: sticky; top: 64px; max-height: calc(100vh - 80px); overflow: auto; }
+.panel h2 { font: 400 20px/1.3 Georgia, 'Songti SC', serif; margin: 0 0 4px; } .panel h3 { font-size: 13px; margin: 18px 0 8px; color: var(--ink-2); }
+.q { padding: 7px 0; border-bottom: 1px dashed var(--line); } .q .w { font-size: 11px; color: var(--muted); margin-right: 6px; }
+.pj { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; margin: 0 0 10px; } .pj b { font-weight: 600; }
+.fb { padding: 14px; margin: 0 0 12px; display: grid; gap: 8px; } .fb .h { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.media { display: flex; flex-wrap: wrap; gap: 8px; } .media img { width: 120px; height: 120px; object-fit: cover; border-radius: 8px; border: 1px solid var(--line); } .media video { width: min(420px, 100%); border-radius: 8px; background: #000; } .media audio { width: min(420px, 100%); }
+textarea { width: 100%; font: inherit; border: 1px solid var(--line-2); border-radius: 8px; padding: 8px 10px; resize: vertical; }
+.b { font: inherit; font-size: 12.5px; border: 1px solid var(--ink); background: var(--ink); color: #fff; border-radius: 999px; padding: 6px 12px; cursor: pointer; } .b.gh { background: transparent; color: var(--ink); border-color: var(--line-2); }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.stat { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 6px 0 0; font-size: 13px; } .stat b { font-family: Menlo, monospace; }
+.empty { padding: 28px; text-align: center; color: var(--muted); border: 1px dashed var(--line-2); border-radius: 12px; }
+.scroll { overflow-x: auto; }
+@media (max-width: 900px) { .grid { grid-template-columns: 1fr; } .panel { position: static; max-height: none; } nav { margin-left: 0; } }
+</style>
+</head>
+<body>
+<header><img src="/port-lockup.svg" alt="Equator Port"><h1>Test console</h1><span class="small muted" id="sum"></span>
+  <nav><button data-v="people" class="on">Testers</button><button data-v="fb">Feedback</button><button data-v="mock">Test merchants</button><button data-v="visits">Factory visits</button><button data-v="samples">Sample tenders</button></nav></header>
+<main id="main"><div class="empty">Loading…</div></main>
+<script>
+const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const dt = (t) => t ? new Date(t).toLocaleString('en-GB', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }) : '—';
+const ago = (t) => { if (!t) return '—'; const d = (Date.now() - t) / 6e4; return d < 1 ? 'just now' : d < 60 ? Math.round(d) + ' min ago' : d < 1440 ? Math.round(d / 60) + ' h ago' : Math.round(d / 1440) + ' days ago'; };
+const get = (p) => fetch('/api/desk/' + p).then(r => r.ok ? r.json() : r.json().then(e => { throw new Error(e.message || r.statusText); }));
+let view = 'people', people = [], pick = null;
+$$('nav button').forEach(b => b.onclick = () => { view = b.dataset.v; $$('nav button').forEach(x => x.classList.toggle('on', x === b)); load(); });
+
+async function load() {
+  const m = $('#main');
+  try {
+    if (view === 'people') { people = (await get('testers')).items; m.innerHTML = peopleHTML(); bindPeople(); if (pick) showPerson(pick); }
+    if (view === 'fb') { const r = await get('feedback'); m.innerHTML = fbHTML(r.items); bindFb(); }
+    if (view === 'visits') { const r = await get('visits'); m.innerHTML = visitsHTML(r.items); bindVisits(); }
+    if (view === 'samples') { const r = await get('samples'); m.innerHTML = samplesHTML(r.items); bindSamples(); }
+    if (view === 'mock') { const r = await get('mock'); m.innerHTML = r.items.length ? `<div class="card scroll"><table><thead><tr><th>Name</th><th>Type</th><th>City</th><th>Created</th></tr></thead><tbody>${r.items.map(x => `<tr><td>${esc(x.name)}</td><td>${x.kind === 'service' ? 'Service provider' : 'Factory'}</td><td>${esc(x.city || '')}</td><td>${dt(x.created_at)}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">Nobody has generated test merchants yet.</div>'; }
+  } catch (e) { m.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+}
+const who = (p) => p.email ? esc(p.email) : `<span class="muted">not signed up · ${esc(p.name || p.id)}</span>`;
+function peopleHTML() {
+  $('#sum').textContent = `${people.length} people tested`;
+  if (!people.length) return '<div class="empty">Nobody has tested yet.</div>';
+  return `<p class="small muted">One account is one person (not signed up = "one browser on one device"). Sessions: 30 minutes of no activity on the page starts a new one; time used: gaps under 5 minutes between actions are added up. Sorted by effort (time + messages × 2 + feedback × 5). Click a row to see what they asked.</p>
+  <div class="grid"><div class="card scroll"><table><thead><tr><th>Who</th><th class="n">Sessions</th><th class="n">Time</th><th class="n">Projects</th><th class="n">Messages</th><th class="n">Feedback</th><th class="n">Uploads</th><th class="n">Decisions</th><th class="n">Signed</th><th>Last seen</th></tr></thead>
+  <tbody>${people.map(p => `<tr class="pick ${pick === p.id ? 'on' : ''}" data-u="${p.id}"><td>${who(p)}<div class="small muted">${esc(p.device || '')}${p.ip ? ' · ' + esc(p.ip) : ''}</div></td><td class="n">${p.sessions}</td><td class="n">${p.active_min} min</td><td class="n">${p.projects}</td><td class="n">${p.questions}</td><td class="n">${p.feedback}</td><td class="n">${p.uploads}</td><td class="n">${p.decisions}</td><td class="n">${p.signed}</td><td class="small">${ago(p.last_seen)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="card panel" id="person"><div class="empty">Click a row on the left to see each session and what this person asked.</div></div></div>`;
+}
+function bindPeople() { $$('tr.pick').forEach(r => r.onclick = () => { pick = r.dataset.u; $$('tr.pick').forEach(x => x.classList.toggle('on', x === r)); showPerson(pick); }); }
+async function showPerson(id) {
+  const box = $('#person'); if (!box) return; box.innerHTML = '<div class="empty">Loading…</div>';
+  try {
+    const d = await get('testers/' + id), p = people.find(x => x.id === id) || {};
+    box.innerHTML = `<h2>${d.user.email ? esc(d.user.email) : esc(d.user.name)}</h2><div class="small muted">${esc(d.user.device || '')}${d.user.ip ? ' · ' + esc(d.user.ip) : ''} · first seen ${dt(d.user.created_at)}</div>
+      <div class="stat"><span>Sessions <b>${d.sessions.length}</b></span><span>Minutes <b>${d.active_min}</b></span><span>Projects <b>${d.projects.length}</b></span><span>Messages <b>${p.questions ?? '—'}</b></span><span>Feedback <b>${d.feedback.length}</b></span></div>
+      <h3>Sessions</h3>${d.sessions.length ? `<table><tbody>${d.sessions.map(s => `<tr><td class="small">${dt(s.start)}</td><td class="n small">${s.minutes} min</td><td class="n small">${s.events} actions</td></tr>`).join('')}</tbody></table>` : '<p class="small muted">No page activity recorded (maybe API only).</p>'}
+      <h3>What they asked (by project)</h3>${d.projects.length ? d.projects.map(pj => `<div class="pj"><b>${esc(pj.title || '(untitled)')}</b> <span class="small muted">${dt(pj.created_at)} · agent replied ${pj.agent_replies} times${pj.orders.length ? ' · orders ' + pj.orders.map(o => esc(o.number)).join(', ') : ''}</span>
+        ${pj.asked.length ? pj.asked.map(q => `<div class="q"><span class="w">${dt(q.at)} · ${q.where}</span>${esc(q.text)}</div>`).join('') : '<p class="small muted">Never typed anything.</p>'}
+        ${pj.uploads.length ? `<p class="small muted">Uploaded: ${pj.uploads.map(u => esc(u.name)).join(', ')}</p>` : ''}
+        ${pj.decisions.length ? `<p class="small muted">Decisions: ${pj.decisions.map(a => esc(a.title) + ' → ' + esc(a.answer)).join('; ')}</p>` : ''}</div>`).join('') : '<p class="small muted">No projects opened.</p>'}
+      <h3>Their feedback</h3>${d.feedback.length ? d.feedback.map(f => `<div class="q"><span class="w">${dt(f.created_at)} · ${f.files} attachments · ${esc(f.status)}</span>${esc(f.text || '(attachments only)')}</div>`).join('') : '<p class="small muted">None sent.</p>'}`;
+  } catch (e) { box.innerHTML = `<div class="empty">${esc(e.message)}</div>`; }
+}
+const ST = { new: ['ac', 'Received'], seen: ['warn', 'Looking'], done: ['ok', 'Handled'] };
+function fbHTML(items) {
+  $('#sum').textContent = `${items.filter(f => f.status === 'new').length} new · ${items.length} in total`;
+  if (!items.length) return '<div class="empty">No feedback yet.</div>';
+  return items.map(f => `<div class="card fb" data-f="${f.id}"><div class="h"><span class="c ${ST[f.status]?.[0] || ''}">${ST[f.status]?.[1] || f.status}</span><b>${f.user?.email ? esc(f.user.email) : esc(f.user?.name || f.user_id)}</b><span class="small muted">${dt(f.created_at)} · <span class="mono">${esc(f.url)}</span>${f.project_title ? ' · ' + esc(f.project_title) : ''}${f.ctx?.viewport ? ' · ' + esc(f.ctx.viewport) : ''}${f.ctx?.lang ? ' · ' + esc(f.ctx.lang) : ''}</span></div>
+    ${f.text ? `<div>${esc(f.text).replace(/\n/g, '<br>')}</div>` : ''}
+    ${f.files.length ? `<div class="media">${f.files.map(x => x.kind === 'image' ? `<a href="${x.url}" target="_blank" rel="noopener"><img src="${x.url}" alt="" loading="lazy"></a>` : x.kind === 'video' ? `<video src="${x.url}" controls preload="metadata"></video>` : x.kind === 'audio' ? `<audio src="${x.url}" controls preload="none"></audio>` : `<a href="${x.url}" target="_blank" rel="noopener">${esc(x.name)}</a>`).join('')}</div>` : ''}
+    <textarea rows="2" placeholder="Reply (they see it under their "My feedback")">${esc(f.note || '')}</textarea>
+    <div class="row"><button class="b gh" data-s="seen">Looking</button><button class="b" data-s="done">Handled</button><button class="b gh" data-s="">Save reply only</button></div></div>`).join('');
+}
+function bindFb() {
+  $$('.fb').forEach(card => $$('[data-s]', card).forEach(b => b.onclick = async () => {
+    const body = { note: $('textarea', card).value }; if (b.dataset.s) body.status = b.dataset.s;
+    b.disabled = true;
+    try { await fetch('/api/desk/feedback/' + card.dataset.f, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then(r => { if (!r.ok) throw new Error(r.statusText); }); load(); } catch (e) { b.textContent = 'Not saved: ' + e.message; b.disabled = false; }
+  }));
+}
+// Factory visits: factories the buyer brought themselves are booked by a coordinator; interpreters and cars are arranged here too
+const VST = { scheduling: ['warn', 'Booking'], confirmed: ['ok', 'Trip set'], done: ['', 'Visited'], cancelled: ['', 'Cancelled'] };
+const SST = { confirmed: ['ok', 'Booked'], asked: ['warn', 'Needs booking'], declined: ['', 'Not available'], new: ['', 'To schedule'] };
+const postJ = (p, b) => fetch('/api/desk/' + p, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b) }).then(r => r.ok ? r.json() : r.json().then(e => { throw new Error(e.message || r.statusText); }));
+function visitsHTML(items) {
+  $('#sum').textContent = `${items.filter(v => v.status === 'scheduling').length} visits waiting for booking · ${items.length} in total`;
+  if (!items.length) return '<div class="empty">No factory visits yet.</div>';
+  return items.map(v => `<div class="card fb" data-vt="${v.id}"><div class="h"><span class="c ${VST[v.status]?.[0] || ''}">${VST[v.status]?.[1] || v.status}</span><b>${v.user?.email ? esc(v.user.email) : esc(v.user?.name || '')}</b>
+      <span class="small muted">${v.mode === 'video' ? 'Video visit' : esc(v.req.city)} · ${esc(v.req.start)} → ${esc(v.req.end)} · ${v.req.people} people · ${esc(v.req.lang)}${v.req.translator ? ' · interpreter' : ''}${v.req.car ? ' · car' : ''}</span></div>
+    <div>Looking for: ${esc(v.req.need)}${v.req.notes ? `<div class="small muted">${esc(v.req.notes)}</div>` : ''}</div>
+    <div class="scroll"><table><thead><tr><th>Factory</th><th>Status</th><th>Slot</th><th>Action</th></tr></thead><tbody>${v.stops.map(s => `<tr data-i="${s.i}"><td>${esc(s.name)}${s.own ? ' <span class="c warn">brought by buyer</span>' : ''}<div class="small muted">${esc([s.city, s.contact, s.address].filter(Boolean).join(' · '))}</div></td>
+      <td><span class="c ${SST[s.status]?.[0] || ''}">${SST[s.status]?.[1] || s.status}</span>${s.by === 'demo' ? ' <span class="small muted">simulated</span>' : ''}</td>
+      <td class="small">${s.slot ? `${esc(s.slot.date)} ${esc(s.slot.start)}–${esc(s.slot.end)}` : '—'}${s.record?.decision ? `<div class="small muted">Record: ${esc(s.record.decision)}</div>` : ''}</td>
+      <td>${v.status === 'cancelled' ? '' : `<div class="row"><input data-k="date" placeholder="2026-12-08" value="${esc(s.slot?.date || v.req.start)}" size="10"><input data-k="start" placeholder="10:00" value="${esc(s.slot?.start || '10:00')}" size="5"><input data-k="end" placeholder="11:30" value="${esc(s.slot?.end || '11:30')}" size="5"><input data-k="host" placeholder="Host" value="${esc(s.host || '')}" size="8"><button class="b" data-act="confirmed">Booked</button><button class="b gh" data-act="declined">Not available</button></div>`}</td></tr>`).join('')}</tbody></table></div>
+    ${v.mode === 'video' ? '' : `<div class="row small">Interpreter and car: ${v.services?.guide?.name ? esc(v.services.guide.name) + (v.services.guide.demo ? ' (simulated quote ' + (v.services.guide.total || '—') + ' USD)' : ' (arranged)') : 'not requested / no provider in this area'}
+      <input data-g="name" placeholder="Escort / interpreter" value="${esc(v.services?.guide?.name || '')}"><input data-g="contact" placeholder="Phone or WeChat"><input data-g="note" placeholder="Car, pick-up time…" value="${esc(v.services?.guide?.note || '')}"><button class="b gh" data-guide>Confirm</button></div>`}</div>`).join('');
+}
+function bindVisits() {
+  $$('[data-vt]').forEach(card => {
+    $$('tr[data-i]', card).forEach(tr => $$('[data-act]', tr).forEach(b => b.onclick = async () => {
+      const body = { status: b.dataset.act }; $$('[data-k]', tr).forEach(x => body[x.dataset.k] = x.value.trim());
+      b.disabled = true; try { await postJ(`visits/${card.dataset.vt}/stops/${tr.dataset.i}`, body); load(); } catch (e) { b.disabled = false; b.textContent = e.message; }
+    }));
+    const g = $('[data-guide]', card); if (g) g.onclick = async () => { const body = {}; $$('[data-g]', card).forEach(x => body[x.dataset.g] = x.value.trim()); g.disabled = true; try { await postJ(`visits/${card.dataset.vt}/guide`, body); load(); } catch (e) { g.disabled = false; g.textContent = e.message; } };
+  });
+}
+// Sample tenders: how many factories bid on each request and how far shipping got; for factories the buyer brought, a coordinator enters the quote
+const RST = { open: ['warn', 'Collecting quotes'], sampling: ['ac', 'Sampling and shipping'], awarded: ['ok', 'Awarded'], closed: ['', 'Closed'], cancelled: ['', 'Cancelled'] };
+function samplesHTML(items) {
+  $('#sum').textContent = `${items.filter(r => r.status === 'open').length} collecting quotes · ${items.length} in total`;
+  if (!items.length) return '<div class="empty">No sample tenders yet.</div>';
+  return items.map(r => `<div class="card fb" data-rf="${r.id}"><div class="h"><span class="c ${RST[r.status]?.[0] || ''}">${RST[r.status]?.[1] || r.status}</span><b>${r.user?.email ? esc(r.user.email) : esc(r.user?.name || '')}</b>
+      <span class="small muted">${esc(r.req.title)} · about ${esc(r.req.qty || '—')} · samples due ${esc(r.req.due || '—')}</span></div>
+    <div class="scroll"><table><thead><tr><th>Factory</th><th>Quote</th><th>Status</th><th>Enter for buyer-brought factory</th></tr></thead><tbody>${r.bids.map(b => `<tr data-b="${b.i}"><td>${esc(b.name)}${b.own ? ' <span class="c warn">brought by buyer</span>' : ''}${b.demo ? ' <span class="small muted">simulated</span>' : ''}</td>
+      <td class="small">${b.sample_fee != null ? `Samples ${b.sample_fee} ${esc(b.currency || 'USD')} · ${b.sample_days} days · bulk about ${b.unit_price ?? '—'}/pc` : '—'}</td><td class="small">${esc(b.status)}${b.tracking ? ' · tracking ' + esc(b.tracking) : ''}</td>
+      <td>${b.own && b.status === 'invited' ? `<div class="row"><input data-k="sample_fee" placeholder="Sample fee USD" size="8"><input data-k="sample_days" placeholder="Days" size="4"><input data-k="unit_price" placeholder="Bulk unit price" size="8"><input data-k="moq" placeholder="MOQ" size="6"><button class="b" data-bid>Enter quote</button></div>` : b.status === 'paid' ? `<div class="row"><input data-k="tracking" placeholder="Tracking number" size="14"><button class="b gh" data-ship>Shipped</button></div>` : ''}</td></tr>`).join('')}</tbody></table></div></div>`).join('');
+}
+function bindSamples() {
+  $$('[data-rf]').forEach(card => $$('tr[data-b]', card).forEach(tr => {
+    const body = () => { const b = {}; $$('[data-k]', tr).forEach(x => b[x.dataset.k] = x.value.trim()); return b; };
+    const go = (path, el) => async () => { el.disabled = true; try { await postJ(`samples/${card.dataset.rf}/bids/${tr.dataset.b}/${path}`, body()); load(); } catch (e) { el.disabled = false; el.textContent = e.message; } };
+    const a = $('[data-bid]', tr); if (a) a.onclick = go('bid', a);
+    const s2 = $('[data-ship]', tr); if (s2) s2.onclick = go('ship', s2);
+  }));
+}
+load(); setInterval(() => { if (!document.hidden && !document.activeElement?.matches('textarea, input')) load(); }, 30000);
+</script>
+</body>
+</html>

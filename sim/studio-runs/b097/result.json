@@ -1,0 +1,156 @@
+{
+ "id": "b097",
+ "form": "craft",
+ "stage": "Concept finalized",
+ "product": "14K gold-filled necklaces + freshwater pearl earring series (1:1 replication of the physical samples she has, with minor adjustments to chain length).",
+ "steps": [
+  {
+   "step": "turnaround",
+   "item": "it_z5d8a1ni",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_rsdt1egc/f_sjscgtx-three-view drawing-draft 1-59122.png",
+   "prompt": "14K warm gold paperclip chain necklace, 16\"+2\" extender, link outer length 7.4mm, width 3.2mm, with a 7–7.5mm creamy white near-round high-luster freshwater pearl drop at center; lobster clasp approx. 10×6mm, laser-stamped \"1/20 14K GF\" on the back, polished metal, refined and lightweight luxury.",
+   "refs": 2,
+   "price": 0.23,
+   "secs": 20
+  },
+  {
+   "step": "3d",
+   "item": "it_ei26h2nb",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_rsdt1egc/m3d_ohxxop1s/model.glb",
+   "stl": "~/work/equator-agent/sim/.studio-data/files/pj_rsdt1egc/m3d_ohxxop1s/model-200mm.stl",
+   "bbox": [
+    200,
+    47.2,
+    88.9
+   ],
+   "tris": 499946,
+   "price": 2.4,
+   "secs": 356
+  },
+  {
+   "step": "spec",
+   "item": "it_c8nyp5c8",
+   "file": "~/work/equator-agent/sim/.studio-data/files/pj_rsdt1egc/spec_jywrayub/spec sheet-v1.pdf",
+   "pages": 8,
+   "gaps": [
+    {
+     "what": "Formal engineering three-view / CAD dimension drawing usable for factory quoting and modeling.",
+     "who": "ai+human",
+     "note": "AI can generate an annotated draft from existing photos, three views, and 3D models; factory engineering must confirm chain wire diameter, bail, bezel setting, small round tag, and other structures."
+    },
+    {
+     "what": "Convert 3D white model / editable model into production engineering files.",
+     "who": "ai+human",
+     "note": "The existing Seed3D model is for external shape reference only and is not a directly moldable engineering drawing; the factory or modeler must correct actual dimensions, link structure, and assembly relationships."
+    },
+    {
+     "what": "Necklace pearl pendant head / jump ring structure and material details",
+     "who": "ai+human",
+     "note": "The brief only states that the pearl drop pendant hangs in the middle of the chain, and does not specify drilling, bail wrapping method, or jump ring form; AI is recommended to produce a design drawing for customer and factory confirmation."
+    },
+    {
+     "what": "Earring bezel setting rim width, cup height, pearl exposure ratio, and ear post welding structure.",
+     "who": "ai+human",
+     "note": "The brief specifies a bezel but no engineering dimensions; local section/detail drawings are needed and must be confirmed by factory DFM."
+    },
+    {
+     "what": "Verify whether the 3.2mm paperclip chain is the chain width or the actual wire diameter.",
+     "who": "human",
+     "note": "The photo notes a 3.2mm chain width, while the brief writes wire diameter/chain width 3.2mm; the factory must verify with calipers against the physical item / golden sample."
+    },
+    {
+     "what": "Extender chain small round tag dimensions, shape, surface finish, and marking content.",
+     "who": "ai+human",
+     "note": "The photo only shows the end small round tag, with no dimensions or logo; a design draft must be added and confirmed by the customer."
+    },
+    {
+     "what": "Brand logo, wordmark, and engraving position.",
+     "who": "owner",
+     "note": "Existing materials show no brand logo, only GF/925 markings; whether to print the brand on the small round tag, cards, or bags must be decided by the customer."
+    },
+    {
+     "what": "Pantone / standard color codes.",
+     "who": "ai+human",
+     "note": "Currently only 14K warm gold approx. #E8C18A and physical reference are provided; suggest AI to organize similar metal color references, final confirmation via color board/golden sample by customer"
+    },
+    {
+     "what": "Pearl color grade physical color card / sealed sample.",
+     "who": "human",
+     "note": "Natural freshwater pearls vary widely in color, especially the earring photos show differences between cool white and warm off-white; PP samples must be paired and sealed."
+    },
+    {
+     "check": "",
+     "what": "Pearl material declaration template and supplier qualification documents.",
+     "who": "source",
+     "note": "A supplier/testing laboratory must be found to issue a freshwater cultured pearl declaration, explicitly stating it is not shell pearl."
+    },
+    {
+     "what": "GF material certificate and gold layer proportion test.",
+     "who": "source",
+     "note": "The supplier must provide a material certificate or third-party test for 1/20 14K GF with gold layer weight proportion ≥5%."
+    },
+    {
+     "what": "Earring 3-micron gold plating thickness XRF/RHF report.",
+     "who": "source",
+     "note": "The factory or a third-party testing laboratory must provide a measured report at the PP / mass production stage."
+    },
+    {
+     "what": "Nickel release and Amazon UK/EU jewelry compliance test plan.",
+     "who": "human",
+     "note": "The brief defines exceeding nickel limits as a major defect, but does not specify the test standard; the customer's compliance team / third-party laboratory must confirm the applicable standard."
+    },
+    {
+     "what": "Prop 65 warning exact wording, warning symbol, and applicable SKUs.",
+     "who": "owner",
+     "note": "The customer requires the Prop 65 warning to be printed on the card, but the specific legal wording and whether it applies to all channels must be confirmed by the customer."
+    },
+    {
+     "what": "Brand card AI print file, die-cut template, and dimensions.",
+     "who": "owner",
+     "note": "The customer states they will provide an Adobe Illustrator file; receipt of the packaging AI file is one of the conditions for starting the mass production lead time."
+    },
+    {
+     "what": "Velvet pouch material sample, color sample, drawstring style, and logo process.",
+     "who": "ai+human",
+     "note": "AI can produce an initial packaging rendering; the actual fabric color, weight, drawstring, and hot stamping must be confirmed by sampling."
+    },
+    {
+     "what": "Anti-tarnish zip bag dimensions, thickness, antioxidant specification, and printing.",
+     "who": "ai+human",
+     "note": "Specifications must be produced based on the finished product packaging dimensions; the factory provides samples for customer confirmation."
+    },
+    {
+     "what": "Outer carton dimensions, packing quantity, gross/net weight, carton markings, and FBA/3PL label plan.",
+     "who": "ai+human",
+     "note": "AI can organize an initial packaging data sheet; the factory provides carton dimensions, and the customer/freight forwarder provides warehouse label requirements."
+    },
+    {
+     "what": "FOB Yantian final unit price, PO1 amount, and price reduction target confirmation.",
+     "who": "owner",
+     "note": "Target price necklace USD4.80/pc, earrings USD3.20/pair; budget cap USD12,000, customer hopes to first reduce to USD9,500, subject to commercial confirmation."
+    },
+    {
+     "what": "PP sample shipping address, recipient, phone, and freight account",
+     "who": "owner",
+     "note": "Only the Brooklyn NY office is known; the full address and freight payment method must be provided by the customer"
+    },
+    {
+     "what": "Third-party inspection company appointment and report language",
+     "who": "human",
+     "note": "Customer prefers SGS/QIMA; the actual agency, inspection date, report template, fees, and whether to retain a golden sample need to be confirmed"
+    },
+    {
+     "what": "Bulk production payment milestones, deposit receipt, and delivery lead time start date",
+     "who": "owner",
+     "note": "Bulk goods 35 days ex-factory, counted from deposit receipt + written PP confirmation + complete packaging AI files"
+    },
+    {
+     "what": "After-sales and acceptable defect rate business rules",
+     "who": "owner",
+     "note": "AQL is defined, but platform returns, replenishment, and spare parts ratio are not confirmed"
+    }
+   ],
+   "secs": 156
+  }
+ ]
+}

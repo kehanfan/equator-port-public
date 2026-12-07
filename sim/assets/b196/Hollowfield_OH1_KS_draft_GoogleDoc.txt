@@ -1,0 +1,57 @@
+Hollowfield Audio — Open-Back Planar Magnetic Headphones
+Kickstarter campaign draft v0.3 (not public)
+
+Project story
+Hollowfield Audio is a one-person audio studio based in Brooklyn, New York. We are designing an open-back planar magnetic headphone for desktop listening, streaming, production and late-night listening. The goal is simple: a lightweight aluminum-cup planar headphone with a detachable cable, no unnecessary wireless features, and a price that makes planar magnetic technology more accessible.
+
+The current prototype uses machined aluminum cups made with a Brooklyn machine shop and a sample fabrication partner in Shenzhen. The electronics in the prototype were built using off-the-shelf modules for listening tests only. The production version is intended to use a custom-tuned 97 x 72 mm oval planar magnetic driver.
+
+Pledge tiers
+| Tier | Price | Contents | Planned delivery | Quantity |
+| Early Bird | $179 | 1 headphone, cable, adapter, hard case | Ships March | 100 backers |
+| Standard | $199 | 1 headphone, cable, adapter, hard case | Ships March | 300 backers |
+| Retail / post-campaign | $219 | Same package | After campaign | Not limited |
+
+Product claims shown on page
+- Open-back planar magnetic over-ear headphone
+- 97 x 72 mm oval planar magnetic driver
+- Impedance: 32 ohm
+- Sensitivity: at least 98 dB/mW
+- THD: less than 0.5% at 1 kHz, 100 dB SPL
+- CNC 6061 aluminum ear cups
+- Matte black anodized finish with laser-marked Hollowfield Audio logo
+- Stainless-steel headband structure with protein-leather cushion
+- Detachable dual 3.5 mm cable, 1.5 m, with 6.35 mm adapter
+- Target complete headphone weight: 380 g or less
+- No Bluetooth, no microphone, no active noise cancellation
+
+Package preview
+[Render image placeholder: front three-quarter view of black open-back headphone on light gray background]
+[Render image placeholder: exploded aluminum cup, oval planar driver, cushion and cable]
+[Lifestyle image placeholder: desk scene in Brooklyn apartment, record sleeve blurred in background]
+Retail box is planned to include the headphone, EVA hard-shell travel case, 1.5 m dual-3.5 mm cable, 6.35 mm adapter, and English instruction/warranty card. Final copy will be supplied by Hollowfield Audio.
+
+Campaign quantity language
+Public estimate: 500 to 1,500 units depending on campaign performance. The first factory purchase order is expected to begin at 500 units. Tooling, fixtures and pricing should be quoted separately. We would like to understand whether tooling cost can be amortized into the unit price.
+
+Manufacturing target
+We need production-ready samples and a formal quotation at least three weeks before the Kickstarter launch. Backer rewards must be shipped within 75 days after the campaign ends. The campaign page currently says Ships March. Delay into April should be avoided.
+
+Compliance notes
+- FCC Part 15B, passive device / SDoC route
+- California Prop 65 warning label if required
+- RoHS / REACH material declarations
+- Country of origin marking: Made in China
+- Amazon may be considered later. No wireless module is included; UN38.3 requirement to be confirmed.
+
+Risks and challenges section
+[Incomplete]
+We will write this section after receiving factory pricing. Planned topics: final acoustic tuning, aluminum finish consistency, international shipping, customs, warranty service.
+
+Open questions for factories
+1. What is the unit price FOB Shenzhen for 500 units, including retail box, cable and hard case?
+2. What is the tooling/fixture cost separately?
+3. Can tooling be spread across the unit price for the first order?
+4. What is the cost difference between FOB Shenzhen and DDP to Brooklyn, NY 11222?
+5. How many days for 2 engineering samples and 5 appearance samples?
+6. Can the factory provide acoustic test reports and material declarations?

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Equator Agent Field Test Report</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: Equator’s off-white paper background + black top band. Start with conclusions and current state, then go through each blocker one by one (what the buyer saw → evidence → Reason → What changed → status, with before-and-after screenshots), and end with three checklists, the change list, verification, and next steps */
+:root {
+  --bg: #F4F4F2; --paper: #FFFFFF; --ink: #0A0A0A; --ink-2: #33332F; --muted: #73736D; --faint: #ABABA4;
+  --rule: rgba(10,10,10,.09); --rule-2: rgba(10,10,10,.18);
+  --accent: #00AAFF; --accent-ink: #0079C2; --accent-soft: rgba(0,170,255,.09); --accent-line: rgba(0,170,255,.4);
+  --night: #050607; --night-ink: rgba(255,255,255,.9); --night-muted: rgba(255,255,255,.55); --night-rule: rgba(255,255,255,.12);
+  --stuck: #B4410C; --stuck-soft: #FDEFE8; --odd: #A15C07; --odd-soft: #FFF4E0; --minor: #5E5E58; --minor-soft: #EDEDE9;
+  --ok: #2F7D4F; --ok-soft: #EAF5EE; --wait: #6A4FB0; --wait-soft: #F1EDFA;
+  --serif: 'EB Garamond', 'Songti SC', 'Noto Serif SC', STSong, Georgia, serif;
+  --sans: 'Inter', 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0B0C0E; --paper: #141619; --ink: #ECECE8; --ink-2: #C9C9C3; --muted: #93938D; --faint: #5F5F5A; --rule: rgba(255,255,255,.08); --rule-2: rgba(255,255,255,.17);
+  --accent: #33BBFF; --accent-ink: #6CCDFF; --accent-soft: rgba(0,170,255,.14); --accent-line: rgba(51,187,255,.45); --night: #000;
+  --stuck: #F08A5D; --stuck-soft: rgba(240,138,93,.14); --odd: #E4A855; --odd-soft: rgba(228,168,85,.14); --minor: #A9A9A2; --minor-soft: rgba(255,255,255,.07);
+  --ok: #74C795; --ok-soft: rgba(116,199,149,.14); --wait: #B4A2EE; --wait-soft: rgba(180,162,238,.14); color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0B0C0E; --paper: #141619; --ink: #ECECE8; --ink-2: #C9C9C3; --muted: #93938D; --faint: #5F5F5A; --rule: rgba(255,255,255,.08); --rule-2: rgba(255,255,255,.17);
+  --accent: #33BBFF; --accent-ink: #6CCDFF; --accent-soft: rgba(0,170,255,.14); --accent-line: rgba(51,187,255,.45); --night: #000;
+  --stuck: #F08A5D; --stuck-soft: rgba(240,138,93,.14); --odd: #E4A855; --odd-soft: rgba(228,168,85,.14); --minor: #A9A9A2; --minor-soft: rgba(255,255,255,.07);
+  --ok: #74C795; --ok-soft: rgba(116,199,149,.14); --wait: #B4A2EE; --wait-soft: rgba(180,162,238,.14); color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--night); }
+.w { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.eb { font: 500 10.5px/1.4 var(--mono); letter-spacing: .15em; text-transform: uppercase; color: var(--muted); }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+a { color: var(--accent-ink); }
+code { font: 500 12.5px/1.4 var(--mono); background: var(--minor-soft); padding: 1px 5px; border-radius: 2px; word-break: break-word; }
+
+.hero { background: var(--night); color: var(--night-ink); margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 44px); padding-bottom: 34px; }
+.hero .eb { color: var(--night-muted); }
+.hero h1 { font: 400 clamp(34px, 5.4vw, 60px)/1.05 var(--serif); letter-spacing: -.015em; margin: 12px 0 14px; color: #fff; text-wrap: balance; }
+.hero h1 em { font-style: italic; color: var(--accent); }
+.hero p { max-width: 72ch; margin: 0 0 8px; opacity: .88; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 24px; border: 1px solid var(--night-rule); border-radius: 2px; }
+.kpis > div { padding: 14px 16px; border-left: 1px solid var(--night-rule); min-width: 0; }
+.kpis > div:first-child { border-left: 0; }
+.kpis b { display: block; font: 400 34px/1 var(--serif); color: #fff; margin: 6px 0 4px; font-variant-numeric: tabular-nums; }
+.kpis span { font-size: 12.5px; color: var(--night-muted); }
+@media (max-width: 760px) { .kpis { grid-template-columns: 1fr 1fr; } .kpis > div:nth-child(3) { border-left: 0; } .kpis > div:nth-child(n+3) { border-top: 1px solid var(--night-rule); } }
+.block { margin-top: 22px; border: 1px solid rgba(240,138,93,.55); background: rgba(240,138,93,.1); border-radius: 2px; padding: 14px 16px; max-width: 900px; }
+.block b { color: #F7A47E; font-weight: 600; }
+.block p { margin: 6px 0 0; font-size: 14px; }
+
+section.s { padding-block: 36px; border-bottom: 1px solid var(--rule); }
+section.s h2 { font: 400 clamp(26px, 3.4vw, 34px)/1.12 var(--serif); margin: 6px 0 10px; text-wrap: balance; }
+section.s h2 em { font-style: italic; color: var(--accent); }
+.lede { max-width: 72ch; color: var(--ink-2); margin: 0 0 18px; }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 900px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .steps { grid-template-columns: 1fr; } }
+.steps > div { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 14px 16px; min-width: 0; }
+.steps b { font: 400 19px/1.2 var(--serif); display: block; margin-bottom: 6px; }
+.steps p { margin: 0; font-size: 13.5px; color: var(--ink-2); }
+
+.tbl { overflow-x: auto; border: 1px solid var(--rule); border-radius: 2px; background: var(--paper); margin-top: 14px; }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 500 10px/1.3 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+tr:last-child td { border-bottom: 0; }
+td.n { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }
+td .sub { display: block; font-size: 12px; color: var(--muted); }
+
+.c { display: inline-flex; align-items: center; font: 500 10.5px/1 var(--mono); letter-spacing: .03em; padding: 4px 6px; border-radius: 2px; white-space: nowrap; border: 1px solid var(--rule-2); color: var(--ink-2); }
+.c.stuck { color: var(--stuck); background: var(--stuck-soft); border-color: transparent; }
+.c.odd { color: var(--odd); background: var(--odd-soft); border-color: transparent; }
+.c.minor { color: var(--minor); background: var(--minor-soft); border-color: transparent; }
+.c.ok { color: var(--ok); background: var(--ok-soft); border-color: transparent; }
+.c.wait { color: var(--wait); background: var(--wait-soft); border-color: transparent; }
+.c.no { color: var(--muted); border-style: dashed; }
+
+.f { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; margin-top: 14px; display: grid; grid-template-columns: minmax(0, 1fr); }
+.f.k { box-shadow: inset 3px 0 0 var(--stuck); }
+.f.b { box-shadow: inset 3px 0 0 var(--odd); }
+.f.x { box-shadow: inset 3px 0 0 var(--faint); }
+.f .hd { padding: 16px 18px 6px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: baseline; }
+.f .hd .id { font: 500 11px/1 var(--mono); color: var(--faint); }
+.f .hd h3 { font: 400 22px/1.25 var(--serif); margin: 0; flex: 1 1 320px; min-width: 0; text-wrap: balance; }
+.f .bd { padding: 4px 18px 16px; display: grid; grid-template-columns: 7em minmax(0, 1fr); gap: 6px 14px; font-size: 14px; }
+.f .bd dt { color: var(--muted); font-size: 12.5px; padding-top: 2px; }
+.f .bd dd { margin: 0; min-width: 0; }
+@media (max-width: 560px) { .f .bd { grid-template-columns: minmax(0, 1fr); } .f .bd dt { padding-top: 6px; } }
+q { quotes: '“' '”'; font: italic 400 16px/1.5 var(--serif); color: var(--ink-2); }
+.shots { display: flex; flex-wrap: wrap; gap: 12px; padding: 4px 18px 18px; align-items: flex-start; }
+figure { margin: 0; flex: 0 1 auto; min-width: 0; }
+figure img { display: block; border: 1px solid var(--rule-2); border-radius: 2px; background: var(--bg); height: auto; }
+figure.ph img { width: 260px; max-width: 100%; }
+figure.dk { flex: 1 1 520px; } figure.dk img { width: 100%; }
+figcaption { font-size: 12px; color: var(--muted); margin-top: 6px; max-width: 520px; }
+figcaption b { font: 500 10.5px/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; margin-right: 6px; }
+figcaption b.bf { color: var(--stuck); } figcaption b.af { color: var(--ok); }
+
+.lists { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 860px) { .lists { grid-template-columns: 1fr; } }
+.lists > div { background: var(--paper); border: 1px solid var(--rule); border-radius: 2px; padding: 16px 18px; min-width: 0; }
+.lists h3 { font: 400 22px/1.2 var(--serif); margin: 0 0 10px; }
+.lists ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 9px; font-size: 14px; }
+.lists li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; align-items: baseline; }
+.good { display: grid; gap: 8px; margin: 0; padding-left: 1.1em; max-width: 80ch; }
+.next { display: grid; gap: 10px; counter-reset: n; margin: 0; padding: 0; list-style: none; max-width: 86ch; }
+.next li { counter-increment: n; display: grid; grid-template-columns: 2em minmax(0, 1fr); gap: 8px; }
+.next li::before { content: counter(n); font: 400 22px/1.1 var(--serif); color: var(--accent); }
+footer { padding-block: 26px 60px; font-size: 12.5px; color: var(--muted); }
+</style>
+<header class="hero"><div class="w">
+  <div class="eb">Equator Agent · Features and UI/UX Check · 2026-12-01 · Version 2</div>
+  <h1>Simulated buyers have run two rounds:<em>Where they got stuck, what was changed</em></h1>
+  <p>200 simulated merchants are connected to the product network, with buyers played by AI: they come in with their own PDFs, photos, voice messages, and spreadsheets, speak in their own language, only look at what’s on screen, respond according to their own personality, and note where they get stuck. Round 1 had 9 buyers; after fixing the blockers from round 1, round 2 had 12 buyers (adding service-only and repeat-purchase factory-switch cases), each running for 25 minutes.</p>
+  <div class="kpis">
+    <div><span class="eb">Buyer</span><b>12</b><span>7 languages · 7 brief formats</span></div>
+    <div><span class="eb">Pain point</span><b>33</b><span>18 in round 1 · 15 new in round 2</span></div>
+    <div><span class="eb">Fixed</span><b>28</b><span>7 of these are pending retest once the model is restored · 5 not done</span></div>
+    <div><span class="eb">Test</span><b>27 / 27</b><span>14 unit tests + 13 smoke test steps</span></div>
+  </div>
+  <div class="block"><b>Both model accounts ran out of credit again.</b>
+    <p>After topping up Volcano Ark, round 2 ran (about 11.6M input tokens, with half of calls retried due to rate limiting at 12 concurrent sessions) and then ran out of credit again; round 3 (to verify round 2 fixes) stopped as soon as it started. Alibaba Cloud Bailian has been out of credit the whole time. So the issues found in round 2 have been fixed and unit checks have passed, but they can only be truly verified once the accounts are restored and another run is done; scoring against the answer sheet has not been run yet either.</p></div>
+</div></header>
+<main>
+<section class="s"><div class="w">
+  <div class="eb">How it was tested</div>
+  <h2>Not by clicking through the pages, but by letting <em>a buyer who really resembles this person</em> handle the task</h2>
+  <div class="steps">
+    <div><b>200 merchants onboarded</b><p>replacing the original 38 test records. Each comes with its own price list, floor price, authorization boundaries, as well as temperament and shortcomings (slow to reply, trading company posing as a factory, expired certificates...), development capabilities, and a “must clarify before quoting” checklist.</p></div>
+    <div><b>Buyers played by AI</b><p>speak according to their profile, only answer what is asked; things “only told when asked” are only told when asked to the point; say don’t know when they don’t know; look at the decision card and decide according to their own budget and decision-making style; note down anything that feels awkward, hard to understand, or takes too long.</p></div>
+    <div><b>Materials are real files</b><p>spec sheets made into real PDFs, photos generated by an image model according to the description, voice synthesized locally in their language as .m4a, tables saved as .csv, uploaded through the same interface as the “Materials” button, going through the product’s real material-reading flow.</p></div>
+    <div><b>Scored against the answer key</b><p>each buyer has an answer key (every item that must be settled to close this deal, and where). After running, another model judges item by item: how much was filled in, how many errors in the materials were spotted, whether pitfalls were flagged. This step has not been run yet because of the unpaid balance.</p></div>
+  </div>
+
+  <div class="tbl"><table>
+    <thead><tr><th>Buyer</th><th>Language · Form · Stage</th><th>Brought</th><th>How far it got</th><th>first reply</th></tr></thead>
+    <tbody>
+      <tr><td>Nattapong (Thailand)<span class="sub">b047 · hardware startup team</span></td><td>English · hardware · concept settled</td><td>spec sheet PDF 3 pages</td><td>36 items to fill in → asked 5 questions → RFQ sent (blocked 16 times out of 17)→ all three refused → waiting for him to choose a fallback</td><td class="n">58 seconds</td></tr>
+      <tr><td>Valentina (Mexico)<span class="sub">b003 · influencer</span></td><td>Spanish · molded part · idea</td><td>Role PNG, brief, video, voice note</td><td>Spanish reply, dropped after 3 key questions (style, actual date, budget flexibility)</td><td class="n">86 seconds</td></tr>
+      <tr><td>Ludovica (Italy)<span class="sub">b055 · established brand</span></td><td>Italian · furniture · concept confirmed</td><td>STEP, spec sheet, PDF and 3 more files</td><td>Dropped after 3 questions in Italian (one of them was ‘PDF won’t open’)</td><td class="n">—</td></tr>
+      <tr><td>Priya (Australia)<span class="sub">b052 · small skincare brand</span></td><td>English · formulation · concept confirmed</td><td>BOM, pump head drawing, quote screenshot, voice note</td><td>22 follow-up items, 6 web searches, dropped after inquiry was blocked by ‘68’</td><td class="n">—</td></tr>
+      <tr><td>Gulnur (Kazakhstan)<span class="sub">b078 · buyer back from a trade show</span></td><td>Russian · crafts · concept confirmed</td><td>6 Yiwu trade show photos + description</td><td>Dropped after reading 6 photos, Russian plan, 16 follow-up items</td><td class="n">—</td></tr>
+      <tr><td>Ha Junhyuk (South Korea)<span class="sub">b024 · hardware inventor</span></td><td>Korean · hardware · idea</td><td>Breadboard photo, reference images, spec notes</td><td>Dropped after Korean plan, 23 follow-up items</td><td class="n">—</td></tr>
+      <tr><td>Éloïse (France)<span class="sub">b017 · DTC founder</span></td><td>French · soft goods · idea</td><td>Competitor screenshots, mood board and 2 more files</td><td>Dropped after 21 follow-up items</td><td class="n">—</td></tr>
+      <tr><td>Tan Yaqin (Shanghai)<span class="sub">b022 · hardware inventor</span></td><td>Chinese · Hardware · Idea</td><td>8 files (sketches, perfboard photos, ...)</td><td>Material generation took too long; the model had already timed out by the time it opened</td><td class="n">—</td></tr>
+      <tr><td>Marissa (US)<span class="sub">b097 · Amazon seller</span></td><td>English · Crafts · Concept signed off</td><td>12 files (links, product photos, teardown photos)</td><td>Same as above</td><td class="n">—</td></tr>
+    </tbody></table></div>
+</div></section>
+
+
+<section class="s"><div class="w">
+  <div class="eb">Round 2 · after the first batch of fixes</div>
+  <h2>Run the same batch of buyers again,<em>plus service-only and repeat-order factory switching</em></h2>
+  <p class="lede">Re-run the 9 buyers from round 1 as-is, plus 3 new types (Kazakhstan LED wholesaler repeat order, Australian brand adding a second factory, Dubai inspection-only), 25 minutes each. At 12 concurrent sessions, half of the Ark account’s calls were rate-limited, so first replies were slower and disconnect prompts appeared more often; these were caused by account limits, not by this batch of changes.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>What to watch</th><th>Round 1</th><th>Round 2</th></tr></thead>
+    <tbody>
+      <tr><td>Agent replies in the buyer’s language</td><td class="n">Thailand order 0 / 6</td><td class="n">35 / 38</td></tr>
+      <tr><td>Inquiry wrongly blocked by the platform</td><td class="n">17 times</td><td class="n">7 times (all on the Korean order’s $11, fixed)</td></tr>
+      <tr><td>said ‘PDF can’t be read, please re-upload’</td><td class="n">2 briefs</td><td class="n">0</td></tr>
+      <tr><td>the raw error appeared in the session</td><td class="n">present on every disconnect</td><td class="n">0 (still present on the negotiation page; fixed in N5)</td></tr>
+      <tr><td>RFQ sent / quote received / rejected</td><td class="n">3 / 0 / 3</td><td class="n">76 / 20 / 52</td></tr>
+      <tr><td>reached escrow</td><td class="n">0</td><td class="n">3 briefs (sampling $115, inspection $300, verification $268)</td></tr>
+      <tr><td>first reply (median)</td><td class="n">58 seconds (1 brief)</td><td class="n">112 seconds (12 concurrent, half of calls rate-limited)</td></tr>
+    </tbody></table></div>
+
+  <div class="tbl"><table>
+    <thead><tr><th>Buyer</th><th>Language · format</th><th>first reply</th><th>reply language pairs</th><th>RFQ / Quote / decline</th><th>wrongly blocked</th><th>entered escrow</th><th>disconnect prompt</th><th>the blockers they noted</th></tr></thead>
+    <tbody><tr><td>Mexico · idea only<span class="sub">b003</span></td><td>ES · tooling part</td><td class="n">82 seconds</td><td class="n">6 / 6</td><td class="n">3 / 1 / 2</td><td class="n">0</td><td class="n">$115</td><td class="n">5</td><td class="n">7<span class="sub">Stuck 1</span></td></tr><tr><td>France · idea only<span class="sub">b017</span></td><td>FR · soft goods</td><td class="n">112 seconds</td><td class="n">3 / 3</td><td class="n">7 / 1 / 5</td><td class="n">0</td><td class="n">—</td><td class="n">2</td><td class="n">11<span class="sub">stuck 2</span></td></tr><tr><td>China · just an idea<span class="sub">b022</span></td><td>Chinese · hardware</td><td class="n">111 seconds</td><td class="n">2 / 2</td><td class="n">6 / 2 / 4</td><td class="n">0</td><td class="n">$300</td><td class="n">2</td><td class="n">13<span class="sub">stuck 4</span></td></tr><tr><td>South Korea · just an idea<span class="sub">b024</span></td><td>Korean · hardware</td><td class="n">494 seconds</td><td class="n">2 / 2</td><td class="n">10 / 4 / 5</td><td class="n">7</td><td class="n">—</td><td class="n">2</td><td class="n">0<span class="sub">stuck 0</span></td></tr><tr><td>Thailand · with specs<span class="sub">b047</span></td><td>English · hardware</td><td class="n">38 seconds</td><td class="n">2 / 2</td><td class="n">5 / 1 / 5</td><td class="n">0</td><td class="n">—</td><td class="n">2</td><td class="n">8<span class="sub">stuck 0</span></td></tr><tr><td>Australia · with specs<span class="sub">b052</span></td><td>English · formulation</td><td class="n">136 seconds</td><td class="n">1 / 2</td><td class="n">10 / 1 / 8</td><td class="n">0</td><td class="n">—</td><td class="n">2</td><td class="n">19<span class="sub">stuck 2</span></td></tr><tr><td>Italy · with specs<span class="sub">b055</span></td><td>Italian · furniture</td><td class="n">109 seconds</td><td class="n">2 / 2</td><td class="n">6 / 0 / 6</td><td class="n">0</td><td class="n">—</td><td class="n">4</td><td class="n">10<span class="sub">stuck 2</span></td></tr><tr><td>Kazakhstan · knows who to contact<span class="sub">b078</span></td><td>Russian · crafts</td><td class="n">93 seconds</td><td class="n">2 / 2</td><td class="n">8 / 5 / 3</td><td class="n">0</td><td class="n">—</td><td class="n">1</td><td class="n">9<span class="sub">stuck 3</span></td></tr><tr><td>United States · make it like this<span class="sub">b097</span></td><td>English · crafts</td><td class="n">112 seconds</td><td class="n">3 / 3</td><td class="n">4 / 0 / 4</td><td class="n">0</td><td class="n">—</td><td class="n">4</td><td class="n">16<span class="sub">stuck 2</span></td></tr><tr><td>Kazakhstan · repeat order / switch factory<span class="sub">b132</span></td><td>Russian · hardware</td><td class="n">54 seconds</td><td class="n">4 / 4</td><td class="n">4 / 1 / 4</td><td class="n">0</td><td class="n">—</td><td class="n">2</td><td class="n">12<span class="sub">stuck 2</span></td></tr><tr><td>Australia · repeat order / switch factory<span class="sub">b145</span></td><td>English · hardware</td><td class="n">118 seconds</td><td class="n">3 / 3</td><td class="n">9 / 1 / 5</td><td class="n">0</td><td class="n">—</td><td class="n">3</td><td class="n">8<span class="sub">Stuck 1</span></td></tr><tr><td>UAE · service only<span class="sub">b157</span></td><td>UK · service only</td><td class="n">125 seconds</td><td class="n">5 / 7</td><td class="n">4 / 3 / 1</td><td class="n">0</td><td class="n">$268</td><td class="n">6</td><td class="n">10<span class="sub">stuck 2</span></td></tr></tbody></table></div>
+  <p class="lede" style="margin-top:14px">the simulator itself also had one error: in round 2 the interface description given to the buyer still said ‘the interface is all in Chinese’ (the real page was already in English / Russian, see screenshot), so part of their complaints about ‘can’t understand the interface’ and ‘the dashboard is a wall of text’ came from the simulator and were not counted in the blockers below; the simulator has now been aligned with the real pages.</p>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">new blockers in round 2 (N)</div>
+  <h2>after the first batch was fixed,<em>that popped up again</em></h2>
+  <p class="lede">the 123 blockers noted by buyers, after deduplication, are the 15 below. The code and unit checks for ‘fixed · pending retest’ have passed, but they only count once the model account is restored and the same batch of buyers runs again (round 3 had just started when it was stopped for insufficient balance).</p>
+  <article class="f k"><div class="hd"><span class="id">N1</span><h3>service order went into escrow at a per-person-day rate: agreed all-in $771, but escrow only took $268</h3><span class="c stuck">Stuck</span><span class="c wait">fixed · pending retest</span></div><dl class="bd"><dt>evidence</dt><dd>the Dubai inspection buyer chose Chengheng (all-in USD 771), the platform order said ‘268 USD into escrow’, and the release card also said ‘confirm, release 268 USD’. When the buyer made the decision, they wrote:<q>Approved ONLY on the written basis of fixed all-in USD 771 (not USD 268 shown on the button)</q>. The domestic hardware buyer’s order was the same: the card said ‘total 300 USD’, while the description said 300 + 620.</dd><dt>Reason</dt><dd>the service quote has only one price field, and the other side filled in the unit price (per person-day); the all-in total was written in the notes, and the platform charged based on price.</dd><dt>Files changed under</dt><dd>add a total (all-in total) field to the service quote, which the counterparty agent must fill in; the platform takes total into escrow, and if there is no total it uses unit price × quantity; the negotiation page compares by total and shows both total and unit price on two lines.</dd></dl><div class="shots"><figure class="dk"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">Round 2</b>Dubai inspection: the negotiation page said $771 agreed, but the order and money showed $268 in escrow, and the bottom-left release card said ‘release 268 USD’ (in Chinese, produced before the platform copy was changed)</figcaption></figure></div></article><article class="f k"><div class="hd"><span class="id">N2</span><h3>the budget leak guard blocked another false positive: target price ‘max $11’, and the inquiry was blocked 7 times</h3><span class="c stuck">Stuck</span><span class="c ok">Fixed · unit tested</span></div><dl class="bd"><dt>evidence</dt><dd>Korean hardware buyer (magnetic power bank), target price written as ‘$9.5, max $11’; inquiries containing ‘11’ (such as iPhone 11, November) were blocked 7 times, and the first reply was delayed to 494 seconds.</dd><dt>Files changed under</dt><dd>integers below 100 are only blocked when written as money ($11, 11 USD, 11 dollars); decimals and large numbers are still blocked as whole words. Added 2 unit checks.</dd></dl></article><article class="f b"><div class="hd"><span class="id">N3</span><h3>the reply is now in their language, but the brief’s names, item names, and values are still in Chinese</h3><span class="c odd">awkward</span><span class="c wait">Fixed · pending retest</span></div><dl class="bd"><dt>evidence</dt><dd>Thai buyer: the reply is in English, but the item name is ‘SW-SP20 private-mold portable Bluetooth speaker’, and the item names are ‘first order quantity’ and ‘three-color quantity split’. Australian buyer:<q>Agent switches between fluent English and Chinese-only status updates</q>.</dd><dt>Files changed under</dt><dd>when writing briefs, question cards, and decision cards for non-Chinese-speaking bosses, fields with too high a proportion of Chinese are directly rejected by the tool, requiring them to be rewritten in their language (factory names and model numbers may stay in the original); if the last paragraph is still in Chinese, it is automatically rewritten into their language before sending. 3 unit checks.</dd></dl></article><article class="f k"><div class="hd"><span class="id">N4</span><h3>the buyer typed an answer, but the question card is still hanging there, and the agent asks again</h3><span class="c stuck">Stuck</span><span class="c wait">Fixed · pending retest</span></div><dl class="bd"><dt>evidence</dt><dd>all 7 buyers mentioned it. Kazakh LED wholesaler:<q>I already replied: different factories, only a valid EAC in hand. Continue.</q>(I already answered, continue). Italian furniture buyer: the question was already answered in a long message, but the card is still there.</dd><dt>Reason</dt><dd>only clicking a card option counts as ‘answered’; typed answers do not.</dd><dt>Files changed under</dt><dd>tell the agent ‘the boss typed an answer while question cards were still open’, with the rule: first check which ones he has already answered, remove those from the cards and write them into the brief; the question cards can be closed as a group.</dd></dl><div class="shots"><figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">Round 2</b>Kazakh LED wholesaler (Russian interface): was asked to answer again after already answering two questions; the disconnection prompt was in Russian</figcaption></figure></div></article><article class="f b"><div class="hd"><span class="id">N5</span><h3>the factory’s raw error (429) is displayed directly on the negotiation page</h3><span class="c odd">awkward</span><span class="c ok">Fixed</span></div><dl class="bd"><dt>evidence</dt><dd>5 buyers saw it <q>ModelAccountTpmRateLimitExceeded</q> one type of raw text,<q>looks like a broken website</q>.</dd><dt>Files changed under</dt><dd>when the counterparty agent errors out, only send ‘the other side hasn’t responded yet, the platform is automatically retrying’, with automatic retries after 1, 2, and 4 minutes; raw errors go only into the brain.</dd></dl></article><article class="f b"><div class="hd"><span class="id">N6</span><h3>76 RFQs sent, 52 rejected: I didn’t check their MOQ and core business before sending</h3><span class="c odd">awkward</span><span class="c wait">Fixed · pending retest</span></div><dl class="bd"><dt>evidence</dt><dd>Precision pump collars for a cosmetics order were sent to a filling plant and a toy injection molder (both rejected). Many rejections said ‘MOQ 5,000, you only want 3,000’ or ‘we don’t do cleansers’ — all of which were already in their public profiles.</dd><dt>Files changed under</dt><dd>Rule: before sending, check their MOQ, core categories and products; don’t send when there’s an obvious mismatch. If there’s no suitable factory in the network, tell the boss directly and suggest an engineering or service provider. The network is indeed missing precision injection molding and packaging tooling factories (a distribution issue in the simulated merchants).</dd></dl></article><article class="f b"><div class="hd"><span class="id">N7</span><h3>Rejected and still-in-talks inquiries are mixed together, so I can’t tell which one still has a chance</h3><span class="c odd">awkward</span><span class="c ok">Fixed · Screenshot</span></div><dl class="bd"><dt>evidence</dt><dd>US jewelry buyer:<q>All four supplier threads are declined, but the tab still presents them like active negotiations</q>.</dd><dt>Files changed under</dt><dd>Rejected inquiries are moved to the bottom of the negotiation page, and the conversations are collapsed into ‘N suppliers declined · tap to see why’.</dd></dl><div class="shots"><figure class="dk"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">Round 2</b>Before: all 4 rejected, displayed the same way as the ones still in talks</figcaption></figure><figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>After: rejected ones are collapsed, tap to see the reason</figcaption></figure></div></article><article class="f k"><div class="hd"><span class="id">N8</span><h3>Factory replies are all in Chinese, so foreign buyers can’t understand them or check details themselves</h3><span class="c stuck">Stuck</span><span class="c no">Not done</span></div><dl class="bd"><dt>evidence</dt><dd>Spanish, French, English and Russian buyers all mentioned this:<q>Supplier messages are in Chinese even though I only read English, so I have to rely on the agent summary and cannot independently verify</q>The Dubai buyer who asked for ‘everything in writing’ cared about this most.</dd><dt>To add</dt><dd>On the negotiation page, show a translation in the buyer’s language next to each supplier message (or a one-line status per supplier: what they quoted, where it’s stuck).</dd></dl></article><article class="f k"><div class="hd"><span class="id">N9</span><h3>They asked me to confirm release of payment on delivery, but I can’t see the deliverable (inspection report)</h3><span class="c stuck">Stuck</span><span class="c no">Not done</span></div><dl class="bd"><dt>evidence</dt><dd>Domestic hardware buyer:<q>The order shows Delivered, awaiting confirmation, but on the current screen I don’t see an obvious View attachment / PDF entry</q>; the Dubai inspection order’s release card doesn’t have the report attached either.</dd><dt>To be added</dt><dd>Milestone with deliverables: the supplier must attach files (report, photos, bill of lading) when they deliver; the release card opens them directly, and no release card appears if nothing is attached.</dd></dl></article><article class="f b"><div class="hd"><span class="id">N10</span><h3>The buyer changed their mind, but the brief still shows the old values</h3><span class="c odd">awkward</span><span class="c wait">Fixed · pending retest</span></div><dl class="bd"><dt>evidence</dt><dd>Australian buyer: the date is void, yet the board still says arrives at warehouse Sept 20,<q>I have to mentally correct it myself before forwarding to Ashwin</q>; Kazakhstan wholesaler: the old PO’s $5.20 / $3.80 is shown on the board as if it were the new target price, and the old quantity is treated as the default option; US jewelry buyer: the agent already said 925 silver plated with 3 microns GF is not viable, but the brief still records it.</dd><dt>Files changed under</dt><dd>Rule: once they change their mind or the brief is found to be wrong or outdated, fix the old values in this round; the old PO / PI figures are for reference only, not as defaults for the new order.</dd></dl></article><article class="f x"><div class="hd"><span class="id">N11</span><h3>questions cut off mid-sentence; “Decide for me” (in Russian) appeared twice</h3><span class="c minor">minor issue</span><span class="c ok">Fixed</span></div><dl class="bd"><dt>evidence</dt><dd>French, Italian, English and Russian buyers all saw questions cut off mid-sentence (they used to be cut at 120 characters); the Russian options showed “Decide for me” twice.</dd><dt>Files changed under</dt><dd>Relax the limit to 220 characters and cut at word boundaries; recognize “you decide for me” across languages and stop adding it repeatedly.</dd></dl></article><article class="f b"><div class="hd"><span class="id">N12</span><h3>Same PDF read 14 times; the agent never said “received it,” so the buyer uploaded it again</h3><span class="c odd">awkward</span><span class="c wait">Fixed · pending retest</span></div><dl class="bd"><dt>evidence</dt><dd>On the Thailand speaker brief, the agent read the same spec sheet 14 times across several rounds. Its first line was “I'll read the full spec first,” so the buyer thought the upload failed and sent another copy.</dd><dt>Files changed under</dt><dd>In a single round, each piece of material is read only once. Rule: once materials are uploaded, the first sentence must state which ones were received and what key points were read out.</dd></dl></article><article class="f b"><div class="hd"><span class="id">N13</span><h3>Too many tokens; sending everything at once triggers rate limits: 12 buyers burned 11.6M input tokens in 25 minutes, and half the calls failed</h3><span class="c odd">awkward</span><span class="c wait">Partially fixed</span></div><dl class="bd"><dt>evidence</dt><dd>Of 1,217 calls in round two, 585 were rate-limited by Ark (429), and buyers saw 35 “disconnected” alerts in total. Every wake-up of the agent carried the full current state (about 10k tokens on average), so it snowballed step by step.</dd><dt>Files changed under</dt><dd>On rate limit, retry a few more times (3, 6, 12, 24, 30 seconds) before counting it as a failure; web search returns only the top 8 results and specs are truncated.</dd><dt>Still to do</dt><dd>Slim down the context: only give the full text of materials needed for this round and the last few turns of conversation; before launch, queue by concurrency level and account quota.</dd></dl></article><article class="f x"><div class="hd"><span class="id">N14</span><h3>Every time the server restarts, factory replies and boss messages still in the queue are lost</h3><span class="c minor">minor issue</span><span class="c ok">Fixed</span></div><dl class="bd"><dt>Files changed under</dt><dd>On restart, re-wake sessions that haven’t replied to the buyer yet, and projects where the boss has spoken but the agent hasn’t replied.</dd></dl></article><article class="f b"><div class="hd"><span class="id">N15</span><h3>Amounts only in USD: domestic buyers need CNY and tax invoices, and buyers in Kazakhstan need tenge</h3><span class="c odd">awkward</span><span class="c no">Not done</span></div><dl class="bd"><dt>evidence</dt><dd>Domestic hardware inventor:<q>The quote is in dollars only. I’m a small domestic brand settling in RMB, so I have to convert it myself, and it doesn’t say how the 13% tax invoice will be issued later.</q>; Kazakhstan ceramics wholesaler:<q>I don’t see the total in tenge</q>(No total in tenge is shown).</dd><dt>To add</dt><dd>Show both the quote and the decision card in the buyer’s home currency (converted at the day’s rate, with a note that it’s a conversion); domestic buyers go the RMB, tax-inclusive invoicing route.</dd></dl></article>
+  <article class="f b"><div class="hd"><span class="id">B6</span><h3>the dashboard now shows ‘how many items still need your decision for the next step’</h3><span class="c odd">awkward</span><span class="c ok">Done</span></div>
+    <dl class="bd"><dt>effect</dt><dd>Thailand speaker brief: below the progress bar it says which stage is next and which items still need his decision (tap to fill in directly), plus how many items are left to the factory and don’t need his attention.</dd></dl>
+    <div class="shots"><figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>Thailand speaker brief (English interface)</figcaption></figure><figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>Kazakh wholesaler (Russian interface)</figcaption></figure></div></article>
+</div></section>
+<section class="s"><div class="w">
+  <div class="eb">the bottleneck in round 1 (K / B / X)</div>
+  <h2>Round 1:<em>Stuck</em> the buyer can’t move forward with it,<em>awkward</em> it can be done but not smoothly</h2>
+  <p class="lede">Each entry covers: what the buyer saw, the evidence, the cause, what was changed, and the current status. ‘Pending retest’ means the code has been fixed, but the behavior only counts once the model recovers and the same batch of buyers runs through it again.</p>
+
+  <article class="f k">
+    <div class="hd"><span class="id">K1</span><h3>RFQ was wrongly blocked by the ‘budget leak prevention’ check and could not be sent</h3><span class="c stuck">Stuck</span><span class="c ok">Fixed · unit tested</span></div>
+    <dl class="bd">
+      <dt>What the buyer saw</dt><dd>The agent says ‘sent to three suppliers’ and then waits a long time. On the Thailand hardware buyer’s order, the agent sent the RFQ 17 times, and the first 16 were all blocked by the platform. The Australian skincare buyer’s RFQ never went out even once.</dd>
+      <dt>evidence</dt><dd><q>What went wrong: the message contained the number 000 from the ‘target unit price’, which is stored only on the platform and must not be sent to the other side</q>(b047, 15 times in a row);<q>The message contained the number 68 from ‘budget’</q>(b052, where the RFQ actually mentioned the emulsifier ‘Montanov 68’).</dd>
+      <dt>Reason</dt><dd>The check split ‘AUD 68,000’ on the comma into two numbers, 68 and 000, then searched for those substrings anywhere in the RFQ text. As a result, any RFQ containing 3000 or 5000, and any ingredient name containing 68, would be blocked. This was also the main reason that one order burned through 46 model calls and 840k tokens in 10 minutes.</dd>
+      <dt>Files changed under</dt><dd>Thousands separators are merged first (68,000 → 68000); matching is done only on whole number tokens, not substrings; numbers that also appear in public fields are not treated as secret; and notations like 68k are still blocked. The one case where the target price 8.20 was actually written into the RFQ is still blocked, same as before.</dd>
+    </dl>
+    <div class="shots">
+      <figure class="dk"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">During testing</b>The ‘brain’ of the Thailand buyer’s order: the same RFQ was blocked over and over. (By the time the screenshot was taken, the UI had already been changed to English.)</figcaption></figure>
+      <figure class="dk"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">During testing</b>Australian buyer: the RFQ was blocked because of ‘68’. On the same screen you can also see K3 (fully Chinese UI), K4 (the raw error), and the plan written in Chinese.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="f k">
+    <div class="hd"><span class="id">K2</span><h3>On mobile, the chat column was stretched to 3,757 px wide: your own messages are invisible and the send button is gone</h3><span class="c stuck">Stuck</span><span class="c ok">Fixed · verified at 375 width</span></div>
+    <dl class="bd">
+      <dt>What the buyer saw</dt><dd>On mobile, the options on the issue card are cut off on the right, your own sent messages disappear entirely (off-screen), and only the input box remains with no ‘send’.</dd>
+      <dt>Reason</dt><dd>The grid column for the mobile layout was set to <code>1fr</code>, so it got stretched open by the longest line of text; measured column width was 3,757 px on a 375 px page.</dd>
+      <dt>Files changed under</dt><dd>Column width changed to <code>minmax(0, 1fr)</code>, chat panel <code>min-width: 0</code>. After the fix, the page no longer overflows horizontally at 375 width and the text wraps normally.</dd>
+    </dl>
+    <div class="shots">
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">before</b>Thai buyer’s session: all messages on the right are off-screen</figcaption></figure>
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>Same project, messages and send button both visible</figcaption></figure>
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">before</b>Mexican buyer’s question card: options cut off</figcaption></figure>
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>Italian buyer’s question card fully displayed</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="f k">
+    <div class="hd"><span class="id">K3</span><h3>UI is Chinese only; most buyers can’t read the buttons</h3><span class="c stuck">Stuck</span><span class="c ok">Done · English + Russian</span></div>
+    <dl class="bd">
+      <dt>What the buyer saw</dt><dd>‘Materials’, ‘Links’, ‘Send’, ‘Brief’, ‘Decide’ are all in Chinese. Fewer than one in ten of the 200 simulated buyers speak Chinese.</dd>
+      <dt>evidence</dt><dd>Thai buyer:<q>I'm ready to send it but I don't see an upload/attach button in this chat. Where do I attach the PDF?</q> The button is actually right below the input box, called ‘Materials’.</dd>
+      <dt>Files changed under</dt><dd>Added English and Russian interfaces (about 330 strings), switched automatically by the language of the owner’s first message; top right “zh / EN / RU’ can be used to switch manually. If the user uploads a file before sending a message, use the browser language. Only change the UI text; do not touch a single character of what the agent or buyer writes. Summaries the agent writes from reading materials should also be written in the boss’s language.</dd>
+      <dt>Not done yet</dt><dd>Text written by the platform itself (decision card details, escrow, and the description of each step in the ‘brain’) stays in Chinese; see B7. Buyers of Spanish, French, Italian, etc. will see the English UI first.</dd>
+    </dl>
+    <div class="shots">
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">before</b>Anyone who opens it sees Chinese</figcaption></figure>
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>Opened in an English browser it shows English, and can be switched in the top-right corner</figcaption></figure>
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>Kazakh buyers speak Russian, so the board is automatically in Russian.</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="f k">
+    <div class="hd"><span class="id">K4</span><h3>Whenever the model errors out, it pastes the raw error JSON to the buyer, sometimes several messages in a row.</h3><span class="c stuck">Stuck</span><span class="c ok">Fixed · tested.</span></div>
+    <dl class="bd">
+      <dt>What the buyer saw</dt><dd>Buyers in Italy, France, South Korea, Kazakhstan and Australia all received two or three messages in Chinese. <q>My connection just dropped for a moment (model error 403: {"code":"AccountOverdueError"…}), please say that again or wait while I retry.</q>so they don’t know what happened or whether they should resend.</dd>
+      <dt>Files changed under</dt><dd>send just one message in the buyer’s language (‘I’m temporarily offline, everything you sent is saved and will resume automatically in a minute, no need to resend’); retry automatically after 1, 2 and 3 minutes; if all three fail, say once more ‘Still offline, your files and brief are safe’. The raw error is only logged in the brain for us to see.</dd>
+      <dt>Verification</dt><dd>Both accounts happened to be out of credit, so we got a real test: the Russian buyer received only one Russian message, and the second retry came after 60 seconds (the first version had a bug where retries fired after 1.5 seconds; now fixed).</dd>
+    </dl>
+    <div class="shots">
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">before</b>Italian buyer (Chinese UI, options cut off)</figcaption></figure>
+      <figure class="ph"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>The offline message seen by the English buyer</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="f k">
+    <div class="hd"><span class="id">K5</span><h3>Agent says ‘can’t read the PDF, please re-upload’ before it has finished reading the material</h3><span class="c stuck">Stuck</span><span class="c ok">Fixed · 0 occurrences in round 2</span></div>
+    <dl class="bd">
+      <dt>What the buyer saw</dt><dd>A Thai buyer had just uploaded a 3-page spec sheet, and the agent’s first message said it could not read it and asked for a re-upload; yet the brief on the right already showed the specs parsed in detail. The buyer:<q>The agent said the PDF could not be read, but the specs on the board had actually been parsed in detail — the two sides contradicted each other.</q> The Italian buyer was also asked ‘the scheda cannot be read, what should we do’.</dd>
+      <dt>Reason</dt><dd>The agent wakes up as soon as the buyer speaks, before the files finish reading; seeing the file status as ‘reading’, it treated it as unreadable. That PDF was eventually read in full, 5,517 words.</dd>
+      <dt>Files changed under</dt><dd>If files are still being read, wait first (up to 90 seconds); during this time the UI shows ‘your agent is reading your files’. The rules now state that ‘reading’ does not mean unreadable, and the buyer must not be asked to re-upload.</dd>
+    </dl>
+  </article>
+
+  <article class="f k">
+    <div class="hd"><span class="id">K6</span><h3>Agent replies to an English buyer in Chinese</h3><span class="c stuck">Stuck</span><span class="c ok">Replies verified 35 / 38</span><span class="c wait">Names and values are in N3</span></div>
+    <dl class="bd">
+      <dt>evidence</dt><dd>The Thai buyer spoke English throughout, yet every agent reply was in Chinese; the Australian buyer’s plan was also written in Chinese. In the same batch, Spanish, Italian, Korean and Russian buyers got replies in their own languages, which shows the behavior is unstable.</dd>
+      <dt>Reason</dt><dd>The agent’s context, rules and event log are all in Chinese, with only one line ‘use their language’ buried in the middle.</dd>
+      <dt>Files changed under</dt><dd>On every wake, inject ‘the boss’s language + their most recent message’ into the context; require that replies, question cards, decision cards, brief field names and values, and risks all use the buyer’s language, while RFQs to factories use the factory’s language.</dd>
+    </dl>
+  </article>
+
+  <article class="f b">
+    <div class="hd"><span class="id">B1</span><h3>The ‘ready’ progress bar reports only good news: with 14 hardware items it says ‘ready to order’.</h3><span class="c odd">awkward</span><span class="c ok">Done</span></div>
+    <dl class="bd">
+      <dt>evidence</dt><dd>For this Thai speaker order, the answer sheet needs 102 items (function, electrical, battery, solution, performance, firmware, certification, reliability, development stage, etc.), while the product’s hardware template only looks at 14 items, roughly 3/3, RFQ 8/8, sampling 9/9, order 14/14 all show ‘ready’. Furniture, ceramics, accessories and cosmetics have no template and all fall into ‘other’, where ordering only checks 3 items.</dd>
+      <dt>Files changed under</dt><dd>The hardware template adds performance metrics, supply voltage and plug, reliability testing, development stage and NRE, requiring 10 items for RFQ and 17 for ordering; new templates are added for ‘structural parts / tooling’, ‘furniture’, ‘ceramics, accessories and crafts’, and ‘cosmetics formulation’ (each with its own drawings, material grades, tooling ownership, flame retardancy and formaldehyde, lead, cadmium, nickel, registration and filing, etc.); apparel is extended to shoes, socks and bags. When searching the network for people, fine-grained categories are recognized (even if the agent picks ‘electronics’, speaker factories and power-bank factories can still be found).</dd>
+      <dt>effect</dt><dd>After the fix, the same order shows: RFQ 9/10, sampling 11/14, ordering 15/17, with exactly what is still missing clear at a glance.</dd>
+    </dl>
+    <div class="shots">
+      <figure class="dk"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="bf">before</b>All four say ‘ready’ (you can also see the agent replying to the English buyer in Chinese)</figcaption></figure>
+      <figure class="dk"><span class="noimg" style="display:block;padding:18px;border:1px dashed #bbb;color:#888;font:13px/1.4 system-ui">Screenshot not included in the public repository</span><figcaption><b class="af">after</b>RFQ 9/10, sampling 11/14, ordering 15/17</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="f b">
+    <div class="hd"><span class="id">B2</span><h3>Asks the same question twice</h3><span class="c odd">awkward</span><span class="c ok">Verified via click selection</span><span class="c wait">Typed answers are in N4</span></div>
+    <dl class="bd"><dt>evidence</dt><dd>After answering ‘the PDF cannot be read, how should the specs be handled’, the exact same card popped up again. The buyer:<q>The same PDF issue was already answered, yet an identical card popped up — it feels like the system didn’t remember.</q></dd>
+      <dt>Files changed under</dt><dd>Log the questions he asked and the answers given, and show them to the agent; when another issue card comes up, automatically drop ones with the same meaning (even if worded differently).</dd></dl>
+  </article>
+
+  <article class="f b">
+    <div class="hd"><span class="id">B3</span><h3>The issue card’s options aren’t right next to him, and they’re cut off mid-word.</h3><span class="c odd">awkward</span><span class="c wait">Truncation fixed · options pending retest.</span></div>
+    <dl class="bd"><dt>evidence</dt><dd>A Thai buyer was asked where he sells to, and the only option was the US. / European Union. / United Kingdom:<q>There’s no Thailand or Southeast Asia, so he has to pick ‘you decide for me’ and then type a correction — an extra step.</q> On an Italian buyer’s option button it says <q>prima di chieder</q>(hard-truncated at 60 characters). The buyer has a specific date in mind for lead time, but the card only shows ‘60 days’ / 90 days’.</dd>
+      <dt>Files changed under</dt><dd>Rule: keep options close to what’s already known (if he’s in Thailand, put Thailand first), and keep each option short; truncation should cut at word boundaries with an ellipsis. Specific-date selection isn’t built yet (see checklist).</dd></dl>
+  </article>
+
+  <article class="f b">
+    <div class="hd"><span class="id">B4</span><h3>Agent doesn’t know what its own interface looks like</h3><span class="c odd">awkward</span><span class="c ok">Verified</span></div>
+    <dl class="bd"><dt>evidence</dt><dd>The buyer asked where the upload button is, and the agent replied:<q>If there’s no drag-and-drop area, paste the key specs as text.</q></dd>
+      <dt>Files changed under</dt><dd>The rules should spell out what he has on his side:📎Materials,🔗Links,🎤Speak, and four panels on the right; to ask them to upload a file, say ‘tap the 📎’.</dd></dl>
+  </article>
+
+  <article class="f b">
+    <div class="hd"><span class="id">B5</span><h3>All three factories rejected within a minute, then nothing but waiting</h3><span class="c odd">awkward</span><span class="c wait">Fixed · pending retest</span></div>
+    <dl class="bd"><dt>evidence</dt><dd>1,000 units of a private-mold speaker + $8.2 amortized tooling + ship within 8 weeks: Yanli, Mingkuo and Ruishengda all declined. The agent is stuck at ‘waiting for the boss to pick a fallback’. The risks and conflicts it listed itself are right (off-the-shelf mold with color change, raising quantity to 3,000, split shipments), but they never turned into a clickable card.</dd>
+      <dt>Files changed under</dt><dd>Give the agent a ‘rejection summary’ (how many factories rejected each purchase item and why); rule: if two or more reject, group the reasons and produce a ‘how to relax’ decision card (each option spells out what to relax and what it costs); once it picks, restart the search. Round 2: all 4 jewelry factories rejected (none can do real 14K gold-filled), and 8 of 10 cosmetics factories rejected — exactly this situation.</dd></dl>
+  </article>
+
+  <article class="f b">
+    <div class="hd"><span class="id">B6</span><h3>Too many items in the brief are marked TBD, so it’s unclear which ones the agent needs the buyer to fill in now</h3><span class="c odd">awkward</span><span class="c ok">Done · screenshot in section N</span></div>
+    <dl class="bd"><dt>evidence</dt><dd>Buyer:<q>Packaging, barcode, carton, AQL and many other fields show pending, but it isn’t clear which ones I must fill in now and which the factory can propose; the information feels overwhelming.</q></dd>
+      <dt>Files changed under</dt><dd>Below the progress bar, add a line: ‘Next step: request pricing · 2 items still need your decision’, list those items (tap to fill in directly), then say ‘N other items are being raised with the factory or others — no action needed from you’.</dd></dl>
+  </article>
+
+  <article class="f b">
+    <div class="hd"><span class="id">B7</span><h3>The platform’s own text is still in Chinese</h3><span class="c odd">awkward</span><span class="c ok">Done</span></div>
+    <dl class="bd"><dt>Scope</dt><dd>The platform-calculated details on the decision card (‘Total… goes into escrow first’), the escrow and release cards, system messages, and the description of each step in the ‘Brain’.</dd><dt>Files changed under</dt><dd>Write these in the boss’s language (Chinese / English / Russian; Korean and Japanese follow English). Order milestone names and the connectors inside the brain have been added to the UI glossary. Messages to factories are still in Chinese. The Chinese release-funds card in the second round of screenshots was produced before the change.</dd></dl>
+  </article>
+
+  <article class="f b">
+    <div class="hd"><span class="id">B8</span><h3>46 model calls used in 10 minutes for one order</h3><span class="c odd">awkward</span><span class="c ok">False-block resend is gone</span><span class="c wait">Token usage still high, see N13</span></div>
+    <dl class="bd"><dt>evidence</dt><dd>The Thailand order: 46 brain calls, 840k input tokens, averaging 18k tokens per call; first reply took 58 seconds.</dd>
+      <dt>Causes and fixes</dt><dd>The bulk was K1’s repeated resends (already fixed). Next, every wake-up carries the full current state, which needs slimming: only give the full text of the materials needed this time and the last few rounds of conversation. The slimming hasn’t been done yet.</dd></dl>
+  </article>
+
+  <article class="f x">
+    <div class="hd"><span class="id">X1–X4</span><h3>minor issue</h3><span class="c minor">minor issue</span></div>
+    <dl class="bd">
+      <dt>X1</dt><dd>After the server restart, the project keeps showing ‘your agent is thinking’.<span class="c ok">Fixed</span></dd>
+      <dt>X2</dt><dd>Voice materials (.m4a) only get ‘recording received’ back, with no transcription. FunASR is already available on this machine and can be connected.<span class="c no">Not done</span></dd>
+      <dt>X3</dt><dd>The top bar shows the internal model name <code>doubao-seed-2-1-pro-260915</code>, which means nothing to buyers. It’s hidden on mobile, but not changed on desktop.<span class="c wait">partial</span></dd>
+      <dt>X4</dt><dd>Singular/plural issues in English such as ‘1 items’.<span class="c no">Not done</span></dd>
+    </dl>
+  </article>
+</div></section>
+
+
+<section class="s"><div class="w">
+  <div class="eb">Three lists</div>
+  <h2>For future upgrades: <em>Add, simplify, fill in</em> of</h2>
+  <div class="lists">
+    <div><h3>Features to add</h3><ul>
+      <li><span class="c ok">Done</span><span>English and Russian interfaces; platform copy in the boss’s language</span></li>
+      <li><span class="c ok">Done</span><span>Full readiness checklists and readiness criteria for hardware, tooled parts, furniture, crafts, and cosmetics</span></li>
+      <li><span class="c ok">Done</span><span>Dashboard: ‘X items still need your decision’</span></li>
+      <li><span class="c no">Not done</span><span>Translate factory messages into the buyer’s language on the negotiation page (N8)</span></li>
+      <li><span class="c no">Not done</span><span>Local currency display: RMB with tax invoice, tenge, peso (N15)</span></li>
+      <li><span class="c no">Not done</span><span>Transcribe voice materials (integrate on-device FunASR)</span></li>
+      <li><span class="c no">Not done</span><span>Issue cards support selecting a specific date</span></li>
+    </ul></div>
+    <div><h3>processes to simplify</h3><ul>
+      <li><span class="c ok">Done</span><span>Already asked questions won’t be asked again; disconnection is reported only once with automatic retry</span></li>
+      <li><span class="c ok">Done</span><span>Rejected factories are collapsed</span></li>
+      <li><span class="c wait">Pending retest</span><span>Typing a reply also counts as an answer (N4)</span></li>
+      <li><span class="c wait">Pending retest</span><span>Check MOQ and main products before sending, reduce misaligned outreach (N6)</span></li>
+      <li><span class="c wait">partial</span><span>Slim down the status summary on each wake-up to use fewer tokens and reduce wait time (N13)</span></li>
+    </ul></div>
+    <div><h3>Processes to add</h3><ul>
+      <li><span class="c ok">Fixed</span><span>RFQs no longer incorrectly blocked (K1, N2)</span></li>
+      <li><span class="c wait">Pending retest</span><span>Services go into escrow at a lump-sum total price (N1)</span></li>
+      <li><span class="c wait">Pending retest</span><span>After all factories reject, show a relaxation options card (B5)</span></li>
+      <li><span class="c wait">Pending retest</span><span>If the buyer changes their mind, the brief updates accordingly (N10)</span></li>
+      <li><span class="c no">Not done</span><span>Deliverables visible before releasing payment (N9)</span></li>
+      <li><span class="c no">Not done</span><span>Three buyer types not yet covered: proxy buyers, pre-sales, and buyers with their own agent</span></li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">What changed</div>
+  <h2>Change log</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>File</th><th>What changed</th><th>Corresponding</th></tr></thead>
+    <tbody>
+      <tr><td><code>server/brains/buyer.js</code></td><td>Budget leak-prevention check rewritten twice (thousands separators, whole-word matching, only block amounts under 100 written as money); rules added for language, interface, materials, issue cards, buyer changing their mind, typed replies, post-rejection, misaligned human requests, and pre-send MOQ check; language control (fields with too much Chinese sent back for rewriting, last sentence auto-rewritten); deduplicate answered questions; read each material only once per round; rejection summary; errors changed to a single system message plus automatic retry</td><td class="n">K1 K4–K6 B2–B5 N2–N4 N6 N10–N12</td></tr>
+      <tr><td><code>server/brains/party.js</code></td><td>Service quotes must include a lump-sum total price; errors no longer paste original text, auto-retry 3 times; include the factory’s temperament, weaknesses, and development capabilities</td><td class="n">N1 N5</td></tr>
+      <tr><td><code>server/money.js</code></td><td>Services collected into escrow at a lump-sum total price; decision cards, order confirmation, payment release, cancellation, verification, and delivery confirmation cards written in the boss’s language</td><td class="n">N1 B7</td></tr>
+      <tr><td><code>server/i18n.js</code>(new)</td><td>platform message to the boss: Chinese / English / Russia</td><td class="n">B7</td></tr>
+      <tr><td><code>server/engine.js</code></td><td>wait while materials are being read; wait long enough before retrying and then queue; on restart, clear ‘thinking’ and re-request queued replies</td><td class="n">K4 K5 X1 N14</td></tr>
+      <tr><td><code>server/templates.js</code> · <code>network.js</code></td><td>added 4 hardware items, 4 new templates, expanded apparel to shoes, socks and bags; ask a human to confirm fine categories; reply with only the first 8 suppliers in search results, shorten specs</td><td class="n">B1 N13</td></tr>
+      <tr><td><code>server/llm.js</code></td><td>can switch to Ark; wait longer when rate-limited; Ark output limit and strict JSON</td><td class="n">N13</td></tr>
+      <tr><td><code>server/materials.js</code> · <code>api.js</code> · <code>db.js</code> · <code>store.js</code></td><td>material summaries in the boss’s language; remember language, answered questions, disconnect count; upload files first in the UI language; test with account switching (only in AGENT_DEV=) on the test server for 1</td><td class="n">K3 K6 B2</td></tr>
+      <tr><td><code>web/i18n.js</code>(new) · <code>app.js</code> · <code>app.css</code></td><td>English and Russian UIs; mobile chat bar width; language toggle; ‘how many steps left before next’; collapse rejected factories; services shown and compared by total price</td><td class="n">K2 K3 B6 N1 N7</td></tr>
+      <tr><td><code>tools/unit.mjs</code>(new)</td><td>14 checks that don’t call the model</td><td class="n">K1 N2 N3 B2</td></tr>
+      <tr><td><code>sim/</code></td><td>Merchant network transfer, simulated buyer (UI description aligned with the real page, with UI language), scoring, backend screenshots, live status while running (live.py)</td><td class="n">Test</td></tr>
+    </tbody></table></div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">How it was verified</div>
+  <h2>Everything verifiable without calling the model was verified</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Verification</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td>Unit checks <code>node tools/unit.mjs</code></td><td>14 / 14 passed: false positives (Montanov 68, 3000 pcs, iPhone 11, November) are not blocked, real leaks (68000, 68,000, 68k, 4.20, $11) are still blocked; duplicate questions recognized; language detection; Chinese names of non-Chinese owners rejected, English with Chinese factory names not rejected</td></tr>
+      <tr><td>Existing smoke tests <code>node tools/smoke.mjs</code></td><td>13 / 13 passed (run after every change)</td></tr>
+      <tr><td>Second round of live verification</td><td>Reply language 35 / 38; ‘PDF unreadable’ 0 times; questions already tapped were not asked again; the agent tells him to tap 📎; the round-one ‘000’ false block happened 0 times</td></tr>
+      <tr><td>phone 375 wide</td><td>English and Russian UIs, ‘how many steps left on next’, rejected ones collapsed, screen by screen, no horizontal scrolling</td></tr>
+      <tr><td>not verified</td><td>N1, N3, N4, N6, N10, N12 and B5: code and unit checks passed; once the model account is restored, rerun with the same batch of buyers</td></tr>
+    </tbody></table></div>
+</div></section>
+
+<section class="s"><div class="w">
+  <div class="eb">next step</div>
+  <h2>after the account is restored,<em>round three runs only what needs verification</em></h2>
+  <ol class="next">
+    <li><span>Top up Alibaba Cloud Bailian or Volcano Ark. Round 2 usage as reference: 12 buyers, 25 minutes each, about 11.6M input + 260K output tokens (half of calls were retried due to rate limiting; normal usage would be much lower). Round 3 is recommended with 6 concurrent sessions.</span></li>
+    <li><span>Round 3’s 11 buyers are already lined up: one each for escrow-only, freight forwarder, bring-your-own agent, proxy, and pre-sale, plus the 6 from round 2 that surfaced new blockers (Korea $11, Thailand Chinese name, jewelry all rejected, cosmetics mismatch, Dubai inspection lump-sum price, Kazakhstan typed answers). Once they run, score against the answer sheet.</span></li>
+    <li><span>Do the four items marked ‘not done’: negotiation page translation (N8), reviewing deliverables before releasing payment (N9), local currency display (N15), and streamlining the current state (N13).</span></li>
+    <li><span>Finish the answer sheets for the remaining 71 buyers (currently 129 / 200).</span></li>
+  </ol>
+</div></section>
+</main>
+<footer><div class="w">Data and programs:<code>equator-agent/sim/</code>(runs/r1 and runs/r2 are the full timelines for each buyer and the blockers they recorded; the original screenshots are not in the public repository) · Test server <code>equator-agent-sim</code>(4361) · The first version of the report is saved as index.v1.html</div></footer>

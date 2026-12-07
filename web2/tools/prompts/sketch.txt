@@ -1,0 +1,6 @@
+Draw the object in the reference image as an industrial designer’s hand-drawn concept line sketch.
+The composition, angle, size, and position within the frame must be exactly the same as in the reference image, with each stroke tracing over the same contour.
+Use only one color: a fine deep cobalt-blue ink pen (#1046C8), with fluid lines of varying pressure; the outer contours should be slightly heavier, while internal construction lines and stitching should be lighter; include a few very faint construction guide lines (centerline, perspective ellipses, one or two extended guide lines).
+No coloring, no shading, and no shadow masses; only use a few very faint hatching lines where it touches the ground.
+The background is pure warm-white paper, color #F2F0EB, uniform and consistent, with no paper texture and no gradient.
+Do not include any text, numbers, letters, annotations, or watermarks.
